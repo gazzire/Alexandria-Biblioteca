@@ -75,3 +75,7 @@ Nenhuma cor garante que o projeto é isento de risco.
 - Direção: gazzire
 - Código: Claude Code
 - Análises externas (pasta `analises/`): Muse
+
+## Tradução
+
+O robô traduz sozinho as fichas novas (`traduzir.py`, modelos do Argos Translate). É tradução de máquina e pode ter erros.

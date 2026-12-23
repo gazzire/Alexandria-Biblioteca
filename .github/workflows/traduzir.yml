@@ -1,0 +1,31 @@
+name: Traduzir fichas
+on:
+  workflow_run:
+    workflows: [Robo de Alexandria]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: traducao
+jobs:
+  traduzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install ctranslate2 sentencepiece
+      - run: python3 traduzir.py
+      - name: Gravar
+        run: |
+          python3 conferir.py --gravar
+          python3 site.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fichas indice.csv alexandria.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Robo: traduz fichas novas"
+          git pull --rebase origin main
+          git push origin HEAD:main

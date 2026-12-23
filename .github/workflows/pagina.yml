@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: [alexandria.html, .github/workflows/pagina.yml]
   workflow_run:
-    workflows: [Robo de Alexandria]
+    workflows: [Robo de Alexandria, Traduzir fichas]
     types: [completed]
   workflow_dispatch:
 permissions:
