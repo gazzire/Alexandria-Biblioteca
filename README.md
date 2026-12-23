@@ -69,3 +69,9 @@ Nenhuma cor garante que o projeto é isento de risco.
 - Códigos `MCP-`, `SKL-` e `AGT-`. O `indice.csv` é refeito sozinho.
 - Fichas novas do robô ficam com a descrição original e a etiqueta `tradução pendente`.
 - Mercado financeiro não entra.
+
+## Créditos
+
+- Direção: gazzire
+- Código: Claude Code
+- Análises externas (pasta `analises/`): Muse
