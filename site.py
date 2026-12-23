@@ -43,7 +43,7 @@ def dados():
 MODELO = """<!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Alexandria, a Grande Biblioteca</title>
+<title>Alexandria, a Grande Biblioteca do GitHub</title>
 <style>
 :root{--bg:#faf9f6;--card:#fff;--tx:#1d1c1a;--sub:#6b6862;--bd:#e6e3dc;--ac:#8a5a14;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#151412;--card:#1e1d1a;--tx:#eeece7;--sub:#a19d94;--bd:#33312c;--ac:#e0b062}}
@@ -83,7 +83,7 @@ a{color:var(--ac)}
 </main>
 <script>
 const D=__DADOS__;
-const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugins, skills, agentes e MCPs: o que fazem e qual o risco",
+const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca do GitHub",sub:"Plugins, skills, agentes e MCPs: o que fazem e qual o risco",
  aviso:"Os alertas são automáticos, por regras, e podem estar errados. Não são acusação contra nenhum projeto: confira no código antes de decidir.",
  busca:"O que você procura?",comentar:"Comentar",gostei:"Gostei",comentario:"Comentário",naoIndico:"Não indico",voto:" (clique em Create para registrar)",ver:"Ver comentários",
  regras:"Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Comentários que violem estas regras podem ser ocultados. Para denunciar ou contestar, abra uma solicitação no GitHub.",
@@ -95,7 +95,7 @@ const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugi
  motivos:{},ex:"Ex.: ",antes:(a,d,b)=>"Antes: "+a+" em "+d+". Agora: "+b+".",alto:"Riscos altos",medio:"Pontos de atenção",fazer:"O que fazer: ",maisN:n=>"E mais "+n+".",
  revisao:"Revisão por IA (apoio, não muda o veredito)",outra:(p,v)=>"Outra análise ("+p+"): "+v,apoio:(v,a,b)=>"Apoio, não muda o parecer do Atalaia. Versão "+v+". Provas conferidas: "+a+" de "+b+".",
  outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra."},
-en:{loc:"en-US",titulo:"Alexandria, the Great Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
+en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
  aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
  busca:"What are you looking for?",comentar:"Comment",gostei:"I like it",comentario:"Comment",naoIndico:"I don't recommend it",voto:" (click Create to record it)",ver:"See comments",
  regras:"Comments are the responsibility of their authors and do not represent the views of Alexandria. Do not post insults or accusations without evidence. Comments that break these rules may be hidden. To report or dispute, open a request on GitHub.",

@@ -1,6 +1,6 @@
 <p align="center"><img src="imagens/capa.gif" alt="Alexandria, a grande biblioteca do GitHub" width="960"></p>
 
-# Alexandria, a Grande Biblioteca
+# Alexandria, a Grande Biblioteca do GitHub
 
 Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
 
