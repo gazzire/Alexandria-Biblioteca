@@ -18,7 +18,7 @@ Responda-me com HTML, que responde perguntas difíceis com um HTML de uma págin
 
 ## Descrição original
 
-▁Answer me with▁HTML-- that▁answers▁hard▁questions with a▁one-page▁HTML you can▁actually▁read. ▁Let▁AI Agent▁answer▁complex▁questions with a▁page▁HTML.
+Answer me with HTML-- that answers hard questions with a one-page HTML you can actually read. Let AI Agent answer complex questions with a page HTML.
 
 ## Texto de origem
 

@@ -18,7 +18,7 @@ AutoClip A alternativa OpusClip de código aberto - primeiro servidor local Acli
 
 ## Descrição original
 
-▁AutoClip The▁Open-source▁OpusClip alternative —▁local-first Acliping & MCP▁server, zero▁subscriptions. A▁link, a▁key out of the▁film. ▁Open▁Source▁AI▁Video Clip▁Desktop▁Tool,▁which▁automatically▁cuts▁podcasts,▁interviews,▁courses,▁etc.,▁into▁short▁videos,▁generating▁subtitles,▁cover and▁posting▁files,▁suitable for tremors,▁little▁red▁books, TikTok, Reels and▁YouTube▁Shorts.
+AutoClip The Open-source OpusClip alternative — local-first Acliping & MCP server, zero subscriptions. A link, a key out of the film. Open Source AI Video Clip Desktop Tool, which automatically cuts podcasts, interviews, courses, etc., into short videos, generating subtitles, cover and posting files, suitable for tremors, little red books, TikTok, Reels and YouTube Shorts.
 
 ## Texto de origem
 

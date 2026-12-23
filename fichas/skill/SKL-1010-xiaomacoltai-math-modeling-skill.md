@@ -18,7 +18,7 @@ Habilidades de Modelação Matemática - fluxos de trabalho em três estágios p
 
 ## Descrição original
 
-Mathematic▁Modelling▁Skills -▁Three-stage▁workstreams for▁mathematical▁modelling▁competitions▁such▁as CUMMM, MMM/ICM:▁Modelling▁Analysis, Python/MATLAB▁Programming and▁DOCX Thesis. ▁Comprises a▁rich▁array of▁algorithms (optimization/projection/evaluation/chart/machine▁learning,▁etc.),▁role▁guidance▁documents,▁paper▁templates and▁practical▁tool▁scripts
+Mathematic Modelling Skills - Three-stage workstreams for mathematical modelling competitions such as CUMMM, MMM/ICM: Modelling Analysis, Python/MATLAB Programming and DOCX Thesis. Comprises a rich array of algorithms (optimization/projection/evaluation/chart/machine learning, etc.), role guidance documents, paper templates and practical tool scripts
 
 ## Texto de origem
 

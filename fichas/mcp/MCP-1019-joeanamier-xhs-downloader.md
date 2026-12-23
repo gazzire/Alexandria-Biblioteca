@@ -18,7 +18,7 @@ XiaoHongShu, RedNote link extração / ferramenta de aquisição de trabalho
 
 ## Descrição original
 
-XiaoHongShu,▁RedNote▁link▁extraction/work▁acquisition▁tool
+XiaoHongShu, RedNote link extraction/work acquisition tool
 
 ## Texto de origem
 

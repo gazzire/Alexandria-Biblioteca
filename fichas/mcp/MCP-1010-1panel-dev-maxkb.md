@@ -18,7 +18,7 @@ MaxKB é um programa de código aberto para a construção de inteligência. Uma
 
 ## Descrição original
 
-▁MaxKB is▁an▁open-source▁program for▁building intelpris-grades. A▁powerful and▁easy-to-use▁open-source▁enterprise▁smart-body▁platform.
+MaxKB is an open-source program for building intelpris-grades. A powerful and easy-to-use open-source enterprise smart-body platform.
 
 ## Texto de origem
 
