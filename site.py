@@ -37,7 +37,7 @@ def dados():
         itens.append({"c": codigo, "n": t.split("\n", 1)[0][2:], "t": campo(t, "Categoria"),
                       "l": campo(t, "Link"), "d": faz, "de": original(t) or faz, "e": int(campo(t, "Estrelas") or 0),
                       "o": porteiro.destaque(campo(t, "Link")), "x": porteiro.externa(codigo), "p": simples(porteiro.historico(codigo)[-2:])})
-    return sorted(itens, key=lambda i: (not i["o"], -i["e"], i["c"]))
+    return sorted(itens, key=lambda i: (not i["o"], i["n"].lower(), i["c"]))
 
 
 MODELO = """<!DOCTYPE html>
@@ -195,6 +195,9 @@ function cartao(i){
 function mostrar(){
   const termos=limpa($("q").value).split(/\\s+/).filter(Boolean);
   const r=D.filter(i=>(tipo=="Todos"||(tipo=="★ Anthropic e OpenAI"?i.o:i.t==tipo))&&termos.every(t=>i.b.includes(t)));
+  // rank da Alexandria: oficiais primeiro, depois ❤️ menos ❌ (empate segue a ordem alfabética)
+  const nota=i=>{const n=conta[i.c];return n?n[0]-n[2]:0};
+  r.sort((a,b)=>(!a.o-!b.o)||(nota(b)-nota(a)));
   $("lista").replaceChildren(...r.slice(0,max).map(cartao));
   $("total").textContent=r.length?r.length.toLocaleString(T.loc)+" "+T.itens[r.length==1?0:1]:T.nada;
   $("mais").hidden=r.length<=max;
