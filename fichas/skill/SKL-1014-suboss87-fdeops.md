@@ -3,7 +3,7 @@
 - CODEX: SKL-1014
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-23
 - Origem: robô (tema claude-skills)
 - Link: https://github.com/suboss87/FDEOps
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-21
 
 ## O que faz
+
+Encaminhar▁habilidades de▁engenharia para▁agentes▁codificadores de▁IA.
+
+## Descrição original
 
 Forward deployed engineering skills for AI coding agents.

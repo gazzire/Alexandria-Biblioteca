@@ -3,7 +3,7 @@
 - CODEX: PLG-0004
 - Categoria: Plugin
 - Status: SÓ CATÁLOGO
-- Etiquetas: plugin, tradução pendente
+- Etiquetas: plugin, tradução automática
 - Data de entrada: 2026-12-23
 - Origem: robô (empresa anthropics)
 - Link: https://github.com/anthropics/cargo-nix-plugin
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-22
 
 ## O que faz
+
+Um plugin Nix que resolve▁espaços de▁trabalho de▁carga nativa e▁permite a▁construção de▁níveis de▁caixa
+
+## Descrição original
 
 A Nix plugin that resolves Cargo workspaces natively and allows for crate level builds

@@ -3,7 +3,7 @@
 - CODEX: SKL-1003
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-23
 - Origem: robô (tema claude-skills)
 - Link: https://github.com/NevaMind-AI/memU
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-22
 
 ## O que faz
+
+▁Memória▁pessoal entre▁os▁agentes.
+
+## Descrição original
 
 Personal memory across agents

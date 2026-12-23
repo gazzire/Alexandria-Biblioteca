@@ -3,7 +3,7 @@
 - CODEX: SKL-1021
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-23
 - Origem: robô (empresa openai)
 - Link: https://github.com/openai/skills
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-10-28
 
 ## O que faz
+
+▁Catálogo de▁Habilidades para o Códice
+
+## Descrição original
 
 Skills Catalog for Codex
