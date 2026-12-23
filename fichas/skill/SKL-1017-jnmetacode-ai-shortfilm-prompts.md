@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Claude Code Skill que▁transforma▁qualquer▁ideia em um prompt de▁vídeo cinematográfico,▁modelo▁pronto - Sora · Kling · Veo · Seedance. 21▁modelos de▁gênero,▁estrutura de 5▁estágios,▁teste de▁avaliação. Destilado do▁diretor de Hollywood PJ Ace▁chamado "Um▁dos▁melhores▁curtas-metragens que▁já vi em▁anos. "
+Claude Code Skill que transforma qualquer ideia em um prompt de vídeo cinematográfico, modelo pronto - Sora · Kling · Veo · Seedance. 21 modelos de gênero, estrutura de 5 estágios, teste de avaliação. Destilado do diretor de Hollywood PJ Ace chamado "Um dos melhores curtas-metragens que já vi em anos. "
 
 ## Descrição original
 

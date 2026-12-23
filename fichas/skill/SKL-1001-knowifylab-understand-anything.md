@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Gráficos que▁ensinam >▁gráficos que▁impressionam. Transforme▁qualquer▁código em um▁gráfico▁interativo de▁conhecimento sobre o▁qual▁possa▁explorar,▁pesquisar e▁fazer▁perguntas. ▁Trabalha com Claude Code, Códice,▁Cursor, Copiloto, Gemini CLI, e▁muito▁mais.
+Gráficos que ensinam > gráficos que impressionam. Transforme qualquer código em um gráfico interativo de conhecimento sobre o qual possa explorar, pesquisar e fazer perguntas. Trabalha com Claude Code, Códice, Cursor, Copiloto, Gemini CLI, e muito mais.
 
 ## Descrição original
 

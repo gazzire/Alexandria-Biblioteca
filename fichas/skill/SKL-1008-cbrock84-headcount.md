@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Uma▁organização de▁agentes▁estruturada▁como▁uma▁empresa,▁mais de 15▁departamentos,▁mais de 125▁habilidades,▁cada um▁independentemente▁instalável,▁citando▁os▁padrões e▁reguladores que resolvem a▁questão. ▁Funciona em Claude Code e ChatGPT.
+Uma organização de agentes estruturada como uma empresa, mais de 15 departamentos, mais de 125 habilidades, cada um independentemente instalável, citando os padrões e reguladores que resolvem a questão. Funciona em Claude Code e ChatGPT.
 
 ## Descrição original
 

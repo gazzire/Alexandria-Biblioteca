@@ -14,7 +14,7 @@
 
 ## O que faz
 
-MaxKB é um▁programa de▁código▁aberto para a▁construção de▁inteligência. ▁Uma▁poderosa e▁fácil de▁usar▁plataforma de▁corpo▁inteligente de▁código▁aberto.
+MaxKB é um programa de código aberto para a construção de inteligência. Uma poderosa e fácil de usar plataforma de corpo inteligente de código aberto.
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-AutoClip A▁alternativa OpusClip de▁código▁aberto - primeiro▁servidor local Acliping & MCP, zero▁assinaturas. ▁Uma▁ligação,▁uma▁chave▁fora do▁filme. Open▁Source AI Video Clip Desktop Tool, que▁automaticamente▁corta podcasts,▁entrevistas,▁cursos, etc. , em▁vídeos▁curtos,▁gerando▁legendas,▁capa e▁postando▁arquivos,▁adequados para tremores, livrinhos▁vermelhos, TikTok, Reels e YouTube Shorts.
+AutoClip A alternativa OpusClip de código aberto - primeiro servidor local Acliping & MCP, zero assinaturas. Uma ligação, uma chave fora do filme. Open Source AI Video Clip Desktop Tool, que automaticamente corta podcasts, entrevistas, cursos, etc. , em vídeos curtos, gerando legendas, capa e postando arquivos, adequados para tremores, livrinhos vermelhos, TikTok, Reels e YouTube Shorts.
 
 ## Descrição original
 

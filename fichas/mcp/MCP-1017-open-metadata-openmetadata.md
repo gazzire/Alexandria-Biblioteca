@@ -14,7 +14,7 @@
 
 ## O que faz
 
-A▁Camada de Contexto▁Aberto para▁Dados e▁IA, OpenMetadata é a▁plataforma▁aberta para▁construir o▁contexto de▁dados▁confiável e▁semântica de▁negócios para▁humanos,▁assistentes de▁IA e▁agentes.
+A Camada de Contexto Aberto para Dados e IA, OpenMetadata é a plataforma aberta para construir o contexto de dados confiável e semântica de negócios para humanos, assistentes de IA e agentes.
 
 ## Descrição original
 

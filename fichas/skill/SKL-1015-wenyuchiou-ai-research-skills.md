@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Universal Skill. ▁Catálogo MD para▁fluxos de▁trabalho de▁pesquisa:▁revisão de▁literatura,▁projeto de▁pesquisa,▁memória do▁projeto,▁escrita de▁manuscritos, e▁delegação de▁agentes▁cruzados para Claude Code, Codex, Gemini,▁Cursor, OpenClaw e▁clientes▁genéricos de▁IA.
+Universal Skill. Catálogo MD para fluxos de trabalho de pesquisa: revisão de literatura, projeto de pesquisa, memória do projeto, escrita de manuscritos, e delegação de agentes cruzados para Claude Code, Codex, Gemini, Cursor, OpenClaw e clientes genéricos de IA.
 
 ## Descrição original
 

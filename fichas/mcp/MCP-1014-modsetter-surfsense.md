@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Ar-gapped,▁IA particular para▁documentos▁confidenciais. Alternativa do NotebookLM de▁código▁aberto que▁funciona no seu▁computador. ▁Junte-se a▁nossa Discórdia: https://discórdia. gg/ejRNvftDp9
+Ar-gapped, IA particular para documentos confidenciais. Alternativa do NotebookLM de código aberto que funciona no seu computador. Junte-se a nossa Discórdia: https://discórdia. gg/ejRNvftDp9
 
 ## Descrição original
 

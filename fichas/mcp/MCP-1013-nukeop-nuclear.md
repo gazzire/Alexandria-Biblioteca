@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Tocando▁música que▁encontra▁música▁grátis para▁você.
+Tocando música que encontra música grátis para você.
 
 ## Descrição original
 

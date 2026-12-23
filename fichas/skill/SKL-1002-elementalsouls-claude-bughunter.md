@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um▁pacote de▁habilidades Claude Code para▁caça de▁insetos e▁trabalho de▁equipe▁vermelha▁externa - 88▁habilidades, 17▁comandos de▁corte, 681▁padrões▁divulgados de▁relatórios▁curados em 24 classes de▁vulnerabilidade,▁além de▁identidade▁corporativa +▁matrizes de▁ataque de▁infraestrutura.
+Um pacote de habilidades Claude Code para caça de insetos e trabalho de equipe vermelha externa - 88 habilidades, 17 comandos de corte, 681 padrões divulgados de relatórios curados em 24 classes de vulnerabilidade, além de identidade corporativa + matrizes de ataque de infraestrutura.
 
 ## Descrição original
 

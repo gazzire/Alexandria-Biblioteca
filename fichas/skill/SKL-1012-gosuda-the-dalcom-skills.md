@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Uma▁fábrica de software para▁agentes▁codificadores. ▁Consertar▁os invariantes,▁definir as▁restrições,▁pedir▁uma▁mudança e▁inspecionar as▁evidências▁antes de▁publicar.
+Uma fábrica de software para agentes codificadores. Consertar os invariantes, definir as restrições, pedir uma mudança e inspecionar as evidências antes de publicar.
 
 ## Descrição original
 

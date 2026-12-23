@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Código▁aberto,▁alerta auto-anfitrião para métricas,▁registros e▁bancos de▁dados. ▁Inclui um▁agente de▁IA▁embutido e um▁servidor MCP.
+Código aberto, alerta auto-anfitrião para métricas, registros e bancos de dados. Inclui um agente de IA embutido e um servidor MCP.
 
 ## Descrição original
 

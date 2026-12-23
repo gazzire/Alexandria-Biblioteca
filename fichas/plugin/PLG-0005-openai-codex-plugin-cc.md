@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Use o Codex do▁Código Claude para▁revisar o▁código ou▁delegar▁tarefas.
+Use o Codex do Código Claude para revisar o código ou delegar tarefas.
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Plug-in local que▁mantém a▁saída da▁ferramenta▁fora da▁janela de▁contexto do seu▁agente de▁codificação. Sandbox e▁busca de SQLite FTS5, 99%▁menos bytes no▁contexto. ▁Trabalha com Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copiloto CLI e▁mais 4▁agentes. Telemetria zero.
+Plug-in local que mantém a saída da ferramenta fora da janela de contexto do seu agente de codificação. Sandbox e busca de SQLite FTS5, 99% menos bytes no contexto. Trabalha com Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copiloto CLI e mais 4 agentes. Telemetria zero.
 
 ## Descrição original
 

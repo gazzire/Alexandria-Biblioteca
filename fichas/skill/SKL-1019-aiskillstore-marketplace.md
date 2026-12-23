@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Habilidades de▁segurança para Claude, Codex e Claude Code. ▁Instalação de um▁clique,▁qualidade▁verificada.
+Habilidades de segurança para Claude, Codex e Claude Code. Instalação de um clique, qualidade verificada.
 
 ## Descrição original
 

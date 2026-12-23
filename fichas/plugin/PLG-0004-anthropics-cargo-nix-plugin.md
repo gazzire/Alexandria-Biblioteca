@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um plugin Nix que resolve▁espaços de▁trabalho de▁carga nativa e▁permite a▁construção de▁níveis de▁caixa
+Um plugin Nix que resolve espaços de trabalho de carga nativa e permite a construção de níveis de caixa
 
 ## Descrição original
 

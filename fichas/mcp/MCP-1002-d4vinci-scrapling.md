@@ -14,7 +14,7 @@
 
 ## O que faz
 
-O▁melhor framework de▁raspagem que▁lida com▁tudo,▁desde um▁único▁pedido▁até um crawl em grande▁escala! ▁Não▁seja▁tímido,▁junte-se▁aqui: https://discord. gg/EMgGbDceNQ e▁siga▁aqui para▁dicas e▁truques▁diários: https://x. Com/Scrapling_dev
+O melhor framework de raspagem que lida com tudo, desde um único pedido até um crawl em grande escala! Não seja tímido, junte-se aqui: https://discord. gg/EMgGbDceNQ e siga aqui para dicas e truques diários: https://x. Com/Scrapling_dev
 
 ## Descrição original
 

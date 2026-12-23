@@ -45,7 +45,7 @@ def passar(par, texto):
                                   target_prefix=[[prefixo]] * len(lotes) if prefixo else None)
     partes = ["".join(s.hypotheses[0]).replace("▁", " ").replace(prefixo, "").strip() if prefixo
               else sp.decode(s.hypotheses[0]).strip() for s in saida]
-    return " ".join(partes).strip()
+    return " ".join(" ".join(partes).replace("▁", " ").split())  # sobra do separador de palavras do modelo
 
 
 def traduzir_ficha(texto, traduz=passar):

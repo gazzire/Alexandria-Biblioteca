@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Mercado de plugins▁comunitários para Claude Cowork e Claude Code. ▁Espelho▁somente para▁leitura:▁envie plugins na Clau. Des/plugin-diretório-submissão.
+Mercado de plugins comunitários para Claude Cowork e Claude Code. Espelho somente para leitura: envie plugins na Clau. Des/plugin-diretório-submissão.
 
 ## Descrição original
 

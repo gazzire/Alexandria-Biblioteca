@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Ferramenta de▁reconhecimento de▁fala de▁código▁aberto para▁treinamento,▁inferência,▁transmissão de RSA, DAV,▁pontuação, dutos de diarização de▁alto-falantes, e▁serviço▁compatível com OpenAI/MCP.
+Ferramenta de reconhecimento de fala de código aberto para treinamento, inferência, transmissão de RSA, DAV, pontuação, dutos de diarização de alto-falantes, e serviço compatível com OpenAI/MCP.
 
 ## Descrição original
 

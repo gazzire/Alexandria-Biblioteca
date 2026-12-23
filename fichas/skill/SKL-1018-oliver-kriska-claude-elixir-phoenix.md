@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Plug-in Claude Code para Elixir/Phoenix/LiveView - 26▁agentes▁especializados,▁aplicação das▁leis de▁ferro, e▁integração de Tidewave MCP. Planeje▁recursos com▁agentes de▁pesquisa▁paralelos,▁execute com▁verificação▁automática, reveja com▁auditorias▁paralelas de 4▁agentes, e capture▁aprendizados▁como▁conhecimento▁reutilizável.
+Plug-in Claude Code para Elixir/Phoenix/LiveView - 26 agentes especializados, aplicação das leis de ferro, e integração de Tidewave MCP. Planeje recursos com agentes de pesquisa paralelos, execute com verificação automática, reveja com auditorias paralelas de 4 agentes, e capture aprendizados como conhecimento reutilizável.
 
 ## Descrição original
 

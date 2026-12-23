@@ -14,7 +14,7 @@
 
 ## O que faz
 
-O▁oficial Python SDK para▁servidores de▁protocolo de▁contexto de▁modelos e▁clientes
+O oficial Python SDK para servidores de protocolo de contexto de modelos e clientes
 
 ## Descrição original
 

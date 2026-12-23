@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Habilidades e eval rubrics para▁professores K-12, co-desenvolvidos com Learning Commons
+Habilidades e eval rubrics para professores K-12, co-desenvolvidos com Learning Commons
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Oficial,▁Diretório Antrópico de Plugins de▁Código Claude de▁alta▁qualidade.
+Oficial, Diretório Antrópico de Plugins de Código Claude de alta qualidade.
 
 ## Descrição original
 

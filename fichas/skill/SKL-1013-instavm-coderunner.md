@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um▁assistente▁seguro e▁privado para▁seus▁próprios▁dispositivos.
+Um assistente seguro e privado para seus próprios dispositivos.
 
 ## Descrição original
 

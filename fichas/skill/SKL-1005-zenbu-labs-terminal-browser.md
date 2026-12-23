@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um▁navegador de▁verdade▁dentro do seu terminal.
+Um navegador de verdade dentro do seu terminal.
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Desenhar e▁editar▁desenhar. Diagramas de io▁conversando com▁uma▁IA. ▁Aplicativo web,▁aplicativo desktop, e um▁servidor MCP para Claude Code,▁Cursor, Codex e VS Code.
+Desenhar e editar desenhar. Diagramas de io conversando com uma IA. Aplicativo web, aplicativo desktop, e um servidor MCP para Claude Code, Cursor, Codex e VS Code.
 
 ## Descrição original
 

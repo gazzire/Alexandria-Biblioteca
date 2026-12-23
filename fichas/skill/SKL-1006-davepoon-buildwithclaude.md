@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um▁único▁centro para▁encontrar Claude Skills,▁Agentes,▁Comandos, Ganchos, Plugins e▁coleções de▁Mercado para▁estender Claude Code, Claude Desktop,▁Agente SDK e OpenClaw
+Um único centro para encontrar Claude Skills, Agentes, Comandos, Ganchos, Plugins e coleções de Mercado para estender Claude Code, Claude Desktop, Agente SDK e OpenClaw
 
 ## Descrição original
 

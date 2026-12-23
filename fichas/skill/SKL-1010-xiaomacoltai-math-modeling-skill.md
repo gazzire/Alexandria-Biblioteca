@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Habilidades de Modelação Matemática -▁fluxos de▁trabalho em▁três▁estágios para▁competições de▁modelagem▁matemática,▁como CUMMM, MMM/ICM:▁Análise de Modelação,▁Programação Python/MATLAB e Tese DOCX. Comprime▁uma▁rica▁variedade de▁algoritmos (optimização/projeção/avaliação/grama/aprendizagem de▁máquinas, etc. ),▁documentos de▁orientação de▁papéis,▁modelos de▁papel e▁roteiros de▁ferramentas▁práticas
+Habilidades de Modelação Matemática - fluxos de trabalho em três estágios para competições de modelagem matemática, como CUMMM, MMM/ICM: Análise de Modelação, Programação Python/MATLAB e Tese DOCX. Comprime uma rica variedade de algoritmos (optimização/projeção/avaliação/grama/aprendizagem de máquinas, etc. ), documentos de orientação de papéis, modelos de papel e roteiros de ferramentas práticas
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Catálogo de▁Habilidades para o Códice
+Catálogo de Habilidades para o Códice
 
 ## Descrição original
 

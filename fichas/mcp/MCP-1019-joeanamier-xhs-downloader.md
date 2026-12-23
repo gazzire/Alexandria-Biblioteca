@@ -14,7 +14,7 @@
 
 ## O que faz
 
-XiaoHongShu, RedNote link▁extração /▁ferramenta de▁aquisição de▁trabalho
+XiaoHongShu, RedNote link extração / ferramenta de aquisição de trabalho
 
 ## Descrição original
 

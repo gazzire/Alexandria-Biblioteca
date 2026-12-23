@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Claude Skills for▁Governance, Risk, & Compliance (GRC): Guia de▁conformidade de▁nível Expert para ISO 27001, SOC 2, Fedramp, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD,▁Índia DPDPA, CMMC 2. ▁0,▁risco de▁IA NIST, SWIFT, CCPA/Cpra, e▁outros. Benchmark 94% (com▁habilidades) vs 51% (sem▁habilidades). Updated Monthly.
+Claude Skills for Governance, Risk, & Compliance (GRC): Guia de conformidade de nível Expert para ISO 27001, SOC 2, Fedramp, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, Índia DPDPA, CMMC 2. 0, risco de IA NIST, SWIFT, CCPA/Cpra, e outros. Benchmark 94% (com habilidades) vs 51% (sem habilidades). Updated Monthly.
 
 ## Descrição original
 

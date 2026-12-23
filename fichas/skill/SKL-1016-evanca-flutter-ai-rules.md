@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Flutter AI▁Habilidades e▁Regras para Claude, Códice,▁Cursor, e▁outras IDEs Desenvolvidos por▁IA
+Flutter AI Habilidades e Regras para Claude, Códice, Cursor, e outras IDEs Desenvolvidos por IA
 
 ## Descrição original
 

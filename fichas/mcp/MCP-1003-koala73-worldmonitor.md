@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Painel de▁inteligência global em tempo real de▁código▁aberto, API REST e▁servidor MCP: geopolítica▁ao vivo,▁conflitos,▁pontos de▁estrangulamento,▁mercados e▁risco▁nacional.
+Painel de inteligência global em tempo real de código aberto, API REST e servidor MCP: geopolítica ao vivo, conflitos, pontos de estrangulamento, mercados e risco nacional.
 
 ## Descrição original
 

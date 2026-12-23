@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Exemplo▁servidor MCP▁compatível com Deep Research
+Exemplo servidor MCP compatível com Deep Research
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Experimentalle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u. A. Inzwischen verbessert und im Alltag gestett, aber weiterhin Experiment. Bitte selber ausprobieren,▁Assuntos/PRs willkommen! Keine Rechtsberatung. ▁Mandatsgeheimnis (§§ 203/24 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co
+Experimentalle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u. A. Inzwischen verbessert und im Alltag gestett, aber weiterhin Experiment. Bitte selber ausprobieren, Assuntos/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/24 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co
 
 ## Descrição original
 

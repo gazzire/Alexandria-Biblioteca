@@ -14,7 +14,7 @@
 
 ## O que faz
 
-ARIS (Auto-Pesquisa-Em-Dormir) —▁Habilidades▁leves de Markdown-somente para▁pesquisa LM▁autônoma:▁ciclos de▁revisão entre▁modelos,▁descoberta de▁ideias e▁automação de▁experimentos. Sem▁estrutura,▁sem▁bloqueio,▁trabalha com Claude Code, Codex, OpenClaw, ou▁qualquer▁agente da LLM.
+ARIS (Auto-Pesquisa-Em-Dormir) — Habilidades leves de Markdown-somente para pesquisa LM autônoma: ciclos de revisão entre modelos, descoberta de ideias e automação de experimentos. Sem estrutura, sem bloqueio, trabalha com Claude Code, Codex, OpenClaw, ou qualquer agente da LLM.
 
 ## Descrição original
 

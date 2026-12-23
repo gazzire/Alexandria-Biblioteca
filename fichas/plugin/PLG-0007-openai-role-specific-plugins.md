@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Modelos de plugins▁específicos para o Codex
+Modelos de plugins específicos para o Codex
 
 ## Descrição original
 

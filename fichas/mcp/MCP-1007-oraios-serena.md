@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Um▁poderoso kit de▁ferramentas MCP para▁codificação,▁fornecendo▁recursos de▁recuperação▁semântica e▁edição - o IDE para o seu▁agente
+Um poderoso kit de ferramentas MCP para codificação, fornecendo recursos de recuperação semântica e edição - o IDE para o seu agente
 
 ## Descrição original
 

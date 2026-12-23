@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Nativo:▁assistente de▁reunião em tempo real,▁entrevistar co-piloto e▁anotar para Mac e Windows. ▁Nenhum▁robô na▁chamada. ▁Livre com▁suas▁próprias▁chaves de API (BYOK) ou▁modelos▁locais. ▁Melhor▁alternativa para Cluely, Final Round Al, Interview Coder, Parakeet Al, LockedIn Al, Verve Al, Sensei Al, Granola, Otter, Fathom, Fireflies, Jamie,▁Krisp e Hedy Al.
+Nativo: assistente de reunião em tempo real, entrevistar co-piloto e anotar para Mac e Windows. Nenhum robô na chamada. Livre com suas próprias chaves de API (BYOK) ou modelos locais. Melhor alternativa para Cluely, Final Round Al, Interview Coder, Parakeet Al, LockedIn Al, Verve Al, Sensei Al, Granola, Otter, Fathom, Fireflies, Jamie, Krisp e Hedy Al.
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Memória▁pessoal entre▁os▁agentes.
+Memória pessoal entre os agentes.
 
 ## Descrição original
 

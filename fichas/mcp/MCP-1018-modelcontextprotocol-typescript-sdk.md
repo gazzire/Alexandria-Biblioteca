@@ -14,7 +14,7 @@
 
 ## O que faz
 
-O SDK▁oficial do TypeScript para▁servidores e▁clientes do Model▁Context Protocol
+O SDK oficial do TypeScript para servidores e clientes do Model Context Protocol
 
 ## Descrição original
 

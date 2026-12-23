@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Encaminhar▁habilidades de▁engenharia para▁agentes▁codificadores de▁IA.
+Encaminhar habilidades de engenharia para agentes codificadores de IA.
 
 ## Descrição original
 

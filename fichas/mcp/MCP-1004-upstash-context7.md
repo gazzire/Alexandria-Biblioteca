@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Plataforma Context7 --▁Documentos▁atualizados para▁agentes de▁IA
+Plataforma Context7 -- Documentos atualizados para agentes de IA
 
 ## Descrição original
 

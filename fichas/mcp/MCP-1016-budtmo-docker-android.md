@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Android em▁solução de docker com▁suporte noVNC,▁gravação de▁vídeo,▁servidor mcp e AI-agent
+Android em solução de docker com suporte noVNC, gravação de vídeo, servidor mcp e AI-agent
 
 ## Descrição original
 

@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Responda-me com HTML, que▁responde▁perguntas▁difíceis com um HTML de▁uma▁página que▁você▁realmente▁pode▁ler. ▁Deixe o▁agente da▁IA▁responder▁perguntas▁complexas com▁uma▁página HTML.
+Responda-me com HTML, que responde perguntas difíceis com um HTML de uma página que você realmente pode ler. Deixe o agente da IA responder perguntas complexas com uma página HTML.
 
 ## Descrição original
 

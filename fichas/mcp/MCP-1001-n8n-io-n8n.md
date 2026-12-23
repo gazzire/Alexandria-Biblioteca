@@ -14,7 +14,7 @@
 
 ## O que faz
 
-▁Plataforma de▁automação de▁fluxo de▁trabalho de▁código▁justo com▁capacidade de▁IA nativa. Combine▁edifício visual com▁código▁personalizado, auto-anfitrião ou▁nuvem,▁mais de 400▁integrações.
+Plataforma de automação de fluxo de trabalho de código justo com capacidade de IA nativa. Combine edifício visual com código personalizado, auto-anfitrião ou nuvem, mais de 400 integrações.
 
 ## Descrição original
 

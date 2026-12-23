@@ -14,7 +14,7 @@
 
 ## O que faz
 
-Repositório▁aberto de plugins▁destinados▁principalmente▁aos▁trabalhadores do▁conhecimento para▁usar em Claude Cowork
+Repositório aberto de plugins destinados principalmente aos trabalhadores do conhecimento para usar em Claude Cowork
 
 ## Descrição original
 

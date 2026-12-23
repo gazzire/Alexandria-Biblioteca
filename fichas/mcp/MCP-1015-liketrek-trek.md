@@ -14,7 +14,7 @@
 
 ## O que faz
 
-O▁mais▁completo▁planejador de▁viagens de▁código▁aberto:▁colaboração em tempo real,▁reservas,▁orçamentos,▁listas de▁embalagem,▁revistas, PWA offline, SSO e um▁servidor MCP▁pronto para▁IA, com▁busca de▁lugares em▁todo o▁planeta e roteamento▁incorporados.
+O mais completo planejador de viagens de código aberto: colaboração em tempo real, reservas, orçamentos, listas de embalagem, revistas, PWA offline, SSO e um servidor MCP pronto para IA, com busca de lugares em todo o planeta e roteamento incorporados.
 
 ## Descrição original
 
