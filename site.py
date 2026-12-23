@@ -123,13 +123,20 @@ function el(tag,texto,classe){const e=document.createElement(tag);if(texto)e.tex
 const conta={};
 const novo=(titulo,corpo)=>REPO+"/issues/new?title="+encodeURIComponent(titulo)+"&body="+encodeURIComponent(corpo);
 const lista=i=>REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"');
+const DESENHO={coracao:"M12 20s-7.5-4.6-9.2-9.1C1.6 7.6 3.6 4.5 7 4.5c2 0 3.7 1.1 5 3 1.3-1.9 3-3 5-3 3.4 0 5.4 3.1 4.2 6.4C19.500 15.400 12 20 12 20z",
+  balao:"M4 5h16v11H10l-5 4v-4H4z",xis:"M6 6l12 12M18 6L6 18"};
+function desenho(nome){
+  const NS="http://www.w3.org/2000/svg",svg=document.createElementNS(NS,"svg"),p=document.createElementNS(NS,"path");
+  Object.entries({viewBox:"0 0 24 24",width:18,height:18,fill:"none",stroke:"currentColor","stroke-width":1.6,"stroke-linecap":"round","stroke-linejoin":"round","aria-hidden":"true"}).forEach(([k,v])=>svg.setAttribute(k,v));
+  p.setAttribute("d",DESENHO[nome]);svg.append(p);return svg;
+}
 function icones(i){
   const linha=el("p","","meta"),n=conta[i.c]||[0,0,0];
-  [["❤️",T.gostei,n[0],novo("["+i.c+"] ❤️ "+T.gostei+": "+i.n,T.gostei+"."+T.voto)],
-   ["💬",T.comentario,n[1],n[1]?lista(i):novo("["+i.c+"] "+i.n,T.modelo)],
-   ["❌",T.naoIndico,n[2],novo("["+i.c+"] ❌ "+T.naoIndico+": "+i.n,T.modelo)]].forEach(([icone,nome,total,url])=>{
-    const a=el("a",icone+" "+total);a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.title=nome;a.setAttribute("aria-label",nome+": "+total);
-    a.style.cssText="margin-right:20px;display:inline-block;padding:4px 0";a.onclick=e=>e.stopPropagation();linha.append(a);
+  [["coracao",T.gostei,n[0],novo("["+i.c+"] ❤️ "+T.gostei+": "+i.n,T.gostei+"."+T.voto)],
+   ["balao",T.comentario,n[1],n[1]?lista(i):novo("["+i.c+"] "+i.n,T.modelo)],
+   ["xis",T.naoIndico,n[2],novo("["+i.c+"] ❌ "+T.naoIndico+": "+i.n,T.modelo)]].forEach(([icone,nome,total,url])=>{
+    const a=el("a");a.append(desenho(icone),el("span",total+""));a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.title=nome;a.setAttribute("aria-label",nome+": "+total);
+    a.style.cssText="margin-right:22px;display:inline-flex;align-items:center;gap:6px;padding:4px 0;color:var(--tx);text-decoration:none";a.onclick=e=>e.stopPropagation();linha.append(a);
   });
   return linha;
 }
