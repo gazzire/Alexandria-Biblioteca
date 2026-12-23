@@ -37,6 +37,12 @@ Plugins, skills e MCPs publicados pela Anthropic e pela OpenAI entram todos, apa
 
 Arquivos de outra IA vão em `analises/<CODEX>.json`. Rode `python3 conferir_analises.py --gravar`: só aparece o risco cujo trecho bate com o arquivo no commit informado. Não muda o parecer do Atalaia.
 
+## Comentários
+
+Cada item tem **Comentar** e **Ver comentários**, que usam as Issues do GitHub. Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Para denunciar ou contestar, abra uma Issue. Comentário nunca muda a cor do parecer.
+
+O robô `moderador.py` esconde (não apaga) ofensa, acusação sem prova e spam. Ele usa listas de palavras, então pode errar.
+
 ## Sobre o parecer
 
 - Vale só para o commit examinado. Se o projeto mudar, há novo exame e comparação.

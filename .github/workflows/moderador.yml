@@ -1,0 +1,19 @@
+name: Moderador de comentarios
+on:
+  issues:
+    types: [opened, edited]
+  issue_comment:
+    types: [created, edited]
+permissions:
+  contents: read
+  issues: write
+  pull-requests: write
+jobs:
+  moderar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python moderador.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

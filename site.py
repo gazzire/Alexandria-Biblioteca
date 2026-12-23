@@ -79,12 +79,15 @@ a{color:var(--ac)}
 <button id="mais"></button>
 <p class="meta" id="legenda"></p>
 <p class="meta" id="nota"></p>
+<p class="meta" id="regras"></p>
 </main>
 <script>
 const D=__DADOS__;
 const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugins, skills, agentes e MCPs: o que fazem e qual o risco",
  aviso:"Os alertas são automáticos, por regras, e podem estar errados. Não são acusação contra nenhum projeto: confira no código antes de decidir.",
- busca:"O que você procura?",mais:"Mostrar mais",legenda:"🟢 nenhum risco encontrado pelas regras · 🟡 confira antes de instalar · 🔴 alerta a confirmar · 🔵 ainda não examinado",
+ busca:"O que você procura?",comentar:"Comentar",estrelas:"Estrelas no GitHub",comentarios:"Pessoas que comentaram",ver:"Ver comentários",
+ regras:"Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Comentários que violem estas regras podem ser ocultados. Para denunciar ou contestar, abra uma solicitação no GitHub.",
+ modelo:"Regras: sem ofensas; acusação só com prova. O comentário é de sua responsabilidade e é público.\\n\\nVocê usou?\\n\\nQual versão?\\n\\nO que viu?\\n\\nProva (link ou arquivo e linha):\\n",mais:"Mostrar mais",legenda:"🟢 nenhum risco encontrado pelas regras · 🟡 confira antes de instalar · 🔴 alerta a confirmar · 🔵 ainda não examinado",
  nota:"★ indica quem publicou, não que o item seja isento de risco. O parecer vale só para a versão examinada. Verde não é garantia de segurança.",
  selo:{VERDE:"🟢 Nenhum risco encontrado pelas regras",AMARELO:"🟡 Confira antes de instalar",VERMELHO:"🔴 Alerta vermelho (a confirmar)"},
  icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 a confirmar"},nao:"🔵 ainda não examinado",semParecer:"Ainda não examinado. Não há parecer de risco.",
@@ -94,7 +97,9 @@ const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugi
  outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra."},
 en:{loc:"en-US",titulo:"Alexandria, the Great Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
  aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
- busca:"What are you looking for?",mais:"Show more",legenda:"🟢 no risk found by the rules · 🟡 check before installing · 🔴 alert to be confirmed · 🔵 not examined yet",
+ busca:"What are you looking for?",comentar:"Comment",estrelas:"Stars on GitHub",comentarios:"People who commented",ver:"See comments",
+ regras:"Comments are the responsibility of their authors and do not represent the views of Alexandria. Do not post insults or accusations without evidence. Comments that break these rules may be hidden. To report or dispute, open a request on GitHub.",
+ modelo:"Rules: no insults; accusations only with evidence. You are responsible for your comment and it is public.\\n\\nDid you use it?\\n\\nWhich version?\\n\\nWhat did you see?\\n\\nEvidence (link or file and line):\\n",mais:"Show more",legenda:"🟢 no risk found by the rules · 🟡 check before installing · 🔴 alert to be confirmed · 🔵 not examined yet",
  nota:"★ shows who published it, not that the item is free of risk. A report applies only to the version examined. Green is no guarantee of safety.",
  selo:{VERDE:"🟢 No risk found by the rules",AMARELO:"🟡 Check before installing",VERMELHO:"🔴 Red alert (to be confirmed)"},
  icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 to be confirmed"},nao:"🔵 not examined yet",semParecer:"Not examined yet. There is no risk report.",
@@ -108,15 +113,41 @@ let lingua="pt";
 try{lingua=localStorage.getItem("lingua")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch(e){}
 if(!TEXTO[lingua])lingua="pt";
 let T=TEXTO[lingua];
+const REPO="https://github.com/gazzire/Alexandria-Biblioteca";
 const CLASSE={real:"risco real",falso_alarme:"provável falso alarme",duvida:"dúvida"};
 const limpa=s=>s.toLowerCase().normalize("NFD").replace(/\\p{M}/gu,"");
 D.forEach(i=>i.b=limpa(i.n+" "+i.d+" "+i.de+" "+i.c));
 let tipo="Todos",max=40;
 const $=id=>document.getElementById(id);
 function el(tag,texto,classe){const e=document.createElement(tag);if(texto)e.textContent=texto;if(classe)e.className=classe;return e}
+const conta={};
+const curto=n=>new Intl.NumberFormat(T.loc,{notation:"compact",maximumFractionDigits:1}).format(n);
+const pagina=i=>{const n=conta[i.c]||0;return n?REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"'):REPO+"/issues/new?title="+encodeURIComponent("["+i.c+"] "+i.n)+"&body="+encodeURIComponent(T.modelo)};
+function icones(i){
+  const linha=el("p","","meta"),estrela=el("span","❤️ "+curto(i.e)),fala=el("a","💬 "+(conta[i.c]||0));
+  estrela.title=T.estrelas;fala.title=T.comentarios;fala.setAttribute("aria-label",T.comentarios+": "+(conta[i.c]||0));
+  fala.href=pagina(i);fala.target="_blank";fala.rel="noopener noreferrer";fala.style.marginLeft="16px";fala.onclick=e=>e.stopPropagation();
+  linha.append(estrela,fala);return linha;
+}
+async function contar(){
+  try{
+    const api="https://api.github.com/repos/gazzire/Alexandria-Biblioteca/issues";
+    const [issues,falas]=await Promise.all([api+"?state=all&per_page=100",api+"/comments?per_page=100&sort=created&direction=desc"].map(u=>fetch(u).then(r=>r.ok?r.json():[])));
+    const gente={},codigo={};
+    const somar=(c,u)=>{if(u&&u.type!="Bot")(gente[c]=gente[c]||new Set()).add(u.login)};
+    for(const x of issues){
+      const c=/^\\[([A-Z]{3}-\\d{4})\\]/.exec(x.title);
+      if(!c||x.pull_request||x.title.includes("ocultado pela moderação"))continue;
+      codigo[x.url]=c[1];somar(c[1],x.user);
+    }
+    for(const f of falas)if(codigo[f.issue_url])somar(codigo[f.issue_url],f.user);
+    for(const c in gente)conta[c]=gente[c].size;
+    mostrar();
+  }catch(e){}
+}
 function cartao(i){
   const d=el("details"),s=el("summary"),p=i.p[i.p.length-1];
-  s.append(el("b",i.n),el("small",(i.o?T.oficial+i.o+" · ":"")+(T.tipos[i.t]||i.t)+" · "+(p?T.icone[p.veredito]:T.nao)),el("p",lingua=="en"?i.de:i.d));
+  s.append(el("b",i.n),el("small",(i.o?T.oficial+i.o+" · ":"")+(T.tipos[i.t]||i.t)+" · "+(p?T.icone[p.veredito]:T.nao)),el("p",lingua=="en"?i.de:i.d),icones(i));
   d.append(s);
   if(p){
     d.append(el("p",T.selo[p.veredito]),el("p",T.versao(p.commit.slice(0,7),p.data),"meta"));
@@ -148,7 +179,10 @@ function cartao(i){
     d.append(u);
   }
   if(i.l.startsWith("https://github.com/")){const a=el("a",T.abrir);a.href=i.l;a.target="_blank";a.rel="noopener noreferrer";d.append(a)}
-  d.append(el("p",i.c,"meta"));
+  const c=el("p"),link=(texto,url)=>{const a=el("a",texto);a.href=url;a.target="_blank";a.rel="noopener noreferrer";return a};
+  c.append(link(T.comentar,REPO+"/issues/new?title="+encodeURIComponent("["+i.c+"] "+i.n)+"&body="+encodeURIComponent(T.modelo)),
+    " · ",link(T.ver,REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"')));
+  d.append(c,el("p",i.c,"meta"));
   return d;
 }
 function mostrar(){
@@ -166,7 +200,7 @@ function mostrar(){
 function traduzir(){
   T=TEXTO[lingua];
   document.documentElement.lang=T.loc;document.title=T.titulo;
-  ["titulo","sub","aviso","mais","legenda","nota"].forEach(k=>$(k).textContent=T[k]);
+  ["titulo","sub","aviso","mais","legenda","nota","regras"].forEach(k=>$(k).textContent=T[k]);
   $("q").placeholder=T.busca;$("q").setAttribute("aria-label",T.busca);
   [...$("tipos").children].forEach(b=>b.textContent=T.tipos[b.dataset.tipo]||b.dataset.tipo);
   [...$("idioma").children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.lingua==lingua));
@@ -181,6 +215,7 @@ let espera;
 $("q").oninput=()=>{clearTimeout(espera);espera=setTimeout(()=>{max=40;mostrar()},150)};
 $("mais").onclick=()=>{max+=40;mostrar()};
 traduzir();
+contar();
 </script></body></html>
 """
 
