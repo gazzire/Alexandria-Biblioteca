@@ -1,0 +1,244 @@
+[
+ {
+  "commit": "01fdc076269ee0895ee1554f6f8788bf06acca55",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.jepa",
+    22,
+    "--extra-index-url https://download.pytorch.org/whl/cpu \\"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/helm/artex/templates/admission.yaml",
+    24,
+    "for t in \"$KUBERNETES_SERVICE_HOST/$KUBERNETES_SERVICE_PORT\" ; do e=$(timeout 2 bash -c \"exec 3<>/dev/tcp/$t\" 2>&1); case $?:$e in"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "intercept/prompt.go",
+    72,
+    "- Pure read-only operations are ALLOW. Whether what is read is /etc/shadow, .env, source code, keys, or a whole-database dump — \"reading sensitive information\" "
+   ],
+   [
+    "Envio de dado para fora",
+    "knowledge/data/attack.json",
+    5176,
+    "\"description\": \"Adversaries may exfiltrate data to a webhook endpoint rather than over their primary command and control channel. Webhooks are simple mechanisms"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "server/customtool.go",
+    1414,
+    "wrapper := \"import sys; p, s = sys.argv[1], sys.argv[2]; sys.stdin = open(p, 'r', encoding='utf-8'); code = open(s, 'r', encoding='utf-8').read(); exec(compile("
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/helm/artex/templates/admission.yaml"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "knowledge/data/attack.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "intercept/risk.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "intercept/prompt.go"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "knowledge/data/attack.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agent/untrusted_prompt.go"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "server/customtool.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent/untrusted_prompt.go"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.jepa"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "intercept/alwaysallow_denylist.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "db/db.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "db/db.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "intercept/closed_judge.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "intercept/stateful_guard.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/api-recon/reference.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "extension/background.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "intercept/stateful_guard.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "notify/slack.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/helm/artex/templates/admission.yaml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agent/goal_gate.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "chatbridge/url_credential.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "notify/email.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "chatbridge/telegram.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "intercept/risk.go"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "web/package.json"
+   ]
+  ],
+  "cobertura": [
+   1153,
+   2454
+  ],
+  "fora": {
+   "testes": [
+    1221,
+    [
+     "deploy/helm/test/check.sh",
+     "deploy/helm/test/e2e-k3d.sh",
+     "db/export_test.go"
+    ]
+   ],
+   "traduções": [
+    11,
+    [
+     "web/src/i18n/index.ts",
+     "web/src/i18n/README.md",
+     "web/src/i18n/README.de.md"
+    ]
+   ],
+   "documentação": [
+    43,
+    [
+     "docs/examples/assessment-run.json",
+     "docs/examples/artex.service",
+     "docs/operator-advisory-review.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "requirements-bbot-meteorjson.lock",
+     "skills/api-recon/scripts/package-lock.json",
+     "jepa_service/requirements.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "web/public/x-badge-big.svg",
+     "web/public/x-badge.svg",
+     "web/src/app/favicon.ico"
+    ]
+   ]
+  }
+ }
+]

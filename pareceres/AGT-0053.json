@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "9e592534ac610099476f37b0f8a1a7fd3332a54f",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "cookbook/91_tools/mcp/pipedream_auth.py",
+    8,
+    "2. Get the URL of the MCP server. It will look like this: https://remote.mcp.pipedream.net/<External user id>/<MCP app slug>"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "libs/agno/agno/utils/mcp.py",
+    134,
+    "\"--with --with-requirements --with-editable --from --python -p --index --index-url --default-index\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "cookbook/91_tools/mcp/pipedream_auth.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cookbook/06_storage/06_media_storage_s3.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cookbook/environments/_25_support_triage/ambiguous_tickets.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "libs/agno/agno/utils/mcp.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cookbook/04_workflows/09_coding_engineers/pr_to_merge_ready.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cookbook/02_agents/05_state_and_session/last_n_session_messages.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/demo_setup.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "cookbook/91_tools/daytona_tools.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "cookbook/02_agents/18_checkpointing/02_tool_error_persistence.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libs/agno/agno/tools/file/generation.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "cookbook/05_agent_os/17_slack/authorize_senders.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "cookbook/frameworks/reliability/verify.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cookbook/02_agents/12_multimodal/audio_streaming.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cookbook/02_agents/18_checkpointing/03_checkpoint_endpoints.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "cookbook/05_agent_os/32_github/basic.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cookbook/02_agents/10_human_in_the_loop/external_tool_execution.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "libs/agno/agno/company/summary.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cookbook/91_tools/mcp/elicitation/team_agent.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cookbook/05_agent_os/02_databases/media_storage_delete.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "cookbook/data_labeling/_05_text_pairwise_preference/jury_hardened.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "cookbook/00_quickstart/agent_with_guardrails.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cookbook/91_tools/docker_tools.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "libs/agno/agno/context/wiki/backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cookbook/04_workflows/09_coding_engineers/pr_to_merge_ready.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "libs/agno/agno/offload/setup.py"
+   ]
+  ],
+  "cobertura": [
+   4181,
+   6987
+  ],
+  "fora": {
+   "testes": [
+    1915,
+    [
+     "libs/agno/tests/unit/agents/__init__.py",
+     "libs/agno/tests/integration/agents/test_claude_session_store.py",
+     "libs/agno/tests/integration/agents/test_external_cancel.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    869,
+    [
+     "libs/agno/agno/run/workflow.py",
+     "libs/agno/agno/db/mysql/utils.py",
+     "libs/agno/agno/os/routers/filesystem/router.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "cookbook/environments/_00_quickstart/tasks/support_triage.jsonl",
+     "cookbook/environments/_02_task_sets/data/chained_arithmetic.jsonl",
+     "cookbook/data_labeling/_22_dataset_curation/data/benchmark_sample.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "cookbook/07_knowledge/testing_resources/cv_1.pdf",
+     "cookbook/07_knowledge/testing_resources/cv_2.pdf",
+     "cookbook/04_workflows/assets/loop_steps.png"
+    ]
+   ]
+  }
+ }
+]

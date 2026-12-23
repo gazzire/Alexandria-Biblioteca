@@ -1,0 +1,305 @@
+[
+ {
+  "commit": "c41a67a6e4a1832d0af964e4880f3f930863f602",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/skillspector/dependency_sources.py",
+    787,
+    "for candidate in (\"--extra-index-url\", \"--index-url\", \"-i\"):"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/skillspector/yara_rules/agent_skills.yar",
+    36,
+    "$collector_discord = \"discord.com/api/webhooks\" nocase"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/skillspector/yara_rules/agent_skills.yar"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "src/skillspector/nodes/analyzers/static_yara.py"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate (dentro de texto codificado)",
+    "src/skillspector/yara_rules/malware.yar.b64"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/skillspector/yara_rules/agent_skills.yar"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/skillspector/nodes/analyzers/pattern_defaults.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/skillspector/dependency_sources.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/fixtures/tp4_fragment_scope/cases.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/LLM_ANALYZER_BASE_GUIDE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_baseline_scalar_ownership.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_agent_cli_live.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/B.3.2-mcp-tool-poisoning.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/skillspector/nodes/analyzers/whitespace_padding.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/B.3.2-mcp-tool-poisoning.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_mcp_rug_pull.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/skillspector/nodes/analyzers/static_patterns_privilege_escalation.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/skillspector/nodes/analyzers/static_patterns_data_exfiltration.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "src/skillspector/nodes/analyzers/static_patterns_data_exfiltration.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/tp4_fragment_scope/cases.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/skillspector/dependency_inspection.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/skillspector/nodes/analyzers/osv_client.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/skillspector/yara_rules/webshells.yar"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/tp4_fragment_scope/cases.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".opencode/tools/skillspector_scan.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "contrib/batch_scan/gap_fill.py"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_ransomware_rule.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (dentro de texto codificado) (poder sensível)",
+    "src/skillspector/yara_rules/malware.yar.b64"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_skill_installation_patterns.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_dependency_sources.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_or_false_positive.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/skillspector/nodes/analyzers/mcp_tool_poisoning.py"
+   ],
+   [
+    "medio",
+    "Lê chave ou variável de ambiente (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_static_yara.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/skillspector/yara_rules/agent_skills.yar"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "src/skillspector/nodes/analyzers/pattern_defaults.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/skillspector/nodes/analyzers/static_patterns_privilege_escalation.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/tp4_fragment_scope/cases.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/skillspector/nodes/analyzers/pattern_defaults.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_p2_structural_benign.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/unit/test_patterns_new.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_behavioral_ast.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "contrib/batch_scan/gap_fill.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/skillspector/nodes/analyzers/mcp_tool_poisoning.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/B.3.2-mcp-tool-poisoning.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/skillspector/bash_syntax.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/skillspector/input_handler.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/skillspector/nodes/analyzers/bundled_execution_surface.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/skillspector/nodes/analyzers/static_patterns_supply_chain.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/skillspector/nodes/analyzers/static_runner.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/nodes/analyzers/test_bundled_execution_surface.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_graph.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "e8e1c3f49ff336a28bc6016e55fa1d6f45ced80b",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "cloakbrowser/license.py",
+    482,
+    "result = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "cloakbrowser/license.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cloakbrowser/license.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/cloakserve"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/cloakserve"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "dotnet/tests/CloakBrowser.Tests/ConfigTests.cs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/integrations/aws_lambda/Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cloakbrowser/download.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cloakbrowser/license.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/cloakserve"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "js/src/license.ts"
+   ]
+  ]
+ }
+]

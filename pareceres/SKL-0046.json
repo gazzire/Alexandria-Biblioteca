@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    1,
+    "@titanwings:registry=https://npm.pkg.github.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/test_owner_profile.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/e2e/owner_discovery/setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_owner_profile.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_owner_profile.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/dingtalk_auto_collector.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_cli_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_cli_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/owner_discovery/turn.sh"
+   ]
+  ]
+ }
+]

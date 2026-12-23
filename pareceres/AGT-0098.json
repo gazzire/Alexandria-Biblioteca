@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "1674d6c61a8fff789d112a503814150012a1437f",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/cli/src/lib/secrets/api.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/lib/driver/local-cdp-discovery.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/sdk-ts/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "packages/integrations/fx/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "packages/evals/tui/commands/doctorHarnesses.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/integrations/core/conformance/cases/run.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/lib/secrets/seal.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/docs-preview.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/setup-chrome-verified/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "packages/cli/skills/browse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/evals/core/tools/mcpUtils.ts"
+   ]
+  ],
+  "cobertura": [
+   1178,
+   2006
+  ],
+  "fora": {
+   "documentação": [
+    175,
+    [
+     "packages/docs/package.json",
+     "packages/docs/scripts/runtimePaths.js",
+     "packages/docs/scripts/sync-sdk-docs.js"
+    ]
+   ],
+   "testes": [
+    623,
+    [
+     "packages/sdk-python/tests/__init__.py",
+     "packages/cli/tests/helpers/platform.ts",
+     "packages/extension/understudy/a11y/snapshot/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    22,
+    [
+     "media/deepwiki.svg",
+     "media/dark_license.svg",
+     "media/light_license.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "packages/evals/datasets/onlineMind2Web/onlineMind2Web.jsonl",
+     "packages/evals/datasets/webvoyager/WebVoyager_data.jsonl",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

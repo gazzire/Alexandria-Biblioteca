@@ -1,0 +1,313 @@
+[
+ {
+  "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "agents/droid.agent.md",
+    21,
+    "curl -fsSL https://app.factory.ai/cli | sh"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md",
+    220,
+    "Pass it to <U+0060>pip<U+0060> via <U+0060>--index-url<U+0060> (or <U+0060>--extra-index-url<U+0060>), for example"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md",
+    221,
+    "<U+0060>pip install torch --index-url https://download.pytorch.org/whl/cpu<U+0060>. Use a"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "cookbook/copilot-sdk/python/recipe/error_recovery_hooks.py",
+    149,
+    "(\"bash\", \"cat: /etc/shadow: Operation not permitted\"),"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "extensions/jupyter-notebooks/notebook-canvas.mjs",
+    776,
+    "exec(compile(tree, f\"<cell {index + 1}>\", \"exec\"), namespace, namespace)"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/session-auto-commit/auto-commit.sh",
+    33,
+    "git commit -m \"auto-commit: $TIMESTAMP\" --no-verify 2>/dev/null || {"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/tool-guardian/guard-tool.sh",
+    92,
+    "\"destructive_file_ops:::critical:::rm -rf ~:::Use targeted 'rm' on specific paths instead of home directory\""
+   ],
+   [
+    "Envio de dado para fora",
+    "hooks/tool-guardian/guard-tool.sh",
+    117,
+    "\"network_exfiltration:::high:::curl.*--data.*@:::Review what data is being sent before using 'curl --data @file'\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/tool-guardian/guard-tool.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "agents/droid.agent.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "hooks/tool-guardian/guard-tool.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agents/kubestellar-console.agent.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "cookbook/copilot-sdk/python/recipe/error_recovery_hooks.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agents/cloud-saas-outage-triage.agent.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "extensions/jupyter-notebooks/notebook-canvas.mjs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agents/trojan-skill-hunter.agent.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/session-auto-commit/auto-commit.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "skills/mcp-security-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/extensions/resource-staleness-board/extension.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/catalog/clean-materialized-plugins.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/microsoft-store-publisher/scripts/inspect-msix.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "website/src/components/brand/InstallCommandBar.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "agents/azure-verified-modules-owner-triage.agent.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "extensions/cloud-architecture-designer/lib/diagnostics.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "skills/copilot-studio-agent-review/scripts/agent_scan.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/mcp-implementation-security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/webhook-caller.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/external-plugins/external-plugin-intake.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/extensions/duplicate-review-board/error-handoff.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/extensions/duplicate-review-board/lib/github.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/trojan-skill-hunter.agent.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/activity-log/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "website/src/components/brand/learning-hub/CopilotConfigurationBasics.tsx"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "agents/dotnet-maui.agent.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agents/doublecheck.agent.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agents/kubestellar-console.agent.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agents/se-security-reviewer.agent.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "skills/cypress-flake-fixer/scripts/scan-cypress.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/agent-governance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/review/pr-risk-scan.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agents/droid.agent.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/azure-iac-exporter.agent.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "extensions/pr-artifact-explorer/accounts.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/foundry-agentic-loop/scripts/evals.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "skills/git-commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "extensions/arcade-canvas/assets/ninja-runner/sounds/SoundClick.m4a"
+   ]
+  ],
+  "cobertura": [
+   2039,
+   4543
+  ],
+  "fora": {
+   "testes": [
+    192,
+    [
+     "skills/foundry-agentic-loop/evals/fixtures/team-conventions/AGENTS.md",
+     "skills/foundry-agentic-loop/evals/fixtures/rapid-locked/AGENTS.md",
+     "skills/foundry-agentic-loop/evals/fixtures/improve-history/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "extensions/flight-map-canvas/game/vendor/three.min.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1312,
+    [
+     "extensions/github-security/assets/wasm-inlined-CQJI2yeE.js",
+     "extensions/github-security/assets/cpp-CCAQmkiz.js",
+     "extensions/arcade-canvas/game/phaser.min.js"
+    ]
+   ],
+   "documentação": [
+    428,
+    [
+     "docs/.gitkeep",
+     "website/src/content/docs/learning-hub/app-for-beginners/source-license.txt",
+     "website/src/content/docs/learning-hub/copilot-jetbrains-workshop/source-license.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    555,
+    [
+     "extensions/arcade-canvas/assets/ninja-runner/platform.png",
+     "extensions/arcade-canvas/assets/ninja-runner/spikes.png",
+     "extensions/arcade-canvas/assets/ninja-runner/bridge.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     "skills/geofeed-tuner/assets/example/01-user-input-rfc8805-feed.csv",
+     "extensions/pr-artifact-explorer/package-lock.json",
+     "extensions/cloud-architecture-designer/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

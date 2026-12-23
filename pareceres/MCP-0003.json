@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "23d993e09095f34efa1c51b76ccae8f91e5a8a20",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/test-impact/coverage_live_v2.py",
+    441,
+    "result = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/test-impact/coverage_live_v2.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "graph-ui/agents/hooks/atlas-trace.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "graph-ui/agents/hooks/atlas-trace.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "Formula"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/security-fuzz.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "graph-ui/agents/hooks/test_atlas_trace.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "graph-ui/tools/lib/forbidden-names.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "graph-ui/spike/spike.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "graph-ui/tools/call-feedback-acceptance.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/security-audit.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/ci/release-retry.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/security-audit.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/ci/apt-sources-guard.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "graph-ui/verification/pr-2068/audit-style.log.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pkg/npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   1410,
+   3795
+  ],
+  "fora": {
+   "testes": [
+    970,
+    [
+     "tests/fixtures/complexity/Dockerfile/run.sh",
+     "tests/fixtures/complexity/Bash/scripts/build.sh",
+     "tests/fixtures/complexity/Bash/Makefile"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "graph-ui/src/i18n/messages.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1382,
+    [
+     "internal/cbm/vendored/lz4/lz4.c",
+     "internal/cbm/vendored/grammars/crystal/scanner.c",
+     "internal/cbm/vendored/grammars/jsdoc/parser.c"
+    ]
+   ],
+   "documentação": [
+    27,
+    [
+     "docs/.nojekyll",
+     "docs/sitemap.xml",
+     "docs/robots.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "scripts/ci/msys2-clang64-lock.txt",
+     "graph-ui/package-lock.json"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "graph-ui/vendor/llama/HERKUNFT.md"
+    ]
+   ]
+  }
+ }
+]

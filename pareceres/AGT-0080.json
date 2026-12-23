@@ -1,0 +1,212 @@
+[
+ {
+  "commit": "e501c28f824f071f2cf17a58c754f029fd597085",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    ".claude/skills/add-clidash/SKILL.md",
+    123,
+    "systemctl --user enable --now clidash"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/add-dial/SKILL.md",
+    117,
+    "command -v dial || curl -fsSL https://getdial.ai/install | bash"
+   ],
+   [
+    "Envio de dado para fora",
+    ".claude/skills/add-gchat/SKILL.md",
+    105,
+    "ngrok (<U+0060>ngrok http 3000<U+0060>), a Cloudflare Tunnel, or a reverse proxy on a VPS."
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/add-ollama-provider/SKILL.md",
+    72,
+    "If it shows <U+0060>chmod 755<U+0060>, change it to <U+0060>chmod 777<U+0060> so any uid can write there."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/add-dial/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/skills/add-gchat/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".claude/skills/add-clidash/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/add-dashboard/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/add-ollama-provider/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/add-codex/payload/setup/providers/codex.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/add-anydoc/REMOVE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".claude/skills/add-clidash/REMOVE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/add-codex/payload/container/agent-runner/src/providers/codex-app-server.test.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/hardened-image.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".claude/skills/add-codex/payload/setup/providers/codex.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    ".claude/skills/add-iron-proxy/scripts/install-claude.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/add-codex/payload/setup/providers/codex.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/add-cursor/payload/container/agent-runner/src/providers/cursor.gateway-proxy.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/add-clidash/add/tools/clidash/test/docs-server.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/add-discord/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "setup/service-nohup.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/add-iron-proxy/payload/src/gateway-providers/iron-proxy-approval.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/add-atomic-chat-tool/atomic-chat-mcp-stdio.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "scripts/skill-apply.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/add-clidash/add/tools/clidash/server.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/group-skills.test.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".claude/skills/add-macos-statusbar/REMOVE.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/add-clidash/add/tools/clidash/README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/add-codex/payload/container/agent-runner/src/providers/codex.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/modules/mount-security/index.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/templates/parse.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/debug/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/add-anydoc/container-skills/convert-documents-to-markdown/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/skills/add-cursor/payload/container/agent-runner/src/providers/cursor.gateway-proxy.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "container/Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/container-runner.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "container/agent-runner/src/provider-contracts/registry.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

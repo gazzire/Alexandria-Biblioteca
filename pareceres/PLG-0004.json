@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "1d099685b994ed39b2e75ef18d0d3a61653bcf46",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "nix/build-rust-crate/default.nix"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "rust/src/registry.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yaml"
+   ]
+  ],
+  "cobertura": [
+   41,
+   144
+  ],
+  "fora": {
+   "testes": [
+    100,
+    [
+     "rust/tests/fixtures/feature-dev-shadows-optional/leaf/src/lib.rs",
+     "rust/tests/fixtures/feature-dev-shadows-optional/src/lib.rs",
+     "rust/tests/fixtures/sample-project-features/gated-dep-marker/src/lib.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "builder/Cargo.lock",
+     "rust/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

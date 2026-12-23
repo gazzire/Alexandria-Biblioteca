@@ -1,0 +1,234 @@
+[
+ {
+  "commit": "ca35e580c182882cccd4e315fb6987117e808bbf",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".agents/skills/cognee-docker/SKILL.md",
+    39,
+    "curl -X POST http://localhost:8000/api/v1/remember -F \"data=@note.txt\" -F \"datasetName=main_dataset\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "cognee/tasks/graph/gliner_demo/install.py",
+    196,
+    "return [\"--index-url\", index_url]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".agents/skills/cognee-docker/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cognee-connectors/connectors/vercel/cognee_connector_vercel/source.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cognee-connectors/connectors/github/cognee_connector_github/app_auth.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "cognee/tasks/graph/gliner_demo/install.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cognee-connectors/connectors/google-calendar/cognee_connector_google_calendar/source.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/multiagent-memory-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker_validation_nightly.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "distributed/deploy/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cognee-frontend/src/modules/integrations/connectorHelpers.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "cognee-frontend/src/utils/csv.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cognee/tasks/ingestion/path_shape.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/cognee-docker/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "cognee-integrations/integrations/hermes-agent/cognee_integration_hermes/exit_watcher.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "catalog/inventory_sync.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cognee-connectors/connectors/dropbox/cognee_connector_dropbox/client.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "cognee-mcp/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "cognee-connectors/connectors/slack/cognee_connector_slack/cognee_host/response_url.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/locomo_run_config.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "cognee-connectors/connectors/slack/cognee_connector_slack/cognee_host/response_url.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/cognee-migrations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cognee-connectors/connectors/vercel/cognee_connector_vercel/source.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "cognee/tasks/code_graph/code_repo.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "cognee-connectors/connectors/onenote/cognee_connector_onenote/source.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".github/scripts/motherduck_nightly_etl.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/integrations/docker-sandbox-kit/cognee-memory/spec.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker_validation_nightly.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cognee-mcp/src/test_client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/old/hotpot_qa_24_2025/src/modal_apps/Dockerfile.neo4j-custom"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "cognee/modules/engine/operations/setup.py"
+   ]
+  ],
+  "cobertura": [
+   3346,
+   5838
+  ],
+  "fora": {
+   "testes": [
+    2110,
+    [
+     "cognee/tests/unit/modules/agents/__init__.py",
+     "cognee/tests/test_data/code_repo_fixture/pyproject.toml",
+     "cognee/tests/unit/modules/agents/test_unregister_active_count.py"
+    ]
+   ],
+   "traduções": [
+    11,
+    [
+     "cognee/tasks/translation/providers/__init__.py",
+     "cognee/tasks/translation/exceptions.py",
+     "cognee/tasks/translation/providers/base.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    153,
+    [
+     "cognee-frontend/public/vercel.svg",
+     "cognee-frontend/public/visuals/logos/datasources/vercel.svg",
+     "cognee-frontend/public/images/icons/avatar.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "examples/demos/ingestion_and_migration/dlt_ingestion_example_data/employees.csv",
+     "cognee/cli/samples/demo_graph/entities.jsonl",
+     "cognee/cli/samples/demo_graph/nodes.jsonl"
+    ]
+   ],
+   "documentação": [
+    25,
+    [
+     ".github/docs/release.md",
+     "docs/docker-colima-setup.md",
+     "docs/minimal-docker-compose.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    183,
+    [
+     "evals/old/comparative_eval/hotpot_50_qa_pairs.json",
+     "evals/old/hotpot_50_qa_pairs.json",
+     ".github/workflows/integration_tests.yml"
+    ]
+   ]
+  }
+ }
+]

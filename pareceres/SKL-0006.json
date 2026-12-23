@@ -4,7 +4,7 @@
   "data": "2026-12-23",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [],
   "riscos": [
    [
@@ -81,6 +81,63 @@
   "cobertura": [
    987,
    5332
-  ]
+  ],
+  "fora": {
+   "testes": [
+    3071,
+    [
+     "tests/oracle/workspaces/detect-config/package.json",
+     "tests/oracle/workspaces/hook-umbrella/app/package.json",
+     "tests/oracle/workspaces/hook-umbrella/site/package.json"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/picks/ren-2866-live-bar/base.js",
+     "docs/VUE-ACCEPT.md",
+     "docs/WINDOWS-SIGNING.md"
+    ]
+   ],
+   "código de terceiros": [
+    6,
+    [
+     "ui/component-review/vendor/instrument-strip.js",
+     "ui/component-review/vendor/kit-css.ts",
+     "tests/oracle/workspaces/detect-config/src/vendor/ignored.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1212,
+    [
+     "crates/core/src/browser/page_checks.rs",
+     ".agent/skills/impeccable/scripts/live-browser.js",
+     ".agents/skills/impeccable/scripts/live-browser.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "skills-lock.json",
+     "bun.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     ".dsh/skills/impeccable/dsh-plugin/locale/en.json",
+     "skill/dsh-plugin/locale/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "extension/icons/icon.svg",
+     "extension/icons/icon-16.png",
+     ".dsh/skills/impeccable/dsh-plugin/icon.svg"
+    ]
+   ]
+  }
  }
 ]

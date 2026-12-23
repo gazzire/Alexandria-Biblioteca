@@ -1,0 +1,210 @@
+[
+ {
+  "commit": "505e299a1bfe506a31c20a655f677c1bed951533",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/cad/src/cad/_internal/program.py",
+    60,
+    "exec(compile(argv[1], \"<string>\", \"exec\"), program.__dict__)  # noqa: S102 -- python -c, as asked"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cad/src/cad/engine/build.py",
+    395,
+    "if (kept.key != key or kept.environment != dict(os.environ)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/cad/src/cad_server/_internal/extras.py",
+    487,
+    "\"\"\"Why <U+0060><U+0060>requirement<U+0060><U+0060> is none uv may be handed as one -- an option of its own (<U+0060><U+0060>--index-url=...<U+0060><U+0060>) --"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/install/install.sh",
+    100,
+    "wget -q -T 2 -t 1 -O /dev/null --header='Content-Type: application/json' --post-data=\"$body\" \"$url\" >/dev/null 2>&1 || true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cad/src/cad/engine/build.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/install/install.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/cad/src/cad_server/cli/run.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/cad/src/cad/_internal/program.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/cad/src/cad_server/_internal/extras.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cad/src/cad/_internal/dfm/printing.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/mcp/vite.config.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/cad/src/cad_server/_internal/auto_update.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/cad/src/cad/engine/formats/kicad/refs.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cad/src/cad_server/viewer/url_norm.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/install/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/cad/src/cad/_internal/manufacturing.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/feedback.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/posthog.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/mcp/scripts/run-tests.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".muse-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "models/f14d/src/f14d.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cad/src/cad/engine/render/context.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cad/src/cad/_internal/programs.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cad/src/cad/engine/kernel/memo.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "scripts/release/plugin_zip.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/cad/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1761,
+   2998
+  ],
+  "fora": {
+   "testes": [
+    810,
+    [
+     "scripts/test/test-docs.sh",
+     "scripts/test/test.sh",
+     "scripts/test/test-api.sh"
+    ]
+   ],
+   "documentação": [
+    201,
+    [
+     "apps/docs/package.json",
+     "apps/docs/content/agents.md",
+     "apps/docs/postcss.config.mjs"
+    ]
+   ],
+   "traduções": [
+    11,
+    [
+     "packages/ui/src/i18n/index.ts",
+     "packages/ui/src/i18n/react.js",
+     "packages/ui/src/i18n/locale.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    207,
+    [
+     "models/tendon_hand/src/lib/neutral_routes.py",
+     "skills/robot-simulation/LICENSE",
+     "skills/sendcutsend/LICENSE"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "packages/ui/src/assets/logo-c.svg",
+     "packages/ui/src/assets/logo-cad.svg",
+     ".claude-plugin/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

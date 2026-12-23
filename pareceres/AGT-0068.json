@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "18b073ab05b2902e1d052c3d2799786d8623b5e5",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/src/questions/newEnvQuestions.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/src/index.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "next/package.json"
+   ]
+  ],
+  "cobertura": [
+   302,
+   571
+  ],
+  "fora": {
+   "testes": [
+    20,
+    [
+     "next/__tests__/stripe.sh",
+     "platform/reworkd_platform/tests/__init__.py",
+     "platform/reworkd_platform/tests/test_settings.py"
+    ]
+   ],
+   "traduções": [
+    181,
+    [
+     "next/public/locales/en/settings.json",
+     "next/public/locales/zh/settings.json",
+     "next/public/locales/zhtw/settings.json"
+    ]
+   ],
+   "documentação": [
+    22,
+    [
+     "docs/README.md",
+     "docs/features/exports/overview.mdx",
+     "docs/favicon.png"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    42,
+    [
+     "next/public/tools/replicate.png",
+     "next/public/favicon-16x16.png",
+     "next/public/logos/dark-default-solid.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "cli/package-lock.json",
+     "platform/poetry.lock",
+     "next/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "next/public/orb-v1-medium.webm"
+    ]
+   ]
+  }
+ }
+]

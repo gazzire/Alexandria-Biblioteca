@@ -1,0 +1,238 @@
+[
+ {
+  "commit": "737e798ed9d649fa8f92b3440480c5ac536cf582",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/mock-api/http.mjs",
+    5,
+    "\"Content-Type, Authorization, x-sdk-name, x-device-fingerprint, x-tauri-version, x-core-version, x-ios-version, x-android-version, x-web-version, ngrok-skip-bro"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/mock-api/http.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/scripts/e2e-run-session.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/tinysweeper/serve.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/scripts/e2e-run-session.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/openhuman-core/src/security/policy/jailed_commands.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/agent/tinyagents/policy_denial_tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "e2e/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/openhuman-core/src/channels/runtime/dispatch_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/agent/session_host/stop_summary_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/openhuman-app/src/workspace_paths_tests.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/test-proactive-welcome.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/src/features/human/voice/audioPlayer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/src/services/apiClient.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "app/src/services/apiClient.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/security/policy/local_only_commands_tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/scripts/build-parallel.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "app/src/chat/promptInjectionGuard.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/openhuman-core/src/platform/service/macos.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/agent/subagent_host/ops/runner_checkpoint_tests.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "app/src/components/settings/panels/persona/personaSections.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/src/components/settings/panels/RecoveryPhraseViewMode.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/agent/harness/artifact_offload/policy_tests.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "app/src/chat/promptInjectionGuard.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "crates/openhuman-core/src/agent/orchestration/completion_notice_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/openhuman-core/src/security/policy/jailed_commands_tests.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/openhuman-core/src/inference/schemas/claude_code_handlers.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/agents/pr-manager-lite.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4390,
+   7786
+  ],
+  "fora": {
+   "testes": [
+    1450,
+    [
+     "app/scripts/e2e-run-spec.sh",
+     "app/src/lib/commands/useSlashCommands.test.ts",
+     "app/src/features/conversations/hooks/useThreadDraft.test.ts"
+    ]
+   ],
+   "documentação": [
+    208,
+    [
+     "docs/gitbooks/en/developing/embed/concepts/agents.md",
+     "docs/gitbooks/zh/SUMMARY.md",
+     "docs/gitbooks/gitbook-docs.yaml"
+    ]
+   ],
+   "traduções": [
+    18,
+    [
+     "app/src/lib/i18n/types.ts",
+     "app/src/lib/i18n/I18nContext.tsx",
+     "app/src/lib/i18n/zh-CN.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1533,
+    [
+     "crates/openhuman-embed/src/turn_types.rs",
+     "app/src/services/api/threadApi.ts",
+     "crates/openhuman-core/src/sandbox/plan_tests.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    181,
+    [
+     "app/src/assets/provider-icons/novita.svg",
+     "app/src/assets/icons/tokens/tron.svg",
+     "app/src/assets/provider-icons/stepfun.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "crates/openhuman-app/profiling/Cargo.lock",
+     "app/src-tauri-mobile/Cargo.lock",
+     "crates/openhuman-app/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

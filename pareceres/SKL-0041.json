@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "82adfce16fc17cafae3b4c1d6999208fe8645a7c",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    8,
+    "- No <U+0060>--no-verify<U+0060>. No force push to master except tag ref updates and history corrections Adi explicitly authorised."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/planning-with-files/scripts/attest-plan.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/planning-with-files/scripts/attest-plan.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/installation.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".dsh/packages/dsh-planning-with-files/__tests__/core.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "secure-planning/tests/test_sandbox_integration.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".hermes/plugins/planning-with-files/shell_hook.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_adapter_python_isolation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "secure-planning/audit_archive.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "secure-planning/online.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/planning-with-files/scripts/gate-stop.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "tests/test_hermes_adapter.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_hermes_adapter.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_plan_attestation.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_catchup_cross_project_guard.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/secure-profile.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/planning-with-files/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".codex/hooks/codex_hook_adapter.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".pi/skills/planning-with-files/extensions/planning-with-files/runtime.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_pi_extension_capabilities.py"
+   ]
+  ]
+ }
+]

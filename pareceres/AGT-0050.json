@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "326cae9e8efc97794a8d75a42301b92425e0de50",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/frontend/src/components/auth/forgot.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/extension/custom-vite-plugins.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/backend/src/api/routes/no.auth.integrations.controller.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/backend/src/api/routes/no.auth.integrations.controller.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-extension.yaml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "libraries/nestjs-libraries/src/integrations/social/telegram.provider.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Jenkins/Build.Jenkinsfile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/frontend/package.json"
+   ]
+  ]
+ }
+]

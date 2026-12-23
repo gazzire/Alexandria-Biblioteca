@@ -1,0 +1,249 @@
+[
+ {
+  "commit": "b11b588ef17a9c9a18c85949c37300807b60933f",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "agent/tools/python/python_tool.py",
+    155,
+    "return compile(tree, filename, \"exec\"), compile(last, filename, \"eval\") if last else None"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/Dockerfile.latest",
+    54,
+    "npm config set registry https://registry.npmmirror.com --location=global; \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "agent/tools/python/python_tool.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "channel/web/core/devices.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/Dockerfile.latest"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/external/session.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/admin.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/run.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "agent/tools/bash/bash.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/run.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "agent/permission/policy.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "eval/privesc/cases.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agent/tools/memory/memory_get.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "eval/privesc/cases.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent/external/probe.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "eval/agentdojo/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "channel/web/api/assets.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/assets/service.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "eval/privesc/cases.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/register-releases.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "eval/privesc/cases.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agent/skills/service.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "desktop/build/requirements-desktop.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "channel/web/chat.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agent/prompt/builder.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent/guest/policy.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "channel/web/api/files.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "channel/web/static/instance-sw.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "agent/prompt/workspace.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agent/admin.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "channel/web/static/js/core/instances.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/commands/install.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent/tools/bash/bash.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/resources/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mobile/package.json"
+   ]
+  ],
+  "cobertura": [
+   1308,
+   2765
+  ],
+  "fora": {
+   "testes": [
+    1016,
+    [
+     "tests/test_event_context_membership.py",
+     "tests/test_telegram_markdown_tables.py",
+     "tests/test_event_context_shared_default.py"
+    ]
+   ],
+   "código de terceiros": [
+    19,
+    [
+     "channel/web/static/vendor/highlightjs/languages/go.min.js",
+     "channel/web/static/vendor/highlightjs/languages/java.min.js",
+     "channel/web/static/vendor/highlightjs/languages/bash.min.js"
+    ]
+   ],
+   "traduções": [
+    22,
+    [
+     "mobile/src/i18n/messages/index.ts",
+     "desktop/src/renderer/src/locales/queue.ts",
+     "desktop/src/renderer/src/locales/inbox.ts"
+    ]
+   ],
+   "documentação": [
+    352,
+    [
+     "docs/assistant-widget.js",
+     "docs/README.md",
+     "docs/tools/send.mdx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    45,
+    [
+     "channel/web/static/logos/opencode.svg",
+     "channel/web/static/logos/cowagent.svg",
+     "mobile/ios/CowAgentMobile/AppIcon.icon/Assets/logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "mobile/ios/Podfile.lock",
+     "desktop/package-lock.json",
+     "mobile/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

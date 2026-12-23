@@ -291,7 +291,7 @@
   "data": "2026-12-23",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [
    [
     "Instala pacote direto de um endereço da internet",
@@ -306,29 +306,29 @@
     "- Require human review for shell commands, chained commands, and network installers; reject them when they are destructive or fetch-and-execute remote code. Exa"
    ],
    [
-    "Instala algo que continua rodando depois",
-    "docs/ja-JP/skills/agentic-os/SKILL.md",
-    218,
-    "<!-- ~/Library/LaunchAgents/com.agentic.daily-sync.plist -->"
+    "Permissão ampla ou proteção desligada",
+    "pi/core/skills/git-workflow/SKILL.md",
+    660,
+    "be skipped with <U+0060>--no-verify<U+0060>, so run the same checks in CI. For secrets, prefer a"
    ],
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
-    "docs/ja-JP/skills/perl-security/SKILL.md",
-    178,
-    "open my $fh, $path;        # $pathが\"|rm -rf /\"なら、コマンドを実行!"
+    "pi/core/skills/perl-security/SKILL.md",
+    179,
+    "open my $fh, $path;        # If $path = \"|rm -rf /\", runs command!"
    ],
    [
-    "Permissão ampla ou proteção desligada",
-    "docs/ja-JP/skills/safety-guard/SKILL.md",
-    33,
-    "- chmod 777"
+    "Instala algo que continua rodando depois",
+    "skills/agentic-os/SKILL.md",
+    219,
+    "<!-- ~/Library/LaunchAgents/com.agentic.daily-sync.plist -->"
    ]
   ],
   "riscos": [
    [
     "alto",
     "Apaga ou destrói arquivo do sistema ou do usuário",
-    "docs/ja-JP/skills/perl-security/SKILL.md"
+    "pi/core/skills/perl-security/SKILL.md"
    ],
    [
     "alto",
@@ -337,18 +337,13 @@
    ],
    [
     "alto",
-    "Chave ou senha escrita dentro do arquivo",
-    "tests/hooks/capsule-recorder.test.js"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "tests/hooks/gateguard-fact-force.test.js"
+    "ecc2/src/observability/mod.rs"
    ],
    [
     "alto",
     "Instala algo que continua rodando depois",
-    "docs/ja-JP/skills/agentic-os/SKILL.md"
+    "skills/agentic-os/SKILL.md"
    ],
    [
     "alto",
@@ -368,7 +363,7 @@
    [
     "alto",
     "Permissão ampla ou proteção desligada",
-    "docs/ja-JP/skills/safety-guard/SKILL.md"
+    "pi/core/skills/git-workflow/SKILL.md"
    ],
    [
     "medio",
@@ -383,7 +378,7 @@
    [
     "medio",
     "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
-    "docs/es/the-security-guide.md"
+    "the-security-guide.md"
    ],
    [
     "medio",
@@ -394,11 +389,6 @@
     "medio",
     "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
     "scripts/ci/check-spec-freshness.js"
-   ],
-   [
-    "medio",
-    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
-    "tests/lib/control-pane-actions.test.js"
    ],
    [
     "medio",
@@ -417,28 +407,18 @@
    ],
    [
     "medio",
-    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
-    "tests/lib/shell-substitution.test.js"
-   ],
-   [
-    "medio",
     "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
     "examples/unified-memory/conformance.cjs"
    ],
    [
     "medio",
     "Cita arquivo de usuários do sistema",
-    "docker/context-profiles/ai-corpus.json"
+    "scripts/orchestrate-codex-worker.sh"
    ],
    [
     "medio",
     "Comando envia dado pela rede",
-    "docs/ja-JP/skills/agent-payment-x402/SKILL.md"
-   ],
-   [
-    "medio",
-    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
-    "tests/scripts/ito-cli-bridge.test.js"
+    "skills/agent-payment-x402/SKILL.md"
    ],
    [
     "medio",
@@ -449,11 +429,6 @@
     "medio",
     "Código envia dado pela rede",
     ".agents/skills/fal-ai-media/SKILL.md"
-   ],
-   [
-    "medio",
-    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
-    "tests/scripts/release-announce.test.js"
    ],
    [
     "medio",
@@ -477,11 +452,6 @@
    ],
    [
     "medio",
-    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
-    "skills/skill-comply/tests/test_runner.py"
-   ],
-   [
-    "medio",
     "Instalação puxa pacote de fonte fora do padrão",
     "skills/taste-application/scripts/requirements-live.txt"
    ],
@@ -493,7 +463,7 @@
    [
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
-    "docs/ja-JP/skills/gateguard/SKILL.md"
+    "ecc2/src/observability/mod.rs"
    ],
    [
     "medio",
@@ -502,18 +472,8 @@
    ],
    [
     "medio",
-    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
-    "skills/skill-comply/tests/test_runner.py"
-   ],
-   [
-    "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "skills/ito-baskets/SKILL.md"
-   ],
-   [
-    "medio",
-    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
-    "tests/ci/ito-baskets-skill.test.js"
    ],
    [
     "medio",
@@ -522,18 +482,8 @@
    ],
    [
     "medio",
-    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
-    "tests/hooks/insaits-security-monitor.test.js"
-   ],
-   [
-    "medio",
     "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
-    "docs/zh-CN/skills/llm-trading-agent-security/SKILL.md"
-   ],
-   [
-    "medio",
-    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
-    "tests/lib/session-manager.test.js"
+    "skills/llm-trading-agent-security/SKILL.md"
    ],
    [
     "medio",
@@ -559,17 +509,52 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
     "scripts/hooks/block-no-verify.js"
-   ],
-   [
-    "medio",
-    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
-    "tests/lib/antigravity-cli-bootstrap.test.js"
-   ],
-   [
-    "medio",
-    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
-    "skills/skill-comply/tests/test_runner.py"
    ]
-  ]
+  ],
+  "cobertura": [
+   2797,
+   5268
+  ],
+  "fora": {
+   "testes": [
+    814,
+    [
+     "tests/fixtures/docker-plugin-project/package.json",
+     "tests/hooks/observe-secret-redaction-environment.test.js",
+     "tests/hooks/observer-loop-mktemp.test.js"
+    ]
+   ],
+   "documentação": [
+    1594,
+    [
+     "docs/zh-CN/commands/rules-distill.md",
+     "docs/ja-JP/skills/manim-video/SKILL.md",
+     "docs/ja-JP/skills/messages-ops/SKILL.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "scripts/lib/install/opencode-install-lock.js",
+     "scripts/lib/state-store/file-lock.js",
+     "scripts/lib/install/claude-settings-lock.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    53,
+    [
+     "assets/images/community/heart.svg",
+     "assets/ecc-icon.svg",
+     "assets/images/sponsors/moonshot.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "docker/context-profiles/ai-corpus.json",
+     "README.md"
+    ]
+   ]
+  }
  }
 ]

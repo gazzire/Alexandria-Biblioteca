@@ -1,0 +1,128 @@
+[
+ {
+  "commit": "e4918189f72fdbfab9b3b4a0f4b17e60f8d2e6eb",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/web/src/features/auth/pages/forgot-password.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker-publish.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/email/src/templates/auth-catalog.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/email/src/templates/auth-catalog.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/docker-publish.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mobile/src/auth/session.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tooling/agents/check-conflicts.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/ai/src/defaults.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/mobile/src/api/client.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2102,
+   3656
+  ],
+  "fora": {
+   "testes": [
+    720,
+    [
+     "packages/pdf/src/hooks/use-register-fonts.test.ts",
+     "apps/server/src/startup/fixtures/pdf-worker.mjs",
+     "packages/pdf/src/templates/shared/icon-size.test.ts"
+    ]
+   ],
+   "traduções": [
+    120,
+    [
+     "apps/mobile/src/i18n/po.d.ts",
+     "apps/web/src/features/locale/combobox.tsx",
+     "apps/web/src/features/locale/locale-options.tsx"
+    ]
+   ],
+   "documentação": [
+    550,
+    [
+     "tooling/docs/check.mjs",
+     "docs/community/sponsors.mdx",
+     "docs/images/guides/editor-overview/zoom-bar.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "skills-lock.json",
+     "tooling/mobile/Gemfile.lock",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    159,
+    [
+     "tooling/capture/icons/16.png",
+     "tooling/capture/icons/32.png",
+     "apps/web/public/icon/dark.svg"
+    ]
+   ]
+  }
+ }
+]

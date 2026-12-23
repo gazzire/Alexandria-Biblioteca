@@ -1,0 +1,139 @@
+[
+ {
+  "commit": "e7ea3e7524bba7ef899929c3ad4002bc02df55cd",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/geometry-script/bpy/runner.py",
+    128,
+    "exec(compile(request[\"code\"], \"script.py\", \"exec\"), module)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/geometry-script/bpy/runner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core/src/schema/asset-url.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/editor/src/components/ui/icon-ref.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/editor/app/import/import-client.tsx"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "apps/editor/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/editor/scripts/smoke-production-server.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/open-pr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/ifc-converter/package.json"
+   ]
+  ],
+  "cobertura": [
+   3524,
+   6528
+  ],
+  "fora": {
+   "testes": [
+    1788,
+    [
+     "fixtures/viewer-live/package.json",
+     "packages/editor/src/hooks/use-placement-notice.test.ts",
+     "packages/editor/src/hooks/use-open-wall-ends.test.ts"
+    ]
+   ],
+   "traduções": [
+    39,
+    [
+     "packages/editor/src/i18n/locales/en/index.ts",
+     "packages/editor/src/i18n/locales/es/index.ts",
+     "packages/editor/src/i18n/locales/fr/index.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "packages/editor/src/lib/walkthrough-pointer-lock.ts",
+     "packages/cli/src/file-lock.ts",
+     "packages/viewer/src/systems/level/level-system.d.ts.map"
+    ]
+   ],
+   "passou do limite de leitura": [
+    582,
+    [
+     "packages/core/src/agent-operations/__fixtures__/scene-check-cases.ts",
+     "packages/viewer/src/lib/pointer-events.ts",
+     "packages/nodes/src/shared/auto-fitting.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    572,
+    [
+     "apps/editor/public/material/metal/stainless_steel_brushed/stainless_steel_brushed_thumb.webp",
+     "apps/editor/public/material/fabric/suede/suede_thumb.webp",
+     "apps/editor/public/material/concrete/white_stucco/white_stucco_thumb.webp"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/media/next-demo/LICENSE.md",
+     "docs/releasing.md",
+     "docs/media/next-demo/README.md"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "apps/editor/vendor/pascal-app-plugin-pool-0.1.0-dist6.tgz"
+    ]
+   ]
+  }
+ }
+]

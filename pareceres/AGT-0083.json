@@ -1,0 +1,164 @@
+[
+ {
+  "commit": "de23e66316caa9edbc571427c9d9e617a8abf458",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "chromadb/utils/embedding_functions/open_clip_embedding_function.py",
+    45,
+    "\"The open_clip python package is not installed. Please install it with <U+0060>pip install open-clip-torch<U+0060>. https://github.com/mlfoundations/open_clip\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deployments/azure/main.tf"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "chromadb/utils/embedding_functions/open_clip_embedding_function.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/ci/preload_default_onnx_model.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/tilt-setup-prebuild/action.yaml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/mintlify/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "rust/cli/install/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/ISSUE_TEMPLATE/config.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "chromadb/api/types.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "clients/js/packages/chromadb-core/src/embeddings/CloudflareWorkersAIEmbeddingFunction.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/ci/pytest-shard.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/generate_cloudformation.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "rust/garbage_collector/src/garbage_collector_component.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deployments/azure/chroma.tfvars.tf"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/_build_js_bindings.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/basic_functionality/auth.ipynb"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/go/action.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bin/ci/pytest-shard.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "rust/benchmark/dataset_files/scidocs/frozen_query_subset_microsoft_marco_queries_2_10000.bin"
+   ]
+  ],
+  "cobertura": [
+   1623,
+   2188
+  ],
+  "fora": {
+   "documentação": [
+    205,
+    [
+     "docs/mintlify/.claude/settings.json",
+     "docs/mintlify/AGENTS.md",
+     "docs/mintlify/snippets/youtube.jsx"
+    ]
+   ],
+   "testes": [
+    346,
+    [
+     "k8s/test/postgres/Dockerfile",
+     "go/script/migrate_up_test.sh",
+     "bin/cluster-test.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "sample_apps/movies/public/chroma-wordmark.svg",
+     "rust/foundation-api/assets/mcp-logo.png",
+     "examples/basic_functionality/assets/auth-architecture.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "rust/js_bindings/pnpm-lock.yaml",
+     "clients/js/examples/node/pnpm-lock.yaml",
+     "Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "examples/use_with/cohere/cohere_python.ipynb",
+     "examples/multimodal/multimodal_retrieval.ipynb"
+    ]
+   ]
+  }
+ }
+]

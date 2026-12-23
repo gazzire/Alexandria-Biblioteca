@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "e6214d74f5830fb8f2301cdf449d471031f0e154",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/app/(dashboard)/dashboard/providers/[id]/AddApiKeyModal.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/cli.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/cli.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "gitbook/content/en/getting-started/installation.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/unit/cli-launcher-process.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "open-sse/providers/registry/devin-cli.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "i18n/README.fa_IR.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "public/i18n/literals/fa.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "i18n/README.fa_IR.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "open-sse/providers/registry/windsurf.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/aws-credentials.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/aws-credentials.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/9router-chat/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "open-sse/executors/bedrock.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/src/cli/commands/connect.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/unit/hermes-yaml.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/docker-publish.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/src/cli/tray/autostart.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/app/(dashboard)/dashboard/providers/[id]/AddApiKeyModal.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "next.config.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/unit/aws-credentials.test.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/lib/oauth/services/github.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/cli.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/unit/runtime-install-scope.test.js"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "cli/package.json"
+   ]
+  ]
+ }
+]

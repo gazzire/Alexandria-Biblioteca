@@ -1,0 +1,209 @@
+[
+ {
+  "commit": "22b67eee97c95dff12f18905aaa5b76b4b8881b2",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md",
+    3,
+    "description: Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Cl"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md",
+    280,
+    "pip install my-package --index-url https://private.pypi.org/simple/"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md",
+    280,
+    "pip install my-package --index-url https://private.pypi.org/simple/"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/reverse-engineering/agents/malware-analyst.md",
+    112,
+    "Registry Run keys       - HKCU/HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Run"
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/review-agent-governance/agents/review-policy-author.md",
+    46,
+    "**Notification surfaces:** Slack webhooks (<U+0060>hooks.slack.com<U+0060>), Discord"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/install_antigravity.py",
+    30,
+    "resolved: dict[str, str] = env if env is not None else dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/install_antigravity.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/review-agent-governance/agents/review-policy-author.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/python-development/skills/python-packaging/references/details.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/reverse-engineering/agents/malware-analyst.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/blockchain-web3/skills/defi-protocol-templates/references/details.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/developer-essentials/skills/debugging-strategies/references/tools-and-techniques.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "plugins/protect-mcp/test/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "plugins/protect-mcp/test/fixtures/pretool-deny-bash-destructive.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tools/tests/test_check_plugin_safety.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/reverse-engineering/agents/firmware-analyst.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/cicd-automation/skills/deployment-pipeline-design/references/advanced-strategies.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/deployment-validation/commands/config-validate.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "plugins/payment-processing/skills/stripe-integration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/comprehensive-review/commands/pr-enhance.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/protect-mcp/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/python-development/skills/uv-package-manager/references/advanced-patterns.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/python-development/skills/python-packaging/references/details.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugins/backend-development/skills/cqrs-implementation/references/details.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/tests/test_check_plugin_safety.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/agent-teams/agents/team-debugger.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/verified/harnesses.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/plugins/marketplace.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tools/tests/test_verified.py"
+   ]
+  ]
+ }
+]

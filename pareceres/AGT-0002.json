@@ -4,7 +4,7 @@
   "data": "2026-12-23",
   "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [],
   "riscos": [
    [
@@ -96,6 +96,63 @@
   "cobertura": [
    4803,
    26368
-  ]
+  ],
+  "fora": {
+   "testes": [
+    8162,
+    [
+     "snapshots/session/browser-use-chrome-devtools-mcp/workspace/package.json",
+     "snapshots/session/browser-use-playwright-mcp/workspace/package.json",
+     "snapshots/session/host-named-context/workspace/.dsh/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    377,
+    [
+     "vendor/cosmokit/package.json",
+     "vendor/group/package.json",
+     "vendor/AGENTS.md"
+    ]
+   ],
+   "traduções": [
+    2961,
+    [
+     "packages/client/locale/package.json",
+     "packages/client/locale/src/css-modules.d.ts",
+     "packages/client/locale/tsdown.config.ts"
+    ]
+   ],
+   "documentação": [
+    1902,
+    [
+     "docs/AGENTS.md",
+     "packages/experimental/read-aloud-bundle/docs/DETAIL.md",
+     "packages/experimental/read-aloud-bundle/docs/DETAIL.zh.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8041,
+    [
+     "packages/experimental/session-auto-resume/src/client/locales.ts",
+     "scripts/verify-cordis-root.ts",
+     "packages/storage/storage-domain/src/domain.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    107,
+    [
+     "packages/preset/agent-preset/skills/dsh-doc/templates/decoration/icon.svg",
+     "packages/experimental/terminal-bundle/icon.svg",
+     "packages/client/ui-settings-account/src/client/assets/onboarding-back.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "python/sdk/uv.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

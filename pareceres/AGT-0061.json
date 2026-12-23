@@ -1,0 +1,202 @@
+[
+ {
+  "commit": "5d034e93ae4b68140caf52f1ec178c73484c2774",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/apps/qwenpaw-creator/Dockerfile",
+    102,
+    "--index-url \"${PYPI_INDEX_URL}\" \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/qwenpaw/agents/acp/node_runtime.py",
+    105,
+    "env = _prepend_path(dict(os.environ), node.parent)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/qwenpaw/agents/acp/node_runtime.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/qwenpaw/tauri/entry.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/qwenpaw/agents/skills/chat_with_agent-en/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/apps/qwenpaw-creator/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "e2e/config/settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "console/src-tauri/nsis/manage-install-processes.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install.bat"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/qwenpaw/app/routers/messages.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/qwenpawmail-mcp/src/qwenpawmail_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/apps/qwenpaw-creator/backend/api/video_template_routes.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "console/src/api/modules/accessControl.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "console/scripts/verify_theme_tokens.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/qwenpaw/agents/md_files/en/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/qwenpaw/agents/skills/chat_with_agent-en/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/qwenpaw/sandbox/macos_sandbox.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/qwenpaw/security/skill_scanner/scanner.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/qwenpaw/governance/audit.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/bundle/cloudpaw/skills/terraform-cli-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/apps/qwenpaw-creator/e2e/utils/backend_process.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/harness/qoder/main.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   3570,
+   7351
+  ],
+  "fora": {
+   "testes": [
+    2185,
+    [
+     "tests/unit/agents/hooks/__init__.py",
+     "tests/unit/hooks/__init__.py",
+     "tests/unit/agents/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    33,
+    [
+     "plugins/apps/qwenpaw-creator/backend/vendor/__init__.py",
+     "plugins/apps/qwenpaw-creator/backend/vendor/media_toolkit/__init__.py",
+     "plugins/apps/qwenpaw-creator/backend/vendor/media_toolkit/video_memory/__init__.py"
+    ]
+   ],
+   "documentação": [
+    100,
+    [
+     "website/src/app/docs/page.tsx",
+     "website/src/app/docs/search/page.tsx",
+     "website/src/views/Docs/components/DocsToc.tsx"
+    ]
+   ],
+   "traduções": [
+    15,
+    [
+     "website/src/i18n/index.ts",
+     "website/src/i18n/SiteLanguageContext.tsx",
+     "website/src/i18n/locales/evaluation.zh.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1287,
+    [
+     "console/src/pages/Agent/MCP/index.tsx",
+     "plugins/apps/qwenpaw-creator/backend/services/media/source_intelligence.py",
+     "plugins/apps/qwenpaw-data/ui/public/data-console/assets/erDiagram-Q63AITRT-DAO6wkg6.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "plugins/package-lock.json",
+     "plugins/bundle/qwenpaw-pet/package-lock.json",
+     "plugins/bundle/cloudpaw/ui/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    146,
+    [
+     "website/public/evaluation/logos/claudecode.svg",
+     "plugins/apps/qwenpaw-creator/ui/src/assets/design/icon-card-more.svg",
+     "plugins/bundle/chrome/assets/extensions/chrome/icons/logo-16.png"
+    ]
+   ]
+  }
+ }
+]

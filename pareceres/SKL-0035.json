@@ -1,0 +1,101 @@
+[
+ {
+  "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "styles/scifi-toon/demo/levels.py",
+    5,
+    "exec(compile(src, 'mix.py', 'exec'))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "styles/scifi-toon/demo/levels.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "core/image/gen_image.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/audio/sampler.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "styles/news-package/demo/FACTS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/image/gen_image.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/audio/sampler.py"
+   ]
+  ],
+  "cobertura": [
+   2835,
+   3950
+  ],
+  "fora": {
+   "código de terceiros": [
+    5,
+    [
+     "styles/watercolor/demo/vendor/topojson-client.min.cjs",
+     "styles/spy-titles/demo/vendor/opentype.min.js",
+     "styles/watercolor/demo/vendor/LICENSE-topojson-client"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    460,
+    [
+     "styleboard/assets/favicon.svg",
+     "core/fonts/f4.woff2",
+     "core/fonts/f2.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "styles/halftone-dossier/demo/package-lock.json",
+     "styles/data-physical/demo/data/world_wind_capacity_irena2026.csv",
+     "styles/data-physical/demo/data/world_solar_capacity_irena2026.csv"
+    ]
+   ],
+   "documentação": [
+    605,
+    [
+     "docs/readme/thanks/stars800-zh-light.webp",
+     "docs/readme/thanks/stars300-zh-light.webp",
+     "docs/readme/thanks/stars2000-zh-light.webp"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     "styles/satellite-briefing/demo/tools/plates_spec.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    27,
+    [
+     "styles/halftone-dossier/demo/index.html",
+     "styles/urban-sketch/demo/audio/strokes.json",
+     "styles/spreadsheet/demo/events.json"
+    ]
+   ]
+  }
+ }
+]

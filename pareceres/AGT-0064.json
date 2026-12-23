@@ -1,0 +1,322 @@
+[
+ {
+  "commit": "87435c9b130524649ac81fbc06a886d074600ba5",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/analyzing-browser-forensics-with-hindsight/scripts/agent.py",
+    189,
+    "suspicious_domains = [\"pastebin.com\", \"ngrok.io\", \"raw.githubusercontent.com\","
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/analyzing-docker-container-forensics/SKILL.md",
+    236,
+    "['/etc/passwd', '/etc/shadow', '/etc/crontab', '/etc/ssh', '.bashrc'])]"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/analyzing-docker-container-forensics/SKILL.md",
+    236,
+    "['/etc/passwd', '/etc/shadow', '/etc/crontab', '/etc/ssh', '.bashrc'])]"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/analyzing-linux-system-artifacts/SKILL.md",
+    207,
+    "'perl -e', 'base64', 'chmod 777', 'chmod +s', '/dev/tcp', '/dev/udp',"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/analyzing-linux-system-artifacts/SKILL.md",
+    209,
+    "'iptables -F', 'ufw disable', 'history -c', 'rm -rf /', 'dd if=',"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/auditing-foundry-smart-contract-security/SKILL.md",
+    77,
+    "- **Foundry** installed (<U+0060>forge<U+0060>, <U+0060>cast<U+0060>, <U+0060>anvil<U+0060>): <U+0060>curl -L https://foundry.paradigm.xyz | bash && foundryup<U"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/detecting-ai-model-prompt-injection-attacks/SKILL.md",
+    78,
+    "pip install transformers torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/detecting-ai-model-prompt-injection-attacks/SKILL.md",
+    78,
+    "pip install transformers torch --index-url https://download.pytorch.org/whl/cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/implementing-privileged-session-monitoring/SKILL.md"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/analyzing-linux-system-artifacts/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/auditing-foundry-smart-contract-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/detecting-indirect-prompt-injection/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "skills/detecting-aws-credential-exposure-with-trufflehog/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/detecting-serverless-function-injection/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/analyzing-browser-forensics-with-hindsight/scripts/agent.py"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "skills/analyzing-ransomware-encryption-mechanisms/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/analyzing-docker-container-forensics/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/analyzing-docker-container-forensics/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/detecting-ai-model-prompt-injection-attacks/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/analyzing-docker-container-forensics/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/detecting-indirect-prompt-injection/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/auditing-mcp-servers-for-tool-poisoning/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/analyzing-linux-system-artifacts/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/detecting-ai-model-prompt-injection-attacks/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "skills/analyzing-persistence-mechanisms-in-linux/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/abusing-dpapi-for-credential-access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/analyzing-linux-system-artifacts/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/performing-linux-log-forensics-investigation/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/analyzing-supply-chain-malware-artifacts/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "skills/detecting-ai-model-prompt-injection-attacks/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/skill_frontmatter.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/auditing-mcp-servers-for-tool-poisoning/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "skills/deploying-ransomware-canary-files/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/analyzing-api-gateway-access-logs/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/analyzing-cyber-kill-chain/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/implementing-immutable-backup-with-restic/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/analyzing-bootkit-and-rootkit-samples/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/analyzing-indicators-of-compromise/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/building-soc-escalation-matrix/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/abusing-dpapi-for-credential-access/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/abusing-dpapi-for-credential-access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: padrão de busca)",
+    "skills/reverse-engineering-ransomware-encryption-routine/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/analyzing-docker-container-forensics/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "skills/building-attack-pattern-library-from-cti-reports/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/testing-for-xml-injection-vulnerabilities/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/analyzing-powershell-script-block-logging/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/analyzing-browser-forensics-with-hindsight/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "skills/auditing-mcp-servers-for-tool-poisoning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "skills/analyzing-web-server-logs-for-intrusion/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/exploiting-aws-with-pacu/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/detecting-ai-model-prompt-injection-attacks/scripts/agent.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/assessing-vector-and-embedding-weaknesses/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/acquiring-disk-image-with-dd-and-dcfldd/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/collecting-volatile-evidence-from-compromised-host/scripts/process.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/analyzing-linux-system-artifacts/scripts/agent.py"
+   ]
+  ],
+  "cobertura": [
+   3337,
+   4532
+  ],
+  "fora": {
+   "passou do limite de leitura": [
+    1193,
+    [
+     "skills/eradicating-malware-from-infected-systems/references/standards.md",
+     "skills/generating-threat-intelligence-reports/references/api-reference.md",
+     "skills/performing-cve-prioritization-with-kev-catalog/references/workflows.md"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/mitre-f3-mapping.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "assets/banner.png"
+    ]
+   ]
+  }
+ }
+]

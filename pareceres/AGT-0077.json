@@ -1,0 +1,256 @@
+[
+ {
+  "commit": "817f0213326f2d196fdad853a8f8b4942f432181",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/release/SKILL.md",
+    342,
+    "If yes, publish **every** crate in the workspace using <U+0060>--no-verify<U+0060>"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/atuin-client/src/import/fish.rs",
+    174,
+    "- cmd: cat ~/.bash_history"
+   ],
+   [
+    "Envio de dado para fora",
+    "crates/atuin-common/src/secrets.rs",
+    414,
+    "input: \"https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/atuin-common/src/secrets.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "demos/rigs/threads.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/atuin-client/src/import/fish.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/atuin-common/src/secrets.rs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/release/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/atuin-common/src/harnesstools/mcp.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".buildkite/pipeline.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".buildkite/pipeline.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/reconsider"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CONTRIBUTORS"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: comentário)",
+    "crates/atuin-client/src/history.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/atuin-common/src/secrets.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "crates/atuin/src/command/client/wrapped/alias.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/atuin-common/src/harnesstools/resume.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "crates/atuin-common/src/secrets/files.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/atuin-client/src/api_client.rs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "integrations/ai-harness/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "crates/atuin-common/src/secrets/files.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".buildkite/scripts/nextest-bktec.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/features/atuin/install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/atuin-common/src/os/macos/login_items.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/atuin-common/src/harnesstools/ccode/session.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/atuin-ai/src/mcp.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/atuin-client/src/settings/security.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/atuin-client/src/settings/security.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "crates/atuin-common/src/secrets/structural.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".buildkite/scripts/lib.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/atuin/src/command/client/hook/event.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/release.sh"
+   ]
+  ],
+  "cobertura": [
+   1474,
+   1934
+  ],
+  "fora": {
+   "testes": [
+    196,
+    [
+     "crates/atuin/tests/login_files/dbl_bracket_nl2.sh",
+     "crates/atuin/tests/login_files/exec_only_redirects.sh",
+     "crates/atuin/tests/login_files/anon_fn.sh"
+    ]
+   ],
+   "documentação": [
+    79,
+    [
+     "docs/pyproject.toml",
+     "docs/main.py",
+     "docs/scripts/parse_version.py"
+    ]
+   ],
+   "código de terceiros": [
+    46,
+    [
+     "vendor/vendor.sh",
+     "vendor/bash-preexec/bash-preexec.sh",
+     "vendor/axoasset/tests/common.rs"
+    ]
+   ],
+   "traduções": [
+    8,
+    [
+     "crates/atuin-pty-proxy/i18n/en-US/atuin-pty-proxy.ftl",
+     "crates/atuin-kv/i18n/en-US/atuin-kv.ftl",
+     "crates/atuin-server/i18n/en-US/atuin-server.ftl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    115,
+    [
+     "crates/atuin-wrapped-gfx/assets/collage/symbiosis/disc.svg",
+     "crates/atuin-wrapped-gfx/assets/collage/artisan/sheet.svg",
+     "crates/atuin-wrapped-gfx/assets/collage/prompt-engineer/prompt.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     ".devcontainer/devcontainer-lock.json",
+     ".github/workflows/actions-lock.yml",
+     "devenv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     ".fossier.db"
+    ]
+   ]
+  }
+ }
+]

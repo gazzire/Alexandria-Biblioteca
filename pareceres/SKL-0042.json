@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts",
+    109,
+    "const tgResp = await fetch(<U+0060>https://api.telegram.org/bot${botToken}/sendPhoto<U+0060>, {"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/baoyu-wechat-summary/references/setup.md",
+    9,
+    "1. **wx-cli installed** — run <U+0060>wx --version<U+0060>. If missing, tell the user to install it themselves (<U+0060>npm install -g @jackwener/wx-cli<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/baoyu-post-to-wechat/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/baoyu-wechat-summary/references/setup.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/baoyu-chrome-cdp/src/index.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/baoyu-wechat-summary/references/setup.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/baoyu-chrome-cdp/dist/mermaid.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/baoyu-fetch/src/adapters/youtube/transcript.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/baoyu-chrome-cdp/dist/index.cjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/baoyu-post-to-x/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/baoyu-post-to-wechat/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/baoyu-post-to-wechat/scripts/wechat-extend-config.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/baoyu-wechat-summary/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bun.lockb"
+   ]
+  ]
+ }
+]

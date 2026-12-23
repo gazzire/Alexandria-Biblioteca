@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "604d2963c9cbb635af8f9d08dd5cb7aeb965c596",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "haystack/utils/misc.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs-website/versioned_docs/version-2.18/concepts/experimental-package.mdx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "haystack/components/converters/image/image_utils.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "haystack/dataclasses/file_content.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs-website/api/mcp.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/utils/create_unstable_docs_docusaurus.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs-website/scripts/test_python_snippets.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "haystack/hooks/prompt_injection/hooks.py"
+   ]
+  ],
+  "cobertura": [
+   6616,
+   14491
+  ],
+  "fora": {
+   "documentação": [
+    510,
+    [
+     "docs-website/docs/CLAUDE.md",
+     "docs-website/docs/AGENTS.md",
+     "docs-website/src/components/docs/AgentsContent/index.mdx"
+    ]
+   ],
+   "testes": [
+    334,
+    [
+     "test/CLAUDE.md",
+     "test/components/agents/__init__.py",
+     "test/hooks/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    79,
+    [
+     "docs-website/static/img/chevron-down.svg",
+     "docs-website/static/img/x.svg",
+     "docs-website/static/img/copy.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6952,
+    [
+     "docs-website/versioned_docs/version-2.29/optimization/evaluation/statistical-evaluation.mdx",
+     "docs-website/versioned_docs/version-2.30/optimization/evaluation/statistical-evaluation.mdx",
+     "docs-website/versioned_docs/version-2.31/optimization/evaluation/statistical-evaluation.mdx"
+    ]
+   ]
+  }
+ }
+]

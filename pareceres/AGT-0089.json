@@ -1,0 +1,203 @@
+[
+ {
+  "commit": "95957281bd090d6b11a622eae6ab0700f4887ee3",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "hosting/digitalocean/scripts/90-cleanup.sh",
+    30,
+    "cat /dev/null > /root/.bash_history"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "hosting/docker-compose.yaml",
+    87,
+    "test: \"timeout 5s bash -c ':> /dev/tcp/127.0.0.1/9000' || exit 1\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "hosting/docker-compose.yaml"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hosting/digitalocean/scripts/90-cleanup.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "hosting/digitalocean/scripts/90-cleanup.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/pro/src/ai/prompts/index.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/pro/src/ai/prompts/index.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/structures/ConfigManager.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/budibase_ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "hosting/digitalocean/scripts/90-cleanup.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/budibase_ci.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".github/CODE_OF_CONDUCT.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/backend-core/src/security/secrets.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "hosting/digitalocean/scripts/99-img_check.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "charts/budibase/charts/couchdb/README.md.gotmpl"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/backend-core/src/objectStore/cloudfront.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/microfrontend/bff.server.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/server/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "globalSetup.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/pro/src/ai/prompts/index.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hosting/single/runner.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/builder/src/components/backend/DataTable/modals/CreateEditUser.svelte"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/worker/src/sdk/auth/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/budibase-setup-run/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "charts/budibase/templates/app-service-deployment.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "hosting/couchdb/sqs/arm/better_sqlite3.node"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3614,
+   4826
+  ],
+  "fora": {
+   "testes": [
+    1011,
+    [
+     "hosting/tests/runner.sh",
+     "hosting/tests/Dockerfile",
+     "packages/server/src/sdk/workspace/ai/agents/operations.spec.ts"
+    ]
+   ],
+   "traduções": [
+    26,
+    [
+     "packages/types/src/ui/translations/index.ts",
+     "packages/shared-core/src/translations/validation.ts",
+     "packages/shared-core/src/translations/picker.ts"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "packages/pro/docs/readme.md",
+     "docs/VULNERABILITY_RELEASE_PROCESS.md",
+     "packages/pro/docs/scripts.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "charts/budibase/Chart.lock",
+     "scripts/yarn.lock",
+     "yarn.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    160,
+    [
+     "packages/builder/assets/rest-template-icons/virustotal.svg",
+     "packages/builder/assets/rest-template-icons/zendesk.svg",
+     "packages/builder/assets/rest-template-icons/twilio.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "hosting/couchdb/sqs/arm/sqs",
+     "hosting/couchdb/sqs/x86/sqs"
+    ]
+   ]
+  }
+ }
+]

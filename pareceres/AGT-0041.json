@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "fc0f99a5c54e40e60270c4f91c20ebaef03bb924",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/windows_cross.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-artifacts-manual.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "distribution/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-artifacts-manual.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/ghostty-vt/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/ghostty-vt/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/website-deploy.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_windows_cross.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-gate.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/stale-close.cjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/platform/linux.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/stale-close.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/platform/macos.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/main.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-artifacts-manual.yml"
+   ]
+  ],
+  "cobertura": [
+   569,
+   3113
+  ],
+  "fora": {
+   "código de terceiros": [
+    1367,
+    [
+     "vendor/libghostty-vt/nix/build-support/check-blueprints.sh",
+     "vendor/libghostty-vt/src/terminal/snapshot/AGENTS.md",
+     "vendor/libghostty-vt/src/terminal/apc/glyph/AGENTS.md"
+    ]
+   ],
+   "testes": [
+    84,
+    [
+     "scripts/windows_arm64_installer_test.ps1",
+     "scripts/windows_install_conpty_package_test.ps1",
+     "tests/cli.rs"
+    ]
+   ],
+   "documentação": [
+    1083,
+    [
+     "scripts/docs/preview.mjs",
+     "scripts/docs/snapshot.mjs",
+     "scripts/docs/versions.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "assets/logo.svg",
+     "assets/sponsors/terminal-trove.svg",
+     "assets/sponsors/terminal-trove.png"
+    ]
+   ]
+  }
+ }
+]

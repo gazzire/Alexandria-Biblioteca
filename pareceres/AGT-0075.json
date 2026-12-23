@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "11ddf34c5a5f20cc17e82e9277fc879d2c371fd3",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/hypit/references/environment/local-tools.md",
+    340,
+    "| Python packages | pip uses <U+0060>--index-url<U+0060> / <U+0060>PIP_INDEX_URL<U+0060>; uv uses <U+0060>--default-index<U+0060> / <U+0060>UV_DEFAULT_INDEX<U+0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/hypit/references/environment/local-tools.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/loader/src/node/location.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/hypit"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/credential-store-local/src/os.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/automation/analysis.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-npm.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/complex-explainer/productions/explainer/authors/main.svml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/interview/assets/aida.wav"
+   ]
+  ],
+  "cobertura": [
+   1343,
+   1738
+  ],
+  "fora": {
+   "documentação": [
+    72,
+    [
+     "docs/zh/guide/agents.md",
+     "docs/guide/agents.md",
+     "docs/zh/guide/skill.md"
+    ]
+   ],
+   "testes": [
+    233,
+    [
+     "test/fixture-resource.ts",
+     "packages/credential-store-local/test/windows-limit.test.ts",
+     "packages/credential-store-local/test/file-store-writer-fixture.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "packages/runtime-local/src/program-lock.ts",
+     "examples/complex-explainer/package-lock.json",
+     "packages/provider-image-opencv-local/runtime/uv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    74,
+    [
+     "packages/ranking/preview/TierBoard.svg",
+     "packages/ranking/preview/Column.svg",
+     "examples/interview/assets/emoji-reveal/rendered/currency-bitcoin.png"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "packages/studio/locales/zh-CN.json",
+     "packages/studio/locales/en.json"
+    ]
+   ]
+  }
+ }
+]

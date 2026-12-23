@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "2240a0a7920fd185bbd79394d5c7a804c9892349",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/codex-review.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/ego/skills/ego-browser/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/ego-browser"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "plugins/ego/skills/ego-browser/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "package/ego-browser/src/snapshot-result.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "package/ego-browser/src/clipboard.test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "package/ego-browser/scripts/real-browser-e2e/cases/page-labels.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package/ego-browser/scripts/install-git-hooks.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/codex-review/model-catalog.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/codex-review/model-catalog.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/ego/skills/ego-browser/scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/ego/tests/plugin-packaging.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package/ego-browser/package.json"
+   ]
+  ]
+ }
+]

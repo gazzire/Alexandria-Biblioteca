@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "8ffe0f651cf6118f666f6c3e76904b1d98a86ae9",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/bits-and-bolts/src/server/catalog.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/bits-and-bolts/src/app/controller.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/bits-and-bolts/src/app/controller.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check_packages.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugins/bits-and-bolts/assets/models/agent-dial.glb"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ],
+  "cobertura": [
+   212,
+   322
+  ],
+  "fora": {
+   "testes": [
+    20,
+    [
+     "python/tests/ui_test.py",
+     "typescript/tests/settings.types.ts",
+     "python/tests/fixtures/mrtr_server.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    41,
+    [
+     "plugins/bits-and-bolts/src/server/remote/assets/icon.svg",
+     "plugins/bits-and-bolts/assets/icon-dark.svg",
+     "plugins/bits-and-bolts/assets/icon.svg"
+    ]
+   ],
+   "documentação": [
+    20,
+    [
+     "docs/scheduled-icon.svg",
+     "docs/patterns.md",
+     "docs/publishing.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    28,
+    [
+     "plugins/bits-and-bolts/assets/models/keycaps/approve.stl",
+     "plugins/bits-and-bolts/assets/models/keycaps/terminal.stl",
+     "plugins/bits-and-bolts/assets/models/keycaps/compose.stl"
+    ]
+   ]
+  }
+ }
+]

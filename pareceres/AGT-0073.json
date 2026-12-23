@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "58cef043024beae4396624d38f22d8dc098c64e1",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/src-tauri/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/scripts/build-icons.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/scripts/validate-windows-artifact.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/browser/__fixtures__/article-extract/wikipedia-markdown.html"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "app/src-tauri/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "app/src-tauri/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "clis/bilibili/danmaku.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/src/features/settings/system/FeedbackDialog.tsx"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "clis/dongchedi/__fixtures__/series-score.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/scripts/prepare-runtime-resources.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/opencli-adapter-author/references/deep-recon.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "app/scripts/smoke-windows-install.ps1"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/commands/browser.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/opencli-autofix/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: frase de proibição ou bloqueio)",
+    "clis/gemini/utils.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/opencli-adapter-author/references/deep-recon.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-chrome/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/opencli-adapter-author/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "autoresearch/commands/debug.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/src-tauri/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1832,
+   2878
+  ],
+  "fora": {
+   "documentação": [
+    228,
+    [
+     "docs/adapters/browser/claude.md",
+     "docs/zh/advanced/cdp.md",
+     "docs/zh/adapters/index.md"
+    ]
+   ],
+   "testes": [
+    623,
+    [
+     "src/commands/daemon.test.ts",
+     "src/commands/list.test.ts",
+     "src/commands/auth.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    191,
+    [
+     "app/src/assets/site-icons/openfda.png",
+     "app/src/assets/site-icons/bbc.png",
+     "app/src/assets/site-icons/openreview.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "extension/package-lock.json",
+     "app/package-lock.json",
+     "app/src-tauri/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

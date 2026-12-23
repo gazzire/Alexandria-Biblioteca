@@ -1,0 +1,208 @@
+[
+ {
+  "commit": "c7a0a43241bbe5386239684fda5d535a36b9c90b",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "resources/code-cli-skills/code-mate-antigravity/SKILL.md",
+    26,
+    "Headless mode inherits the permission mode persisted in user settings, and reading and writing files inside the active workspace are auto-approved by default — "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/main/features/browser/import/browserProfiles.ts"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "src/renderer/components/CodeToolbar/hooks/useCopyTool.tsx"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "resources/code-cli-skills/code-mate-antigravity/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/agent-runtime-claude-code/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "native/terminal-scope/prepareNodePty.cjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/agent-notes"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/agent-runtime-antigravity-acp/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/renderer/components/EmojiPicker/emojiSupport.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/aiCore/src/core/providers/core/utils.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/main/utils/legacyFile.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/release/sync-gitcode.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "native/system-speech/src/speechStream.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "native/terminal-scope/testRestrictedProcfs.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/main/services/errorReporting/sentry.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "native/external-app/build.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "resources/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-assistant-guide/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/agent-runtime-pi-durable/src/behavior/core/interaction/askUser.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/main/features/browser/import/browserProfiles.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/main/utils/binaryEnv.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "src/renderer/components/QuickPanel/types.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "resources/builtin-agents/cherry-assistant/.claude/skills/claude-automation-recommender/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/e2e/regression/installation.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/agent-runtime-amp-acp/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/main/ai/toolApproval/toolGuards.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   7089,
+   16953
+  ],
+  "fora": {
+   "testes": [
+    4263,
+    [
+     "tests/e2e/regression/fixtures/skill-sample/SKILL.md",
+     "scripts/official-plugins/reproduce.test.sh",
+     "scripts/official-plugins/publish.test.sh"
+    ]
+   ],
+   "documentação": [
+    1350,
+    [
+     "docs/website/AGENTS.md",
+     "docs/dev/AGENTS.md",
+     "docs/dev/references/mini-app/cherry.d.ts"
+    ]
+   ],
+   "traduções": [
+    99,
+    [
+     "src/renderer/windows/userDataRelocation/i18n/index.ts",
+     "src/main/i18n/index.ts",
+     "src/renderer/windows/userDataRelocation/i18n/resolver.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3450,
+    [
+     "src/main/services/file/danglingCache.ts",
+     "packages/plugin-sdk/src/ui/agent/index.ts",
+     "packages/provider-registry/src/schemas/enums.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    681,
+    [
+     "packages/ui/icons/providers/dark/3min-top.svg",
+     "packages/ui/icons/providers/light/3min-top.svg",
+     "packages/ui/icons/general/omp-cli.svg"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "src/renderer/assets/styles/vendor/katex.css",
+     "src/renderer/assets/styles/vendor/xyflow.css"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

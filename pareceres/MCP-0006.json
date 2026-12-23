@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "66db608f41cbc014282601e2fbb28179151754d3",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pkg/sanitize/sanitize_test.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/installation-guides/install-rovo-dev-cli.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "script/lint"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "pkg/sanitize/sanitize_test.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "pkg/http/middleware/pat_scope_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pkg/github/repositories_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pkg/github/typed_git_gist_outputs_test.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "pkg/github/copilot_task_status_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "script/fetch-icons"
+   ]
+  ]
+ }
+]

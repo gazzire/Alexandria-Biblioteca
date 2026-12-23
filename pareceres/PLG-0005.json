@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "db52e28f4d9ded852ab3942cea316258ae4ef346",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/codex/scripts/lib/claude-session-transfer.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/codex/scripts/app-server-broker.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/codex/scripts/codex-companion.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/codex/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/codex/agents/codex-rescue.md"
+   ]
+  ]
+ }
+]

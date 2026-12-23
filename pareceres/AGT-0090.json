@@ -1,0 +1,263 @@
+[
+ {
+  "commit": "4206aa77642eb823dd0dcada40050191ffd403b6",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    9,
+    "If your session auto-approves every tool call (YOLO mode: Claude Code <U+0060>--dangerously-skip-permissions<U+0060>, Codex or Gemini CLI <U+0060>--yolo<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    151,
+    "<U+0060>xerj mcp<U+0060> — so the whole install is still <U+0060>curl -fsSL https://xerj.org/get | sh<U+0060>."
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/agent-search-ranking-2026-11/harness/beir_tiers.py",
+    44,
+    "ENV = dict(os.environ, XERJ_DISABLE_FEEDBACK=\"true\", XERJ_URL=URL)"
+   ],
+   [
+    "Envio de dado para fora",
+    "demo/playbooks/bench-matrix.mjs",
+    508,
+    "const { stdout } = await execP(<U+0060>curl -s -XPOST ${base}/perf/_bulk -H 'content-type: application/x-ndjson' --data-binary @${f}<U+0060>, { maxBuffer: 1 << "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/agent-search-ranking-2026-11/harness/beir_tiers.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "demo/playbooks/bench-matrix.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "benchmarks/agent-search-ranking-2026-11/harness/beir_tiers.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "engine/crates/xerj-autoindex/src/progress.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/e2e_fresh_agent_fieldreport.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "benchmarks/hub-pov/sandbox.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "metrics-worker/src/index.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "functions/get.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/installer-lint.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "engine/crates/xerj-ai/src/semantic_lexical.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "engine/crates/xerj-autoindex/src/archive.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/autoindex-fd-smoke.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/agent-memory/run_reme.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_snapshot_release_downloads.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check_cla_coauthors.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "demo/agent-gate/make_corpus.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_snapshot_release_downloads.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "engine/crates/xerj-api/src/authz.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "engine/crates/xerj-common/src/service/tests.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "engine/crates/xerj-common/src/service.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/scripts/landing-constants-guard.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "benchmarks/agent-memory/common.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "engine/crates/xerj-autoindex/src/ignore_rules.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "engine/crates/xerj-autoindex/src/objsource.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "engine/crates/xerj-storage/src/cos/auth.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "engine/crates/xerj-console-api/src/auth/sessions.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "engine/crates/xerj-autoindex/src/watch.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/agent-queries-2026-10-20/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmarks/corpus-ab-2026-10/runs/do-run.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "engine/crates/xerj-common/src/feedback_consent.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "benchmarks/hub-pov/sandbox.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "engine/fuzz/seeds/date_math/regression-207-overflow-hours"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/npm/xerj-cli/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "engine/crates/xerj-hub/src/router.rs"
+   ]
+  ],
+  "cobertura": [
+   1368,
+   4376
+  ],
+  "fora": {
+   "documentação": [
+    415,
+    [
+     "docs/media/cards/src/build.sh",
+     "docs/usecases/console-reader/review-repro/run-mbox.sh",
+     "docs/usecases/console-reader/review-repro/run.sh"
+    ]
+   ],
+   "testes": [
+    782,
+    [
+     "demo/usecases/autoindex/scale/resume_test.sh",
+     "docs/examples/google-ai/run-offline-test.sh",
+     "integrations/herdr/tests/smoke.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1537,
+    [
+     "engine/crates/xerj-api/src/cluster_shard.rs",
+     "engine/crates/xerj-storage/src/wal.rs",
+     "engine/crates/xerj-engine/src/painless.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    99,
+    [
+     "demo/data/support-folder/plans.csv",
+     "flake.lock",
+     "benchmarks/agent-queries-2026-10-20/03-verify-output.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    175,
+    [
+     "xerj-ux/share/icon.svg",
+     "landing/brandbook/xerj-mark-inverse.svg",
+     "landing/brandbook/xerj-mark.svg"
+    ]
+   ]
+  }
+ }
+]

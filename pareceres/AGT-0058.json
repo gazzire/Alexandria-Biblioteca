@@ -1,0 +1,201 @@
+[
+ {
+  "commit": "6c8b573ac5ce7a338b16363cd9d90245138b3f27",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bridge/gyoshu_bridge.py",
+    659,
+    "compiled = compile(tree, \"<gyoshu>\", \"exec\")"
+   ],
+   [
+    "Envio de dado para fora",
+    "dist/hooks/session-end/callbacks.js",
+    78,
+    "const response = await fetch(<U+0060>https://api.telegram.org/bot${config.botToken}/sendMessage<U+0060>, { method: 'POST', headers: { 'Content-Type': 'applicati"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/project-session-manager/SKILL.md",
+    261,
+    "# Set PSM_SKIP_PERMISSIONS=1 to pass --dangerously-skip-permissions if needed"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "dist/hooks/session-end/callbacks.js"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bridge/gyoshu_bridge.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/actions-audit/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/project-session-manager/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dist/tools/python-repl/paths.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bridge/claude-md-coordinator.cjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/SPONSOR_TIERS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/lib/atomic-write.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/cli/commands/doctor-jev.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "dist/notifications/dispatcher.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/configure-notifications/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/security-reviewer.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/actions-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "examples/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dist/agents/prompt-ssot/compose.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/sdd/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "dist/hooks/permission-handler/index.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "dist/tools/artifact/s3.d.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agents/security-reviewer.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/git-guardrails.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/analyst.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dist/cli/launch.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "dist/cli/autoresearch-guided.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "dist/cli/launch.d.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2748,
+   9827
+  ],
+  "fora": {
+   "testes": [
+    5522,
+    [
+     "dist/__tests__/hooks/plugin-patterns.test.d.ts",
+     "dist/__tests__/hooks/session-end-cleanup.test.d.ts",
+     "tests/fixtures/typescript-pnpm/package.json"
+    ]
+   ],
+   "documentação": [
+    65,
+    [
+     "docs/AGENTS.md",
+     "docs/agents/model-compatibility.md",
+     "docs/CLAUDE.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1274,
+    [
+     "templates/hooks/lib/state-lock.mjs",
+     "scripts/dev/repro-state-lock.mjs",
+     "src/team/process-identity-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    216,
+    [
+     "dist/team/api-interop.js",
+     "dist/team/runtime-cli.js",
+     "src/team/runtime-record-schemas.generated.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "assets/omc-social-preview.jpg",
+     "assets/omc-character.jpg"
+    ]
+   ]
+  }
+ }
+]

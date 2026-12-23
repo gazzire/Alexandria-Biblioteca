@@ -1,0 +1,131 @@
+[
+ {
+  "commit": "433a9ca3624e44ebdd56827e9b5017fb19803a32",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "providers/macos/test-provider.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "probes/windows/24-fixture-e2e/03-chromium-target.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/linux/src/system/launch/desktop_exec_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "probes/windows/04-automationid-census.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "crates/linux/src/system/launch/desktop_exec_tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/linux/src/system/capture/wayland_file_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/perf_ab_probe.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "providers/macos/test-guest-channel.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/perf_ab_probe.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "providers/macos/guest-setup.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "providers/macos/test-provider.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "providers/macos/provider.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   3487,
+   4234
+  ],
+  "fora": {
+   "testes": [
+    598,
+    [
+     "scripts/fixtures/e2e-windows-contract/must-catch/rule08-no-register-legs.ps1",
+     "scripts/fixtures/e2e-windows-contract/must-catch/rule03-wsl.ps1",
+     "scripts/fixtures/e2e-windows-contract/must-catch/rule03-sh.ps1"
+    ]
+   ],
+   "documentação": [
+    124,
+    [
+     "apps/docs/AGENTS.md",
+     "apps/docs/package.json",
+     "apps/docs/postcss.config.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    16,
+    [
+     "probes/windows/captures/08-uia3-com/ids.json",
+     "probes/windows/captures/08-uia3-com/events.json",
+     "probes/windows/19-semantic-actions/captures/semantic-set-ci.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "assets/architecture-light.png",
+     "assets/architecture-dark.png",
+     "assets/banner.png"
+    ]
+   ]
+  }
+ }
+]

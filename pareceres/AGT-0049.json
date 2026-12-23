@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "2d0dc8c66c5b11e74e58dbe7fa01a09b28158d26",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "libs/cli/langgraph_cli/host_backend.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/generate_redirects.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "libs/cli/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libs/cli/tests/unit_tests/test_archive.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "libs/cli/tests/unit_tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "libs/langgraph/langgraph/pregel/_algo.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "libs/sdk-py/langgraph_sdk/_async/http.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/code_assistant/langgraph_code_assistant_mistral.ipynb"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "libs/langgraph/tests/example_app/requirements.txt"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "libs/checkpoint-postgres/langgraph/store/postgres/aio.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "libs/langgraph/Makefile"
+   ]
+  ]
+ }
+]

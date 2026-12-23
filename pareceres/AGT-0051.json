@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/hooks/update-check.sh",
+    136,
+    "# One try (wget retries 20 times by default, and -T applies to each of"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    46,
+    "\"Bash(rm -rf *)\","
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    117,
+    "\"Bash(chmod 777*)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/hooks/update-check.sh"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/scripts/compat-inventory.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/scripts/artifact-check.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".claude/docs/setup-requirements.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/engines/web/scaffold/playwright.config.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/docs/technical-preferences.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/hooks/yaml-helper.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/accessibility-specialist.md"
+   ]
+  ]
+ }
+]

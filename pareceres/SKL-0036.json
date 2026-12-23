@@ -1,0 +1,278 @@
+[
+ {
+  "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    235,
+    "it called <U+0060>bypassPermissions<U+0060> in a project file \"YOLO mode for every engineer\" and <U+0060>mcp__*<U+0060> in"
+   ],
+   [
+    "Envio de dado para fora",
+    "agent-launcher/skills/stage-launch/scripts/launch_script_writer.py",
+    52,
+    "ENV_ID=\"$(curl -sS \"${{hdr[@]}}\" -X POST \"$BASE_URL/v1/environments\" -d @\"$P/01-environment.json\" | extract_id)\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py",
+    359,
+    "\"note\": \"Install gws first: npm install -g @googleworkspace/cli  OR  https://github.com/googleworkspace/cli/releases\"}  # noqa: SEC-AUDITOR (install hint shown "
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "engineering-team/skills/senior-data-engineer/scripts/pipeline_orchestrator.py",
+    339,
+    "compile(code, '<string>', 'exec')  # noqa: SEC-AUDITOR (syntax check of generated DAG source; the compiled code is never run)"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "engineering/agenthub/agents/hub-coordinator.md",
+    5,
+    "disallowedTools: Bash(rm -rf *), Bash(curl *), Bash(wget *), Bash(git push --force *), Bash(git reset --hard *), Bash(node *)"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "engineering/skillopt-sleep/commands/skillopt-sleep.md",
+    49,
+    "crontab the moment it runs (via <U+0060>scheduler.schedule()<U+0060> → <U+0060>crontab -<U+0060>) —"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "engineering/agenthub/agents/hub-coordinator.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "agent-launcher/skills/stage-launch/scripts/launch_script_writer.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "engineering/coding-agent-rollout/skills/coding-agent-rollout/assets/managed-settings.example.json"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "engineering/skillopt-sleep/commands/skillopt-sleep.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "engineering-team/skills/senior-data-engineer/scripts/pipeline_orchestrator.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "engineering-team/skills/ai-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "c-level-advisor/skills/decision-logger/scripts/decision_tracker.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/hero-sync.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".codex/skills/a11y-audit"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "engineering/coding-agent-rollout/skills/coding-agent-rollout/assets/managed-settings.example.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "engineering/i18n-localization/skills/i18n-localization/scripts/pseudo_localize.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "engineering-team/skills/senior-security/scripts/secret_scanner.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "engineering-team/skills/security-pen-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agent-launcher/skills/run-without-you/scripts/deployment_builder.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check_harness_mirrors.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/evals/common.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "engineering/skills/full-page-screenshot/scripts/full-page-screenshot.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "engineering-team/skills/senior-fullstack/scripts/project_scaffolder.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "engineering-team/skills/stripe-integration-expert/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "c-level-advisor/skills/ciso-advisor/scripts/risk_quantifier.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "agent-launcher/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "engineering/skillopt-sleep/scripts/install-cron.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "engineering-team/skills/epic-design/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "compliance-os/skills/ai-act-readiness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "engineering/coding-agent-rollout/skills/coding-agent-rollout/assets/managed-settings.example.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "engineering-team/skills/senior-data-engineer/scripts/pipeline_orchestrator.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "engineering-team/skills/ai-security/scripts/ai_threat_scanner.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docs-preview.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agent-launcher/agents/cs-agent-deployer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "engineering/skillopt-sleep/skillopt_sleep/backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "engineering/coding-agent-rollout/skills/coding-agent-rollout/scripts/settings_linter.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "engineering/commit-craft/agents/cs-commit-craft.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "productivity/handoff/skills/session-handoff/scripts/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2652,
+   5744
+  ],
+  "fora": {
+   "testes": [
+    92,
+    [
+     "scripts/evals/fixtures/car/.claude/settings.json",
+     "engineering-team/playwright-pro/hooks/validate-test.sh",
+     "scripts/evals/fixtures/cr/users.js"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/overrides/.gitkeep",
+     "docs/googlec3db22c96191d971.html",
+     "docs/robots.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    63,
+    [
+     "product-team/skills/product-manager-toolkit/assets/rice_input_template.csv",
+     "business-growth/skills/support-ops/assets/intervals.example.csv",
+     "business-growth/support-ops/skills/support-ops/assets/intervals.example.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1176,
+    [
+     "compliance-os/README.md",
+     "finance/month-end-close/skills/month-end-close/references/flux_analysis_and_materiality.md",
+     "finance/skills/month-end-close/references/flux_analysis_and_materiality.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "assets/icon.png"
+    ]
+   ]
+  }
+ }
+]

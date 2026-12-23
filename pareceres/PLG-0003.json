@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "d384e89be45cda3353221d11b877b9b2c869d7b6",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude-plugin/marketplace.json",
+    2886,
+    "\"description\": \"DM your Claude Code agent from your phone and get answers back. C3Poh connects Claude Code to Telegram using long-polling, so there are no webho"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tres-finance-plugin/skills/tres-explorer-tx-to-ledger/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "quickdesign/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/actions/validate-plugins/test-invariants.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    ".github/actions/validate-plugins/scripts/11-validate-invariants.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tres-finance-plugin/skills/tres-rollup-rules/references/proposal-html-template.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "tres-finance-plugin/skills/tres-explorer-tx-to-ledger/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/bump-plugin-shas/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/actions/scan-plugins/lib/pin-check.sh"
+   ]
+  ]
+ }
+]

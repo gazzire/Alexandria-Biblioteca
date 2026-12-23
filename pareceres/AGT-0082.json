@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "60d7f8611c806bc19fd9764e5bc91d8b210d7a81",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "core/src/main/java/io/kestra/plugin/core/trigger/Flow.java",
+    162,
+    "url: \"{{secret('SLACK_WEBHOOK')}}\" # format: https://hooks.slack.com/services/xzy/xyz/xyz"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "core/src/main/java/io/kestra/plugin/core/trigger/Flow.java"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/translations-generate-for-pr.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "ui/packages/design-system/src/components/Form/KsPassword.stories.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "ui/packages/design-system/src/components/Data/KsMarkdown/KsMarkdown.stories.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ui/src/components/PdfPreview.vue"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/src/main/java/io/kestra/plugin/core/http/Request.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/src/main/java/io/kestra/core/models/triggers/PollingTriggerInterface.java"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "dev-tools/copy-plugin.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "core/src/main/java/io/kestra/core/models/assets/DatabaseLocator.java"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docker-compose-dind.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "ui/package.json"
+   ]
+  ],
+  "cobertura": [
+   3980,
+   7359
+  ],
+  "fora": {
+   "testes": [
+    3080,
+    [
+     "webserver/src/test/resources/ui/assets/asset-fixture-abc123.js",
+     "core/src/main/java/io/kestra/core/test/TestState.java",
+     "jdbc-h2/src/test/java/io/kestra/runner/h2/H2QueueTest.java"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "core/src/main/java/io/kestra/core/docs/InputType.java",
+     "core/src/main/java/io/kestra/core/docs/DocumentationWithSchema.java",
+     "core/src/main/java/io/kestra/core/docs/Document.java"
+    ]
+   ],
+   "traduções": [
+    39,
+    [
+     "ui/scripts/translations/check.ts",
+     "ui/packages/design-system/src/i18n/index.ts",
+     "ui/scripts/translations/files.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "package-lock.json",
+     "charts/kestra-starter/Chart.lock",
+     ".devcontainer/devcontainer-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    217,
+    [
+     "ui/src/assets/onboarding/icons/lightning-bolt.svg",
+     "ui/packages/design-system/src/assets/images/plugin-icon-fallback.svg",
+     "ui/src/assets/plugins/plugin-icon-fallback.svg"
+    ]
+   ]
+  }
+ }
+]

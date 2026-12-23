@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "fe2c4ebd2010aa877b504e141437729296c934e8",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/readme-visuals/render.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "projects/project-01/solution/src/services/persistence-service.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "tools/audit-harness.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tools/audit-harness.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "projects/project-01/solution/scripts/dev.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/README-FR.md"
+   ]
+  ],
+  "cobertura": [
+   564,
+   2881
+  ],
+  "fora": {
+   "documentação": [
+    2060,
+    [
+     "docs/ar/lectures/lecture-06-why-initialization-needs-its-own-phase/code/init.sh",
+     "docs/de/lectures/lecture-06-why-initialization-needs-its-own-phase/code/init.sh",
+     "docs/en/lectures/lecture-06-why-initialization-needs-its-own-phase/code/init.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    256,
+    [
+     "assets/readme/zh-CN/harness-wordmark-compact-dark.svg",
+     "assets/readme/zh-CN/harness-wordmark-compact.svg",
+     "assets/readme/zh-CN/harness-wordmark-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

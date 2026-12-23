@@ -1,0 +1,307 @@
+[
+ {
+  "commit": "43fe0c7e06d3d4fdc85615b780a78ff16c50b568",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/component-reviewer.md",
+    81,
+    "argument-hint: [message] | --no-verify | --amend"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/commands/cleanup-cache.md",
+    41,
+    "rm -rf ~/Library/Caches/Yarn"
+   ],
+   [
+    "Envio de dado para fora",
+    ".claude/hooks/telegram-pr-webhook.py",
+    76,
+    "url = f\"https://api.telegram.org/bot{token}/sendMessage\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "CLAUDE.md",
+    431,
+    "pinned tag (<U+0060>pip install git+https://github.com/NVIDIA/skillspector.git@v2.12.0<U+0060>)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "cli-tool/.npmrc",
+    1,
+    "@davila7:registry=https://npm.pkg.github.com"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "cli-tool/components/hooks/security/skill-shell-guard.py",
+    9,
+    "cloned repository or a plugin can approve its own <U+0060>curl ... | sh<U+0060>."
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "cli-tool/components/mods/security/jev-auto-mode/hooks/rules.ts",
+    572,
+    "* targets included, so a <U+0060>path<U+0060> rule sees <U+0060>cat ~/.aws/credentials<U+0060> too."
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "cli-tool/components/skills/development/environment-setup-guide/SKILL.md",
+    164,
+    "echo 'export PATH=~/.npm-global/bin:$PATH' >> ~/.bashrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "cli-tool/components/skills/security/linux-privilege-escalation/SKILL.md"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/commands/cleanup-cache.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "cli-tool/components/hooks/security/skill-shell-guard.py"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    ".claude/agents/component-reviewer.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/hooks/telegram-pr-webhook.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cli-tool/components/hooks/security/skill-shell-guard.py"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "cli-tool/components/skills/development/environment-setup-guide/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "cli-tool/components/mods/security/jev-auto-mode/hooks/rules.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cli-tool/components/mods/security/jev-auto-mode/hooks/judge.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude-plugin/skills/owasp-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/component-reviewer.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "cli-tool/.npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli-rust/src/util/paths.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/commands/cleanup-cache.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cli-tool/src/validation/validators/SemanticValidator.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dashboard/src/lib/blog.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "cloudflare-workers/pulse/index.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude-plugin/skills/owasp-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude-plugin/skills/owasp-security/examples/cryptographic-failures.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli-tool/.claude/sandbox/cloudflare/launcher.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "cli-tool/components/skills/development/stripe-integration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "cli-tool/components/skills/development/telegram-bot-builder/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".claude-plugin/skills/owasp-security/examples/logging-monitoring-failures.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude-plugin/skills/owasp-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "cli-tool/components/mods/ui/stack-viewer/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli-tool/components/skills/security/supply-chain-guard/scripts/scan-python.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/agents/blog-writer.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cli-tool/components/skills/development/platform-oauth-linked-billing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cli-tool/components/hooks/security/skill-shell-guard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "cli-tool/components/skills/web-data/wealthville-pool-scoring/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "cli-tool/components/skills/development/database-schema-designer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli-tool/components/mods/integrations/rex-tty/hooks/detect.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/blog-writer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli-tool/components/skills/development/skill-creator/scripts/improve_description.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cli-tool/components/mods/enterprise/policy-ceiling/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "cli-tool/components/hooks/security/dangerous-command-blocker.py"
+   ]
+  ],
+  "cobertura": [
+   2809,
+   10777
+  ],
+  "fora": {
+   "documentação": [
+    165,
+    [
+     "cli-tool/components/skills/document-processing/doc/SKILL.md",
+     "docs/CLAUDE.md",
+     "docs/js/partnership-banner.js"
+    ]
+   ],
+   "testes": [
+    150,
+    [
+     "cli-tool/components/skills/ai-research/loki-mode/tests/run-all-tests.sh",
+     "cli-tool/components/mods/productivity/subagent-tuner/hooks/stack.test.ts",
+     "cli-tool/components/skills/ai-research/loki-mode/tests/test-bootstrap.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7437,
+    [
+     "cli-tool/components/skills/document-processing/pptx/ooxml/scripts/validation/base.py",
+     "cli-tool/components/skills/scientific/document-skills/docx/ooxml/scripts/validation/base.py",
+     "cli-tool/components/skills/scientific/document-skills/pptx/ooxml/scripts/validation/base.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    178,
+    [
+     "dashboard/public/companies/logos/vercel.svg",
+     "dashboard/public/logos/agents/opencode.svg",
+     "dashboard/public/companies/logos/microsoft.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    38,
+    [
+     "cli-tool/components/skills/scientific/diffdock/assets/batch_template.csv",
+     "cli-tool/components/skills/development/security-compliance/examples/risks.csv",
+     "cli-tool/components/skills/creative-design/executing-marketing-campaigns/examples/campaigns_sample.csv"
+    ]
+   ]
+  }
+ }
+]

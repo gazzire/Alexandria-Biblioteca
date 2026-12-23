@@ -1,0 +1,172 @@
+[
+ {
+  "commit": "1891697f893dd5ba0c2d6dab851d27418bcd0aac",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "nanobot/channels/telegram/validation.py",
+    28,
+    "response = client.get(f\"https://api.telegram.org/bot{token}/getMe\")"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "nanobot/update_process.py",
+    45,
+    "exec(compile(request['atomic'], '<inspection atomic I/O>', 'exec'), atomic.__dict__)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/verify_installed_release.py",
+    236,
+    "system = host_environment(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/verify_installed_release.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "nanobot/channels/telegram/validation.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "nanobot/webui/remote_pair_server.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "nanobot/update_process.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "nanobot/channels/websocket/runtime.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "nanobot/bun.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "nanobot/update_recovery.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nanobot/agent/tools/mcp_metadata.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "nanobot/agent/tools/web.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/candidate-pr-limit.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "nanobot/gateway/service.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "nanobot/webui/remote_pair_server.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "nanobot/session/sqlite_catalog.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "conftest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "nanobot/assets/cl100k_base.tiktoken.gz"
+   ]
+  ],
+  "cobertura": [
+   1535,
+   3199
+  ],
+  "fora": {
+   "testes": [
+    1050,
+    [
+     "tests/test_docker.sh",
+     "nanobot/channels/dingtalk/tests/__init__.py",
+     "nanobot/channels/discord/tests/__init__.py"
+    ]
+   ],
+   "traduções": [
+    338,
+    [
+     "webui/src/i18n/command-palette.ts",
+     "webui/src/i18n/config.ts",
+     "webui/src/i18n/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    218,
+    [
+     "webui/src/icons/svg/circle.svg",
+     "webui/src/icons/svg/minus.svg",
+     "webui/src/icons/svg-24/plus.svg"
+    ]
+   ],
+   "documentação": [
+    55,
+    [
+     "docs/runtime-inspection.md",
+     "docs/guides/python-ai-agent-sdk.md",
+     "docs/guides/build-a-personal-ai-agent.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "tui/bun.lock",
+     "webui/bun.lock",
+     "webui/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

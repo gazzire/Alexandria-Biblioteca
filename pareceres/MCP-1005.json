@@ -1,0 +1,134 @@
+[
+ {
+  "commit": "b995269e4f02f8a91de1fa9f746b08119b021455",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    5,
+    "\"Bash(rm -rf /*)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/live/ab-quick.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "install.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "build/check-install-docs.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "e2e/checks/windows-hosts.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "e2e/live/memory-retrieval/build-queries.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "build/readme-stats.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/fixed-on-main.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/claude-code/opencode/plugin.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/AGENT_ISSUE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/evidence/terminal-calls-2026-11-03/calls-live.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/evidence/try-it-2026-11-02/01-repo-history.json"
+   ]
+  ],
+  "cobertura": [
+   599,
+   890
+  ],
+  "fora": {
+   "testes": [
+    153,
+    [
+     "tests/_lib/hook-fuzz-regressions.mjs",
+     "tests/fixtures/exit-code/ends-with-7.mjs",
+     "tests/fixtures/exit-code/plain-fail.mjs"
+    ]
+   ],
+   "documentação": [
+    125,
+    [
+     "docs/assets/readme/src/npm-data.js",
+     "docs/assets/readme/src/render-guard.mjs",
+     "docs/assets/readme/src/render.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "bench/saving-score.lock",
+     "bench/evidence/try-it/runs/session-continuity.jsonl",
+     "bench/evidence/gateway/runs/grep.jsonl"
+    ]
+   ]
+  }
+ }
+]

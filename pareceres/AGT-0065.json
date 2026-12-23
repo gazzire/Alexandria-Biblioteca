@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "bfe9bf15a5748c71d265cad6c1ef8eab293ce98b",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_nginx.json",
+    80,
+    "\\n\\nmodes/__init__.py ,mode3_phpinfo_race.py, mode4_upload_trigger.py, mode5_session_grabber.py           \\n\\nartifacts/               \\n\\nREADME.md\\n\\n\\n\\n\\nCh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_nginx.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_nginx.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "backend/pkg/templates/prompts/image_chooser.tmpl"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/pkg/docker/sandbox_probe.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/guides/worker_node/policy-tests.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "backend/cmd/installer/files/links/.env"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "examples/guides/vllm-qwen35-27b-fp8.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/cmd/installer/hardening/hardening.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/cmd/ftester/mocks/tools.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/pkg/docker/sandbox_probe.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_cve_2026.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_cve_2026.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/guides/worker_node/policy-tests.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/pkg/providers/helpers.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/pkg/tools/searchers/testdata/sploitus_result_nginx.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/cmd/installer/hardening/hardening.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "frontend/e2e/tools/schema-compat.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/neo4j/plugins/apoc-5.26.19-core.jar"
+   ]
+  ],
+  "cobertura": [
+   1170,
+   1785
+  ],
+  "fora": {
+   "testes": [
+    504,
+    [
+     "frontend/src/lib/utils.test.ts",
+     "backend/cmd/installer/wizard/models/types_test.go",
+     "backend/cmd/installer/loader/fixtures_test.go"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "backend/cmd/installer/wizard/locale/locale.go"
+    ]
+   ],
+   "documentação": [
+    42,
+    [
+     "backend/pkg/server/docs/docs.go",
+     "backend/docs/dependency_advisories.md",
+     "backend/docs/ollama.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    50,
+    [
+     "frontend/public/favicon/favicon-96x96.png",
+     "frontend/public/favicon/apple-touch-icon.png",
+     "frontend/public/favicon/web-app-manifest-192x192.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "frontend/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "frontend/public/fonts/NotoSansSC-Regular.otf",
+     "frontend/public/fonts/NotoSansSC-Bold.otf",
+     "observability/jaeger/bin/jaeger-clickhouse-linux-arm64"
+    ]
+   ]
+  }
+ }
+]

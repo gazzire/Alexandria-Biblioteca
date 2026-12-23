@@ -1,0 +1,236 @@
+[
+ {
+  "commit": "eb94ed80acc951d0ab90a5a43cf95c3692e025d7",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "deploy/update.sh",
+    238,
+    "BODY=$(wget -S -T 20 -qO- \"$url\" 2>\"$headers\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "deploy/update.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deploy/e2e/ssh-box.mjs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/browser/prompt.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/android-device.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "connector/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "connector/src/host.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "connector/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "server/browser/extensions.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/phone-protocol/src/computer-ask.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "cloudflare/control-plane/src/push-fcm.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/container-isolation.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "connector/e2e/run.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/testing/firefox-sandbox.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cloudflare/control-plane/src/push-fcm.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cloudflare/composio-broker/src/files.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "companion/src/windows-network.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/drivers/acp/dsh-approval-plugin.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "connector/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/host/teammate-prompts.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deploy/e2e/ssh-box.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "electron/ssh-client.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "server/browser/cookies/testing/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/routes/secret-cards.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "server/mcp-list-cache.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "server/replies.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "server/testing/fake-bw-process.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/install-git-hooks.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/drivers/acp/minimax-code.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4528,
+   12557
+  ],
+  "fora": {
+   "documentação": [
+    1507,
+    [
+     "apps/docs/CLAUDE.md",
+     "apps/docs/AGENTS.md",
+     "apps/docs/package.json"
+    ]
+   ],
+   "testes": [
+    5072,
+    [
+     "src/hooks/use-tabs-frame-on-root.dom.test.ts",
+     "src/hooks/use-live-tool-ids.test.ts",
+     "src/hooks/use-awaiting-turn.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "server/room-member-lock.ts",
+     "src/lib/live-call-wake-lock.ts",
+     "relay/pnpm-lock.yaml"
+    ]
+   ],
+   "traduções": [
+    22,
+    [
+     "src/locales/index.ts",
+     "src/locales/fa.json",
+     "src/locales/fr.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1328,
+    [
+     "src/lib/keyboard-shortcuts.ts",
+     "src/components/bot-settings/BotApiCard.tsx",
+     "electron/clean-workspace.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    41,
+    [
+     "electron/vendor/electron-updater.cjs",
+     "third_party/hermes-agent/README.md",
+     "third_party/orca/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    53,
+    [
+     "build/icon.iconset/icon_16x16.png",
+     "build/dmg/background.svg",
+     "src/assets/mausbot-steel/cursor-40.webp"
+    ]
+   ]
+  }
+ }
+]

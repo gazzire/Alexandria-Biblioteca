@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "e402d519a45e59bf3b98db5ba3f5736a28f7c6c2",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docker/Dockerfile-windows-python-base"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/dapr-perf-publish-charts.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/library-scripts/common-debian.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/dapr-test-sdk.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/custom-scripts/install-dapr-tools.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/library-scripts/common-debian.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/validate_sidecar_resources.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "docker/library-scripts/common-debian.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/create-release.yaml"
+   ]
+  ],
+  "cobertura": [
+   1376,
+   5655
+  ],
+  "fora": {
+   "testes": [
+    4082,
+    [
+     "tests/apps/healthapp/run-manually.sh",
+     "tests/apps/actorload/Dockerfile",
+     "tests/apps/actorjava/Dockerfile"
+    ]
+   ],
+   "documentação": [
+    194,
+    [
+     "docs/release_notes/v0.1.0.md",
+     "docs/release_notes/v0.5.1.md",
+     "docs/release_notes/v0.7.1.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "img/dapr_logo.svg",
+     "img/dapr_conceptual_model.jpg",
+     "img/overview.png"
+    ]
+   ]
+  }
+ }
+]

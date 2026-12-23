@@ -4,7 +4,7 @@
   "data": "2026-12-23",
   "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [],
   "riscos": [
    [
@@ -66,6 +66,31 @@
   "cobertura": [
    2038,
    3197
-  ]
+  ],
+  "fora": {
+   "testes": [
+    1135,
+    [
+     "libs/langchain/tests/unit_tests/evaluation/agents/__init__.py",
+     "libs/langchain_v1/tests/unit_tests/agents/__init__.py",
+     "libs/langchain/tests/unit_tests/agents/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     ".github/images/logo-dark.svg",
+     ".github/images/logo-light.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "libs/standard-tests/uv.lock",
+     "libs/partners/ollama/uv.lock",
+     "libs/partners/openrouter/uv.lock"
+    ]
+   ]
+  }
  }
 ]

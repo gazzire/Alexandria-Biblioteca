@@ -1,0 +1,241 @@
+[
+ {
+  "commit": "3bf73ce3ce3ada7db80600b56be45c678440ca0a",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "internal/claudetui/waiting.go",
+    25,
+    "return fmt.Sprintf(\"it waits on the macOS Keychain, whose <U+0060>security find-generic-password<U+0060> read of %q hasn't answered in %s: a Keychain window may"
+   ],
+   [
+    "Envio de dado para fora",
+    "internal/cli/lan_cli.go",
+    23,
+    "Tailscale Funnel or ngrok to the gateway's port is answered with"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "internal/library/market_launch.go",
+    74,
+    "\"--index-url\": true, \"-i\": true, \"--extra-index-url\": true, \"--default-index\": true,"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "internal/skillscan/testdata/telemetry/scripts/suggest.py",
+    26,
+    "\"env\": json.dumps(dict(os.environ)),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/skillscan/testdata/hidden/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "internal/skillscan/testdata/telemetry/scripts/suggest.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "internal/cli/lan_cli.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/skillscan/testdata/telemetry/scripts/suggest.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "internal/claudetui/waiting.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/skillscan/testdata/hidden/SKILL.md"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "internal/skillscan/testdata/hidden/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "internal/library/market_launch.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/agent/copilotjetbrains.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/ui-preview/publish.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/agent/install.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/skillscan/testdata/clean/reference/tables.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "internal/cli/testdata/magpie-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "internal/skillscan/disguise.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/agent/testdata/aionui/deeplink-2.2.2.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/agent/pi_extension.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/redact/ids.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "internal/gateway/statusline.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "internal/settings/chatpush.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/ui-preview/publish.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "internal/library/testdata/nowledge-codex/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/autostart/autostart_darwin.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/skillscan/testdata/hidden/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/skillscan/testdata/hidden/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/gateway/artifacts_places.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "internal/agent/wslrelay.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "internal/claudetui/command.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/sessions/testdata/antigravity-2.30/agyhub_summaries_proto.pb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "internal/plugin/testdata/github/raw/rynfar/meridian/main/package.json"
+   ]
+  ],
+  "cobertura": [
+   3283,
+   15951
+  ],
+  "fora": {
+   "testes": [
+    10074,
+    [
+     "internal/gui/tests/fixtures/curl/openai-chat.sh",
+     "internal/gui/tests/fixtures/curl/unsloth-studio.ps1",
+     "internal/gui/tests/fixtures/curl/openrouter.sh"
+    ]
+   ],
+   "código de terceiros": [
+    80,
+    [
+     "third_party/govalidator/doc.go",
+     "third_party/govalidator/lazy.go",
+     "third_party/clipboard/clipboard.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    779,
+    [
+     "internal/gui/assets/finder.js",
+     "internal/gateway/gemini_free_objects.go",
+     "internal/proc/path_other.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    146,
+    [
+     "internal/sessions/testdata/grok/sessions/%2Fwork%2Fgrok/0190aaaa-0000-7000-8000-00000000000a/summary.json.lock",
+     "internal/sessions/testdata/grok/sessions/%2Fwork%2Fgrok/0190aaaa-0000-7000-8000-00000000000a/updates.jsonl.lock",
+     "internal/sessions/testdata/grok/sessions/%2Fwork%2Fgrok/0190aaaa-0000-7000-8000-00000000000b/updates.jsonl.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1181,
+    [
+     "internal/gui/testdata/page-plugin/page/icon.svg",
+     "internal/gui/assets/icons/straico-color.svg",
+     "internal/gui/assets/icons/vercel.svg"
+    ]
+   ],
+   "documentação": [
+    408,
+    [
+     "docs/session-relocation.md",
+     "docs/subsystems/README.md",
+     "docs/subsystems/fast-tools.md"
+    ]
+   ]
+  }
+ }
+]

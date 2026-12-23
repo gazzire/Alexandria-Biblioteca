@@ -1,0 +1,239 @@
+[
+ {
+  "commit": "6ea400b8fea07a4c2d0d5fa0a26142d5eded975e",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/sdk-release/consumers.ts",
+    260,
+    "'--index-url',"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "ts/e2e-tests/cli/agent-journeys/src/person.ts",
+    47,
+    "exec 3<>\"/dev/tcp/\\${authority%%:*}/\\${authority##*:}\" || exit 0"
+   ],
+   [
+    "Envio de dado para fora",
+    "ts/packages/cli/src/generated/toolkit-slugs.ts",
+    1308,
+    "'ngrok',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "ts/e2e-tests/cli/agent-journeys/src/person.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "ts/packages/cli/src/generated/toolkit-slugs.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/sdk-release/consumers.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/effect-v4/references/core-patterns.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/cli-release/references/release-signing.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/cli-release/test-windows.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/cli-release/test-windows.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ts/packages/cli/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "python/composio/core/models/_files.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "ts/examples/cloudflare-wrangler/src/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ts/examples/cloudflare-wrangler/worker-configuration.d.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "python/composio/core/models/_telemetry.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/cli-binary-size/references/experiments.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "python/composio/utils/upload_dir_allowlist.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/sdk.release.canary.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "ts/packages/cli/scripts/commands-map.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ts/packages/core/src/errors/FileModifierErrors.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "ts/packages/cli-keyring/src/stores/macos-security-ffi.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "ts/packages/core/src/utils/sensitiveFileUploadPaths.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "scripts/issue-triage/issues.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "ts/examples/convex/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cli.test-installation.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "python/composio/utils/toolkit_version.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "python/providers/claude_agent_sdk/composio_claude_agent_sdk/provider.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "ts/packages/cli/src/effects/verify-certificates.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "python/examples/tool_router/claude_agent.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2068,
+   5036
+  ],
+  "fora": {
+   "testes": [
+    1138,
+    [
+     "ts/packages/cli/test/__fixtures__/python-project/setup.py",
+     "ts/packages/cli/test/__fixtures__/typescript-project/package.json",
+     "ts/packages/cli/test/__fixtures__/ambiguous-project/pyproject.toml"
+    ]
+   ],
+   "documentação": [
+    1749,
+    [
+     "docs/CLAUDE.md",
+     "docs/hooks/use-resolved-terminal-theme.ts",
+     "docs/scripts/vercel-build.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     ".claude/scheduled_tasks.lock",
+     "skills-lock.json",
+     "mise.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    63,
+    [
+     "public/logo.png",
+     "ts/packages/cli/recordings/svgs/composio/whoami.svg",
+     "ts/packages/cli/recordings/svgs/composio/version.svg"
+    ]
+   ]
+  }
+ }
+]

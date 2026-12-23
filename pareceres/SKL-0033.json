@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "crates/google-workspace-cli/src/auth.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/google-workspace-cli/src/auth.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/google-workspace-cli/src/executor.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/google-workspace-cli/src/executor.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/install.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/google-workspace-cli/src/helpers/gmail/mod.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/package.json"
+   ]
+  ]
+ }
+]
