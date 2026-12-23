@@ -2,6 +2,8 @@
 
 # Alexandria, a Grande Biblioteca do GitHub
 
+**Acesse: https://gazzire.github.io/Alexandria-Biblioteca/**
+
 Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
 
 | Parte | Arquivo | O que faz |
