@@ -1,132 +1,121 @@
 {
- "analisado_por": "Muse",
  "codigo": "AGT-0003",
- "commit": "6b9936c12c3a467713029e6b27bac4dfdefe9917",
+ "commit": "daa5815b574c7d3ce1dec0a76947a8fb585b3b8d",
  "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "É um agente de conversa que roda no computador ou num servidor e usa um modelo de linguagem para trabalhar com ferramentas. Ele pode rodar comandos, mexer em arquivos, navegar na web, lembrar de conversas, criar rotinas agendadas e responder por aplicativos de mensagem. Plugins, skills e servidores MCP acrescentam novas capacidades ao mesmo agente.",
+ "veredito": "AMARELO",
  "leitura": {
-  "arquivos_lidos": 32684,
-  "arquivos_total": 32933,
+  "arquivos_total": 32982,
+  "arquivos_lidos": 30,
   "nao_lidos": [
    {
+    "motivo": "Projeto gigante, com 32.982 arquivos. A leitura ficou no núcleo que roda: entrada do programa, instalação, terminal, execução de código, aprovação, ganchos, agendamento, memória, web, plugins, skills e MCP. Os demais arquivos, incluindo a maior parte das plataformas de mensagem, provedores de modelo, interface, testes, documentação e arquivos gerados, não foram abertos um a um. Por isso a leitura é parcial e o veredito não é verde.",
+    "quantidade": 32952,
     "exemplos": [
-     "apps/bootstrap-installer/public/nous-girl.png",
-     "apps/bootstrap-installer/src-tauri/icons/128x128.png",
-     "apps/bootstrap-installer/src-tauri/icons/128x128@2x.png",
-     "apps/bootstrap-installer/src-tauri/icons/32x32.png",
-     "apps/bootstrap-installer/src-tauri/icons/icon.ico"
-    ],
-    "motivo": "binário",
-    "quantidade": 208
-   },
-   {
-    "exemplos": [
-     "apps/bootstrap-installer/src-tauri/icons/icon.icns",
-     "apps/desktop/assets/icon-dark.icns",
-     "apps/desktop/assets/icon.icns",
-     "apps/desktop/packaging/dmg-volume.icns",
-     "apps/desktop/packaging/nous-dmg-2b.tiff"
-    ],
-    "motivo": "não é texto legível",
-    "quantidade": 41
+     "gateway/platforms/api_server.py",
+     "agent/auxiliary_client.py",
+     "tests/",
+     "apps/",
+     "website/"
+    ]
    }
   ]
  },
- "o_que_faz": "Agente de inteligência artificial completo, com terminal, arquivos, navegador, memória, tarefas agendadas e mensageria em vários canais. Ele usa o modelo e as chaves que a pessoa configura e pode trabalhar em máquina local, contêiner ou servidor remoto por SSH. Tem travas de aprovação, lista de comandos proibidos e varredura de injeção, mas o poder entregue ao agente é amplo por desenho.",
  "riscos": [
   {
-   "arquivo": "README.md",
-   "explicacao": "A instalação oficial sugerida executa código vindo da rede sem a pessoa ler antes. Se o servidor ou a conta forem comprometidos, o código errado roda com a permissão da pessoa.",
-   "linha": 71,
-   "o_que_fazer": "Baixar o instalador, ler o conteúdo e conferir a origem antes de executar, ou instalar a partir do código já revisado neste commit.",
    "peso": "alto",
-   "tipo": "baixar_e_executar_instalacao",
-   "trecho": "Instalação rápida indicada por script baixado da internet e executado direto no shell (comando omitido).",
-   "prova": "trecho não encontrado"
-  },
-  {
+   "tipo": "terminal local como padrão, acionado pelo modelo",
    "arquivo": "tools/terminal_tool.py",
-   "explicacao": "O agente tem terminal de verdade e pode rodar comandos, mexer em arquivos e apagar coisas conforme as aprovações. Há lista de comandos proibidos e aprovação, mas um comando aprovado ou um modo sem aprovação pode causar dano real.",
-   "linha": 1716,
-   "o_que_fazer": "Manter aprovações ligadas, nunca usar o modo que dispensa aprovação, e preferir contêiner ou máquina separada para tarefas arriscadas.",
-   "peso": "alto",
-   "tipo": "execucao_de_comandos_pelo_agente",
-   "trecho": "def terminal_tool(",
+   "linha": 4,
+   "trecho": "Backends (``TERMINAL_ENV``): local (default), docker, modal (direct or",
+   "explicacao": "A ferramenta de terminal é uma das ferramentas centrais oferecidas ao modelo e, sem configuração contrária, o comando roda na própria máquina, na pasta da sessão, com o ambiente persistindo entre chamadas. Quem aciona é o modelo durante a conversa, inclusive a partir de texto vindo de página, arquivo ou mensagem que ele leu. Há uma barreira de aprovação para comandos perigosos, mas comando comum aprovado ou não classificado como perigoso pode apagar, alterar ou enviar arquivos com as permissões do usuário.",
+   "o_que_fazer": "Usar backend isolado, como Docker ou máquina separada, para trabalho com conteúdo de fora. Manter a aprovação ligada e conferir comando, pasta e destino antes de aprovar.",
    "prova": "confere"
   },
   {
-   "arquivo": "agent/credential_sources.py",
-   "explicacao": "Por padrão, ele pode adotar o login já guardado de outros programas de inteligência artificial no computador, incluindo arquivo de credencial e cofre do sistema. Isso amplia quem usa aquela conta e a renovação do acesso pode derrubar o login do outro programa.",
+   "peso": "alto",
+   "tipo": "execução de código Python sem jaula de isolamento",
+   "arquivo": "tools/code_execution_tool.py",
+   "linha": 737,
+   "trecho": "the security envelope (env scrubbing, tool whitelist + call budget, output redaction), not an",
+   "explicacao": "A ferramenta execute_code roda o Python escrito pelo modelo num processo da sessão, na pasta do projeto e com o ambiente do projeto no modo padrão. O próprio código avisa que isso não é uma jaula: a proteção é limpar variáveis, limitar ferramentas chamadas por dentro e mascarar a saída. Um script pode ler e escrever arquivos e chamar terminal, read_file e write_file dentro do limite, então um erro do modelo ou uma ordem escondida num conteúdo lido pode virar ação real no disco.",
+   "o_que_fazer": "Tratar execute_code como terminal: só em pasta de trabalho separada, sem chaves no ambiente, e com aprovação ligada. Para código de origem duvidosa, usar backend isolado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "modo que dispensa aprovação",
+   "arquivo": "approval/gate.py",
+   "linha": 467,
+   "trecho": "return _yolo_active() or approval_mode == \"off\"",
+   "explicacao": "Existe um modo chamado yolo, por variável de ambiente, comando na conversa ou configuração approvals.mode igual a off, que aprova sem perguntar. Ele é pensado para o dono dispensar perguntas, mas enquanto estiver ligado some a última conferência humana antes de comando perigoso, inclusive em conversa vinda de aplicativo de mensagem ou rotina agendada. O estado pode ficar guardado na sessão e voltar depois de reiniciar.",
+   "o_que_fazer": "Não ligar yolo nem approvals.mode off em sessão ligada a mensagem, web ou agendamento. Se ligar para uma tarefa curta, desligar ao terminar e conferir se a sessão guardou o estado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "rotina agendada roda sem ninguém olhando, inclusive script antes da tarefa",
+   "arquivo": "cron/scheduler_script.py",
+   "linha": 511,
+   "trecho": "proc = subprocess.Popen(",
+   "explicacao": "O agendador interno dispara tarefas na hora marcada e pode rodar um script de preparação antes da tarefa, como processo filho do Hermes. Quem aciona é o relógio, não uma pessoa conferindo na hora. Se a tarefa foi criada a partir de uma conversa contaminada, ou o script for trocado depois, o comando roda sozinho, com acesso às ferramentas e às chaves configuradas, e o resultado pode ser entregue numa plataforma de mensagem.",
+   "o_que_fazer": "Revisar cada rotina criada, o script dela e para onde o resultado vai. Não deixar rotina agendada com aprovação dispensada nem com script que outra pessoa ou processo possa alterar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "ganchos de shell vindos da configuração",
+   "arquivo": "agent/shell_hooks/__init__.py",
+   "linha": 1,
+   "trecho": "Shell-script hooks: ``hooks:`` config -> first-use consent per ``(event, command)`` -> callbacks",
+   "explicacao": "A configuração pode mandar rodar um script do sistema em eventos como antes e depois de cada ferramenta e antes de chamar o modelo, recebendo dados da sessão em JSON e podendo bloquear ou alterar a chamada. Há consentimento na primeira vez para cada par evento e comando, mas depois disso o script roda sozinho a cada evento. Um config.yaml copiado de outra pessoa pode trazer ganchos que o dono aprova sem ler, e o script recebe argumentos de ferramenta, que podem conter trechos de arquivo e de conversa.",
+   "o_que_fazer": "Só aprovar gancho depois de ler o script inteiro. Conferir a lista com o comando de ganchos do Hermes e revogar o que não reconhecer.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "plugins, skills e MCP trazem código e ordens de fora para dentro do agente",
+   "arquivo": "tools/schemas.py",
    "linha": 45,
-   "o_que_fazer": "Desligar a adoção de logins externos na configuração e dar ao Hermes apenas login próprio, criado para ele.",
-   "peso": "alto",
-   "tipo": "leitura_de_login_de_outro_programa",
-   "trecho": "enabled = not isinstance(auth_cfg, dict) or bool(auth_cfg.get(\"adopt_external_logins\", True))",
+   "trecho": "discover_plugins()",
+   "explicacao": "Ao montar a lista de ferramentas, o Hermes carrega plugins do usuário, do projeto e instalados por pacote, e os servidores MCP configurados acrescentam ferramentas próprias. Skill instalada entra como instrução que o modelo segue e pode mandar usar terminal e arquivos. Ou seja, instalar um plugin ou skill não é só acrescentar texto: é dar a código e a ordens de terceiros um lugar dentro do agente que já tem acesso ao disco, à rede e às chaves. A instalação de skills passa por quarentena e varredura, mas varredura não prova intenção.",
+   "o_que_fazer": "Instalar plugin, skill e MCP só de origem conferida, lendo o que ele pede antes. Não ligar servidor MCP com comando ou endereço que você não reconhece, e revisar as chaves que ele recebe.",
    "prova": "confere"
   },
   {
-   "arquivo": "agent/vault_backends/browser.py",
-   "explicacao": "Com o perfil real do navegador ligado, ele copia sessões conectadas e pode usar senhas salvas do navegador da pessoa. O padrão vem desligado, mas ligado entrega contas pessoais ao agente.",
-   "linha": 15,
-   "o_que_fazer": "Manter o perfil real desligado. Se precisar, usar perfil de navegador separado, só com contas descartáveis.",
-   "peso": "alto",
-   "tipo": "senhas_e_sessoes_do_navegador_real",
-   "trecho": "resolve_password: o navegador preenche a senha salva e o Hermes lê o valor de volta no momento do preenchimento.",
-   "prova": "trecho não encontrado"
-  },
-  {
-   "arquivo": ".env.example",
-   "explicacao": "Ele aceita senha de administrador guardada em configuração e também trabalha por SSH em servidor remoto, inclusive com sugestão de administrador sem senha no remoto. Vazamento ou comando errado vira controle total da máquina.",
-   "linha": 273,
-   "o_que_fazer": "Não guardar senha de administrador, não liberar administrador sem senha, e usar chave SSH separada e limitada para esse agente.",
-   "peso": "alto",
-   "tipo": "senha_de_administrador_e_acesso_remoto",
-   "trecho": "If set, enables sudo commands by piping password via sudo -S.",
-   "prova": "trecho não encontrado"
-  },
-  {
-   "arquivo": "gateway/platforms/webhook.py",
-   "explicacao": "O canal de avisos externos, quando ligado, escuta em todas as interfaces de rede por padrão. Ele exige segredo, mas um segredo fraco ou vazado deixa gente de fora disparar o agente.",
-   "linha": 71,
-   "o_que_fazer": "Ligar esse canal só com segredo forte, atrás de rede privada ou com endereço local, e desligar quando não usar.",
    "peso": "medio",
-   "tipo": "servidor_de_entrada_exposto",
-   "trecho": "DEFAULT_HOST = None",
+   "tipo": "instalação baixa programa da internet e altera o perfil do terminal",
+   "arquivo": "setup-hermes.sh",
+   "linha": 123,
+   "trecho": "if curl -fsSL -o \"$2\" \"$1\"; then return 0; else _curl_status=$?; fi",
+   "explicacao": "O script de instalação baixa o gerenciador uv de um endereço fixado no arquivo de trava, confere a soma sha256 antes de descompactar, instala Python e dependências, cria o arquivo .env com permissão só do dono e acrescenta a pasta de comandos ao arquivo de perfil do terminal, como .bashrc ou .zshrc. A conferência da soma reduz o risco de arquivo trocado, mas continua sendo baixar e executar programa novo e mudar o perfil que roda em todo terminal aberto depois.",
+   "o_que_fazer": "Rodar o instalador só da origem oficial e conferir o que ele escreveu no perfil do terminal. Não reaproveitar .env de outra máquina sem trocar as chaves.",
    "prova": "confere"
   },
   {
-   "arquivo": "approval/context.py",
-   "explicacao": "Ele roda tarefas agendadas e responde em canais como WhatsApp, Telegram e outros sem a pessoa presente. O padrão sem humano é negar aprovação, o que ajuda, mas mudar esse padrão libera ação sozinha.",
-   "linha": 265,
-   "o_que_fazer": "Manter o padrão de negar sem humano, revisar tarefas agendadas e limitar quais pessoas podem falar com o agente em cada canal.",
    "peso": "medio",
-   "tipo": "tarefas_sem_humano_e_mensageria",
-   "trecho": "_UNATTENDED_APPROVAL_PLATFORMS = frozenset({\"webhook\", \"msgraph_webhook\", \"api_server\"})",
-   "prova": "confere"
-  },
-  {
+   "tipo": "script automático na instalação das dependências de Node",
    "arquivo": "package.json",
-   "explicacao": "Instalar dependências pode registrar ganchos no repositório, e extensões e habilidades de terceiros rodam com o poder do agente. Há varredura na instalação de extensões, mas ela não elimina o risco de código de terceiro.",
    "linha": 21,
-   "o_que_fazer": "Instalar só extensão revisada, ler os avisos da varredura e nunca forçar instalação reprovada.",
-   "peso": "medio",
-   "tipo": "instalacao_de_extensoes_e_hospedeiro",
-   "trecho": "prepare: instala o lefthook quando há repositório git e não é ambiente de integração.",
-   "prova": "trecho não encontrado"
+   "trecho": "\"prepare\": \"node -e \\\"const {existsSync}=require('fs');const {spawnSync}=require('child_process');",
+   "explicacao": "Ao instalar as dependências de Node do repositório, o passo prepare roda sozinho e instala os ganchos de git do lefthook quando existe uma pasta .git. A partir daí, comandos comuns de git passam a rodar as verificações configuradas no lefthook.yml. Quem só queria baixar o código para ler pode acabar com ganchos ativos no repositório sem perceber.",
+   "o_que_fazer": "Para só ler, não instalar dependências. Se instalar, conferir os ganchos criados e o lefthook.yml antes do primeiro commit ou push.",
+   "prova": "confere"
   },
   {
-   "arquivo": "hermes_cli/config_defaults.py",
-   "explicacao": "Conversas, arquivos lidos e resultados de ferramentas vão para o provedor de modelo escolhido. As métricas para a Nous vêm desligadas por padrão e pedem consentimento, mas ligar o envio manda dados de uso para fora.",
-   "linha": 2272,
-   "o_que_fazer": "Escolher provedor com regra clara de retenção, não mandar segredo em conversa e manter métricas desligadas se não houver necessidade.",
    "peso": "medio",
-   "tipo": "envio_de_dados_ao_modelo_e_metricas",
-   "trecho": "\"endpoint\": \"https://telemetry.nousresearch.com/v1/telemetry\"",
+   "tipo": "memória e perfil gravados em disco e reenviados ao modelo",
+   "arquivo": "tools/memory_tool.py",
+   "linha": 2,
+   "trecho": "Memory Tool - persistent curated memory (MEMORY.md = agent notes, USER.md = user",
+   "explicacao": "O agente guarda notas sobre o trabalho e um perfil do usuário em arquivos na pasta do Hermes, e esse conteúdo entra no texto inicial de cada sessão, ou seja, é enviado ao provedor do modelo escolhido. Se uma conversa contaminada fizer o agente gravar uma ordem falsa na memória, ela volta nas sessões seguintes como se fosse fato combinado. E tudo que estiver nesses arquivos sai da máquina a cada conversa com modelo externo.",
+   "o_que_fazer": "Ler de vez em quando os arquivos de memória e apagar o que não reconhecer. Não deixar chave, senha nem dado pessoal sensível entrar na memória.",
    "prova": "confere"
   }
  ],
- "veredito": "AMARELO",
  "conferencia": {
-  "confere": 5,
+  "confere": 9,
   "total": 9
  }
 }

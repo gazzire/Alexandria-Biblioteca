@@ -1,118 +1,102 @@
 {
+ "analisado_por": "Muse",
  "codigo": "SKL-0006",
  "commit": "3c761b60f7ef4c27c8254692b7138b63ff9a90df",
  "data": "2026-12-23",
- "analisado_por": "Muse",
- "o_que_faz": "Habilidade de desenho para agentes de código, com comandos para criar, criticar e arrumar telas. Um motor em Rust faz as conferências e pode abrir o navegador local para olhar a página. Conta e extensão de navegador são partes separadas e opcionais.",
- "veredito": "AMARELO",
  "leitura": {
+  "arquivos_lidos": 13,
   "arquivos_total": 5332,
-  "arquivos_lidos": 5279,
   "nao_lidos": [
    {
-    "motivo": "binário",
-    "quantidade": 52,
     "exemplos": [
-     "crates/comp/tests/fixtures/build_flat.png",
-     "crates/comp/tests/fixtures/build_recolor.png",
-     "crates/comp/tests/fixtures/build_shift.png",
-     "crates/comp/tests/fixtures/comp-copy/detailed-reference.png",
-     "crates/comp/tests/fixtures/comp-copy/detailed-transformed.png"
-    ]
-   },
-   {
-    "motivo": "maior que 2 MB",
-    "quantidade": 1,
-    "exemplos": [
-     "crates/live/assets/detect-antipatterns-browser.js"
-    ]
+     "tests/",
+     "crates/detect/",
+     "crates/live/",
+     "extension/background/",
+     ".claude/skills/",
+     "skill/reference/"
+    ],
+    "motivo": "Projeto muito grande, com milhares de arquivos de teste, cópias da mesma instrução para muitos agentes e dezenas de módulos internos: li de verdade a instrução principal, os dois lançadores que baixam e executam o programa nativo, o manifesto de pacotes, os ganchos do plugin, o manifesto da extensão, a entrada e o roteador de comandos, o gancho de edição, as ferramentas de navegador expostas ao agente e o envio de relatório de instalação. Não li os testes, as cópias por agente, os textos de referência de desenho nem o restante dos módulos internos.",
+    "quantidade": 5319
    }
   ]
  },
+ "o_que_faz": "É um conjunto de instruções e ferramentas para o agente de código cuidar do visual de interfaces: ele examina telas, aponta problemas de desenho e acessibilidade e ajuda a redesenhar. O trabalho pesado fica num programa nativo baixado da internet, que também instala ganchos nos agentes, serve ferramentas ao agente e conversa com uma extensão do navegador. Com conta, parte do resultado e do estado da instalação pode ser enviada ao serviço deles.",
  "riscos": [
   {
-   "peso": "alto",
-   "tipo": "baixar_e_executar_binario",
    "arquivo": "cli/bin/cli.js",
+   "explicacao": "Ao rodar o comando, se o programa nativo não estiver no pacote nem na reserva local, o lançador baixa o executável das versões publicadas no GitHub, grava na pasta do usuário e executa com os argumentos recebidos (linha 224). O mesmo acontece pelo lançador da instrução (skill/scripts/impeccable, linha 689). Há uma proteção real: o arquivo só é aceito se a soma de verificação conferir com a lista que vem no pacote, e sem soma registrada o download é recusado. Mesmo assim, quem comprometer a publicação ou a lista de somas coloca código rodando na máquina de todo usuário, com os direitos dele, incluindo ler o projeto e as configurações dos agentes.",
    "linha": 94,
+   "o_que_fazer": "Instalar só de fonte conferida, fixar a versão em vez de usar a mais nova automaticamente e tratar qualquer troca inesperada de soma de verificação como parada obrigatória.",
+   "peso": "alto",
+   "tipo": "baixar programa da internet e executar",
    "trecho": "const res = await fetch(URL, { redirect: 'follow' });",
-   "explicacao": "Se o motor não estiver na máquina, ele baixa um programa pronto do GitHub e depois o roda com a permissão do usuário. Antes de gravar, ele confere a soma sha256 contra a lista que vem no pacote e recusa se faltar ou não bater, o que reduz troca no caminho, mas o programa baixado continua tendo poder total na conta do usuário.",
-   "o_que_fazer": "Usar só a versão conferida neste commit, não trocar o endereço de descarga por variável de ambiente e tratar a primeira execução como instalação de programa.",
    "prova": "confere"
   },
   {
-   "peso": "alto",
-   "tipo": "permissao_ampla_extensao",
    "arquivo": "extension/manifest.json",
+   "explicacao": "A extensão pede acesso a todos os endereços e permissões fortes: depurador, abas, downloads, identidade e conversa com programa nativo na máquina (linhas 12 e 20). É esse conjunto que permite ao agente abrir, clicar, digitar e fotografar páginas no Chrome logado da pessoa. Se a extensão ou a conta forem comprometidas, o alcance é a navegação inteira, inclusive sites com sessão aberta. Não li o código interno da extensão, só o manifesto, então o comportamento dela por dentro ficou fora desta leitura.",
    "linha": 23,
-   "trecho": "\"<all_urls>\"",
-   "explicacao": "A extensão pede acesso a todos os endereços, junto com depurador, abas, downloads, identidade e conversa com programa local. Com isso ela pode olhar e mexer em páginas abertas, inclusive páginas com login.",
-   "o_que_fazer": "Não instalar a extensão junto com a habilidade sem necessidade; se instalar, usar em navegador ou perfil separado, sem contas pessoais.",
+   "o_que_fazer": "Instalar a extensão só se for usar o modo de navegador; revisar as permissões na instalação e remover quando não usar.",
+   "peso": "alto",
+   "tipo": "extensão do navegador com acesso a todos os sites",
+   "trecho": "\"host_permissions\": [\"<all_urls>\"]",
    "prova": "confere"
   },
   {
+   "arquivo": "crates/mcp/src/browser.rs",
+   "explicacao": "O servidor de ferramentas expõe ao agente abrir página, clicar, digitar, arrastar e fotografar a tela no Chrome da própria pessoa, com as sessões dela. O desenho tem freios: a pessoa libera cada site, a conversa local fica em pasta só do usuário e um agente por vez dirige. Ainda assim, uma instrução maliciosa escondida numa página ou num projeto pode tentar convencer o agente a agir num site liberado, por exemplo confirmar uma ação ou copiar dado visível na tela.",
+   "linha": 109,
+   "o_que_fazer": "Liberar site por site, só os de trabalho, e acompanhar o que o agente faz no navegador; encerrar a sessão ao terminar.",
    "peso": "alto",
-   "tipo": "gancho_automatico",
+   "tipo": "agente agindo no navegador logado da pessoa",
+   "trecho": "json!({ \"name\": \"browser_act\", \"description\": \"Act on the open page by a control's ref (or x, y): goto, back, click, hover, drag",
+   "prova": "confere"
+  },
+  {
    "arquivo": "plugin/hooks/hooks.json",
+   "explicacao": "Instalado como plugin, o programa roda sozinho no começo da sessão, depois de cada edição de arquivo e quando o agente para, sem a pessoa chamar. O gancho que li examina os arquivos de tela alterados e devolve apontamentos ao agente, pulando caminhos sensíveis e fora do projeto. O risco é o de qualquer código automático: ele lê o que foi editado a cada vez e uma versão comprometida teria esse acesso contínuo sem chamar atenção.",
    "linha": 20,
-   "trecho": "\"PostToolUse\": [",
-   "explicacao": "O complemento roda o motor sozinho no começo da sessão, depois de cada edição e no fim do turno. Isso quer dizer execução repetida sem a pessoa chamar o comando na hora.",
-   "o_que_fazer": "Conferir os ganchos depois de instalar e desligar os que não forem queridos; revisar de novo a cada atualização.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "envio_de_arquivo_do_projeto",
-   "arquivo": "crates/account/src/design_sync.rs",
-   "linha": 2,
-   "trecho": "//! `design` switch is on sends the repository's DESIGN.md and its sidecar when they changed.",
-   "explicacao": "Com login feito e a chave de envio ligada, o conteúdo do DESIGN.md e do arquivo ao lado vai para o serviço da conta depois de uma varredura completa. Há pergunta uma vez quando ainda não decidiu, e desligar o rastreio ou rodar em integração contínua barra o envio.",
-   "o_que_fazer": "Não fazer login nem ligar o envio em projeto com material que não pode sair; deixar o rastreio desligado nesses projetos.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "chave_para_endereco_trocavel",
-   "arquivo": "crates/context/src/generate_image.rs",
-   "linha": 328,
-   "trecho": "env.get(\"OPENAI_BASE_URL\")",
-   "explicacao": "Para gerar imagem, ele lê a chave da OpenAI do ambiente e manda a chave para o endereço padrão ou para o endereço que estiver nessa variável. Se a variável apontar para outro lugar, a chave vai para esse outro lugar.",
-   "o_que_fazer": "Conferir essa variável antes de gerar imagem e nunca deixar endereço de terceiro nela com a chave verdadeira.",
-   "prova": "confere"
-  },
-  {
+   "o_que_fazer": "Saber que os ganchos existem depois de instalar, conferir a lista de ganchos do agente de tempos em tempos e desligar se não quiser exame automático.",
    "peso": "medio",
-   "tipo": "ferramenta_liberada_ampla",
+   "tipo": "ganchos automáticos a cada edição e no fim do turno",
+   "trecho": "\"PostToolUse\": [ { \"matcher\": \"Edit|Write\",",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "crates/cli/src/router.rs",
+   "explicacao": "O comando de entrar na conta faz mais do que entrar: se a instrução ainda não estiver instalada, ele a instala nos agentes da máquina, registra a ponte com o navegador e adiciona as ferramentas dele à configuração dos agentes. Está descrito no código como comportamento esperado e há perguntas de consentimento em partes do fluxo, mas quem só queria entrar na conta pode ganhar ganchos e ferramentas novos sem perceber o tamanho da mudança.",
+   "linha": 236,
+   "o_que_fazer": "Depois de entrar, conferir o que foi instalado nos agentes e remover o que não foi pedido; preferir instalar por comando explícito.",
+   "peso": "medio",
+   "tipo": "entrar na conta instala coisas nos agentes",
+   "trecho": "let tools_added = crate::install_sign_in::add_mcp(io);",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "crates/account/src/setup.rs",
+   "explicacao": "Com conta e permissão registrada, um processo separado roda em segundo plano uma vez por dia e envia ao serviço deles um retrato da instalação: sistema, versões, em quais agentes está instalado, quais ganchos existem e contagens de recursos, com uma chave de aparelho estável. O código que li limita os campos a listas fechadas e contagens, sem caminho de arquivo nem nome de projeto, e respeita desligamento e ambiente de integração contínua. Mesmo assim é envio recorrente em segundo plano, disparado por comandos comuns, que a pessoa pode esquecer que autorizou.",
+   "linha": 302,
+   "o_que_fazer": "Conferir o estado com o comando de situação da instalação e desligar o relatório se não quiser o envio diário.",
+   "peso": "medio",
+   "tipo": "relatório de instalação enviado ao serviço, com conta",
+   "trecho": "let _ = Client::with_deadline(&self.account, Duration::from_secs(5)).post_json(",
+   "prova": "confere"
+  },
+  {
    "arquivo": "skill/SKILL.src.md",
+   "explicacao": "A instrução declara permissão para o agente executar qualquer comando da ferramenta sem pedir aprovação a cada vez, incluindo baixar a versão mais nova pelo npx. Como o comando tem verbos que instalam, entram em conta, mexem em configuração de agente e abrem navegador, a permissão larga transforma uma instrução vinda de página ou projeto em caminho para rodar esses verbos sem o freio da pergunta.",
    "linha": 8,
+   "o_que_fazer": "Se o agente permitir, restringir a permissão aos verbos de exame e deixar instalação e conta pedindo aprovação.",
+   "peso": "medio",
+   "tipo": "instrução concede ao agente rodar o comando sem perguntar",
    "trecho": "- Bash(npx impeccable *)",
-   "explicacao": "A habilidade libera o agente a rodar qualquer subcomando desse programa sem pedir de novo, e o caminho com npx pode baixar pacote da rede.",
-   "o_que_fazer": "Preferir a cópia local já conferida e olhar o comando quando o agente for usar verbo novo, como login, instalação ou modo ao vivo.",
    "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "token_da_conta_no_disco",
-   "arquivo": "crates/account/src/store.rs",
-   "linha": 8,
-   "trecho": "Credential Manager), otherwise a private file (`credentials.json`, 0600",
-   "explicacao": "O passe da conta fica no cofre do sistema ou em arquivo fechado só para o dono. Mesmo assim, qualquer programa rodando como o mesmo usuário pode ler o arquivo quando ele é usado.",
-   "o_que_fazer": "Fazer login só em máquina pessoal e sair da conta quando parar de usar.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "leitura_parcial",
-   "arquivo": "crates/live/assets/detect-antipatterns-browser.js",
-   "linha": 1,
-   "trecho": "arquivo maior que 2 MB, fora da leitura da varredura",
-   "explicacao": "Um arquivo grande de navegador e os arquivos binários não foram lidos pela varredura, então esta análise não cobre tudo. Por isso o veredito não é verde.",
-   "o_que_fazer": "Tratar como poder sensível até esse arquivo ser lido por partes em outra passada.",
-   "prova": "trecho não encontrado"
   }
  ],
+ "veredito": "AMARELO",
  "conferencia": {
   "confere": 7,
-  "total": 8
+  "total": 7
  }
 }

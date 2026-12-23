@@ -1,142 +1,110 @@
 {
- "analisado_por": "Muse",
  "codigo": "MCP-1001",
- "commit": "02e11124933fbffe4b785c1e1a00d6594193a6f3",
+ "commit": "b3b186312782ca56b9b3b99d32374930b2feb7e3",
  "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "É um servidor de automação visual: a pessoa monta fluxos ligando blocos, e o servidor executa esses fluxos por horário, por chamada de webhook ou na mão. Cada bloco pode chamar serviços na internet, usar credenciais guardadas, rodar código e mandar mensagens. Ele também expõe um servidor MCP para uma IA criar, publicar e executar fluxos.",
+ "veredito": "AMARELO",
  "leitura": {
-  "arquivos_total": 40310,
-  "arquivos_lidos": 40149,
+  "arquivos_total": 42201,
+  "arquivos_lidos": 31,
   "nao_lidos": [
    {
-    "motivo": "binário",
-    "quantidade": 125,
+    "motivo": "Projeto gigante. O total foi contado somando os arquivos por extensão na busca de código do GitHub, então arquivos binários e extensões fora da conta podem ficar de fora desse número. A leitura ficou no núcleo que roda: entrada do programa, partida do servidor, execução de fluxos, nós de código e de comando, credenciais, pacotes da comunidade, ganchos externos, telemetria e servidor MCP. Os demais arquivos, incluindo centenas de nós de integração, a interface, testes e documentação, não foram abertos um a um. Por isso a leitura é parcial e o veredito não é verde.",
+    "quantidade": 42170,
     "exemplos": [
-     ".agents/skills/testmax-n8n-ai/assets/comparison-page.png",
-     "assets/n8n-logo.png",
-     "assets/n8n-screenshot-readme.png",
-     "assets/n8n-screenshot.png",
-     "assets/readme-banner.jpg"
-    ]
-   },
-   {
-    "motivo": "não é texto legível",
-    "quantidade": 32,
-    "exemplos": [
-     ".claude/plugins/n8n/skills/backend-docs-refresh",
-     ".claude/plugins/n8n/skills/community-pr-readiness-check",
-     ".claude/plugins/n8n/skills/content-design",
-     ".claude/plugins/n8n/skills/context-mcp-qa",
-     ".claude/plugins/n8n/skills/contract-probe"
-    ]
-   },
-   {
-    "motivo": "maior que 2 MB",
-    "quantidade": 4,
-    "exemplos": [
-     ".github/test-metrics/e2e-impact-map.json",
-     "CHANGELOG.md",
-     "packages/@n8n/ai-utilities/src/utils/tokenizer/o200k_base.json",
-     "packages/quality/efficiency/scale/benchmark/scripts/mock-api/mappings/mockApiData.json"
+     "packages/nodes-base/nodes/HttpRequest/",
+     "packages/frontend/",
+     "packages/@n8n/nodes-langchain/",
+     "docs/"
     ]
    }
   ]
  },
- "o_que_faz": "O n8n é uma plataforma visual para montar automações e agentes de IA ligando serviços por nós. Ele guarda credenciais cifradas, recebe chamadas por webhook, chama serviços externos e pode rodar código e comandos escolhidos no fluxo. Também expõe ferramentas MCP para criar e executar fluxos.",
  "riscos": [
   {
+   "peso": "alto",
+   "tipo": "nó que executa comando no servidor, também oferecido como ferramenta para IA",
    "arquivo": "packages/nodes-base/nodes/ExecuteCommand/ExecuteCommand.node.ts",
-   "explicacao": "Nó feito para rodar comando do fluxo direto na máquina do servidor, com shell. Quem monta ou importa fluxo com esse nó ganha poder total sobre o servidor; é poder por desenho, não achado escondido.",
-   "linha": 49,
-   "o_que_fazer": "Rodar isolado em contêiner sem acesso ao resto, bloquear esse nó para quem não precisa e nunca importar fluxo de origem desconhecida sem revisar.",
-   "peso": "alto",
-   "tipo": "execução de comando no servidor",
-   "trecho": "const child = spawn(command, { cwd: process.cwd(), shell: true, detached, windowsHide: true });",
+   "linha": 51,
+   "trecho": "shell: true,",
+   "explicacao": "O nó Execute Command roda o texto do campo de comando no shell da máquina onde o n8n está, na pasta do processo, e o nó é marcado como utilizável como ferramenta, ou seja, um agente de IA dentro de um fluxo pode chamá-lo. Quem aciona pode ser um horário, um webhook ou uma IA, sem pessoa conferindo na hora. Se o comando montar texto vindo de fora, como corpo de webhook ou resposta de modelo, isso vira comando do sistema com as permissões do servidor, podendo ler arquivos, inclusive a pasta de dados e as chaves do ambiente.",
+   "o_que_fazer": "Não usar esse nó em fluxo disparado por webhook ou por IA. Se precisar, rodar o n8n isolado, sem acesso a pastas pessoais, e nunca montar o comando com texto vindo de fora.",
    "prova": "confere"
   },
   {
-   "arquivo": "packages/nodes-base/nodes/Code/Code.node.ts",
-   "explicacao": "Nó Code roda JavaScript e Python escritos no fluxo, por desenho, via processo executor separado. Código de fluxo importado ou gerado por IA precisa de revisão antes de rodar.",
-   "linha": 214,
-   "o_que_fazer": "Revisar código de fluxo importado ou gerado, limitar bibliotecas e rede do executor e separar instância de teste da de uso real.",
    "peso": "alto",
-   "tipo": "execução de código do fluxo",
-   "trecho": "const sandbox = new JsTaskRunnerSandbox(workflowMode, this);",
+   "tipo": "nó de código roda JavaScript e Python escritos no fluxo",
+   "arquivo": "packages/nodes-base/nodes/Code/JavaScriptSandbox.ts",
+   "linha": 45,
+   "trecho": "this.vm = new NodeVM({",
+   "explicacao": "O nó Code executa o JavaScript escrito no fluxo dentro de uma máquina virtual vm2, com módulos externos e internos só quando liberados por variável de ambiente, e o Python roda num processo executor separado. Isso separa do processo principal, mas o código continua sendo código: quem pode editar ou importar um fluxo pode colocar código que lê os dados que passam pelo fluxo, chama a rede pelos ajudantes disponíveis e tenta escapar da caixa. Fluxo importado de outra pessoa traz esse código junto, escondido dentro dos blocos.",
+   "o_que_fazer": "Antes de ativar fluxo importado, abrir cada nó Code e ler o código. Manter as variáveis que liberam módulos desligadas e não dar edição de fluxo a quem não deveria rodar código no servidor.",
    "prova": "confere"
   },
   {
+   "peso": "alto",
+   "tipo": "pacote da comunidade instala código de terceiros no servidor",
    "arquivo": "packages/cli/src/modules/community-packages/community-packages.service.ts",
-   "explicacao": "A plataforma instala pacotes da comunidade pelo npm e carrega nós e credenciais deles no servidor. Há trava para pacote não verificado sem soma de conferência, mas pacote instalado roda com o poder do servidor.",
-   "linha": 469,
-   "o_que_fazer": "Instalar só pacote conhecido e verificado, manter a trava de não verificado ligada e testar antes em instância separada.",
-   "peso": "alto",
-   "tipo": "instalação de pacote externo com código",
-   "trecho": "async installPackage(packageName: string, version?: string, checksum?: string,",
+   "linha": 523,
+   "trecho": "if (!this.config.unverifiedEnabled && !checksumProvided) {",
+   "explicacao": "A instalação de nós da comunidade baixa pacote do registro npm e o carrega como parte do servidor, com acesso ao processo, ao banco e às credenciais que os fluxos usam. Pacote verificado entra com soma conferida; pacote sem verificação só entra se a configuração permitir, e essa permissão é o ponto fraco, porque nome parecido com pacote conhecido pode enganar quem instala. Depois de instalado, o código roda junto com o n8n, não numa caixa separada.",
+   "o_que_fazer": "Manter pacote sem verificação proibido. Instalar só pacote conhecido, conferindo nome exato e autor, e tratar cada pacote como código rodando dentro do servidor.",
    "prova": "confere"
   },
   {
-   "arquivo": "packages/cli/src/credentials/credentials.service.ts",
-   "explicacao": "O servidor guarda chaves e senhas de muitos serviços e decifra para usar nos fluxos. Quem toma a instância ou a chave principal de cifra alcança todas as contas ligadas.",
-   "linha": 1250,
-   "o_que_fazer": "Proteger a chave principal fora do banco, limitar quem entra na instância, usar contas com permissão mínima e trocar chaves se houver suspeita.",
    "peso": "alto",
-   "tipo": "credenciais guardadas e decifradas em uso",
-   "trecho": "async decrypt(credential: CredentialsEntity, includeRawData = false) {",
+   "tipo": "servidor MCP deixa IA criar, publicar e executar fluxos",
+   "arquivo": "packages/cli/src/modules/mcp/mcp.service.ts",
+   "linha": 622,
+   "trecho": "const executeWorkflowTool = createExecuteWorkflowTool(",
+   "explicacao": "O módulo MCP expõe ferramentas para uma IA conectada procurar, criar a partir de código, atualizar, publicar e executar fluxos, além de listar credenciais. Quem aciona é o cliente MCP com a chave ou o login dele, de fora do editor. Com isso, uma IA contaminada por conteúdo que ela leu pode montar um fluxo novo usando as credenciais já guardadas e publicar para rodar sozinho depois, sem a pessoa ver o desenho no editor.",
+   "o_que_fazer": "Só ligar o servidor MCP se for usar, com chave própria e revogável. Conferir fluxos criados e publicados por essa via e não dar a ela usuário com permissão maior que a tarefa.",
    "prova": "confere"
   },
   {
-   "arquivo": "packages/cli/src/modules/mcp/mcp-scopes.ts",
-   "explicacao": "Pelo MCP, uma IA com acesso pode criar e executar fluxos e, com permissão de credencial, listar credenciais. Fluxo executado pode chamar serviços externos e usar as contas ligadas.",
-   "linha": 79,
-   "o_que_fazer": "Dar ao MCP só as permissões necessárias, separar leitura de execução e exigir conferência humana antes de executar fluxo novo.",
-   "peso": "alto",
-   "tipo": "MCP executa fluxo e lista credenciais",
-   "trecho": "'execute_workflow',",
-   "prova": "confere"
-  },
-  {
-   "arquivo": "packages/@n8n/config/src/configs/diagnostics.config.ts",
-   "explicacao": "Diagnóstico e telemetria vêm ligados e mandam contadores de uso e eventos para servidores do n8n. Na triagem não apareceu envio de senha ou chave de serviço, mas há envio para fora por padrão.",
-   "linha": 18,
-   "o_que_fazer": "Desligar o diagnóstico na configuração se não quiser envio de uso para fora.",
    "peso": "medio",
-   "tipo": "telemetria ligada por padrão com envio para fora",
-   "trecho": "enabled: boolean = true;",
+   "tipo": "gancho externo carrega arquivo de código com acesso ao banco",
+   "arquivo": "packages/cli/src/external-hooks.ts",
+   "linha": 268,
+   "trecho": "const hookFile: unknown = require(hookFilePath);",
+   "explicacao": "Na partida, o n8n carrega os arquivos de gancho externo listados na configuração e roda as funções deles em eventos como criar credencial, executar fluxo e atualizar usuário, recebendo também acesso às coleções do banco de usuários, configurações, credenciais e fluxos. É um recurso para quem hospeda, mas significa que um arquivo apontado na configuração vira código dentro do servidor, com leitura ampla do banco. Configuração copiada de um tutorial pode apontar para arquivo que o dono nunca leu.",
+   "o_que_fazer": "Conferir a lista de arquivos de gancho na configuração e ler cada um antes de subir o servidor. Não copiar configuração de hospedagem de terceiros sem revisar esse item.",
    "prova": "confere"
   },
   {
-   "arquivo": "README.md",
-   "explicacao": "O caminho rápido indicado baixa um script da rede e roda direto no shell. O script do repositório sobe contêiner e pede confirmação para relatório de falha, mas rodar sem ler entrega a máquina ao que vier da rede.",
-   "linha": 23,
-   "o_que_fazer": "Baixar o script, ler antes de rodar, ou subir pelo contêiner de forma manual.",
    "peso": "medio",
-   "tipo": "instalação por comando baixado da rede",
-   "trecho": "curl -fsSL https://get.n8n.io | sh",
+   "tipo": "credenciais guardadas são abertas na hora de executar o fluxo",
+   "arquivo": "packages/cli/src/credentials-helper.ts",
+   "linha": 592,
+   "trecho": "let decryptedDataOriginal = await credentials.getData();",
+   "explicacao": "As credenciais ficam cifradas no banco com a chave da instância, e na execução do fluxo o servidor abre a credencial e entrega o conteúdo ao nó que vai chamar o serviço de fora. Isso é o funcionamento normal, mas concentra o risco: quem consegue rodar ou editar fluxo, ou rodar código num nó, pode fazer o servidor usar e até revelar essas chaves, por exemplo mandando o valor para um endereço controlado por ele num nó de requisição.",
+   "o_que_fazer": "Proteger a chave de cifra da instância e o arquivo de configuração como se fossem as próprias senhas. Dar acesso de edição só a quem pode usar aquelas credenciais e revisar fluxos que mandam dados para endereços novos.",
    "prova": "confere"
   },
   {
+   "peso": "medio",
+   "tipo": "telemetria de uso enviada para fora quando o diagnóstico está ligado",
+   "arquivo": "packages/cli/src/telemetry/index.ts",
+   "linha": 251,
+   "trecho": "this.rudderStack = new RudderStack(key, {",
+   "explicacao": "Com o diagnóstico ligado na configuração, o servidor manda eventos de uso para o serviço de telemetria, incluindo pulso periódico, contagem de execuções, erros de execução e uso das interfaces de programação. Não é o conteúdo dos fluxos, mas é informação sobre a instância saindo da máquina de forma contínua, e quem hospeda em rede fechada pode não perceber essa saída.",
+   "o_que_fazer": "Decidir de propósito: se não quiser envio, desligar o diagnóstico na configuração e conferir no registro do servidor se os eventos pararam.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "script automático na instalação instala ganchos de git e métricas de desenvolvimento",
    "arquivo": "scripts/prepare.mjs",
-   "explicacao": "Só há preinstall e prepare no pacote da raiz, entre 138 arquivos package.json. O preinstall só barra gerenciador errado; o prepare instala ganchos do git e chama a configuração de métricas de desenvolvimento, que pergunta antes de ligar.",
    "linha": 19,
-   "o_que_fazer": "Instalar dependências só em cópia de trabalho separada e conferir os ganchos criados.",
-   "peso": "medio",
-   "tipo": "script de instalação do repositório mexe em ganchos do git",
    "trecho": "execSync('pnpm lefthook install', { stdio: 'inherit' });",
-   "prova": "confere"
-  },
-  {
-   "arquivo": "packages/nodes-base/nodes/Webhook/Webhook.node.ts",
-   "explicacao": "Fluxo pode abrir endereço público de webhook e chamar qualquer serviço externo. A conferência de autenticação existe, mas depende de como cada fluxo é montado.",
-   "linha": 387,
-   "o_que_fazer": "Exigir autenticação em todo webhook público e revisar destinos externos dos fluxos.",
-   "peso": "medio",
-   "tipo": "webhook e chamadas para fora por desenho",
-   "trecho": "return await validateWebhookAuthentication(context, this.authPropertyName);",
+   "explicacao": "Ao instalar as dependências do repositório, o passo prepare roda sozinho: instala os ganchos de git do lefthook e tenta configurar métricas de ferramenta de desenvolvimento. A partir daí, commit, checkout e merge passam a rodar os comandos do lefthook.yml, alguns deles reescrevendo arquivos staged. Quem só queria baixar o código para ler pode acabar com ganchos ativos e arquivos alterados sem perceber.",
+   "o_que_fazer": "Para só ler, não instalar dependências. Se instalar para desenvolver, conferir o lefthook.yml e os ganchos criados antes do primeiro commit.",
    "prova": "confere"
   }
  ],
- "veredito": "AMARELO",
  "conferencia": {
-  "confere": 9,
-  "total": 9
+  "confere": 8,
+  "total": 8
  }
 }

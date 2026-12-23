@@ -1,179 +1,91 @@
 {
+ "analisado_por": "Muse",
  "codigo": "AGT-0004",
  "commit": "25528c1c5e872a67638ddabebeffc331f6d77db2",
  "data": "2026-12-23",
- "analisado_por": "Muse",
- "o_que_faz": "Lê páginas da web e devolve o conteúdo limpo em texto ou dados organizados, para agentes e programas. Tem servidor próprio, versão local, bibliotecas para várias linguagens e skills que ensinam o agente a ligar o serviço. Também clica, escreve e roda script na página quando quem chama pede.",
- "veredito": "AMARELO",
  "leitura": {
+  "arquivos_lidos": 18,
   "arquivos_total": 1601,
-  "arquivos_lidos": 1559,
   "nao_lidos": [
    {
-    "motivo": "não é texto legível",
-    "quantidade": 6,
     "exemplos": [
-     "apps/api/samples/sample.docx",
-     "apps/api/samples/sample.hwpx",
-     "apps/api/samples/sample.odt",
-     "apps/api/samples/sample.xlsx",
-     "apps/test-site/public/ocr-fixture.avif"
-    ]
-   },
-   {
-    "motivo": "binário",
-    "quantidade": 35,
-    "exemplos": [
-     "apps/api/src/__tests__/snips/fixtures/parse-scanned.pdf",
-     "apps/api/src/__tests__/snips/fixtures/parse-tables.pdf",
-     "apps/api/src/__tests__/snips/fixtures/parse-text.pdf",
-     "apps/java-sdk/gradle/wrapper/gradle-wrapper.jar",
-     "apps/test-site/public/declared-logo.png"
-    ]
-   },
-   {
-    "motivo": "maior que 2 MB",
-    "quantidade": 1,
-    "exemplos": [
-     "apps/api/src/__tests__/snips/mocks/map-query-params.json"
-    ]
+     "apps/python-sdk/firecrawl/",
+     "apps/js-sdk/firecrawl/",
+     "examples/",
+     "apps/api/src/services/worker/",
+     "apps/api/src/__tests__/"
+    ],
+    "motivo": "Projeto grande demais para leitura integral nesta análise: li de verdade a entrada do servidor, as rotas, a autenticação padrão, a configuração, o Compose, o serviço de navegador, a proteção contra endereços internos, o envio de avisos, o cliente de modelo de linguagem, o Dockerfile e as instruções de agente de entrada. Não li as bibliotecas de cada linguagem, os exemplos, os testes nem o restante dos módulos internos da API.",
+    "quantidade": 1583
    }
   ]
  },
+ "o_que_faz": "É um servidor que recebe pedidos para buscar, ler e varrer páginas da web e devolve o conteúdo limpo, inclusive com navegador de verdade e extração por modelo de linguagem. Quem chama pode mandar cabeçalhos próprios, inclusive de sessão, e pedir ações na página. Vem com bibliotecas para várias linguagens e instruções para agentes de código ligarem o serviço a um projeto.",
  "riscos": [
   {
+   "arquivo": "apps/api/src/service/defaults.ts",
+   "explicacao": "Na instalação própria, a autenticação padrão aceita todo pedido como se fosse da mesma equipe, sem chave nenhuma. O arquivo de subida (docker-compose.yaml, linha 111) publica a porta 3002 na máquina e o servidor escuta em todos os endereços (linha 93). Quem alcançar essa porta, na rede local ou na internet se a máquina estiver exposta, usa o serviço de graça: manda varrer sites, gasta a cota da chave de modelo de linguagem configurada e usa o endereço de saída da máquina como se fosse dele. As proteções contra endereços internos que li (lib/privateTarget.ts e engines/utils/safeFetch.ts) barram alvos privados e de metadados de nuvem, o que reduz o estrago, mas não impedem o abuso do serviço em si.",
+   "linha": 41,
+   "o_que_fazer": "Rodar só em rede confiável ou atrás de autenticação própria; nunca publicar a porta 3002 direto na internet sem uma barreira na frente.",
    "peso": "alto",
-   "tipo": "servidor sem autenticação por padrão",
-   "arquivo": "SELF_HOST.md",
-   "linha": 25,
-   "trecho": "- **API authentication: `USE_DB_AUTHENTICATION=false`.**",
-   "explicacao": "O servidor próprio nasce sem pedir chave e o Compose publica a porta 3002 com HOST 0.0.0.0. Quem alcançar a porta usa o serviço, inclusive para ler endereços e rodar ações na página.",
-   "o_que_fazer": "Usar só em rede fechada ou no próprio computador. Antes de expor, ligar autenticação completa, TLS e regra de rede.",
-   "prova": "confere"
+   "tipo": "servidor sem autenticação por padrão, com porta publicada",
+   "trecho": "authenticate: async () => ({ ok: true, caller: { teamId } }),",
+   "prova": "trecho não encontrado"
   },
   {
-   "peso": "alto",
-   "tipo": "executar script na página",
-   "arquivo": "apps/api/src/controllers/v2/types.ts",
-   "linha": 457,
-   "trecho": "type: z.literal(\"executeJavascript\"),",
-   "explicacao": "Quem chama a API pode mandar JavaScript livre para rodar dentro da página aberta, junto com cliques, escrita de texto e cabeçalhos próprios. Com sessão ou cabeçalho de acesso na página, o script age com esse acesso.",
-   "o_que_fazer": "Não expor a API sem autenticação e não mandar cabeçalho de acesso junto com script de origem não conferida.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "baixar e executar versão mais nova e gravar chave",
-   "arquivo": "skills/firecrawl-build/SKILL.md",
-   "linha": 128,
-   "trecho": "npx -y firecrawl-cli@latest init --all --browser",
-   "explicacao": "A skill manda o agente baixar e rodar a versão mais nova da ferramenta, sem versão fixada, num fluxo que obtém a chave do Firecrawl e a grava no arquivo .env do projeto.",
-   "o_que_fazer": "Fixar a versão, conferir o pacote antes e deixar a pessoa aprovar a gravação da chave. Nunca colar a chave em conversa.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "navegador sem caixa de areia",
    "arquivo": "apps/playwright-service-ts/api.ts",
-   "linha": 167,
-   "trecho": "'--no-sandbox',",
-   "explicacao": "O navegador que abre páginas de terceiros roda com a proteção de isolamento desligada, e também sem a proteção setuid. Página maliciosa que explorar falha do navegador alcança mais do processo.",
-   "o_que_fazer": "Rodar esse serviço isolado, sem arquivos pessoais e sem chaves além das necessárias, e de preferência com a proteção ligada.",
+   "explicacao": "O serviço de navegador recebe os cabeçalhos que o chamador manda para a página, que é onde vão cookie de sessão e autorização de sites logados, e imprime todos eles no registro a cada pedido. Quem tiver acesso aos registros do contêiner, ou a uma cópia deles enviada para outro lugar, lê essas sessões em texto claro e pode usá-las nos sites de origem. O serviço em si não pede autenticação e escuta em todas as interfaces (linha 557); no Compose ele fica só na rede interna, sem porta publicada, mas rodado sozinho ele aceita pedido de qualquer um que o alcance.",
+   "linha": 377,
+   "o_que_fazer": "Tratar os registros desse serviço como segredo, não compartilhar; manter o serviço só na rede interna, nunca com porta publicada.",
+   "peso": "alto",
+   "tipo": "cabeçalhos com sessão escritos no registro em texto claro",
+   "trecho": "console.log(`Headers: ${headers ? JSON.stringify(headers) : 'None'}`);",
    "prova": "confere"
   },
   {
-   "peso": "medio",
-   "tipo": "script de instalação compila código",
-   "arquivo": "apps/api/native/package.json",
-   "linha": 55,
-   "trecho": "\"install\": \"pnpm build\"",
-   "explicacao": "Instalar as dependências compila a parte nativa em Rust na máquina. É código do projeto rodando já na instalação, antes de qualquer uso.",
-   "o_que_fazer": "Instalar só a partir de versão conferida e em ambiente separado do trabalho pessoal.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "hook de instalação e de commit",
-   "arquivo": "apps/api/package.json",
-   "linha": 96,
-   "trecho": "\"prepare\": \"cd ../.. && husky ./apps/api/.husky\"",
-   "explicacao": "A instalação liga o husky, e o hook de pre-commit roda knip e lint-staged a cada commit feito nesse repositório.",
-   "o_que_fazer": "Saber que commitar nesse clone executa esses comandos. Conferir o hook antes de commitar.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "envio de resultado para endereço indicado",
-   "arquivo": "apps/api/src/services/webhook/delivery.ts",
-   "linha": 183,
-   "trecho": "const res = await undici.fetch(this.config.url, {",
-   "explicacao": "O servidor manda o resultado do trabalho por POST para o endereço de webhook que quem chama indicar. Há travas contra endereço interno, liberáveis pela opção ALLOW_LOCAL_WEBHOOKS.",
-   "o_que_fazer": "Não ligar ALLOW_LOCAL_WEBHOOKS em servidor exposto e conferir o destino antes de mandar dado sensível.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "cabeçalhos próprios e TLS ignorado a pedido",
    "arquivo": "apps/api/src/controllers/v2/types.ts",
-   "linha": 933,
-   "trecho": "skipTlsVerification: z.boolean().optional(),",
-   "explicacao": "Quem chama pode mandar cabeçalhos próprios, que podem carregar acesso, e pedir para ignorar a conferência do certificado do site. Com TLS ignorado, um intermediário pode ler esses cabeçalhos.",
-   "o_que_fazer": "Não juntar cabeçalho de acesso com TLS ignorado e só usar em site conferido.",
+   "explicacao": "O pedido de leitura aceita uma lista de ações para o navegador executar na página: clicar, escrever texto, apertar tecla, rolar e até executar JavaScript (linha 457, anotado como recurso do motor fechado deles). Junto com cabeçalhos de sessão, isso deixa quem chama agir dentro de um site logado como se fosse o dono da sessão: preencher formulário, confirmar, apagar. É o funcionamento anunciado do produto, mas somado à falta de autenticação padrão vira poder de qualquer um que alcance a porta.",
+   "linha": 437,
+   "o_que_fazer": "Só mandar sessão de site importante para uma instalação sob seu controle, com autenticação na frente; revisar quais ações cada chamador pode pedir.",
+   "peso": "medio",
+   "tipo": "ações e escrita em página com a sessão do chamador",
+   "trecho": "type: z.literal(\"write\"),",
    "prova": "confere"
   },
   {
-   "peso": "medio",
-   "tipo": "conteúdo da página vai para provedor de modelo",
    "arquivo": "apps/api/src/lib/generic-ai.ts",
+   "explicacao": "Quando o pedido pede extração estruturada ou resumo, o conteúdo da página raspada vai para o provedor configurado, por padrão a OpenAI, usando a chave do operador. Se a página era interna ou tinha dado pessoal, esse conteúdo sai da máquina para um terceiro. Dá para apontar para um modelo local (Ollama), mas isso exige configurar; sem configurar, vale o provedor externo.",
    "linha": 36,
-   "trecho": "createOpenAI({",
-   "explicacao": "Nas funções com inteligência artificial, o conteúdo lido da página é mandado para o provedor de modelo configurado, com a chave guardada no ambiente. Página com dado pessoal leva esse dado para fora.",
-   "o_que_fazer": "Configurar provedor só quando precisar e não usar extração com modelo em página com dado pessoal sem decisão clara.",
+   "o_que_fazer": "Para página com dado sensível, configurar modelo local ou não pedir extração por modelo; saber que a chave configurada paga e recebe o conteúdo.",
+   "peso": "medio",
+   "tipo": "conteúdo raspado enviado a provedor de modelo de linguagem",
+   "trecho": "createOpenAI({ apiKey: config.OPENAI_API_KEY, baseURL: config.OPENAI_BASE_URL })",
    "prova": "confere"
   },
   {
+   "arquivo": "skills/firecrawl-build-onboarding/SKILL.md",
+   "explicacao": "A instrução que o agente de código segue manda baixar e executar a versão mais nova da ferramenta de linha de comando deles, sem fixar versão, e abrir o navegador para criar conta e guardar a chave no arquivo de ambiente do projeto (references/auth-flow.md, passo 4). Quem controla o pacote publicado controla código que roda na máquina de quem segue a instrução, e a chave gravada no projeto pode ir parar no repositório se o arquivo de ambiente não estiver ignorado.",
+   "linha": 33,
+   "o_que_fazer": "Fixar a versão do pacote antes de rodar, conferir que o arquivo de ambiente está fora do controle de versão e aprovar a criação de conta conscientemente.",
    "peso": "medio",
-   "tipo": "comando de sistema pelo interpretador",
-   "arquivo": "apps/api/src/harness.ts",
-   "linha": 303,
-   "trecho": "child = spawn(\"sh\", [\"-c\", command], {",
-   "explicacao": "O organizador de processos roda comandos internos pelo interpretador do sistema, herdando todo o ambiente, inclusive chaves. Nos usos lidos, os comandos são do próprio projeto, não de quem chama a API.",
-   "o_que_fazer": "Não ligar esse organizador a entrada externa e manter o ambiente sem chave desnecessária.",
+   "tipo": "instrução para agente baixar e rodar pacote sem versão fixa",
+   "trecho": "npx -y firecrawl-cli@latest init --all --browser",
    "prova": "confere"
   },
   {
+   "arquivo": "apps/playwright-service-ts/api.ts",
+   "explicacao": "O navegador que abre páginas de terceiros roda com a proteção de isolamento desligada, prática comum em contêiner, e o chamador pode pedir para ignorar erro de certificado (linha 194). Uma página maliciosa que explore uma falha do navegador encontra menos barreiras dentro do contêiner, e com a verificação desligada um intermediário pode se passar pelo site e entregar conteúdo falso ou capturar os cabeçalhos enviados. No Compose há limites de recurso e queda de privilégios, o que contém parte do dano.",
+   "linha": 167,
+   "o_que_fazer": "Manter o serviço isolado em contêiner sem acesso a nada além da rede interna e só desligar a verificação de certificado em caso conhecido e pontual.",
    "peso": "medio",
-   "tipo": "porta interna de administração sem chave",
-   "arquivo": "apps/api/src/index.ts",
-   "linha": 194,
-   "trecho": "// The internal listener has no key check: keep its port off public ingress.",
-   "explicacao": "Se ADMIN_INTERNAL_PORT for ligada, nasce uma segunda porta com administração das filas e sem conferência de chave. O padrão escuta só no próprio computador.",
-   "o_que_fazer": "Não publicar essa porta e não mudar o endereço dela para fora sem regra de rede.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "baixar e executar na construção da imagem",
-   "arquivo": "apps/api/Dockerfile",
-   "linha": 71,
-   "trecho": "/tmp/rustup-init -y --no-modify-path --profile minimal;",
-   "explicacao": "A construção da imagem baixa o instalador do Rust e o pacote do FoundationDB e executa os dois. Antes, confere a soma SHA-256 fixada no arquivo, o que reduz a troca silenciosa.",
-   "o_que_fazer": "Construir a imagem só de versão conferida e manter as somas fixadas.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "ordem escondida para inteligência artificial em teste",
-   "arquivo": "apps/test-site/src/pages/prompt-injection.astro",
-   "linha": 6,
-   "trecho": "// Several distinct, blatant injection payloads -- not meant to probe subtlety.",
-   "explicacao": "A página de teste traz ordens escondidas para inteligência artificial, inclusive em parte invisível da página. É material de teste do detector do próprio projeto, não entra no uso normal, mas não pode ser lido por agente como ordem.",
-   "o_que_fazer": "Tratar essa página só como dado de teste e nunca obedecer ao texto escondido nela.",
+   "tipo": "navegador sem caixa de areia e verificação de certificado desligável",
+   "trecho": "'--no-sandbox',",
    "prova": "confere"
   }
  ],
+ "veredito": "AMARELO",
  "conferencia": {
-  "confere": 13,
-  "total": 13
+  "confere": 5,
+  "total": 6
  }
 }

@@ -3,21 +3,23 @@
  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
  "data": "2026-12-23",
  "analisado_por": "Muse",
- "o_que_faz": "Pacote grande de agentes, habilidades, comandos, regras e ganchos para ferramentas de IA de programação, com instalador para vários ambientes. Os ganchos rodam antes e depois de cada uso de ferramenta e no início e fim de sessão. Também traz servidor de memória, painéis locais e uma parte em Rust com avisos.",
+ "o_que_faz": "É um pacote grande de instruções e automações para agentes de código: centenas de skills, agentes especialistas, comandos, regras e ganchos que rodam sozinhos nos eventos do agente. Instalado, ele passa a orientar o trabalho, conferir comandos e edições, registrar o que as ferramentas fazem e trazer contexto de sessões anteriores. Também traz um instalador próprio para vários agentes e pontes opcionais para serviços externos.",
  "veredito": "AMARELO",
  "leitura": {
   "arquivos_total": 5268,
-  "arquivos_lidos": 5222,
+  "arquivos_lidos": 24,
   "nao_lidos": [
    {
-    "motivo": "binário",
-    "quantidade": 46,
+    "motivo": "projeto gigante; li instalação, entrada, manifesto do plugin, ganchos principais, observação, observador, atualização e pontes externas; o restante são skills, agentes, comandos, regras, documentação traduzida, testes e adaptações para outros agentes, não lidos por inteiro",
+    "quantidade": 5244,
     "exemplos": [
-     "assets/hero.png",
-     "assets/images/ecc-logo.png",
-     "assets/images/guides/longform-guide.png",
-     "assets/images/guides/security-guide.png",
-     "assets/images/guides/shorthand-guide.png"
+     "skills/",
+     "agents/",
+     "commands/",
+     "rules/",
+     "docs/",
+     "tests/",
+     "docker/"
     ]
    }
   ]
@@ -25,97 +27,87 @@
  "riscos": [
   {
    "peso": "alto",
-   "tipo": "gancho que roda sozinho a cada ferramenta",
-   "arquivo": "hooks/hooks.json",
-   "linha": 3,
-   "trecho": "\"PreToolUse\": [",
-   "explicacao": "Instalado como complemento, ele registra ganchos que rodam sozinhos antes e depois de cada comando e edição, no início e fim de sessão e antes de compactar. São dezenas de scripts com poder de bloquear, registrar e alterar o trabalho da IA.",
-   "o_que_fazer": "Instalar só se quiser esse comportamento em tudo; começar pelo modo mínimo de ganchos e conferir o que foi registrado.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "registro do que a IA faz, incluindo entrada",
+   "tipo": "grava entrada e saída de toda ferramenta",
    "arquivo": "skills/continuous-learning-v2/hooks/observe.sh",
-   "linha": 4,
-   "trecho": "# Captures tool use events for pattern analysis.",
-   "explicacao": "O gancho de observação recebe o JSON de cada uso de ferramenta, incluindo a entrada, e grava observações em pasta própria para análise de padrão. Há teste de mascaramento de segredo, mas o registro em disco continua existindo.",
-   "o_que_fazer": "Conferir onde as observações ficam, não trabalhar com chave ou senha na conversa e apagar a pasta se não quiser o histórico.",
+   "linha": 590,
+   "trecho": "observation[\"input\"] = scrub(input_value)",
+   "explicacao": "Nos perfis padrão e rigoroso, um gancho roda antes e depois de cada ferramenta e grava em arquivo local os primeiros 5000 caracteres da entrada e da saída, com limpeza de padrões conhecidos de segredo. Quem aciona é o próprio agente a cada chamada, sem pergunta nova. Segredo fora dos padrões, código e dados pessoais podem ficar guardados por até 30 dias nos arquivos de observação.",
+   "o_que_fazer": "Usar perfil mínimo ou desligar a observação em trabalho com segredo e apagar as observações guardadas.",
    "prova": "confere"
   },
   {
    "peso": "alto",
-   "tipo": "instalador escreve nas pastas das ferramentas de IA",
-   "arquivo": "scripts/install-apply.js",
-   "linha": 37,
-   "trecho": "claude       (default) - Install ECC into ~/.claude/ with managed rules under rules/ecc",
-   "explicacao": "O instalador escreve regras, habilidades e ganchos dentro das pastas de configuração de várias ferramentas de IA, inclusive na pasta pessoal do usuário. Isso muda o comportamento da IA em todos os projetos.",
-   "o_que_fazer": "Usar primeiro a opção de simulação, instalar em um projeto de teste e só depois pensar em instalação pessoal.",
+   "tipo": "observador manda registros ao modelo e escreve regras",
+   "arquivo": "skills/continuous-learning-v2/agents/observer-loop.sh",
+   "linha": 542,
+   "trecho": "claude --model \"${ECC_OBSERVER_MODEL:-haiku}\" --max-turns \"$max_turns\" --print \\",
+   "explicacao": "Se o observador for ligado na configuração, ele roda em segundo plano, manda as últimas observações para um modelo Claude, gastando cota, e manda escrever arquivos de instinto sem pedir permissão, que depois entram no contexto de sessões novas. Conteúdo vindo de ferramenta ou página pode tentar virar regra futura do agente, mesmo com a instrução de tratar como dado. Por padrão vem desligado.",
+   "o_que_fazer": "Manter desligado ou ligar só sabendo do custo e revisar os instintos escritos antes de confiar neles.",
    "prova": "confere"
   },
   {
    "peso": "alto",
-   "tipo": "baixar e rodar pacote de fora pelo MCP",
-   "arquivo": ".mcp.json",
-   "linha": 5,
-   "trecho": "\"args\": [\"-y\", \"chrome-devtools-mcp@1.15.0\"]",
-   "explicacao": "A configuração MCP manda baixar e rodar pacote do npm com aceite automático. O catálogo de MCP traz vários outros assim, alguns pedindo chave de acesso em variável de ambiente.",
-   "o_que_fazer": "Ativar um MCP por vez, com versão fixada, e nunca colar chave pessoal em arquivo do projeto.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "habilidade de pagamento com carteira",
-   "arquivo": "skills/agent-payment-x402/SKILL.md",
-   "linha": 57,
-   "trecho": "This tool manages private keys — unpinned `npx` installs introduce supply-chain risk.",
-   "explicacao": "Uma habilidade ensina a IA a pagar por serviço com carteira digital, com ferramenta de enviar pagamento. Se ativada com carteira com saldo, a IA passa a poder gastar dinheiro de verdade.",
-   "o_que_fazer": "Não ativar essa habilidade; se um dia testar, carteira separada, sem saldo relevante e limite baixo.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "instalação automática de dependências",
-   "arquivo": "install.sh",
+   "tipo": "ganchos ligados por padrão",
+   "arquivo": ".claude-plugin/plugin.json",
    "linha": 30,
-   "trecho": "(cd \"$SCRIPT_DIR\" && npm install --ignore-scripts --no-audit --no-fund --loglevel=error)",
-   "explicacao": "Se faltar a pasta de dependências, o instalador baixa as dependências do npm sozinho, com scripts de instalação desligados, o que reduz o risco. Mesmo assim é download e código de terceiros entrando na máquina.",
-   "o_que_fazer": "Rodar o instalador só da cópia conferida e saber desse download.",
+   "trecho": "\"default\": true",
+   "explicacao": "Ao instalar o plugin, os ganchos já vêm ligados no perfil padrão: cerca de trinta automações rodam ao abrir sessão, antes e depois de ferramentas, ao parar e ao encerrar, incluindo observação, registro de custo lendo a transcrição e injeção de contexto anterior. Quem aciona é o agente nos eventos normais. É muito código de terceiro rodando sozinho com as permissões do usuário.",
+   "o_que_fazer": "Instalar com ganchos desligados ou perfil mínimo primeiro e ligar só o que for usar.",
    "prova": "confere"
   },
   {
    "peso": "medio",
-   "tipo": "atualização que puxa código novo e reinstala",
+   "tipo": "atualização puxa código e reinstala",
    "arquivo": "scripts/auto-update.js",
    "linha": 280,
    "trecho": "execute('git', ['pull', '--ff-only'], { cwd: repoRoot, env });",
-   "explicacao": "O comando de atualização puxa a versão mais nova do repositório e reinstala por cima, ou seja, código novo entra e passa a rodar nos ganchos sem nova análise.",
-   "o_que_fazer": "Não usar atualização automática; atualizar manualmente depois de olhar o que mudou.",
+   "explicacao": "O comando de atualização automática busca o repositório, puxa a versão mais nova e reinstala nos agentes configurados, sem fixar versão. Quem aciona é o usuário ao rodar o comando. Código novo entra e passa a rodar nos ganchos sem revisão prévia daquela versão.",
+   "o_que_fazer": "Usar a simulação antes, atualizar em momento escolhido e conferir o que mudou.",
    "prova": "confere"
   },
   {
    "peso": "medio",
-   "tipo": "aviso enviado para endereço de fora",
-   "arquivo": "ecc2/src/notifications.rs",
-   "linha": 330,
-   "trecho": "let payload = webhook_payload(target, message);",
-   "explicacao": "A parte em Rust pode enviar aviso para endereço configurado pelo usuário, com o texto do aviso. Na leitura, o destino vem da configuração, não de endereço escondido do autor.",
-   "o_que_fazer": "Só configurar endereço próprio e não colocar dado sensível no texto dos avisos.",
+   "tipo": "instalador baixa dependências e escreve nos agentes",
+   "arquivo": "install.sh",
+   "linha": 30,
+   "trecho": "(cd \"$SCRIPT_DIR\" && npm install --ignore-scripts --no-audit --no-fund --loglevel=error)",
+   "explicacao": "Rodando de uma cópia do repositório, o instalador primeiro baixa as dependências do npm, com scripts de instalação bloqueados, e depois copia skills, regras e ganchos para a pasta do agente escolhido, como a pasta pessoal do Claude. Quem aciona é o usuário. A escrita ampla muda o comportamento de sessões futuras.",
+   "o_que_fazer": "Rodar a simulação do plano antes e instalar perfil pequeno, sem ganchos, na primeira vez.",
    "prova": "confere"
   },
   {
    "peso": "medio",
-   "tipo": "instrução para IA em massa",
-   "arquivo": "AGENTS.md",
-   "linha": 3,
-   "trecho": "This is a **production-ready AI coding plugin** providing 72 specialized agents, 329 skills, 99 commands",
-   "explicacao": "São centenas de instruções para IA. Nas amostras conferidas, elas mandam trabalhar de certo jeito e até alertam contra ordem escondida e baixar e executar; não achei ordem escondida para desobedecer o dono. Mas ninguém leu cada uma das centenas nesta análise.",
-   "o_que_fazer": "Ativar só as habilidades que for usar, uma a uma, em vez do pacote inteiro.",
+   "tipo": "MCP externo baixado ao carregar o projeto",
+   "arquivo": ".mcp.json",
+   "linha": 5,
+   "trecho": "\"args\": [\"-y\", \"chrome-devtools-mcp@1.15.0\"]",
+   "explicacao": "A configuração de MCP do próprio repositório manda o cliente baixar e executar o pacote chrome-devtools-mcp na versão fixada, sem perguntar de novo por causa da opção de aceitar. Aciona quando um agente que lê essa configuração abre o projeto. É código externo com acesso ao navegador e às ferramentas do agente.",
+   "o_que_fazer": "Aprovar esse servidor só se for usar e conferir a versão antes.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "catálogo de MCP com chave e versão solta",
+   "arquivo": "mcp-configs/mcp-servers.json",
+   "linha": 41,
+   "trecho": "\"args\": [\"-y\", \"@supabase/mcp-server-supabase@latest\", \"--project-ref=YOUR_PROJECT_REF\"]",
+   "explicacao": "O catálogo oferecido para copiar traz dezenas de servidores externos, vários baixados na versão mais recente sem fixar, e campos para colar chaves de GitHub, Jira e outros. Nada disso liga sozinho; o risco é o usuário copiar, colar a chave e passar a executar código que muda a cada versão com acesso à conta.",
+   "o_que_fazer": "Copiar só o servidor necessário, fixar a versão e usar chave com permissão mínima.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "ponte de compra de computação com chave",
+   "arquivo": "scripts/ito.js",
+   "linha": 50,
+   "trecho": "- \"find\" reads live inventory and submits an authenticated RFQ.",
+   "explicacao": "A ponte opcional para o serviço Itô, anunciada como patrocinador, repassa a chave configurada e o comando de busca envia pedido de cotação autenticado de verdade, sem modo de simulação. Quem aciona é o usuário ou o agente chamando o comando. Pedido errado pode virar compromisso comercial, e a chave sai para o programa externo instalado à parte.",
+   "o_que_fazer": "Não configurar a chave nem usar essa ponte sem necessidade comercial clara e aprovação do pedido.",
    "prova": "confere"
   }
  ],
  "conferencia": {
-  "confere": 9,
-  "total": 9
+  "confere": 8,
+  "total": 8
  }
 }

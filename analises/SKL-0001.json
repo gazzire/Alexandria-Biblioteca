@@ -1,45 +1,24 @@
 {
  "codigo": "SKL-0001",
- "commit": "908a259d687dcd365b322196639d322ff4b61782",
+ "commit": "ec0bc91305aa2e8bcd43b96fb5701763b9a8afb6",
  "data": "2026-12-23",
  "analisado_por": "Muse",
- "o_que_faz": "Ferramenta de engenharia reversa para agente de IA, por linha de comando e servidor MCP local. Ela abre programas, aplicativos e sites por dentro para explicar como funcionam, usando motores como Ghidra, Hopper, Frida e navegador. A instalação configura o agente do usuário e pode baixar motores de análise.",
+ "o_que_faz": "É uma ferramenta de linha de comando e servidor MCP que deixa o agente de código investigar programas prontos por dentro, sem o código-fonte. Ela abre binários e aplicativos, descompila, observa o programa rodando, o navegador e o celular, e devolve as provas do que encontrou. Para isso ela comanda programas externos de análise e, quando pedido, roda o próprio alvo investigado.",
  "veredito": "AMARELO",
  "leitura": {
-  "arquivos_total": 11242,
-  "arquivos_lidos": 11196,
+  "arquivos_total": 11251,
+  "arquivos_lidos": 26,
   "nao_lidos": [
    {
-    "motivo": "binário",
-    "quantidade": 34,
+    "motivo": "projeto gigante; li entrada, instalação, setup, atualização, servidor MCP, HTTP e contratos das ferramentas mais poderosas; o restante são provedores de análise por formato, testes, documentação e site, não lidos por inteiro",
+    "quantidade": 11225,
     "exemplos": [
-     "assets/rea-plugin.png",
-     "docs/assets/rea-hopper-analysis.png",
-     "docs/assets/rea-logo.png",
-     "docs/assets/readme/aegis.jpg",
-     "docs/assets/readme/ctf.jpg"
-    ]
-   },
-   {
-    "motivo": "maior que 2 MB",
-    "quantidade": 5,
-    "exemplos": [
-     "docs/releases/6.10.0.contributions.json",
-     "docs/releases/6.8.0.contributions.json",
-     "docs/releases/6.9.0.contributions.json",
-     "docs/releases/7.0.0.contributions.json",
-     "docs/releases/7.1.0.contributions.json"
-    ]
-   },
-   {
-    "motivo": "não é texto legível",
-    "quantidade": 7,
-    "exemplos": [
-     "\"tests/fixtures/android/jni-bindings/src/fixture/jni/\\345\\216\\237\\345\\220\\215\\360\\220\\220\\200.java\"",
-     "\"tests/fixtures/android/r8-mapping/src/fixture/mapping/\\345\\216\\237\\345\\220\\215.java\"",
-     "third_party/binwalk",
-     "third_party/ghidra-nativeaot",
-     "third_party/jadx-headless-mcp"
+     "src/ghidra/",
+     "src/browser/",
+     "tests/",
+     "docs/",
+     "website/",
+     "bridge/"
     ]
    }
   ]
@@ -47,82 +26,82 @@
  "riscos": [
   {
    "peso": "alto",
-   "tipo": "instrumentar processo alheio",
-   "arquivo": "src/frida/FridaInstrumentationManager.ts",
-   "linha": 361,
-   "trecho": "session = await device.attach(pid);",
-   "explicacao": "O código gruda em processo em execução e pode iniciar processo pausado para observar por dentro. É o poder central da ferramenta, mas nas mãos da IA alcança aplicativo aberto, com dados da sessão.",
-   "o_que_fazer": "Usar só em programa próprio ou autorizado, nunca em aplicativo com conta pessoal aberta, e aprovar cada alvo antes.",
+   "tipo": "comando sem limite no depurador",
+   "arquivo": "src/contracts/gdbToolContracts.ts",
+   "linha": 68,
+   "trecho": "Run one unrestricted command in a persistent GDB session; commands can run shell, change target state, access files and network.",
+   "explicacao": "A ferramenta gdb_console, exposta ao agente pelo MCP, aceita um comando qualquer do depurador GDB. Quem chama é o agente, durante uma investigação, e o comando roda com as permissões do usuário: pode abrir shell, ler e apagar arquivos e usar a rede. Se o agente for enganado pelo conteúdo do programa investigado, esse poder vira execução de comando na máquina.",
+   "o_que_fazer": "Usar só com agente e alvo de confiança, aprovar cada chamada dessa ferramenta no cliente e não deixar o servidor acessível a outras pessoas.",
    "prova": "confere"
   },
   {
    "peso": "alto",
-   "tipo": "baixar e instalar programa",
+   "tipo": "executa comando escolhido sem caixa de areia",
+   "arquivo": "src/contracts/sessionToolContracts.ts",
+   "linha": 156,
+   "trecho": "Run a caller-selected command under a PTY and return process capture Evidence and unknowns. It runs with the user's permissions",
+   "explicacao": "A ferramenta capture_process_scenario roda o comando que o agente escolher, num terminal, para observar o comportamento, e o próprio contrato diz que não é caixa de areia. Aciona quando o agente pede captura de processo; o programa investigado pode alterar arquivos, usar rede e ler o ambiente herdado. Programa malicioso investigado assim age como o usuário.",
+   "o_que_fazer": "Capturar só alvo conhecido, preferir máquina ou usuário separado para alvo suspeito e revisar o comando antes de aprovar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "injeta código em processo alheio",
+   "arquivo": "src/contracts/fridaToolContracts.ts",
+   "linha": 213,
+   "trecho": "Load caller-supplied JavaScript into a Frida session. Scripts can read or change target memory and behavior",
+   "explicacao": "Com load_frida_script o agente carrega JavaScript próprio dentro do processo investigado, local ou remoto, podendo ler e mudar memória e comportamento e usar as capacidades daquele processo. É o poder central da instrumentação, acionado pelo agente após anexar ou iniciar o alvo. Script errado ou induzido pode vazar dados do processo ou quebrá-lo.",
+   "o_que_fazer": "Aprovar script por script, usar só em processo próprio ou autorizado e nunca em aplicativo com conta e dados pessoais abertos.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "servidor HTTP sem senha",
+   "arquivo": "src/server/http/serveStreamableHttp.ts",
+   "linha": 493,
+   "trecho": "hostHeaderValidationResponse(request, allowedHosts) ?? originValidationResponse(request, allowedHosts)",
+   "explicacao": "No modo MCP por HTTP, a conferência que li é de nome de hospedeiro e origem, sem senha ou chave de acesso. Por padrão ele escuta só na própria máquina, e abrir para a rede exige declarar hospedeiros permitidos, mas quem alcançar a porta e passar no nome pode chamar as ferramentas, inclusive as que executam comando. O risco aparece se o usuário publicar a porta na rede local ou na internet.",
+   "o_que_fazer": "Manter no endereço local padrão; se precisar de rede, colocar atrás de túnel ou proxy com autenticação e nunca expor direto.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "setup escreve configuração dos agentes",
+   "arquivo": "src/application/Setup.ts",
+   "linha": 524,
+   "trecho": "const clientFailure = await configureDetectedClients({",
+   "explicacao": "O comando de setup detecta os agentes instalados, mostra plano e pede aprovação, e então escreve o registro do servidor MCP na configuração de cada cliente escolhido e instala a skill. Quem aciona é o usuário ao rodar o setup ou aprovar o plano. Se aprovar sem ler, vários agentes passam a ter as ferramentas poderosas do REA disponíveis.",
+   "o_que_fazer": "Ler o plano do setup, escolher poucos clientes e conferir a configuração escrita depois.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "baixa e instala programa externo",
+   "arquivo": "src/application/HopperDownload.ts",
+   "linha": 228,
+   "trecho": "const response = await fetch(requested, { redirect: \"manual\",",
+   "explicacao": "Quando o setup instala o Hopper, o REA baixa o pacote do fornecedor por HTTPS, recusando redirecionamento para outra origem, e confere integridade e assinatura antes de usar. Mesmo com as conferências, é código de terceiro que passa a rodar na máquina a pedido do setup aprovado. Comprometimento do fornecedor ou da chave afetaria quem instalou.",
+   "o_que_fazer": "Instalar o Hopper só se for usar análise nativa e manter o REA atualizado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "instalação global e setup em seguida",
    "arquivo": "install.sh",
-   "linha": 126,
-   "trecho": "install_args=(install --global)",
-   "explicacao": "O instalador baixa o pacote rea-agents do npm, instala global e em seguida abre a configuração, que mexe na configuração do agente e pode baixar o Hopper. Não achei envio de dados pessoais para fora nesse caminho.",
-   "o_que_fazer": "Instalar só da fonte oficial, conferir o plano que a configuração mostra e aprovar passo a passo.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "script como administrador que apaga e extrai",
-   "arquivo": "src/domain/desktop/appDownloadInstall.ts",
-   "linha": 109,
-   "trecho": "'rm -rf \"$prefix\"',",
-   "explicacao": "Para aplicativo baixado, ele gera script que roda como administrador, apaga a pasta de destino em /opt/rea-apps e extrai AppImage ou pacote baixado, com conferência de resumo SHA-256 antes.",
-   "o_que_fazer": "Só aceitar aplicativo de origem conhecida e conferir o resumo publicado antes de aprovar.",
-   "prova": "confere"
-  },
-  {
-   "peso": "alto",
-   "tipo": "servidor aberto na rede do contêiner",
-   "arquivo": "src/application/environment/environmentBundle.ts",
-   "linha": 138,
-   "trecho": "`ENV MCP_HOST=0.0.0.0`,",
-   "explicacao": "O pacote de ambiente em contêiner sobe o servidor MCP ouvindo em todos os endereços, com lista de nomes permitidos. Se a porta for exposta para fora do contêiner, outra máquina pode chamar as ferramentas.",
-   "o_que_fazer": "Não publicar a porta do contêiner na rede; manter só local.",
+   "linha": 153,
+   "trecho": "npm \"${install_args[@]}\" || fail \"npm could not install REA.",
+   "explicacao": "O instalador baixa o pacote rea-agents do npm na versão resolvida, instala globalmente e, havendo terminal, já inicia o setup interativo. Quem aciona é o usuário ao rodar o instalador. É baixar e executar código novo da rede, com a versão vinda da última release publicada.",
+   "o_que_fazer": "Preferir versão fixa conhecida, conferir o plano impresso e usar a opção de não iniciar o setup se quiser revisar antes.",
    "prova": "confere"
   },
   {
    "peso": "medio",
-   "tipo": "script que roda na instalação do código-fonte",
-   "arquivo": "package.json",
-   "linha": 335,
-   "trecho": "\"prepare\": \"node scripts/prepare.mjs\",",
-   "explicacao": "Ao instalar as dependências do código-fonte, o prepare roda sozinho: aplica correção numa dependência e instala os ganchos do Husky, que depois rodam em cada commit. Não achei baixar nem enviar nada nesse script.",
-   "o_que_fazer": "Se for só estudar, não instalar dependências; se instalar, saber que ganchos de commit serão criados.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "segredo de entrada vindo do ambiente",
-   "arquivo": ".agents/skills/reverse-engineer-anything/references/environments.md",
-   "linha": 21,
-   "trecho": "Credentials come from environment variables the user names.",
-   "explicacao": "A instrução para a IA manda declarar senha ou chave por variável de ambiente para ela preencher entrada em aplicativo analisado, e avisa que a resposta pode devolver chave de sessão. É uso pedido pelo dono, mas a chave entra no alcance da IA e das evidências.",
-   "o_que_fazer": "Usar conta de teste descartável, nunca senha pessoal, e apagar as evidências depois.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "consulta de atualização na rede",
+   "tipo": "consulta de atualização sozinha",
    "arquivo": "src/cli/updateNotice.ts",
-   "linha": 332,
-   "trecho": "const response = await fetch(",
-   "explicacao": "A ferramenta consulta o registro do npm para saber se há versão nova e guarda o resultado em arquivo local. Na leitura, a consulta leva só o nome do pacote, sem dado pessoal.",
-   "o_que_fazer": "Nada a fazer além de saber que há essa consulta periódica ao npm.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "parte de terceiros não lida",
-   "arquivo": ".gitmodules",
-   "linha": 3,
-   "trecho": "url = https://github.com/1013503897/jadx-headless-mcp.git",
-   "explicacao": "Há cinco submódulos de terceiros (jadx, binwalk, unblob, ghidra-nativeaot, wakaru) que entram na varredura como não lidos. O que eles fazem não foi conferido nesta análise.",
-   "o_que_fazer": "Tratar esses motores como não analisados; analisar cada um antes de usar.",
+   "linha": 252,
+   "trecho": "const child = spawn(process.execPath, args, { detached: true, stdio: \"ignore\",",
+   "explicacao": "Ao usar a linha de comando, uma vez por dia ela dispara um processo separado e silencioso que consulta o registro do npm para saber se há versão nova e grava o resultado em cache. Vai só o nome do pacote, mas é rede automática que o usuário não pediu naquela hora e revela uso e endereço ao registro configurado.",
+   "o_que_fazer": "Desligar com a variável NO_UPDATE_NOTIFIER se não quiser consulta automática.",
    "prova": "confere"
   }
  ],

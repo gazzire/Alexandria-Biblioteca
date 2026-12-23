@@ -3,21 +3,91 @@
  "commit": "099d7e893e5058b7012babecdb50343047e84419",
  "data": "2026-12-23",
  "analisado_por": "Muse",
- "o_que_faz": "Servidor MCP que deixa a IA rodar comandos, mover arquivos, consultar banco e abrir túneis em servidores por SSH. Guarda senhas e chaves dos servidores cadastrados, com cofre cifrado e painel local de aprovação opcional. É poder de shell remoto completo nas máquinas que a pessoa cadastrar.",
+ "o_que_faz": "Ele liga uma IA a servidores SSH já configurados para rodar comandos, mover arquivos, abrir túneis e cuidar de cópias e bancos de dados. Guarda servidores e segredos em arquivo local ou cofre cifrado e pode pedir decisão humana conforme a configuração. Também tem painel local, linha de comando e aplicativo de mesa para aprovar, ver registros e mudar configurações.",
  "veredito": "AMARELO",
  "leitura": {
   "arquivos_total": 444,
-  "arquivos_lidos": 415,
+  "arquivos_lidos": 22,
   "nao_lidos": [
    {
-    "motivo": "binário",
-    "quantidade": 29,
+    "motivo": "Interface visual não lida por inteiro; a leitura ficou no motor, nas ferramentas e nas rotas do painel",
+    "quantidade": 120,
     "exemplos": [
-     "brand/logo-400.png",
-     "desktop/electron/resources/icon.png",
-     "desktop/electron/resources/trayTemplate.png",
-     "desktop/electron/resources/trayTemplate@2x.png",
-     "docs/images/control-plane-dark.gif"
+     "ui/index.html",
+     "ui/package-lock.json",
+     "ui/README.md"
+    ]
+   },
+   {
+    "motivo": "Testes, que não foram usados como prova de risco",
+    "quantidade": 96,
+    "exemplos": [
+     "tests/helpers/fake-shell.js",
+     "tests/helpers/session-protocol.js",
+     "tests/helpers/ssh2-keys.js"
+    ]
+   },
+   {
+    "motivo": "Documentação",
+    "quantidade": 35,
+    "exemplos": [
+     "docs/ALIASES_AND_HOOKS.md",
+     "docs/BACKUP_GUIDE.md",
+     "docs/AUDIT-V4-2026-09-07.md"
+    ]
+   },
+   {
+    "motivo": "Scripts de construção, captura, lançamento e conferência não lidos por inteiro",
+    "quantidade": 28,
+    "exemplos": [
+     "scripts/capture-screenshots.mjs",
+     "scripts/check-action-pins.mjs",
+     "scripts/demo-env.mjs"
+    ]
+   },
+   {
+    "motivo": "Aplicativo de mesa e construção dele não lidos por inteiro",
+    "quantidade": 22,
+    "exemplos": [
+     "desktop/ControlPlaneApp.swift",
+     "desktop/build.sh",
+     "desktop/electron/main.js"
+    ]
+   },
+   {
+    "motivo": "Código do motor lido em parte ou não lido por inteiro, incluindo trechos grandes da entrada e do painel",
+    "quantidade": 37,
+    "exemplos": [
+     "src/index.js",
+     "src/control-plane.js",
+     "src/database-manager.js"
+    ]
+   },
+   {
+    "motivo": "Linha de comando restante não lida por inteiro",
+    "quantidade": 18,
+    "exemplos": [
+     "cli/app.js",
+     "cli/ssh-manager.js",
+     "cli/vault.js"
+    ]
+   },
+   {
+    "motivo": "Arquivos de raiz e configuração não lidos por inteiro",
+    "quantidade": 26,
+    "exemplos": [
+     "README.md",
+     "CLAUDE.md",
+     "server.json"
+    ]
+   },
+   {
+    "motivo": "Automação do repositório, depuração, marca, exemplos, fórmula e arquivos de leitura de pastas",
+    "quantidade": 40,
+    "exemplos": [
+     ".github/workflows/release.yml",
+     "debug/test-e2e-policy.js",
+     "examples/backup-workflow.md"
     ]
    }
   ]
@@ -25,87 +95,177 @@
  "riscos": [
   {
    "peso": "alto",
-   "tipo": "acesso_remoto_comando",
-   "arquivo": "src/ssh-manager.js",
-   "linha": 372,
-   "trecho": "this.client.exec(fullCommand, this.channelEnv(), (err, streamObj) => {",
-   "explicacao": "A IA executa comando livre no servidor cadastrado. Por padrão o modo é sem restrição e a aprovação humana é opcional, então comando errado ou ordem escondida vinda de fora roda direto.",
-   "o_que_fazer": "Cadastrar só servidor de teste ou usar modo somente leitura ou restrito, com aprovação ligada, antes de qualquer uso real.",
+   "tipo": "todas as ferramentas ligadas por padrão",
+   "arquivo": "src/tool-config-manager.js",
+   "linha": 49,
+   "trecho": "// No config file - default to all tools enabled",
+   "explicacao": "Sem arquivo de escolha de ferramentas, o programa liga os seis grupos, incluindo sessão, cópia, banco de dados e ferramentas avançadas. Configuração inválida também volta para esse padrão, então a IA pode receber poder bem maior do que a tarefa pede sem a pessoa ter escolhido isso.",
+   "o_que_fazer": "Configurar modo mínimo ou grupos escolhidos antes de usar em servidor importante. Conferir a lista de ferramentas expostas depois de qualquer erro de configuração.",
    "prova": "confere"
   },
   {
    "peso": "alto",
-   "tipo": "permissao_ampla_sudo",
+   "tipo": "comando livre no servidor com padrão sem trava",
+   "arquivo": "src/index.js",
+   "linha": 857,
+   "trecho": "result = await execCommandWithTimeout(",
+   "explicacao": "A ferramenta principal manda comando livre para o usuário SSH configurado e pode deixar trabalho destacado rodando depois da chamada. Sem modo de servidor escolhido, a política cai em livre, modo inválido também cai em livre e aprovação humana vem desligada, então apagar, mudar serviço e ler arquivo dependem só da chamada da IA.",
+   "o_que_fazer": "Para servidor importante, usar somente leitura ou restrito com padrões permitidos e ligar aprovação para ação destrutiva ou para tudo. Usar usuário SSH com poder mínimo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "comando com poder elevado e senha guardada",
    "arquivo": "src/index.js",
    "linha": 2643,
    "trecho": "fullCommand = `sudo -S -k -p '' ${command.replace(/^sudo /, '')}`;",
-   "explicacao": "Ferramenta própria roda comando como administrador no servidor, usando a senha de sudo guardada. Quem manda no comando manda na máquina inteira.",
-   "o_que_fazer": "Não guardar senha de sudo nem liberar essa ferramenta sem aprovação humana por comando.",
+   "explicacao": "A ferramenta de poder elevado monta comando com sudo e pode usar senha passada na chamada ou senha guardada na configuração do servidor. A senha vai pela entrada do canal, não na linha do comando remoto, mas quem chama pode pedir ação de administrador sem digitar a senha na hora.",
+   "o_que_fazer": "Não guardar senha de sudo em servidor comum. Exigir aprovação humana para essa ferramenta e limitar o sudo do usuário SSH aos comandos necessários.",
    "prova": "confere"
   },
   {
    "peso": "alto",
-   "tipo": "leitura_chaves_senhas",
-   "arquivo": "src/ssh-manager.js",
-   "linha": 208,
-   "trecho": "connConfig.privateKey = fs.readFileSync(resolvedKeyPath);",
-   "explicacao": "Lê a chave privada SSH do caminho cadastrado e também trabalha com senha, frase da chave e senha de sudo, no arquivo de configuração ou no cofre cifrado. Não achei envio dessas chaves para fora além da conexão com o próprio servidor.",
-   "o_que_fazer": "Usar chave própria só para isso, com permissão mínima no servidor, e nunca a chave pessoal principal.",
+   "tipo": "sincronização pode apagar no destino",
+   "arquivo": "src/index.js",
+   "linha": 1162,
+   "trecho": "rsyncOptions.push('--delete');",
+   "explicacao": "Enviar, baixar e sincronizar arquivo pode sobrescrever destino local ou remoto. Na sincronização, a opção de apagar remove no destino o que não existe na origem, e sem pasta local fixada o lado local não fica preso a uma área pequena no modo livre.",
+   "o_que_fazer": "Rodar primeiro em modo de ensaio, conferir origem e destino em voz alta na tarefa e fixar pasta local permitida para cada servidor.",
    "prova": "confere"
   },
   {
-   "peso": "medio",
-   "tipo": "tunel_remoto",
-   "arquivo": "src/tunnel-manager.js",
-   "linha": 211,
-   "trecho": "this.ssh.forwardIn(remoteHost, remotePort, (err) => {",
-   "explicacao": "Abre túnel que expõe serviço local para o lado do servidor, além de túnel local e proxy. Porta aberta errada expõe a máquina da pessoa.",
-   "o_que_fazer": "Só abrir túnel com endereço e porta conferidos e fechar logo depois do uso.",
+   "peso": "alto",
+   "tipo": "senha do servidor em argumento de processo local",
+   "arquivo": "src/index.js",
+   "linha": 1257,
+   "trecho": "rsyncArgs.push('-p', serverConfig.password);",
+   "explicacao": "Quando a sincronização usa senha, ela entra como argumento do programa local que entrega a senha ao SSH. Argumento de processo pode aparecer em lista de processos e em registro de diagnóstico, vazando a senha para outro programa local ou para captura de tela.",
+   "o_que_fazer": "Usar chave SSH para sincronizar. Se senha for inevitável, evitar sincronização por senha em máquina compartilhada e tratar a máquina local como parte do segredo.",
    "prova": "confere"
   },
   {
-   "peso": "medio",
-   "tipo": "baixar_e_instalar",
-   "arquivo": "src/desktop-install.js",
-   "linha": 709,
-   "trecho": "const result = await run('sudo', ['apt-get', 'install', '-y', file], { stdio: 'inherit' });",
-   "explicacao": "Baixa o aplicativo de mesa das versões oficiais no GitHub, confere tamanho e soma de conferência, e instala, no Linux pedindo sudo. Baixar e instalar é ação real, embora conferida.",
-   "o_que_fazer": "Instalar o aplicativo de mesa só por decisão própria, conferindo a origem, e não deixar a IA disparar isso.",
+   "peso": "alto",
+   "tipo": "comando proxy da configuração roda no shell local",
+   "arquivo": "src/ssh-connection.js",
+   "linha": 15,
+   "trecho": "shell: true,",
+   "explicacao": "Se a configuração do servidor trouxer comando proxy, conectar faz esse texto rodar no shell desta máquina, com nome e porta trocados nos marcadores. Por isso arquivo de servidores vindo de outra pessoa não é só endereço e usuário, pode ser ordem local executada ao conectar.",
+   "o_que_fazer": "Nunca importar arquivo de servidores sem ler cada bloco. Não ligar confiança em arquivo de projeto de outra pessoa e remover comando proxy que não seja conhecido.",
    "prova": "confere"
   },
   {
-   "peso": "medio",
-   "tipo": "apagar_local_painel",
-   "arquivo": "src/control-plane.js",
-   "linha": 2053,
-   "trecho": "else if (kind === 'delete') fs.rmSync(path.resolve(String(payload.path)), { recursive: Boolean(payload.isDirectory), force: false });",
-   "explicacao": "O painel local, protegido por código na ligação e só na própria máquina, cria, renomeia e apaga arquivo e pasta local pelo caminho recebido. Se o código da ligação vazar, vira porta para apagar.",
-   "o_que_fazer": "Não compartilhar a ligação do painel e fechar o painel quando não estiver usando.",
-   "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "hook_comando_local",
+   "peso": "alto",
+   "tipo": "ganchos automáticos locais e remotos",
    "arquivo": "src/hooks-system.js",
    "linha": 471,
    "trecho": "const { stdout, stderr } = await execAsync(command, { env });",
-   "explicacao": "Ganchos configurados pela pessoa podem rodar comando de shell na própria máquina ou no servidor antes e depois das ações. O padrão de fábrica só escreve registro, mas perfil ou configuração pode ligar comando.",
-   "o_que_fazer": "Conferir os ganchos e o perfil ativos antes de usar e não importar configuração de terceiros sem ler.",
+   "explicacao": "Gancho ligado pode rodar comando nesta máquina ou no servidor quando conecta, implanta, faz cópia ou encontra erro. Perfis prontos trazem comandos remotos de implantação, reinício, instalação e limpeza, e a IA pode ligar gancho ou trocar perfil por ferramenta isenta de aprovação.",
+   "o_que_fazer": "Tratar arquivo de ganchos e perfil ativo como código. Conferir ganchos ligados antes de conectar em servidor importante e desligar o que não for necessário.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "agente SSH disponível e encaminhamento opcional",
+   "arquivo": "src/ssh-manager.js",
+   "linha": 200,
+   "trecho": "connConfig.agentForward = true;",
+   "explicacao": "Se houver agente SSH na máquina, ele entra na conexão e chaves carregadas nele podem ser tentadas, salvo identidade escolhida. Com encaminhamento ligado para o servidor, quem controla o lado remoto pode tentar usar o agente local enquanto a conexão estiver aberta.",
+   "o_que_fazer": "Escolher identidade do agente quando possível e só ligar encaminhamento para servidor de confiança, por necessidade clara e por pouco tempo.",
    "prova": "confere"
   },
   {
    "peso": "medio",
-   "tipo": "script_instalacao",
+   "tipo": "primeira chave do servidor aceita sem conferência humana",
+   "arquivo": "src/ssh-manager.js",
+   "linha": 160,
+   "trecho": "// ssh-keyscan connection. First contact remains noninteractive TOFU;",
+   "explicacao": "Na primeira conexão, a chave apresentada pelo servidor vira referência guardada, e troca posterior é recusada antes do envio de credencial. Se a primeira conexão for interceptada, a chave errada passa a ser a esperada nas próximas.",
+   "o_que_fazer": "Conferir a impressão digital da chave por outro caminho antes da primeira conexão em servidor importante. Não aceitar troca de chave sem confirmar a causa.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "algoritmos antigos oferecidos na negociação",
+   "arquivo": "src/ssh-manager.js",
+   "linha": 119,
+   "trecho": "'diffie-hellman-group-exchange-sha1',",
+   "explicacao": "A lista de negociação inclui opções modernas e também troca de chave com SHA1, cifras antigas e assinatura antiga para compatibilidade. Isso não prova que uma conexão usou opção fraca, mas permite negociação fraca com servidor antigo ou mal configurado.",
+   "o_que_fazer": "Manter servidor SSH atualizado e recusar servidor que só aceita algoritmo antigo. Em ambiente sensível, pedir restrição da lista antes de adotar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "chave reserva do cofre ao lado dos dados",
+   "arquivo": "src/secret-store.js",
+   "linha": 199,
+   "trecho": "const keyFile = fallbackKeyPath();",
+   "explicacao": "O cofre guarda segredo cifrado e tenta usar o chaveiro do sistema. Sem chaveiro, a chave mestra fica em arquivo ao lado do cofre, com permissão fechada, então quem copia a pasta inteira leva dado cifrado e chave juntos.",
+   "o_que_fazer": "Preferir chaveiro do sistema, proteger a pasta do gerenciador e guardar cópia de recuperação com o mesmo cuidado de uma senha.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "restauração, importação e agendamento podem destruir e persistir",
+   "arquivo": "src/index.js",
+   "linha": 4043,
+   "trecho": "const result = await ssh.execCommand(restoreCommand);",
+   "explicacao": "Restaurar cópia e importar banco podem apagar objeto existente antes de carregar o arquivo, conforme o motor do banco. Agendar cópia escreve programa no servidor e entrada recorrente, com limpeza de cópias antigas, então erro pode se repetir sozinho toda noite.",
+   "o_que_fazer": "Exigir aprovação humana para restaurar, importar e agendar. Conferir banco, arquivo, destino e retenção antes, e testar em cópia separada quando possível.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "túnel pode escutar fora do endereço local",
+   "arquivo": "src/index.js",
+   "linha": 3123,
+   "trecho": "localHost: localHost || '127.0.0.1',",
+   "explicacao": "A ferramenta de túnel aceita endereço local informado por quem chama, com padrão no endereço da própria máquina. Se vier endereço aberto da rede, serviço remoto, serviço local exposto ao servidor ou proxy SOCKS pode ficar alcançável por outras máquinas enquanto o túnel viver.",
+   "o_que_fazer": "Manter endereço local fechado salvo necessidade expressa. Conferir tipo de túnel, portas e fechar ao terminar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "painel local com token dá poder amplo",
+   "arquivo": "src/control-plane.js",
+   "linha": 705,
+   "trecho": "if (req.method === 'POST' && url.pathname === '/api/files/write') return this.#writeFile(url.searchParams, req, res);",
+   "explicacao": "O painel escuta só no endereço local e exige token aleatório e cabeçalho de máquina local, mas quem tem o endereço com token pode aprovar comando, abrir terminal, ler e escrever arquivo local e remoto, mudar servidor e importar configuração. Endereço copiado para registro, foto ou conversa vira chave do painel enquanto ele estiver aberto.",
+   "o_que_fazer": "Não compartilhar o endereço com token, fechar o painel ao terminar e não deixar o painel aberto em máquina compartilhada.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "instalação de aplicativo baixado pode pedir sudo",
+   "arquivo": "src/desktop-install.js",
+   "linha": 709,
+   "trecho": "const result = await run('sudo', ['apt-get', 'install', '-y', file], { stdio: 'inherit' });",
+   "explicacao": "O botão de instalar aplicativo baixa pacote da mesma versão, confere tamanho e resumo vindos do manifesto da mesma entrega e depois executa instalador, com sudo no pacote Linux quando há apt. A conferência reduz troca no caminho, mas a confiança continua na entrega publicada e na conta que publicou.",
+   "o_que_fazer": "Instalar só quando a pessoa pedir, conferindo versão e origem. Não aceitar pedido de sudo vindo de tela que a pessoa não abriu.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "instrução para IA baixa pacote e testa em servidor real",
+   "arquivo": "llms-install.md",
+   "linha": 26,
+   "trecho": "\"args\": [\"-y\", \"mcp-ssh-manager\"]",
+   "explicacao": "O arquivo de instalação para IA manda registrar o servidor com pacote baixado na hora, escrever configuração com caminho de chave e testar comando no servidor da pessoa. O texto traz cuidados, como preferir chave e não pedir senha na conversa, mas continua sendo instrução em uso que leva a baixar código e tocar servidor real.",
+   "o_que_fazer": "A pessoa dona da máquina deve aprovar pacote, versão, servidores e modo de trabalho antes. Fixar versão quando a instalação precisar ser repetível.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "script de instalação apaga pasta e cria ligação no sistema",
    "arquivo": "cli/install.sh",
    "linha": 69,
    "trecho": "rm -rf \"$CLI_HOME\"",
-   "explicacao": "O instalador manual apaga a pasta anterior da ferramenta na casa da pessoa, copia os arquivos e cria ligação em pasta do sistema, com sudo se faltar permissão. É ação de instalação declarada, não escondida.",
-   "o_que_fazer": "Rodar instalador só lendo antes e preferir instalação sem sudo, em pasta da própria pessoa.",
+   "explicacao": "O script da linha de comando apaga a pasta anterior da ferramenta na casa do usuário, copia a nova e cria ligação no caminho de comandos, com sudo quando a pasta de destino não é gravável. Rodar sem ler pode apagar ajuste guardado ali e mudar comando disponível para todo o sistema.",
+   "o_que_fazer": "Ler o script antes, conferir pasta de destino e conteúdo da pasta apagada e só aceitar sudo se a instalação no sistema for mesmo desejada.",
    "prova": "confere"
   }
  ],
  "conferencia": {
-  "confere": 8,
-  "total": 8
+  "confere": 17,
+  "total": 17
  }
 }

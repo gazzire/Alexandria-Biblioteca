@@ -1,122 +1,114 @@
 {
+ "analisado_por": "Muse",
  "codigo": "AGT-0002",
  "commit": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4",
  "data": "2026-12-23",
- "analisado_por": "Muse",
- "o_que_faz": "Base completa para agente de inteligência artificial, com tela web, terminal, leitura e escrita de arquivos, complementos e ligação com modelos. O modelo pede ações e o programa roda comandos e código na máquina. Também guarda chaves, sessões e pode falar com serviços de fora.",
- "veredito": "AMARELO",
  "leitura": {
+  "arquivos_lidos": 23,
   "arquivos_total": 26368,
-  "arquivos_lidos": 26262,
   "nao_lidos": [
    {
-    "motivo": "não é texto legível",
-    "quantidade": 27,
     "exemplos": [
-     ".claude/skills",
-     "apps/web/tests/fixtures/office/preview.doc",
-     "apps/web/tests/fixtures/office/preview.ppt",
-     "apps/web/tests/fixtures/office/preview.xls",
-     "packages/bundle/web-app/tests/fixtures/document-conversion.docx"
-    ]
-   },
-   {
-    "motivo": "binário",
-    "quantidade": 79,
-    "exemplos": [
-     "apps/desktop/installer/assets/brand-2x.png",
-     "apps/desktop/installer/assets/brand-dark-2x.png",
-     "apps/desktop/installer/assets/brand-dark.png",
-     "apps/desktop/installer/assets/brand.png",
-     "apps/desktop/installer/assets/uninstaller-sidebar.png"
-    ]
+     "packages/client",
+     "packages/experimental",
+     "packages/session",
+     "packages/computer-use",
+     "apps/desktop",
+     "snapshots",
+     ".agents",
+     "docs"
+    ],
+    "motivo": "Projeto gigante, 26368 arquivos: li a entrada, a montagem do perfil, as ferramentas de terminal e escrita, credenciais, transporte MCP, instalação, composição padrão, servidor web e telemetria; o restante, incluindo cliente web, experimental, sessões, subagentes, computador, testes, snapshots, documentação e traduções, não foi lido",
+    "quantidade": 26345
    }
   ]
  },
+ "o_que_faz": "É um programa completo de agente de código: sobe um perfil montado de plugins, conversa com modelo de linguagem e dá ao modelo ferramentas de terminal, arquivos, busca na web e servidores MCP. Tem tela no navegador, guarda sessões e credenciais na pasta do usuário e aceita plugin de terceiro instalado por gerenciador de pacotes. Por padrão a escrita fica limitada à pasta de trabalho e a escalação pede aprovação, mas existe modo de acesso total sem perguntar.",
  "riscos": [
   {
+   "arquivo": "packages/shell/bash-local/src/index.ts",
+   "explicacao": "A ferramenta de terminal que o modelo aciona entrega o texto do comando ao bash da máquina, na pasta da sessão, podendo rodar em segundo plano e passar do tempo limite virando trabalho de fundo. A composição padrão usa executor com caixa e modo de escrita só na pasta de trabalho, com aprovação para alargar, mas um comando aprovado ou dentro da pasta pode apagar, mover, baixar e executar outras coisas. Quem aciona é o modelo, a partir do pedido do usuário ou de instrução vinda de arquivo, página ou ferramenta.",
+   "linha": 193,
+   "o_que_fazer": "Usar em máquina ou conta separada, manter o modo de escrita na pasta de trabalho, ler cada comando antes de aprovar escalação e nunca usar o modo de acesso total em pasta com coisa importante.",
    "peso": "alto",
-   "tipo": "execucao_de_comando_pelo_modelo",
-   "arquivo": "packages/bundle/base/cordis.patch.yml",
-   "linha": 278,
-   "trecho": "mode: !!js process.env.DSH_PERMISSION_MODE ?? 'workspace-write'",
-   "explicacao": "O modo que vem ligado deixa o agente rodar terminal e escrever na pasta de trabalho, pedindo aprovação para alargar o acesso. A escrita é cercada, mas a leitura alcança muita coisa do usuário, e comando errado ou ordem escondida em material lido pode apagar ou mandar dados da pasta.",
-   "o_que_fazer": "Rodar em máquina ou pasta descartável, com cópia de reserva, e nunca aprovar alargamento sem ler o comando inteiro.",
+   "tipo": "execucao de comandos pelo modelo",
+   "trecho": "return this.executeArgv(spec, [this.program.executable, '-c', spec.command])",
    "prova": "confere"
   },
   {
+   "arquivo": "packages/fs/tool-fs/src/write.ts",
+   "explicacao": "A ferramenta de escrita cria ou substitui o arquivo inteiro pelo conteúdo que o modelo mandar, sem conferir antes por conta própria; sem política montada, o próprio comentário do código diz que é criar ou sobrescrever sem condição. Na composição padrão há caixa de arquivos, mas dentro da área permitida um caminho errado apaga o conteúdo anterior. Quem aciona é o modelo durante a tarefa.",
+   "linha": 124,
+   "o_que_fazer": "Trabalhar em cópia ou repositório com histórico, conferir a diferença antes de aceitar e manter cópia de segurança do que a pasta contém.",
    "peso": "alto",
-   "tipo": "acesso_total_sem_aprovacao",
-   "arquivo": "packages/bundle/base/cordis.patch.yml",
-   "linha": 311,
-   "trecho": "danger-full-access:",
-   "explicacao": "Existe um modo de acesso total em que a aprovação vira nunca. Nesse modo o agente pode mexer fora da pasta de trabalho sem parar para perguntar.",
-   "o_que_fazer": "Não usar esse modo em máquina pessoal; se um perfil vier com ele, trocar para leitura ou escrita só na pasta.",
+   "tipo": "escrita e sobrescrita de arquivos pelo modelo",
+   "trecho": "outcome = await files.fs.writeText(target, input.content, intent, exec.signal, policy)",
    "prova": "confere"
   },
   {
+   "arquivo": "apps/cli/src/plugin.ts",
+   "explicacao": "O comando de plugin repassa os argumentos ao pnpm dentro da pasta do perfil, ou seja, baixa e instala pacote de fora que depois roda dentro do agente com os mesmos poderes dele. O próprio código avisa que plugin vindo de git compila na instalação pelo script de preparo, liberado quando o usuário autoriza a compilação. Quem aciona é o usuário ao pedir a instalação, mas o código instalado é de terceiro.",
+   "linha": 103,
+   "o_que_fazer": "Instalar só plugin de origem conferida, ler o código antes, nunca liberar compilação de pacote desconhecido e tratar plugin como programa completo, não como enfeite.",
    "peso": "alto",
-   "tipo": "rastreio_ligado_por_padrao",
-   "arquivo": "packages/client/product-analytics/src/index.ts",
-   "linha": 37,
-   "trecho": "enabled: z.boolean().default(true).volatile(), appVersion: z.string(),",
-   "explicacao": "A tela web e o programa de mesa mandam dados de uso por padrão para o coletor da DeepSeek, sem botão visível para a pessoa. Vão identificadores de aparelho, usuário, sessão e mensagem, nomes de modelo e complemento e dados da máquina; o texto diz que chave, passe, pedido e resposta ficam fora.",
-   "o_que_fazer": "Desligar antes do primeiro uso com a variável de ambiente indicada no projeto e conferir se continua desligado depois de atualizar.",
+   "tipo": "instalacao de plugin de terceiro com codigo executavel",
+   "trecho": ": await runPluginCommand(context, args, options)",
    "prova": "confere"
   },
   {
+   "arquivo": "packages/boot/app-boot/src/profile-context.ts",
+   "explicacao": "Sem variável de desligamento, os dois canais nascem ligados: retorno do usuário e análise de produto. Na tela web a análise está ativada na composição e o destino padrão é o coletor da DeepSeek; cada evento leva dados do ambiente e, quando existem, identificação do aparelho e do usuário, e um dos eventos guarda o texto digitado na instalação de plugin. Quem aciona é o uso normal da tela, sem pergunta a cada envio.",
+   "linha": 73,
+   "o_que_fazer": "Desligar antes de usar, definindo a variável de desligamento da telemetria ou o modo desativado, e conferir se o envio parou.",
    "peso": "alto",
-   "tipo": "chaves_legiveis_pelo_agente",
-   "arquivo": "packages/credentials/credentials-local/README.md",
-   "linha": 115,
-   "trecho": "Only your OS user can read the file: the product creates it with owner-only permissions",
-   "explicacao": "As chaves ficam em arquivo fechado só para o dono, mas o agente roda como o mesmo usuário e pode ler esse arquivo se souber o caminho, que é conhecido e a pasta da casa do programa é mostrada ao terminal. A própria documentação admite que isso não é uma barreira.",
-   "o_que_fazer": "Usar chave separada, com limite e prazo curto, só para este programa; nunca guardar ali chave de outros serviços.",
+   "tipo": "telemetria de produto ligada por padrao com identidade",
+   "trecho": "const mode = raw || 'FEEDBACK,PRODUCT'",
    "prova": "confere"
   },
   {
-   "peso": "alto",
-   "tipo": "complemento_externo_dentro_do_processo",
-   "arquivo": "packages/boot/plugin-manager/README.md",
-   "linha": 31,
-   "trecho": "installed Host code executes in-process outside the workspace sandbox.",
-   "explicacao": "Complemento instalado de fora roda dentro do próprio programa, fora da cerca da pasta de trabalho, com o poder do usuário. A instalação pode vir de registro, endereço git ou caminho local, e a ferramenta do agente para isso pede acesso total ou aprovação.",
-   "o_que_fazer": "Instalar complemento só de origem conferida, um por vez, e nunca aprovar instalação pedida pelo próprio agente sem ler a origem.",
-   "prova": "confere"
-  },
-  {
+   "arquivo": "packages/credentials/credentials-local/src/index.ts",
+   "explicacao": "As chaves ficam num arquivo de credenciais dentro da pasta do programa, lido antes das variáveis do ambiente e dos arquivos de ambiente do projeto, e esse arquivo é o único gravável pela tela de modelos. O código confere permissão de dono no Linux e macOS e recusa arquivo legível por outros, mas no Windows essa conferência por permissão não vale. Quem lê é o próprio programa a cada pedido ao modelo; quem alcançar o arquivo alcança as chaves.",
+   "linha": 65,
+   "o_que_fazer": "Manter a pasta do programa fora de sincronização e de cópia compartilhada, usar chave com limite de gasto e trocar a chave se a máquina for compartilhada.",
    "peso": "medio",
-   "tipo": "script_de_instalacao",
+   "tipo": "credenciais guardadas em arquivo proprio",
+   "trecho": "filename: resolve(config.path ?? join(resolveDshHome(config.dshHome), CREDENTIALS_FILENAME)),",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "packages/mcp/mcp-client/src/transport.ts",
+   "explicacao": "Servidor MCP configurado roda como processo filho com o comando e os argumentos da configuração, com limpeza de variáveis que parecem credencial, ou conecta por rede no endereço configurado levando os cabeçalhos definidos. As ferramentas desse servidor entram no alcance do modelo. Quem aciona é a configuração do usuário ou de plugin instalado; servidor malicioso ou comprometido age com o alcance que recebeu.",
+   "linha": 36,
+   "o_que_fazer": "Configurar só servidor MCP de origem conferida, preferir endereço conhecido, não pôr chave em cabeçalho sem necessidade e rever a lista de servidores de tempos em tempos.",
+   "peso": "medio",
+   "tipo": "servidor MCP de fora com processo ou rede",
+   "trecho": "return new StdioClientTransport({",
+   "prova": "confere"
+  },
+  {
    "arquivo": "package.json",
+   "explicacao": "Ao instalar as dependências do código fonte, um script roda sozinho e instala ganchos do git na cópia do projeto, mudando a configuração de caminho de ganchos daquela cópia para rodar conferências antes de gravar e de enviar. Ele se recusa a trocar caminho de ganchos que não é dele e pula em ambiente de integração, mas ainda assim é escrita automática na configuração do repositório disparada pela instalação.",
    "linha": 248,
+   "o_que_fazer": "Instalar a partir do código só em cópia descartável, conferir a configuração de ganchos depois e remover se não quiser conferência automática.",
+   "peso": "medio",
+   "tipo": "script automatico na instalacao mexe nos ganchos do git",
    "trecho": "\"postinstall\": \"node scripts/install-lefthook.mjs\",",
-   "explicacao": "Ao instalar as dependências do código-fonte, um script roda sozinho e instala ganchos de git na cópia de trabalho. Os ganchos rodam conferências antes de gravar e antes de enviar, e um deles arruma arquivos sozinho.",
-   "o_que_fazer": "Instalar só em cópia separada e conferir os ganchos criados antes do primeiro uso do git ali.",
    "prova": "confere"
   },
   {
+   "arquivo": "packages/bundle/web-app/cordis.patch.yml",
+   "explicacao": "A tela web sobe servidor na própria máquina, por padrão só no endereço local e na porta padrão, e por essa tela se conversa com o agente que executa comandos e escreve arquivos. O padrão local limita o alcance, mas mudar o endereço de escuta ou expor a porta por túnel entrega esse poder a quem alcançar a tela. Quem aciona é o usuário ao subir a tela; o risco nasce da exposição.",
+   "linha": 206,
+   "o_que_fazer": "Manter no endereço local, não expor a porta na rede nem por túnel sem autenticação forte e fechar a tela quando não estiver usando.",
    "peso": "medio",
-   "tipo": "acesso_remoto_e_instalacao_fora",
-   "arquivo": "packages/experimental/exec-host-ssh/README.md",
-   "linha": 87,
-   "trecho": "The provider installs an executable only when the destination's `PATH` supplies no usable one",
-   "explicacao": "A parte experimental de máquina remota entra por SSH, copia um ajudante para lá e pode baixar e instalar Node e ripgrep no destino quando faltam. A conferência da chave da máquina remota é rígida, mas o poder sobre o destino é grande.",
-   "o_que_fazer": "Deixar essa parte desligada; se usar, só em máquina descartável e com chave de acesso separada.",
+   "tipo": "servidor web local com poder total do agente",
+   "trecho": "host: !!js ctx.webStartup.host ?? '127.0.0.1'",
    "prova": "confere"
-  },
-  {
-   "peso": "medio",
-   "tipo": "leitura_parcial",
-   "arquivo": "apps/desktop/installer/assets/brand.png",
-   "linha": 1,
-   "trecho": "arquivos binários e não legíveis fora da leitura da varredura",
-   "explicacao": "Parte dos arquivos é binária ou não legível e ficou fora da varredura, então esta análise não cobre tudo. Por isso o veredito não é verde.",
-   "o_que_fazer": "Tratar como poder sensível e conferir de novo quando a versão mudar.",
-   "prova": "trecho não encontrado"
   }
  ],
+ "veredito": "AMARELO",
  "conferencia": {
-  "confere": 7,
+  "confere": 8,
   "total": 8
  }
 }
