@@ -85,7 +85,7 @@ a{color:var(--ac)}
 const D=__DADOS__;
 const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugins, skills, agentes e MCPs: o que fazem e qual o risco",
  aviso:"Os alertas são automáticos, por regras, e podem estar errados. Não são acusação contra nenhum projeto: confira no código antes de decidir.",
- busca:"O que você procura?",comentar:"Comentar",estrelas:"Estrelas no GitHub",comentarios:"Pessoas que comentaram",ver:"Ver comentários",
+ busca:"O que você procura?",comentar:"Comentar",gostei:"Gostei",comentario:"Comentário",naoIndico:"Não indico",voto:" (clique em Create para registrar)",ver:"Ver comentários",
  regras:"Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Comentários que violem estas regras podem ser ocultados. Para denunciar ou contestar, abra uma solicitação no GitHub.",
  modelo:"Regras: sem ofensas; acusação só com prova. O comentário é de sua responsabilidade e é público.\\n\\nVocê usou?\\n\\nQual versão?\\n\\nO que viu?\\n\\nProva (link ou arquivo e linha):\\n",mais:"Mostrar mais",legenda:"🟢 nenhum risco encontrado pelas regras · 🟡 confira antes de instalar · 🔴 alerta a confirmar · 🔵 ainda não examinado",
  nota:"★ indica quem publicou, não que o item seja isento de risco. O parecer vale só para a versão examinada. Verde não é garantia de segurança.",
@@ -97,7 +97,7 @@ const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugi
  outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra."},
 en:{loc:"en-US",titulo:"Alexandria, the Great Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
  aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
- busca:"What are you looking for?",comentar:"Comment",estrelas:"Stars on GitHub",comentarios:"People who commented",ver:"See comments",
+ busca:"What are you looking for?",comentar:"Comment",gostei:"I like it",comentario:"Comment",naoIndico:"I don't recommend it",voto:" (click Create to record it)",ver:"See comments",
  regras:"Comments are the responsibility of their authors and do not represent the views of Alexandria. Do not post insults or accusations without evidence. Comments that break these rules may be hidden. To report or dispute, open a request on GitHub.",
  modelo:"Rules: no insults; accusations only with evidence. You are responsible for your comment and it is public.\\n\\nDid you use it?\\n\\nWhich version?\\n\\nWhat did you see?\\n\\nEvidence (link or file and line):\\n",mais:"Show more",legenda:"🟢 no risk found by the rules · 🟡 check before installing · 🔴 alert to be confirmed · 🔵 not examined yet",
  nota:"★ shows who published it, not that the item is free of risk. A report applies only to the version examined. Green is no guarantee of safety.",
@@ -121,27 +121,34 @@ let tipo="Todos",max=40;
 const $=id=>document.getElementById(id);
 function el(tag,texto,classe){const e=document.createElement(tag);if(texto)e.textContent=texto;if(classe)e.className=classe;return e}
 const conta={};
-const curto=n=>new Intl.NumberFormat(T.loc,{notation:"compact",maximumFractionDigits:1}).format(n);
-const pagina=i=>{const n=conta[i.c]||0;return n?REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"'):REPO+"/issues/new?title="+encodeURIComponent("["+i.c+"] "+i.n)+"&body="+encodeURIComponent(T.modelo)};
+const novo=(titulo,corpo)=>REPO+"/issues/new?title="+encodeURIComponent(titulo)+"&body="+encodeURIComponent(corpo);
+const lista=i=>REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"');
 function icones(i){
-  const linha=el("p","","meta"),estrela=el("span","❤️ "+curto(i.e)),fala=el("a","💬 "+(conta[i.c]||0));
-  estrela.title=T.estrelas;fala.title=T.comentarios;fala.setAttribute("aria-label",T.comentarios+": "+(conta[i.c]||0));
-  fala.href=pagina(i);fala.target="_blank";fala.rel="noopener noreferrer";fala.style.marginLeft="16px";fala.onclick=e=>e.stopPropagation();
-  linha.append(estrela,fala);return linha;
+  const linha=el("p","","meta"),n=conta[i.c]||[0,0,0];
+  [["❤️",T.gostei,n[0],novo("["+i.c+"] ❤️ "+T.gostei+": "+i.n,T.gostei+"."+T.voto)],
+   ["💬",T.comentario,n[1],n[1]?lista(i):novo("["+i.c+"] "+i.n,T.modelo)],
+   ["❌",T.naoIndico,n[2],novo("["+i.c+"] ❌ "+T.naoIndico+": "+i.n,T.modelo)]].forEach(([icone,nome,total,url])=>{
+    const a=el("a",icone+" "+total);a.href=url;a.target="_blank";a.rel="noopener noreferrer";a.title=nome;a.setAttribute("aria-label",nome+": "+total);
+    a.style.cssText="margin-right:20px;display:inline-block;padding:4px 0";a.onclick=e=>e.stopPropagation();linha.append(a);
+  });
+  return linha;
 }
 async function contar(){
   try{
     const api="https://api.github.com/repos/gazzire/Alexandria-Biblioteca/issues";
     const [issues,falas]=await Promise.all([api+"?state=all&per_page=100",api+"/comments?per_page=100&sort=created&direction=desc"].map(u=>fetch(u).then(r=>r.ok?r.json():[])));
-    const gente={},codigo={};
-    const somar=(c,u)=>{if(u&&u.type!="Bot")(gente[c]=gente[c]||new Set()).add(u.login)};
-    for(const x of issues){
+    const gente={},codigo={},voto={};
+    const somar=(c,tipo,u)=>{if(u&&u.type!="Bot"){const g=gente[c]=gente[c]||[new Set(),new Set(),new Set()];g[tipo].add(u.login)}};
+    for(const x of issues){  // da mais nova para a mais antiga: vale o último voto de cada pessoa
       const c=/^\\[([A-Z]{3}-\\d{4})\\]/.exec(x.title);
       if(!c||x.pull_request||x.title.includes("ocultado pela moderação"))continue;
-      codigo[x.url]=c[1];somar(c[1],x.user);
+      codigo[x.url]=c[1];
+      const tipo=x.title.includes("❤")?0:x.title.includes("❌")?2:1;
+      if(tipo!=1){const chave=c[1]+"|"+(x.user&&x.user.login);if(voto[chave])continue;voto[chave]=1}
+      somar(c[1],tipo,x.user);
     }
-    for(const f of falas)if(codigo[f.issue_url])somar(codigo[f.issue_url],f.user);
-    for(const c in gente)conta[c]=gente[c].size;
+    for(const f of falas)if(codigo[f.issue_url])somar(codigo[f.issue_url],1,f.user);
+    for(const c in gente)conta[c]=gente[c].map(g=>g.size);
     mostrar();
   }catch(e){}
 }

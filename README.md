@@ -39,7 +39,7 @@ Arquivos de outra IA vão em `analises/<CODEX>.json`. Rode `python3 conferir_ana
 
 ## Comentários
 
-Cada item tem **Comentar** e **Ver comentários**, que usam as Issues do GitHub. Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Para denunciar ou contestar, abra uma Issue. Comentário nunca muda a cor do parecer.
+Cada item tem ❤️ gostei, 💬 comentário e ❌ não indico, registrados como Issues do GitHub. Vale o último voto de cada pessoa. Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Para denunciar ou contestar, abra uma Issue. Comentário nunca muda a cor do parecer.
 
 O robô `moderador.py` esconde (não apaga) ofensa, acusação sem prova e spam. Ele usa listas de palavras, então pode errar.
 
