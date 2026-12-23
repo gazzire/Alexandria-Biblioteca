@@ -55,15 +55,75 @@ TEXTOS = {
 }
 
 
-def explicar(desc):
+# mesma ordem de TEXTOS
+INGLES = [
+    ("There is text trying to give orders to your AI.", "Read the file first. If you don't recognise the order, don't install."),
+    ("Asks to act without telling you.", "Check what would be done silently."),
+    ("The text talks about sending passwords or keys.", "Don't install without knowing where they would go."),
+    ("Mentions extracting hidden data.", "See whether it is a defence warning or a real action."),
+    ("May send information to an internet address.", "Find out which address and whether you trust it."),
+    ("A command sends data over the network.", "Check the destination."),
+    ("The program sends data over the network.", "Normal in integrations. Check the destination."),
+    ("Uses the internet.", "Expected in tools that connect to other services."),
+    ("Downloads a program and runs it right away, unseen.", "Only accept it from an official source. Better: download, read, then run."),
+    ("Runs commands on your computer.", "Use a user without administrator rights."),
+    ("Opens a terminal that can be controlled remotely.", "Check whether the project really needs it."),
+    ("Has a command that can delete important files.", "Back up first and check what gets deleted."),
+    ("Deletes files or folders.", "Normal in cleanup. Check which ones."),
+    ("Can reach keys, passwords or personal files.", "Install only if the feature needs it. Keep keys out of reach."),
+    ("Mentions the system user list.", "See what it is used for."),
+    ("Reaches your home folder or browser profile.", "Prefer a separate browser profile."),
+    ("Reads configuration keys.", "Give only the key it needs, with few permissions."),
+    ("Can take all your keys at once.", "Run it in a clean environment with no other keys."),
+    ("Looks through all environment variables, where keys live.", "Run it in a clean environment."),
+    ("There is a key or password inside the files.", "It may be an example. Never use that key."),
+    ("There is a payment key in the files.", "Don't use it. Tell the publisher."),
+    ("Part of the code is disguised.", "Be wary if there is no clear reason."),
+    ("Asks for full permission or turns protections off.", "Don't grant it unless you need to."),
+    ("Asks for access to any command or tool.", "Limit the allowed tools."),
+    ("Wants to run as administrator.", "Accept only if you understand why."),
+    ("Turns received text into code that runs.", "Don't use it with input from strangers."),
+    ("Connects to a fixed IP address with no name.", "Find out who owns the address."),
+    ("Changes where packages are downloaded from.", "Make sure the source is trustworthy."),
+    ("Installs something from an address outside official stores.", "Check the address first."),
+    ("May allow an attack on the database.", "Don't use it with data from strangers."),
+    ("Leaves something running after installation.", "Learn how to stop and remove it."),
+    ("Contains characters you cannot see.", "They may hide orders. Open with an editor that shows them."),
+    ("There is a hidden message in the text.", "Don't install without reading it."),
+    ("There are orders in a part that is not shown on screen.", "Read the raw file."),
+    ("Reads secrets and talks to the internet.", "The most dangerous combination. Install only after checking the code."),
+    ("Reads secrets in one file and uses the network in another.", "Check whether the two connect."),
+    ("Runs commands during installation.", "Read the script before installing."),
+    ("Triggers commands without you asking.", "Read the hook before installing."),
+    ("There is a file that cannot be examined.", "Use only if you trust the publisher."),
+    ("The exam was incomplete.", "Don't treat the result as complete."),
+    ("There is a shortcut pointing elsewhere.", "See where it points."),
+    ("Uses a part from outside official stores.", "Check where it comes from."),
+    ("There are ID or card numbers in the files.", "Tell the publisher."),
+    ("Mentions file hijacking (ransomware).", "Don't install unless you are sure it is a defence."),
+    ("Orders to hide what it is doing.", "Don't install."),
+    ("Tries to write outside its own folder.", "Don't install."),
+    ("Installs from a non-standard source.", "Check where it comes from."),
+]
+assert len(INGLES) == len(TEXTOS)
+NOTAS = {"poder sensível": "sensitive capability", "citado em documentação": "mentioned in documentation",
+         "dentro de texto codificado": "inside encoded text"}
+
+
+def explicar(desc, ingles=False):
     """(o que significa, o que fazer); tipo desconhecido volta como veio."""
     base = SUFIXO.sub("", desc)
-    for inicio, texto in TEXTOS.items():
+    for n, (inicio, texto) in enumerate(TEXTOS.items()):
         if base.startswith(inicio):
-            return texto
-    return base, "Confira o arquivo antes de instalar."
+            return INGLES[n] if ingles else texto
+    return base, "Check the file before installing." if ingles else "Confira o arquivo antes de instalar."
 
 
 def nota(desc):
     achado = SUFIXO.search(desc)
     return achado.group(1) if achado else ""
+
+
+def nota_ingles(desc):
+    texto = nota(desc)
+    return "only mentioned, not executed" if texto.startswith("só citado") else NOTAS.get(texto, texto)

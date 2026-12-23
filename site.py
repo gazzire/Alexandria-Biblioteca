@@ -7,7 +7,7 @@ from conferir import campo
 
 
 def simples(pareceres):
-    """Cada risco vira [peso, o que significa, arquivo, o que fazer]."""
+    """Cada risco vira [peso, significado, arquivo, o que fazer, meaning, what to do]."""
     saida = []
     for p in pareceres:
         riscos = []
@@ -15,9 +15,18 @@ def simples(pareceres):
             oque, fazer = explica.explicar(desc)
             if explica.nota(desc):
                 oque += " (%s)" % explica.nota(desc)
-            riscos.append([sev, oque, onde, fazer])
+            en, fazer_en = explica.explicar(desc, ingles=True)
+            if explica.nota(desc):
+                en += " (%s)" % explica.nota_ingles(desc)
+            riscos.append([sev, oque, onde, fazer, en, fazer_en])
         saida.append({**{k: p[k] for k in ("commit", "data", "veredito", "revisao", "cobertura", "fora") if k in p}, "riscos": riscos})
     return saida
+
+
+def original(ficha):
+    """Descrição em inglês, quando a ficha tem as duas."""
+    partes = ficha.split("## Descrição original\n\n", 1)
+    return partes[1].split("\n", 1)[0] if len(partes) == 2 else ""
 
 
 def dados():
@@ -26,7 +35,7 @@ def dados():
         codigo = campo(t, "CODEX")
         faz = t.split("## O que faz\n\n", 1)[-1].split("\n", 1)[0]
         itens.append({"c": codigo, "n": t.split("\n", 1)[0][2:], "t": campo(t, "Categoria"),
-                      "l": campo(t, "Link"), "d": faz, "e": int(campo(t, "Estrelas") or 0),
+                      "l": campo(t, "Link"), "d": faz, "de": original(t) or faz, "e": int(campo(t, "Estrelas") or 0),
                       "o": porteiro.destaque(campo(t, "Link")), "x": porteiro.externa(codigo), "p": simples(porteiro.historico(codigo)[-2:])})
     return sorted(itens, key=lambda i: (not i["o"], -i["e"], i["c"]))
 
@@ -56,62 +65,89 @@ p{margin:6px 0;overflow-wrap:anywhere}
 ul{padding-left:18px;overflow-wrap:anywhere}
 a{color:var(--ac)}
 #mais{display:block;margin:20px auto}
+#idioma{display:flex;justify-content:flex-end;gap:6px;margin-bottom:12px}
+#idioma button{padding:2px 12px}
 </style></head><body><main>
-<h1>Alexandria, a Grande Biblioteca</h1>
-<p class="sub">Plugins, skills, agentes e MCPs: o que fazem e qual o risco</p>
-<p class="meta">Os alertas são automáticos, por regras, e podem estar errados. Não são acusação contra nenhum projeto: confira no código antes de decidir.</p>
-<input id="q" type="search" placeholder="O que você procura?" aria-label="Buscar" autofocus>
+<div id="idioma" role="group" aria-label="Idioma / Language"></div>
+<h1 id="titulo"></h1>
+<p class="sub" id="sub"></p>
+<p class="meta" id="aviso"></p>
+<input id="q" type="search" autofocus>
 <nav id="tipos" aria-label="Tipo"></nav>
 <p class="meta" id="total" aria-live="polite"></p>
 <div id="lista"></div>
-<button id="mais">Mostrar mais</button>
-<p class="meta">🟢 nenhum risco encontrado pelas regras · 🟡 confira antes de instalar · 🔴 alerta a confirmar · 🔵 ainda não examinado</p>
-<p class="meta">★ indica quem publicou, não que o item seja isento de risco. O parecer vale só para a versão examinada. Verde não é garantia de segurança.</p>
+<button id="mais"></button>
+<p class="meta" id="legenda"></p>
+<p class="meta" id="nota"></p>
 </main>
 <script>
 const D=__DADOS__;
-const SELO={VERDE:"🟢 Nenhum risco encontrado pelas regras",AMARELO:"🟡 Confira antes de instalar",VERMELHO:"🔴 Alerta vermelho (a confirmar)"};
+const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca",sub:"Plugins, skills, agentes e MCPs: o que fazem e qual o risco",
+ aviso:"Os alertas são automáticos, por regras, e podem estar errados. Não são acusação contra nenhum projeto: confira no código antes de decidir.",
+ busca:"O que você procura?",mais:"Mostrar mais",legenda:"🟢 nenhum risco encontrado pelas regras · 🟡 confira antes de instalar · 🔴 alerta a confirmar · 🔵 ainda não examinado",
+ nota:"★ indica quem publicou, não que o item seja isento de risco. O parecer vale só para a versão examinada. Verde não é garantia de segurança.",
+ selo:{VERDE:"🟢 Nenhum risco encontrado pelas regras",AMARELO:"🟡 Confira antes de instalar",VERMELHO:"🔴 Alerta vermelho (a confirmar)"},
+ icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 a confirmar"},nao:"🔵 ainda não examinado",semParecer:"Ainda não examinado. Não há parecer de risco.",
+ oficial:"★ Oficial ",tipos:{},veredito:{},versao:(v,d)=>"Versão "+v+", examinada em "+d,parcial:(a,b)=>"Exame parcial: "+a+" de "+b+" arquivos lidos. Não lidos:",
+ motivos:{},ex:"Ex.: ",antes:(a,d,b)=>"Antes: "+a+" em "+d+". Agora: "+b+".",alto:"Riscos altos",medio:"Pontos de atenção",fazer:"O que fazer: ",maisN:n=>"E mais "+n+".",
+ revisao:"Revisão por IA (apoio, não muda o veredito)",outra:(p,v)=>"Outra análise ("+p+"): "+v,apoio:(v,a,b)=>"Apoio, não muda o parecer do Atalaia. Versão "+v+". Provas conferidas: "+a+" de "+b+".",
+ outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra."},
+en:{loc:"en-US",titulo:"Alexandria, the Great Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
+ aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
+ busca:"What are you looking for?",mais:"Show more",legenda:"🟢 no risk found by the rules · 🟡 check before installing · 🔴 alert to be confirmed · 🔵 not examined yet",
+ nota:"★ shows who published it, not that the item is free of risk. A report applies only to the version examined. Green is no guarantee of safety.",
+ selo:{VERDE:"🟢 No risk found by the rules",AMARELO:"🟡 Check before installing",VERMELHO:"🔴 Red alert (to be confirmed)"},
+ icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 to be confirmed"},nao:"🔵 not examined yet",semParecer:"Not examined yet. There is no risk report.",
+ oficial:"★ Official ",tipos:{"Todos":"All","Agente":"Agent","★ Anthropic e OpenAI":"★ Anthropic and OpenAI"},veredito:{VERDE:"GREEN",AMARELO:"YELLOW",VERMELHO:"RED"},
+ versao:(v,d)=>"Version "+v+", examined on "+d,parcial:(a,b)=>"Partial exam: "+a+" of "+b+" files read. Not read:",
+ motivos:{"código de terceiros":"third-party code","testes":"tests","documentação":"documentation","traduções":"translations","imagens, vídeos e fontes":"images, videos and fonts","dados e arquivos gerados":"data and generated files","passou do limite de leitura":"over the reading limit"},
+ ex:"E.g.: ",antes:(a,d,b)=>"Before: "+a+" on "+d+". Now: "+b+".",alto:"High risks",medio:"Points of attention",fazer:"What to do: ",maisN:n=>"And "+n+" more.",
+ revisao:"AI review (support only, does not change the verdict; in Portuguese)",outra:(p,v)=>"Second analysis ("+p+", in Portuguese): "+v,apoio:(v,a,b)=>"Support only, does not change the Atalaia report. Version "+v+". Evidence checked: "+a+" of "+b+".",
+ outraVersao:"Made on a different version of the project.",abrir:"Open on GitHub",itens:["item","items"],nada:"Nothing found. Try another word."}};
+let lingua="pt";
+try{lingua=localStorage.getItem("lingua")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch(e){}
+if(!TEXTO[lingua])lingua="pt";
+let T=TEXTO[lingua];
 const CLASSE={real:"risco real",falso_alarme:"provável falso alarme",duvida:"dúvida"};
-const ICONE={VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 a confirmar"};
 const limpa=s=>s.toLowerCase().normalize("NFD").replace(/\\p{M}/gu,"");
-D.forEach(i=>i.b=limpa(i.n+" "+i.d+" "+i.c));
+D.forEach(i=>i.b=limpa(i.n+" "+i.d+" "+i.de+" "+i.c));
 let tipo="Todos",max=40;
 const $=id=>document.getElementById(id);
 function el(tag,texto,classe){const e=document.createElement(tag);if(texto)e.textContent=texto;if(classe)e.className=classe;return e}
 function cartao(i){
   const d=el("details"),s=el("summary"),p=i.p[i.p.length-1];
-  s.append(el("b",i.n),el("small",(i.o?"★ Oficial "+i.o+" · ":"")+i.t+" · "+(p?ICONE[p.veredito]:"🔵 ainda não examinado")),el("p",i.d));
+  s.append(el("b",i.n),el("small",(i.o?T.oficial+i.o+" · ":"")+(T.tipos[i.t]||i.t)+" · "+(p?T.icone[p.veredito]:T.nao)),el("p",lingua=="en"?i.de:i.d));
   d.append(s);
   if(p){
-    d.append(el("p",SELO[p.veredito]),el("p","Versão "+p.commit.slice(0,7)+", examinada em "+p.data,"meta"));
+    d.append(el("p",T.selo[p.veredito]),el("p",T.versao(p.commit.slice(0,7),p.data),"meta"));
     if(p.cobertura){
       const f=el("ul");
-      Object.entries(p.fora||{}).sort((a,b)=>b[1][0]-a[1][0]).forEach(([m,[n,ex]])=>{const li=el("li",m+": "+n);li.append(el("p","Ex.: "+ex.join(", "),"meta"));f.append(li)});
-      d.append(el("p","Exame parcial: "+p.cobertura[0]+" de "+p.cobertura[1]+" arquivos lidos. Não lidos:"),f);
+      Object.entries(p.fora||{}).sort((a,b)=>b[1][0]-a[1][0]).forEach(([m,[n,ex]])=>{const li=el("li",(T.motivos[m]||m)+": "+n);li.append(el("p",T.ex+ex.join(", "),"meta"));f.append(li)});
+      d.append(el("p",T.parcial(p.cobertura[0],p.cobertura[1])),f);
     }
-    if(i.p.length>1)d.append(el("p","Antes: "+i.p[0].veredito+" em "+i.p[0].data+". Agora: "+p.veredito+".","meta"));
-    [["alto","Riscos altos"],["medio","Pontos de atenção"]].forEach(([nivel,titulo])=>{
+    if(i.p.length>1)d.append(el("p",T.antes(T.veredito[i.p[0].veredito]||i.p[0].veredito,i.p[0].data,T.veredito[p.veredito]||p.veredito),"meta"));
+    [["alto",T.alto],["medio",T.medio]].forEach(([nivel,titulo])=>{
       const r=p.riscos.filter(x=>x[0]==nivel);
       if(!r.length)return;
       const u=el("ul");
-      r.slice(0,5).forEach(x=>{const li=el("li",x[1]);li.append(el("p","O que fazer: "+x[3],"meta"),el("p",x[2],"meta"));u.append(li)});
+      r.slice(0,5).forEach(x=>{const en=lingua=="en",li=el("li",x[en?4:1]);li.append(el("p",T.fazer+x[en?5:3],"meta"),el("p",x[2],"meta"));u.append(li)});
       d.append(el("p",titulo+" ("+r.length+")"),u);
-      if(r.length>5)d.append(el("p","E mais "+(r.length-5)+".","meta"));
+      if(r.length>5)d.append(el("p",T.maisN(r.length-5),"meta"));
     });
     if(p.revisao){
       const v=el("ul");
       p.revisao.alertas.forEach(a=>v.append(el("li",a.tipo+": "+CLASSE[a.classe]+". "+a.motivo)));
-      d.append(el("p","Revisão por IA (apoio, não muda o veredito)"),v);
+      d.append(el("p",T.revisao),v);
     }
-  }else d.append(el("p","Ainda não examinado. Não há parecer de risco.","meta"));
+  }else d.append(el("p",T.semParecer,"meta"));
   if(i.x){
     const x=i.x,u=el("ul");
-    d.append(el("p","Outra análise ("+x.por+"): "+x.veredito),el("p","Apoio, não muda o parecer do Atalaia. Versão "+x.commit.slice(0,7)+". Provas conferidas: "+x.conferencia.confere+" de "+x.conferencia.total+".","meta"));
-    if(p&&p.commit!=x.commit)d.append(el("p","Feita em outra versão do projeto.","meta"));
+    d.append(el("p",T.outra(x.por,T.veredito[x.veredito]||x.veredito)),el("p",T.apoio(x.commit.slice(0,7),x.conferencia.confere,x.conferencia.total),"meta"));
+    if(p&&p.commit!=x.commit)d.append(el("p",T.outraVersao,"meta"));
     x.riscos.slice(0,5).forEach(r=>{const li=el("li",r[1]);li.append(el("p",r[2],"meta"));u.append(li)});
     d.append(u);
   }
-  if(i.l.startsWith("https://github.com/")){const a=el("a","Abrir no GitHub");a.href=i.l;a.target="_blank";a.rel="noopener noreferrer";d.append(a)}
+  if(i.l.startsWith("https://github.com/")){const a=el("a",T.abrir);a.href=i.l;a.target="_blank";a.rel="noopener noreferrer";d.append(a)}
   d.append(el("p",i.c,"meta"));
   return d;
 }
@@ -119,18 +155,32 @@ function mostrar(){
   const termos=limpa($("q").value).split(/\\s+/).filter(Boolean);
   const r=D.filter(i=>(tipo=="Todos"||(tipo=="★ Anthropic e OpenAI"?i.o:i.t==tipo))&&termos.every(t=>i.b.includes(t)));
   $("lista").replaceChildren(...r.slice(0,max).map(cartao));
-  $("total").textContent=r.length?r.length.toLocaleString("pt-BR")+(r.length==1?" item":" itens"):"Nada encontrado. Tente outra palavra.";
+  $("total").textContent=r.length?r.length.toLocaleString(T.loc)+" "+T.itens[r.length==1?0:1]:T.nada;
   $("mais").hidden=r.length<=max;
 }
 ["Todos","★ Anthropic e OpenAI","Plugin","MCP","Skill","Agente"].forEach(t=>{
   const b=el("button",t);b.setAttribute("aria-pressed",t==tipo);
   b.onclick=()=>{tipo=t;max=40;[...$("tipos").children].forEach(c=>c.setAttribute("aria-pressed",c==b));mostrar()};
-  $("tipos").append(b);
+  b.dataset.tipo=t;$("tipos").append(b);
+});
+function traduzir(){
+  T=TEXTO[lingua];
+  document.documentElement.lang=T.loc;document.title=T.titulo;
+  ["titulo","sub","aviso","mais","legenda","nota"].forEach(k=>$(k).textContent=T[k]);
+  $("q").placeholder=T.busca;$("q").setAttribute("aria-label",T.busca);
+  [...$("tipos").children].forEach(b=>b.textContent=T.tipos[b.dataset.tipo]||b.dataset.tipo);
+  [...$("idioma").children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.lingua==lingua));
+  mostrar();
+}
+["pt","en"].forEach(l=>{
+  const b=el("button",l.toUpperCase());b.dataset.lingua=l;
+  b.onclick=()=>{lingua=l;try{localStorage.setItem("lingua",l)}catch(e){}traduzir()};
+  $("idioma").append(b);
 });
 let espera;
 $("q").oninput=()=>{clearTimeout(espera);espera=setTimeout(()=>{max=40;mostrar()},150)};
 $("mais").onclick=()=>{max+=40;mostrar()};
-mostrar();
+traduzir();
 </script></body></html>
 """
 
