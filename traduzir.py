@@ -41,7 +41,7 @@ def passar(par, texto):
     motor, sp, prefixo = modelo(par)
     frases = [f for f in re.split(r"(?<=[.!?。！？])\s*", texto) if f.strip()]
     lotes = [sp.encode(f, out_type=str) for f in frases]
-    saida = motor.translate_batch(lotes, beam_size=4, replace_unknown=True, max_decoding_length=256,
+    saida = motor.translate_batch(lotes, beam_size=4, replace_unknowns=True, max_decoding_length=256,
                                   target_prefix=[[prefixo]] * len(lotes) if prefixo else None)
     partes = ["".join(s.hypotheses[0]).replace("▁", " ").replace(prefixo, "").strip() if prefixo
               else sp.decode(s.hypotheses[0]).strip() for s in saida]
