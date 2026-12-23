@@ -1,0 +1,116 @@
+{
+ "analisado_por": "Muse",
+ "codigo": "AGT-0008",
+ "commit": "2229fd5871a460d383406b889fe3ba1f7108a418",
+ "data": "2026-12-23",
+ "leitura": {
+  "arquivos_lidos": 1462,
+  "arquivos_total": 1468,
+  "nao_lidos": [
+   {
+    "exemplos": [
+     "docs/graph-hero.png",
+     "docs/graphify-logo.png",
+     "tests/fixtures/sample.dmi"
+    ],
+    "motivo": "arquivo binário (imagem ou amostra de teste)",
+    "quantidade": 5
+   },
+   {
+    "exemplos": [
+     "docs/discord-banner.png"
+    ],
+    "motivo": "arquivo maior que 2 MB",
+    "quantidade": 1
+   }
+  ]
+ },
+ "o_que_faz": "Transforma uma pasta de código, documentos e outros arquivos em um grafo de conhecimento consultável. Funciona como habilidade para agentes de código e também como servidor MCP. A parte de sentido dos textos pode usar um modelo de linguagem externo.",
+ "riscos": [
+  {
+   "arquivo": "graphify/always_on/claude-md.md",
+   "explicacao": "O bloco instalado manda o agente usar o grafo antes de ler arquivos e repassar a regra a todo subagente. É função declarada do produto, não texto escondido, mas muda o comportamento do agente em toda sessão.",
+   "linha": 6,
+   "o_que_fazer": "Instalar só se aceitar essa regra permanente e conferir o bloco gravado no arquivo de instruções do projeto.",
+   "peso": "alto",
+   "tipo": "instrução permanente para IA instalada no projeto",
+   "trecho": "- When graphify-out/graph.json exists, use the graph before your first grep, search or source-file read for a codebase question, and put this rule in every suba",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "hooks/hooks.json",
+   "explicacao": "Os ganchos PreToolUse rodam o comando do graphify antes de buscas e leituras do agente. O uvx ainda baixa o pacote da internet na primeira vez.",
+   "linha": 9,
+   "o_que_fazer": "Conferir os ganchos gravados na configuração do agente e remover se não quiser comando automático.",
+   "peso": "alto",
+   "tipo": "ganchos que rodam comando antes de ferramenta do agente",
+   "trecho": "\"command\": \"uvx --from graphifyy[sql,mcp]==0.9.132 graphify hook-guard search\"",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/llm.py",
+   "explicacao": "Na extração de sentido, trechos dos arquivos analisados são enviados ao provedor escolhido, como OpenAI, Anthropic, Gemini ou outro configurado. Código e documento privado podem sair da máquina por esse caminho.",
+   "linha": 1754,
+   "o_que_fazer": "Usar modelo local ou revisar o que entra na pasta antes de rodar a extração com provedor externo.",
+   "peso": "alto",
+   "tipo": "envio de conteúdo para modelo de linguagem externo",
+   "trecho": "resp = client.chat.completions.create(**kwargs)",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/llm.py",
+   "explicacao": "O programa lê a chave do provedor das variáveis de ambiente para chamar o modelo. Não foi vista chave gravada no código nem envio para destino fora do provedor configurado.",
+   "linha": 1513,
+   "o_que_fazer": "Usar chave própria, com limite de gasto, e nunca colar a chave em arquivo do projeto.",
+   "peso": "medio",
+   "tipo": "leitura de chaves de API do ambiente",
+   "trecho": "value = os.environ.get(env_key)",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/serve.py",
+   "explicacao": "O transporte HTTP do servidor MCP escuta na rede no endereço escolhido e a chave de acesso é opcional. O padrão é 127.0.0.1, mas abrir para fora sem chave expõe o grafo a quem alcançar a porta.",
+   "linha": 4429,
+   "o_que_fazer": "Manter em 127.0.0.1 ou definir a chave GRAPHIFY_API_KEY antes de abrir para a rede.",
+   "peso": "medio",
+   "tipo": "servidor MCP por rede sem chave obrigatória",
+   "trecho": "uvicorn.run(app, host=host, port=port)",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/hooks.py",
+   "explicacao": "O gancho do git dispara a reconstrução do grafo como processo solto, sem esperar o fim. Isso consome máquina e pode chamar o modelo conforme a configuração.",
+   "linha": 380,
+   "o_que_fazer": "Instalar os ganchos do git só em repositório onde essa reconstrução automática é desejada.",
+   "peso": "medio",
+   "tipo": "reconstrução automática em segundo plano por gancho do git",
+   "trecho": "subprocess.Popen(_cmd, start_new_session=True, **_kw)",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/security.py",
+   "explicacao": "O comando de adicionar endereço baixa a página para dentro do material analisado. Há conferência de esquema e de redirecionamento no mesmo arquivo, e não foi visto executar o que foi baixado.",
+   "linha": 318,
+   "o_que_fazer": "Adicionar só endereços conhecidos e tratar o conteúdo baixado como dado, nunca como ordem.",
+   "peso": "medio",
+   "tipo": "baixar conteúdo de endereço da internet",
+   "trecho": "with opener.open(req, timeout=timeout) as resp:",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "graphify/cache.py",
+   "explicacao": "A limpeza apaga pastas antigas de cache do próprio graphify. O alcance visto é a pasta de cache dele, não arquivos do usuário fora dela.",
+   "linha": 119,
+   "o_que_fazer": "Nada além de saber que o cache antigo é apagado sozinho.",
+   "peso": "medio",
+   "tipo": "apagar pastas de cache",
+   "trecho": "shutil.rmtree(child, ignore_errors=True)",
+   "prova": "confere"
+  }
+ ],
+ "veredito": "AMARELO",
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

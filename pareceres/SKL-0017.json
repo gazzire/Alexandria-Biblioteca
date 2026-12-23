@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/hidden-content-allowlist.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tools/clis/ga4.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/assets/cro-screen-counts.test.cjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/hidden-content-allowlist.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/clis/check-hidden-content.test.cjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/clis/reverse-engineer-teardown.test.cjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/clis/amplitude-export.test.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/attribution/references/first-party-tracking.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/clis/check-hidden-content.test.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/conversion-tracking/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "skills/reverse-engineer-marketing/references/industries/crypto-web3.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/clis/check-hidden-content.test.cjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/clis/check-hidden-content.test.cjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/aisa/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/check-hidden-content.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/__pycache__/package_skills.cpython-312.pyc"
+   ]
+  ]
+ }
+]

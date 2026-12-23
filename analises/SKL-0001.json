@@ -1,0 +1,133 @@
+{
+ "codigo": "SKL-0001",
+ "commit": "908a259d687dcd365b322196639d322ff4b61782",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Ferramenta de engenharia reversa para agente de IA, por linha de comando e servidor MCP local. Ela abre programas, aplicativos e sites por dentro para explicar como funcionam, usando motores como Ghidra, Hopper, Frida e navegador. A instalação configura o agente do usuário e pode baixar motores de análise.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 11242,
+  "arquivos_lidos": 11196,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 34,
+    "exemplos": [
+     "assets/rea-plugin.png",
+     "docs/assets/rea-hopper-analysis.png",
+     "docs/assets/rea-logo.png",
+     "docs/assets/readme/aegis.jpg",
+     "docs/assets/readme/ctf.jpg"
+    ]
+   },
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 5,
+    "exemplos": [
+     "docs/releases/6.10.0.contributions.json",
+     "docs/releases/6.8.0.contributions.json",
+     "docs/releases/6.9.0.contributions.json",
+     "docs/releases/7.0.0.contributions.json",
+     "docs/releases/7.1.0.contributions.json"
+    ]
+   },
+   {
+    "motivo": "não é texto legível",
+    "quantidade": 7,
+    "exemplos": [
+     "\"tests/fixtures/android/jni-bindings/src/fixture/jni/\\345\\216\\237\\345\\220\\215\\360\\220\\220\\200.java\"",
+     "\"tests/fixtures/android/r8-mapping/src/fixture/mapping/\\345\\216\\237\\345\\220\\215.java\"",
+     "third_party/binwalk",
+     "third_party/ghidra-nativeaot",
+     "third_party/jadx-headless-mcp"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "instrumentar processo alheio",
+   "arquivo": "src/frida/FridaInstrumentationManager.ts",
+   "linha": 361,
+   "trecho": "session = await device.attach(pid);",
+   "explicacao": "O código gruda em processo em execução e pode iniciar processo pausado para observar por dentro. É o poder central da ferramenta, mas nas mãos da IA alcança aplicativo aberto, com dados da sessão.",
+   "o_que_fazer": "Usar só em programa próprio ou autorizado, nunca em aplicativo com conta pessoal aberta, e aprovar cada alvo antes.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "baixar e instalar programa",
+   "arquivo": "install.sh",
+   "linha": 126,
+   "trecho": "install_args=(install --global)",
+   "explicacao": "O instalador baixa o pacote rea-agents do npm, instala global e em seguida abre a configuração, que mexe na configuração do agente e pode baixar o Hopper. Não achei envio de dados pessoais para fora nesse caminho.",
+   "o_que_fazer": "Instalar só da fonte oficial, conferir o plano que a configuração mostra e aprovar passo a passo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "script como administrador que apaga e extrai",
+   "arquivo": "src/domain/desktop/appDownloadInstall.ts",
+   "linha": 109,
+   "trecho": "'rm -rf \"$prefix\"',",
+   "explicacao": "Para aplicativo baixado, ele gera script que roda como administrador, apaga a pasta de destino em /opt/rea-apps e extrai AppImage ou pacote baixado, com conferência de resumo SHA-256 antes.",
+   "o_que_fazer": "Só aceitar aplicativo de origem conhecida e conferir o resumo publicado antes de aprovar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "servidor aberto na rede do contêiner",
+   "arquivo": "src/application/environment/environmentBundle.ts",
+   "linha": 138,
+   "trecho": "`ENV MCP_HOST=0.0.0.0`,",
+   "explicacao": "O pacote de ambiente em contêiner sobe o servidor MCP ouvindo em todos os endereços, com lista de nomes permitidos. Se a porta for exposta para fora do contêiner, outra máquina pode chamar as ferramentas.",
+   "o_que_fazer": "Não publicar a porta do contêiner na rede; manter só local.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "script que roda na instalação do código-fonte",
+   "arquivo": "package.json",
+   "linha": 335,
+   "trecho": "\"prepare\": \"node scripts/prepare.mjs\",",
+   "explicacao": "Ao instalar as dependências do código-fonte, o prepare roda sozinho: aplica correção numa dependência e instala os ganchos do Husky, que depois rodam em cada commit. Não achei baixar nem enviar nada nesse script.",
+   "o_que_fazer": "Se for só estudar, não instalar dependências; se instalar, saber que ganchos de commit serão criados.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "segredo de entrada vindo do ambiente",
+   "arquivo": ".agents/skills/reverse-engineer-anything/references/environments.md",
+   "linha": 21,
+   "trecho": "Credentials come from environment variables the user names.",
+   "explicacao": "A instrução para a IA manda declarar senha ou chave por variável de ambiente para ela preencher entrada em aplicativo analisado, e avisa que a resposta pode devolver chave de sessão. É uso pedido pelo dono, mas a chave entra no alcance da IA e das evidências.",
+   "o_que_fazer": "Usar conta de teste descartável, nunca senha pessoal, e apagar as evidências depois.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "consulta de atualização na rede",
+   "arquivo": "src/cli/updateNotice.ts",
+   "linha": 332,
+   "trecho": "const response = await fetch(",
+   "explicacao": "A ferramenta consulta o registro do npm para saber se há versão nova e guarda o resultado em arquivo local. Na leitura, a consulta leva só o nome do pacote, sem dado pessoal.",
+   "o_que_fazer": "Nada a fazer além de saber que há essa consulta periódica ao npm.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "parte de terceiros não lida",
+   "arquivo": ".gitmodules",
+   "linha": 3,
+   "trecho": "url = https://github.com/1013503897/jadx-headless-mcp.git",
+   "explicacao": "Há cinco submódulos de terceiros (jadx, binwalk, unblob, ghidra-nativeaot, wakaru) que entram na varredura como não lidos. O que eles fazem não foi conferido nesta análise.",
+   "o_que_fazer": "Tratar esses motores como não analisados; analisar cada um antes de usar.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

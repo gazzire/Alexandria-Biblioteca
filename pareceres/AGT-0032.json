@@ -1,0 +1,202 @@
+[
+ {
+  "commit": "b0a3126c7ca92fad7a1fe1ee44acaab8292ed563",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py",
+    162,
+    "return [PYTHON, \"-I\", \"-\"], script, dict(os.environ)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "Anthropic/claude-code/skills/claude-api/SKILL.md",
+    35,
+    "For credentials on the user's own machine, default to the browser sign-in <U+0060>ant auth login<U+0060> (a Claude Console account, separate from claude.ai; no "
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "Anthropic/claude-code/skills/doctor/SKILL.md",
+    118,
+    "- The setting is <U+0060>permissions.defaultMode<U+0060>; valid modes are <U+0060>acceptEdits<U+0060>, <U+0060>auto<U+0060>, <U+0060>bypassPermissions<U+0060>, "
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "Anthropic/claude-code/skills/update-config/SKILL.md",
+    95,
+    "\"deny\": [\"Bash(rm -rf *)\"],"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Anthropic/claude-science/skills/sci-bio-single-cell/services/scvi_tools.py",
+    45,
+    "SCVI_CPU_INDEX = PYTORCH.address(\"/whl/cpu\")  # what pip is given as --index-url; pip's own requests carry pip's name"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "Anthropic/claude-code/skills/update-config/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "Anthropic/claude-code/skills/claude-api/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "Anthropic/claude-code/skills/claude-api/shared/preserved-thinking-migration/drop_block_probe.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "Anthropic/claude-code/skills/import-memory/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "Anthropic/claude-code/skills/doctor/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Anthropic/claude-science/skills/sci-bio-single-cell/services/scvi_tools.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Anthropic/claude-code/skills/android-widget-builder/checker/cli-check.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "Meta/muse-agent/skills/artifacts/testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Anthropic/claude-code/skills/iphone-widget-builder/layout.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Anthropic/claude-code/skills/design-sync/lib/css.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Google/antigravity/skills/conversations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Meta/muse-code/skills/agents/scripts/agents.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Anthropic/claude-code/skills/android-widget-builder/android.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Anthropic/claude-code/skills/plugin-authoring/types/claude-code.d.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Anthropic/claude-code/skills/android-widget-builder/check.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "Anthropic/claude-code/skills/design-sync/package-build.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "Anthropic/claude-science/skills/sci-bio-single-cell/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Meta/muse-agent/skills/artifacts/references/social-embeds.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Anthropic/claude-code/skills/google-workspace/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Anthropic/claude-code/skills/update-config/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "Anthropic/claude-code/skills/claude-api/shared/evals/report/build-report-lite.mjs"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "Anthropic/claude-code/skills/artifact-capabilities/0.2.99/mcp.d.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "Meta/muse-agent/skills/voice-selector/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Anthropic/claude-code/skills/run-skill-generator/template.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "Anthropic/claude-code/agents/claude-code-guide.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Meta/muse-code/skills/agents/scripts/agents.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Anthropic/claude-code/skills/plugin-authoring/types/claude-code.d.ts"
+   ]
+  ],
+  "cobertura": [
+   2142,
+   3295
+  ]
+ }
+]

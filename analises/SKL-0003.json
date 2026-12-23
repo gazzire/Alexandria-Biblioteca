@@ -1,0 +1,111 @@
+{
+ "analisado_por": "Muse",
+ "codigo": "SKL-0003",
+ "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+ "data": "2026-12-23",
+ "leitura": {
+  "arquivos_lidos": 428,
+  "arquivos_total": 484,
+  "nao_lidos": [
+   {
+    "exemplos": [
+     "skills/web-artifacts-builder/scripts/shadcn-components.tar.gz",
+     "skills/theme-factory/theme-showcase.pdf",
+     "skills/canvas-design/canvas-fonts/YoungSerif-Regular.ttf",
+     "skills/canvas-design/canvas-fonts/WorkSans-Regular.ttf",
+     "skills/canvas-design/canvas-fonts/WorkSans-Bold.ttf"
+    ],
+    "motivo": "binário (fontes, PDF e pacote compactado de componentes)",
+    "quantidade": 56
+   }
+  ]
+ },
+ "o_que_faz": "Coleção de skills da Anthropic para o Claude, com instruções e scripts para documentos, arte, testes de site, criação de skills e uso da API do Claude. Cada skill é uma pasta com um arquivo de instruções e, em algumas, scripts em Python e shell. Serve de exemplo e de referência para montar skills próprias.",
+ "riscos": [
+  {
+   "arquivo": "skills/webapp-testing/scripts/with_server.py",
+   "explicacao": "O script sobe servidores executando o comando recebido como texto no shell do computador. Quem monta o comando manda no que roda, com o poder da conta do usuário.",
+   "linha": 71,
+   "o_que_fazer": "Só passar comandos escritos por você e conferir o comando antes de rodar.",
+   "peso": "alto",
+   "tipo": "executa comando vindo de argumento no shell",
+   "trecho": "shell=True,",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/web-artifacts-builder/scripts/init-artifact.sh",
+   "explicacao": "Se o pnpm não estiver no computador, o script baixa e instala ele para o computador inteiro, e depois baixa várias dependências do projeto novo. Código baixado da internet passa a rodar na máquina.",
+   "linha": 36,
+   "o_que_fazer": "Instalar o pnpm por conta própria antes e só rodar o script em pasta de teste.",
+   "peso": "alto",
+   "tipo": "instala pacote global da internet",
+   "trecho": "npm install -g pnpm",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/claude-api/shared/latency-optimization/latency_probe.py",
+   "explicacao": "A ferramenta de medição lê a chave da Anthropic guardada no ambiente e manda ela no pedido para a API, junto com o conteúdo capturado que será repetido. O próprio texto diz que ela para se o endereço não for o da Anthropic ou o definido pelo usuário, e que a chave não é impressa.",
+   "linha": 14,
+   "o_que_fazer": "Conferir o endereço de destino e o conteúdo da captura antes de autorizar o envio.",
+   "peso": "alto",
+   "tipo": "lê chave do ambiente e envia para a API",
+   "trecho": "ANTHROPIC_API_KEY (sent as x-api-key) or ANTHROPIC_AUTH_TOKEN (sent as \"Authorization: Bearer",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/claude-api/shared/user-profiles/profile_check.py",
+   "explicacao": "A ferramenta de conferência de perfil roda uma linha de comando no shell, com o ambiente inteiro passado adiante. É poder de execução completo sobre a conta do usuário.",
+   "linha": 976,
+   "o_que_fazer": "Só rodar com linha de comando escrita e conferida por você.",
+   "peso": "medio",
+   "tipo": "executa comando vindo de texto no shell",
+   "trecho": "child = subprocess.Popen(line, shell=True, env=env, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/docx/scripts/office/soffice.py",
+   "explicacao": "Quando o ambiente bloqueia o socket local, o script escreve código em C, compila uma biblioteca e carrega ela no LibreOffice para contornar o bloqueio. O mesmo arquivo se repete nas skills de planilha e apresentação.",
+   "linha": 153,
+   "o_que_fazer": "Rodar só em ambiente onde esse contorno seja aceito e conferir o código em C embutido.",
+   "peso": "medio",
+   "tipo": "compila código nativo e carrega no LibreOffice",
+   "trecho": "[\"gcc\", \"-shared\", \"-fPIC\", \"-o\", str(_SHIM_SO), str(src), \"-ldl\"],",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/skill-creator/scripts/run_eval.py",
+   "explicacao": "A avaliação de skill chama o Claude Code em outro processo passando todas as variáveis do ambiente, menos uma. Se houver chave guardada no ambiente, ela vai junto para o processo filho.",
+   "linha": 83,
+   "o_que_fazer": "Limpar chaves do ambiente antes de rodar a avaliação, se não forem necessárias.",
+   "peso": "medio",
+   "tipo": "passa o ambiente inteiro para outro processo",
+   "trecho": "env = {k: v for k, v in os.environ.items() if k != \"CLAUDECODE\"}",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/web-artifacts-builder/scripts/bundle-artifact.sh",
+   "explicacao": "Antes de montar o artefato, o script apaga a pasta dist e o arquivo bundle.html da pasta atual, sem perguntar. Rodado na pasta errada, apaga o que tiver esses nomes ali.",
+   "linha": 36,
+   "o_que_fazer": "Rodar só dentro da pasta do projeto criado para isso.",
+   "peso": "medio",
+   "tipo": "apaga pasta e arquivo na limpeza da montagem",
+   "trecho": "rm -rf dist bundle.html",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/mcp-builder/scripts/connections.py",
+   "explicacao": "A ferramenta de avaliação de servidor MCP conecta no endereço informado e manda os cabeçalhos recebidos, que podem levar chave de acesso. O destino é quem chama que escolhe.",
+   "linha": 97,
+   "o_que_fazer": "Só informar endereço e chave de servidor que você conhece.",
+   "peso": "medio",
+   "tipo": "conecta em servidor remoto com cabeçalhos de acesso",
+   "trecho": "return sse_client(url=self.url, headers=self.headers)",
+   "prova": "confere"
+  }
+ ],
+ "veredito": "AMARELO",
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

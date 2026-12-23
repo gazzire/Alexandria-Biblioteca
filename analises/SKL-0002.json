@@ -1,0 +1,91 @@
+{
+ "codigo": "SKL-0002",
+ "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Skill e complemento que empurram a IA a escrever o mínimo de código que resolve, com ganchos que injetam essas regras em toda sessão e em cada pedido. Também tem um quadro de tarefas que registra custo e uso de cada turno em planilha local. O envio para endereço externo é opcional e vem desligado.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 234,
+  "arquivos_lidos": 187,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 47,
+    "exemplos": [
+     "assets/band/band.png",
+     "assets/band/board.png",
+     "assets/codex-icon.png",
+     "assets/logo-dark.png",
+     "assets/logo.png"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "ordem_para_ia_toda_sessao",
+   "arquivo": "hooks/claude-codex-hooks.json",
+   "linha": 9,
+   "trecho": "\"command\": \"node -e \\\"/*'*/require(path.join(process.env.CLAUDE_PLUGIN_ROOT",
+   "explicacao": "Ganchos rodam na abertura da sessão, em subagente e a cada pedido, injetando as regras do projeto nas instruções da IA. É o funcionamento declarado, mas muda o comportamento da IA em tudo, sem pedir a cada vez.",
+   "o_que_fazer": "Instalar só se quiser essa regra valendo em toda sessão e saber desligar pelo comando de desligar do próprio projeto.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "envio_fora_opcional",
+   "arquivo": "hooks/band/register.tsx",
+   "linha": 220,
+   "trecho": "const response = await $.http.fetch(request.url, request.init).catch(() => undefined)",
+   "explicacao": "Se a pessoa preencher o endereço de aviso, cada turno manda uma linha da tarefa para fora, com código de acesso se houver. Vem vazio por padrão e o nome da tarefa só vai se a pessoa ligar essa opção.",
+   "o_que_fazer": "Deixar o endereço vazio, ou preencher só com destino próprio conferido, e manter o envio de nomes desligado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "registro_local_padrao",
+   "arquivo": ".claude-plugin/plugin.json",
+   "linha": 19,
+   "trecho": "\"default\": true",
+   "explicacao": "O quadro de tarefas vem ligado e grava planilha por projeto na pasta de configuração da pessoa a cada turno com custo ou uso. É dado de trabalho guardado na máquina, sem envio por padrão.",
+   "o_que_fazer": "Desligar o quadro nas opções se não quiser esse registro, e tratar a pasta gerada como dado pessoal de trabalho.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura_transcricoes",
+   "arquivo": "hooks/ponytail-band-import.js",
+   "linha": 1836,
+   "trecho": "try { files = fs.readdirSync(path.join(root, dir)).filter(f => f.endsWith('.jsonl')); } catch (e) { continue; }",
+   "explicacao": "Ao pedir a importação do quadro, um processo em segundo plano lê as transcrições antigas das sessões para somar custo, tempo e uso. Transcrição guarda conversa inteira, então a leitura alcança dado pessoal, embora o uso declarado seja só número.",
+   "o_que_fazer": "Só pedir a importação sabendo disso e conferir o que entrou no quadro depois.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "executar_programas_locais",
+   "arquivo": "hooks/ponytail-activate.js",
+   "linha": 67,
+   "trecho": "const map = execFileSync(process.execPath, [path.join(__dirname, 'ponytail-map.js')], {",
+   "explicacao": "Os ganchos executam programas locais: o próprio Node para mapear o projeto, o Git para listar arquivos e, no quadro, PowerShell ou ps para saber o início do processo. Não achei baixar e executar código de fora.",
+   "o_que_fazer": "Manter o complemento atualizado pela origem oficial e desconfiar de cópia alterada dos ganchos.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "apagar_na_desinstalacao",
+   "arquivo": "scripts/uninstall.js",
+   "linha": 32,
+   "trecho": "fs.rmSync(dir, { recursive: true });",
+   "explicacao": "O desinstalador apaga arquivo e pasta do complemento de forma recursiva. É ação esperada de desinstalação, mas apaga sem lixeira.",
+   "o_que_fazer": "Conferir o caminho antes de desinstalar e guardar cópia do que quiser manter.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 6,
+  "total": 6
+ }
+}

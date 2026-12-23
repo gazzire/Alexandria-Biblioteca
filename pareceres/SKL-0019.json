@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/adaptyv/SKILL.md",
+    51,
+    "uv pip install \"git+https://github.com/adaptyvbio/adaptyv-sdk.git@cdf207819ed5a58e0c127453626d2bce125c8064\""
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/labarchive-integration/SKILL.md",
+    183,
+    "use <U+0060>verify=False<U+0060>."
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/optimize-for-gpu/references/cucim.md",
+    46,
+    "uv add --extra-index-url=https://pypi.nvidia.com \"cucim-cu12==26.8.*\"    # For CUDA 12.x"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/pi-agent/references/packages.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/adaptyv/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/geopandas/references/visualization.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/markitdown/references/security.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/labarchive-integration/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/optimize-for-gpu/references/cucim.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/autoskill/scripts/run.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/paperclip/references/installation.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/database-lookup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/generate_skill_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/autoskill/scripts/backends.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "skills/13c-metabolic-flux/assets/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/biopython/references/alignment.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/histolab/references/typical_workflows.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/iso-standards-readiness/assets/templates/procedures/document-control-procedure-template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/pi-agent/references/packages.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/benchling-integration/references/authentication.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/dnanexus-integration/scripts/validate_dxapp.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/autoskill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/aeon/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/paperclip/references/repos-and-workspace.md"
+   ]
+  ],
+  "cobertura": [
+   2028,
+   2780
+  ]
+ }
+]

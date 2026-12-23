@@ -1,0 +1,191 @@
+[
+ {
+  "commit": "f6215202fad9f4d826590b776f239c9221760b8e",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "packages/omo-codex/plugin/AGENTS.md",
+    41,
+    "- Stage only the files you changed; no <U+0060>git add -A<U+0060> or <U+0060>git add .<U+0060>. No <U+0060>git commit --no-verify<U+0060>, no force pushes, and "
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/omo-senpi/scripts/qa/session-dag-selector-pty.mjs",
+    45,
+    "terminal = pty.spawn("
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/openclaw-core/src/reply-listener-telegram.ts",
+    40,
+    "const url = <U+0060>https://api.telegram.org/bot${replyListener.telegramBotToken}/getUpdates?offset=${offset}&timeout=0<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "packages/shared-skills/skills/lsp-setup/SKILL.md",
+    148,
+    "Run with [Bun](https://bun.sh): <U+0060>curl -fsSL https://bun.sh/install | bash<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/omo-senpi/scripts/qa/session-dag-selector-pty.mjs"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "packages/shared-skills/skills/lsp-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/openclaw-core/src/reply-listener-telegram.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/omo-senpi/skills/ultrawork/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "packages/omo-codex/plugin/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/codex-qa/scripts/lib/common.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/get-worker/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/commands"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/get-worker/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/memory-core/src/reflection/completion-links.test-support.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/skills-loader-core/src/shared/shell-env.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/codex-qa/scripts/lib/common.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/account-core/src/device-invite.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/operator-darwin-services.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/web/lib/og/omo-logo.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/codex-qa/scripts/lsp-e2e.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/shared-skills/skills/ultimate-browsing/engine/content_safety.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/device-service-core/src/cold-wake/readback.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/lsp-core/src/tools/install-decision.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/shared-skills/skills/ultimate-browsing/scripts/cookie_paths.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/account-core/src/keychain-helper/owner-marker.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/shared-skills/skills/ultimate-browsing/engine/content_safety.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/senpi-task/src/runners/rpc-host/__fixtures__/fake-host-transport.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/omo-computer-backend-macos/probes/sp-t-gui-leg.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/device-service-core/src/local-api/powershell.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/omo-senpi/src/components/memory/kibitzer/tools/test-support.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   7423,
+   17805
+  ]
+ }
+]

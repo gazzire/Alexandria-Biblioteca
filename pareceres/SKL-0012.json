@@ -1,0 +1,153 @@
+[
+ {
+  "commit": "bbbdcc62ebb025d089e1a3fcf8dc863130cc201d",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    255,
+    "<U+0060>modes/_headless.md<U+0060> has the headless command for each CLI, the headless worker permissions rule (#2876) and report-number reservation for paralle"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "modes/intake.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "web/scripts/web-service.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "batch/jd-rescue.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".antigravitycli/skills/career-ops/SKILL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dashboard/internal/data/testdata/pending-parity.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "analyze-patterns.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/manifesto-guestbook.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/depends-on.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/career-ops/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ollama-eval.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "web/scripts/install-scan-schedule.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "contacts.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "posting-guard.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "panelist-roles.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "openai-eval.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "lib/untrusted-input.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "plugins/_engine.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "doctor.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "batch-tailor.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "batch/batch-runner.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "learn.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2398,
+   6177
+  ]
+ }
+]

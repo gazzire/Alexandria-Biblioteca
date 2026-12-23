@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/code-review-and-quality/references/shared/security-checklist.md",
+    185,
+    "Authoritative checks: [npm install-scripts](https://docs.npmjs.com/cli/v11/commands/npm-install-scripts/), [install policy](https://docs.npmjs.com/cli/v11/comma"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/constraint-driven-development/SKILL.md",
+    294,
+    "- Slow checks landed in the edit loop and someone has started passing <U+0060>--no-verify<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/code-review-and-quality/references/shared/security-checklist.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/constraint-driven-development/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/browser-testing-with-devtools/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hooks/sdd-cache-test.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".opencode/skills"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "hooks/sdd-cache-test.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "hooks/sdd-cache-post.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit-a11y-test.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/browser-testing-with-devtools/SKILL.md"
+   ]
+  ]
+ }
+]

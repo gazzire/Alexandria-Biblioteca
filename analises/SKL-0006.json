@@ -1,0 +1,118 @@
+{
+ "codigo": "SKL-0006",
+ "commit": "3c761b60f7ef4c27c8254692b7138b63ff9a90df",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Habilidade de desenho para agentes de código, com comandos para criar, criticar e arrumar telas. Um motor em Rust faz as conferências e pode abrir o navegador local para olhar a página. Conta e extensão de navegador são partes separadas e opcionais.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 5332,
+  "arquivos_lidos": 5279,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 52,
+    "exemplos": [
+     "crates/comp/tests/fixtures/build_flat.png",
+     "crates/comp/tests/fixtures/build_recolor.png",
+     "crates/comp/tests/fixtures/build_shift.png",
+     "crates/comp/tests/fixtures/comp-copy/detailed-reference.png",
+     "crates/comp/tests/fixtures/comp-copy/detailed-transformed.png"
+    ]
+   },
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 1,
+    "exemplos": [
+     "crates/live/assets/detect-antipatterns-browser.js"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "baixar_e_executar_binario",
+   "arquivo": "cli/bin/cli.js",
+   "linha": 94,
+   "trecho": "const res = await fetch(URL, { redirect: 'follow' });",
+   "explicacao": "Se o motor não estiver na máquina, ele baixa um programa pronto do GitHub e depois o roda com a permissão do usuário. Antes de gravar, ele confere a soma sha256 contra a lista que vem no pacote e recusa se faltar ou não bater, o que reduz troca no caminho, mas o programa baixado continua tendo poder total na conta do usuário.",
+   "o_que_fazer": "Usar só a versão conferida neste commit, não trocar o endereço de descarga por variável de ambiente e tratar a primeira execução como instalação de programa.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "permissao_ampla_extensao",
+   "arquivo": "extension/manifest.json",
+   "linha": 23,
+   "trecho": "\"<all_urls>\"",
+   "explicacao": "A extensão pede acesso a todos os endereços, junto com depurador, abas, downloads, identidade e conversa com programa local. Com isso ela pode olhar e mexer em páginas abertas, inclusive páginas com login.",
+   "o_que_fazer": "Não instalar a extensão junto com a habilidade sem necessidade; se instalar, usar em navegador ou perfil separado, sem contas pessoais.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "gancho_automatico",
+   "arquivo": "plugin/hooks/hooks.json",
+   "linha": 20,
+   "trecho": "\"PostToolUse\": [",
+   "explicacao": "O complemento roda o motor sozinho no começo da sessão, depois de cada edição e no fim do turno. Isso quer dizer execução repetida sem a pessoa chamar o comando na hora.",
+   "o_que_fazer": "Conferir os ganchos depois de instalar e desligar os que não forem queridos; revisar de novo a cada atualização.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "envio_de_arquivo_do_projeto",
+   "arquivo": "crates/account/src/design_sync.rs",
+   "linha": 2,
+   "trecho": "//! `design` switch is on sends the repository's DESIGN.md and its sidecar when they changed.",
+   "explicacao": "Com login feito e a chave de envio ligada, o conteúdo do DESIGN.md e do arquivo ao lado vai para o serviço da conta depois de uma varredura completa. Há pergunta uma vez quando ainda não decidiu, e desligar o rastreio ou rodar em integração contínua barra o envio.",
+   "o_que_fazer": "Não fazer login nem ligar o envio em projeto com material que não pode sair; deixar o rastreio desligado nesses projetos.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "chave_para_endereco_trocavel",
+   "arquivo": "crates/context/src/generate_image.rs",
+   "linha": 328,
+   "trecho": "env.get(\"OPENAI_BASE_URL\")",
+   "explicacao": "Para gerar imagem, ele lê a chave da OpenAI do ambiente e manda a chave para o endereço padrão ou para o endereço que estiver nessa variável. Se a variável apontar para outro lugar, a chave vai para esse outro lugar.",
+   "o_que_fazer": "Conferir essa variável antes de gerar imagem e nunca deixar endereço de terceiro nela com a chave verdadeira.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "ferramenta_liberada_ampla",
+   "arquivo": "skill/SKILL.src.md",
+   "linha": 8,
+   "trecho": "- Bash(npx impeccable *)",
+   "explicacao": "A habilidade libera o agente a rodar qualquer subcomando desse programa sem pedir de novo, e o caminho com npx pode baixar pacote da rede.",
+   "o_que_fazer": "Preferir a cópia local já conferida e olhar o comando quando o agente for usar verbo novo, como login, instalação ou modo ao vivo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "token_da_conta_no_disco",
+   "arquivo": "crates/account/src/store.rs",
+   "linha": 8,
+   "trecho": "Credential Manager), otherwise a private file (`credentials.json`, 0600",
+   "explicacao": "O passe da conta fica no cofre do sistema ou em arquivo fechado só para o dono. Mesmo assim, qualquer programa rodando como o mesmo usuário pode ler o arquivo quando ele é usado.",
+   "o_que_fazer": "Fazer login só em máquina pessoal e sair da conta quando parar de usar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura_parcial",
+   "arquivo": "crates/live/assets/detect-antipatterns-browser.js",
+   "linha": 1,
+   "trecho": "arquivo maior que 2 MB, fora da leitura da varredura",
+   "explicacao": "Um arquivo grande de navegador e os arquivos binários não foram lidos pela varredura, então esta análise não cobre tudo. Por isso o veredito não é verde.",
+   "o_que_fazer": "Tratar como poder sensível até esse arquivo ser lido por partes em outra passada.",
+   "prova": "trecho não encontrado"
+  }
+ ],
+ "conferencia": {
+  "confere": 7,
+  "total": 8
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "codigo": "MCP-0407",
+ "commit": "099d7e893e5058b7012babecdb50343047e84419",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Servidor MCP que deixa a IA rodar comandos, mover arquivos, consultar banco e abrir túneis em servidores por SSH. Guarda senhas e chaves dos servidores cadastrados, com cofre cifrado e painel local de aprovação opcional. É poder de shell remoto completo nas máquinas que a pessoa cadastrar.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 444,
+  "arquivos_lidos": 415,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 29,
+    "exemplos": [
+     "brand/logo-400.png",
+     "desktop/electron/resources/icon.png",
+     "desktop/electron/resources/trayTemplate.png",
+     "desktop/electron/resources/trayTemplate@2x.png",
+     "docs/images/control-plane-dark.gif"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "acesso_remoto_comando",
+   "arquivo": "src/ssh-manager.js",
+   "linha": 372,
+   "trecho": "this.client.exec(fullCommand, this.channelEnv(), (err, streamObj) => {",
+   "explicacao": "A IA executa comando livre no servidor cadastrado. Por padrão o modo é sem restrição e a aprovação humana é opcional, então comando errado ou ordem escondida vinda de fora roda direto.",
+   "o_que_fazer": "Cadastrar só servidor de teste ou usar modo somente leitura ou restrito, com aprovação ligada, antes de qualquer uso real.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "permissao_ampla_sudo",
+   "arquivo": "src/index.js",
+   "linha": 2643,
+   "trecho": "fullCommand = `sudo -S -k -p '' ${command.replace(/^sudo /, '')}`;",
+   "explicacao": "Ferramenta própria roda comando como administrador no servidor, usando a senha de sudo guardada. Quem manda no comando manda na máquina inteira.",
+   "o_que_fazer": "Não guardar senha de sudo nem liberar essa ferramenta sem aprovação humana por comando.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "leitura_chaves_senhas",
+   "arquivo": "src/ssh-manager.js",
+   "linha": 208,
+   "trecho": "connConfig.privateKey = fs.readFileSync(resolvedKeyPath);",
+   "explicacao": "Lê a chave privada SSH do caminho cadastrado e também trabalha com senha, frase da chave e senha de sudo, no arquivo de configuração ou no cofre cifrado. Não achei envio dessas chaves para fora além da conexão com o próprio servidor.",
+   "o_que_fazer": "Usar chave própria só para isso, com permissão mínima no servidor, e nunca a chave pessoal principal.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "tunel_remoto",
+   "arquivo": "src/tunnel-manager.js",
+   "linha": 211,
+   "trecho": "this.ssh.forwardIn(remoteHost, remotePort, (err) => {",
+   "explicacao": "Abre túnel que expõe serviço local para o lado do servidor, além de túnel local e proxy. Porta aberta errada expõe a máquina da pessoa.",
+   "o_que_fazer": "Só abrir túnel com endereço e porta conferidos e fechar logo depois do uso.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "baixar_e_instalar",
+   "arquivo": "src/desktop-install.js",
+   "linha": 709,
+   "trecho": "const result = await run('sudo', ['apt-get', 'install', '-y', file], { stdio: 'inherit' });",
+   "explicacao": "Baixa o aplicativo de mesa das versões oficiais no GitHub, confere tamanho e soma de conferência, e instala, no Linux pedindo sudo. Baixar e instalar é ação real, embora conferida.",
+   "o_que_fazer": "Instalar o aplicativo de mesa só por decisão própria, conferindo a origem, e não deixar a IA disparar isso.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "apagar_local_painel",
+   "arquivo": "src/control-plane.js",
+   "linha": 2053,
+   "trecho": "else if (kind === 'delete') fs.rmSync(path.resolve(String(payload.path)), { recursive: Boolean(payload.isDirectory), force: false });",
+   "explicacao": "O painel local, protegido por código na ligação e só na própria máquina, cria, renomeia e apaga arquivo e pasta local pelo caminho recebido. Se o código da ligação vazar, vira porta para apagar.",
+   "o_que_fazer": "Não compartilhar a ligação do painel e fechar o painel quando não estiver usando.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "hook_comando_local",
+   "arquivo": "src/hooks-system.js",
+   "linha": 471,
+   "trecho": "const { stdout, stderr } = await execAsync(command, { env });",
+   "explicacao": "Ganchos configurados pela pessoa podem rodar comando de shell na própria máquina ou no servidor antes e depois das ações. O padrão de fábrica só escreve registro, mas perfil ou configuração pode ligar comando.",
+   "o_que_fazer": "Conferir os ganchos e o perfil ativos antes de usar e não importar configuração de terceiros sem ler.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "script_instalacao",
+   "arquivo": "cli/install.sh",
+   "linha": 69,
+   "trecho": "rm -rf \"$CLI_HOME\"",
+   "explicacao": "O instalador manual apaga a pasta anterior da ferramenta na casa da pessoa, copia os arquivos e cria ligação em pasta do sistema, com sudo se faltar permissão. É ação de instalação declarada, não escondida.",
+   "o_que_fazer": "Rodar instalador só lendo antes e preferir instalação sem sudo, em pasta da própria pessoa.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

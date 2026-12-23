@@ -1,0 +1,68 @@
+[
+ {
+  "commit": "dbe0183e0a6aedd34db44ec1bcd9a458644e6b62",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/development-workflows-research-agent.md",
+    19,
+    "permissionMode: bypassPermissions"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "best-practice/claude-settings.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/development-workflows-research-agent.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "video-studio/engine/build.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "best-practice/claude-settings.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "tutorial/day0/linux.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/scripts/hooks.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "!/root/boris-slider.psd"
+   ]
+  ],
+  "cobertura": [
+   197,
+   466
+  ]
+ }
+]

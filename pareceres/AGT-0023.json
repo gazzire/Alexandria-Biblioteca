@@ -1,0 +1,191 @@
+[
+ {
+  "commit": "64c63b17dd4e060f3cb8dbc69d5476f9439329d1",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/app/gateway/routers/mcp.py",
+    260,
+    "\"--extra-index-url\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "backend/scripts/benchmark/context_snapshot/grading.py",
+    87,
+    "exec(compile(tree, \"synthetic-artifact.py\", \"exec\"), namespace)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/doctor.py",
+    296,
+    "scope = dict(os.environ if inherited is None else inherited)"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/public/vercel-deploy/scripts/deploy.sh",
+    265,
+    "RESPONSE=$(curl -s -X POST \"$DEPLOY_ENDPOINT\" -F \"file=@$TARBALL\" -F \"framework=$FRAMEWORK\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/doctor.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/public/vercel-deploy/scripts/deploy.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/doctor.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/packages/harness/deerflow/community/browser_automation/session.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "backend/scripts/benchmark/context_snapshot/grading.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "backend/packages/harness/deerflow/subagents/context_snapshot.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/app/gateway/routers/mcp.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "backend/packages/harness/deerflow/agents/middlewares/sandbox_audit_middleware.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/app/channels/discord.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/packages/harness/deerflow/guardrails/typesafe.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "backend/packages/harness/deerflow/agents/middlewares/sandbox_audit_middleware.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/packages/harness/deerflow/skills/skillscan/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/public/claude-to-deerflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/packages/harness/deerflow/tui/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/channels/wechat.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/app/channels/dingtalk.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "backend/app/channels/telegram.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/skill-review-waivers.v1.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/packages/harness/deerflow/approvals/reviewer.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "backend/packages/harness/deerflow/utils/file_outline.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/packages/harness/deerflow/agents/middlewares/input_sanitization_middleware.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/packages/harness/deerflow/skills/export.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "backend/packages/harness/deerflow/agents/middlewares/sandbox_audit_middleware.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/packages/harness/deerflow/agents/task_continuity/archive.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "backend/packages/harness/deerflow/subagents/report_contract.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "backend/packages/harness/deerflow/skills/skillscan/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/packages/harness/deerflow/community/boxd_sandbox/boxd_sandbox_provider.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/packages/harness/deerflow/extensions/manager.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/packages/harness/deerflow/agents/middlewares/sandbox_audit_middleware.py"
+   ]
+  ],
+  "cobertura": [
+   2255,
+   4810
+  ]
+ }
+]

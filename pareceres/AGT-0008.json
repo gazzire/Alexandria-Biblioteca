@@ -1,0 +1,86 @@
+[
+ {
+  "commit": "2229fd5871a460d383406b889fe3ba1f7108a418",
+  "data": "2026-12-23",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "graphify/__main__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "graphify/cache.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "graphify/install.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "graphify/extractors/bash.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-management.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "graphify/llm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "graphify/__main__.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "graphify/extractors/fortran.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "worked/httpx/raw/auth.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "graphify/detect.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "graphify/exporters/graphdb.py"
+   ]
+  ],
+  "cobertura": [
+   483,
+   1468
+  ]
+ }
+]

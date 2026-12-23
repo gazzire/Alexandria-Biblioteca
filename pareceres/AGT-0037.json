@@ -1,0 +1,128 @@
+[
+ {
+  "commit": "37d9d984683e014a17c01751baf391dbe2933eec",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deeptutor/runtime/launcher.py",
+    52,
+    "raw = str(os.environ.get(env_name, \"\")).strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deeptutor/runtime/launcher.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deeptutor/runtime/launcher.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "deeptutor/agents/loop/prompt_blocks.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deeptutor/agents/video_lesson/layout_check.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "deeptutor/services/skill/spec.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "deeptutor/runtime/agentic/labels.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/bundles.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/maintainer-commands.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/platforms/linux-x64/package.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "eduhub/skills/NoxsMedia/explain-it-back/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "eduhub/skills/registry.official.deeptutor/clawhub-study/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "deeptutor/reading/catalog_store.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "deeptutor/runtime/launcher.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "deeptutor/services/llm/openai_http_client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "deeptutor/services/subagent/config.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/deeptutor-cli/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2664,
+   6068
+  ]
+ }
+]

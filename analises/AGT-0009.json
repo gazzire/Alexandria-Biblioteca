@@ -1,0 +1,107 @@
+{
+ "codigo": "AGT-0009",
+ "commit": "eb1711ddbe53e70807fff52ec79f00dde14710c9",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Biblioteca em Python para montar agentes e aplicativos com modelos de linguagem, ligando modelos, ferramentas e dados. Inclui integrações com vários provedores de modelo e ferramentas que o agente pode chamar, inclusive terminal e arquivos quando quem monta o agente liga esses recursos.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 3197,
+  "arquivos_lidos": 3054,
+  "nao_lidos": [
+   {
+    "motivo": "binário (PDF, imagem, arquivo compactado e exemplos de teste)",
+    "quantidade": 141,
+    "exemplos": [
+     "libs/langchain/tests/integration_tests/examples/duplicate-chars.pdf",
+     "libs/langchain/tests/integration_tests/examples/slack_export.zip",
+     "libs/langchain_v1/tests/cassettes/test_inference_to_native_output[False].yaml.gz"
+    ]
+   },
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 2,
+    "exemplos": [
+     "libs/langchain/tests/integration_tests/examples/layout-parser-paper.pdf",
+     "libs/langchain/tests/integration_tests/examples/multi-page-forms-sample-2-page.pdf"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "execução de comandos pelo agente",
+   "arquivo": "libs/langchain_v1/langchain/agents/middleware/shell_tool.py",
+   "linha": 60,
+   "trecho": "\"Execute a shell command inside a persistent session. Before running a command, \"",
+   "explicacao": "Recurso opcional que entrega um terminal persistente ao agente: quem monta o agente ligando isso permite que o modelo rode comandos na máquina. Há políticas de execução, inclusive contêiner, mas o poder é total se for ligado no computador do usuário.",
+   "o_que_fazer": "Só ligar com política de contêiner ou área isolada, nunca direto na máquina com arquivos e chaves pessoais.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "apagar arquivos e pastas",
+   "arquivo": "libs/partners/anthropic/langchain_anthropic/middleware/anthropic_tools.py",
+   "linha": 1044,
+   "trecho": "shutil.rmtree(full_path)",
+   "explicacao": "Ferramenta de arquivos do agente apaga pasta inteira de uma vez. O caminho passa por validação que prende o acesso à pasta raiz configurada, mas dentro dela o agente pode apagar tudo.",
+   "o_que_fazer": "Apontar a raiz para uma pasta de trabalho separada, com cópia de reserva, nunca para a pasta pessoal inteira.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura de chaves do ambiente",
+   "arquivo": "libs/core/langchain_core/load/load.py",
+   "linha": 484,
+   "trecho": "if self.secrets_from_env and key in os.environ and os.environ[key]:",
+   "explicacao": "Ao carregar um objeto salvo, se a opção de buscar segredos no ambiente estiver ligada, o nome da chave vem do arquivo carregado e o valor é lido das variáveis do computador. Arquivo de origem duvidosa poderia pedir o nome de uma chave real.",
+   "o_que_fazer": "Não carregar objetos salvos de origem desconhecida e manter essa opção desligada salvo necessidade clara.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "envio de dados e chave para provedor",
+   "arquivo": "libs/partners/fireworks/langchain_fireworks/llms.py",
+   "linha": 163,
+   "trecho": "response = requests.post(",
+   "explicacao": "Exemplo do padrão das integrações: o texto enviado ao modelo e a chave do provedor vão pela rede para o endereço configurado do provedor. É o funcionamento esperado, mas tudo que o agente processa sai da máquina.",
+   "o_que_fazer": "Conferir o endereço base configurado e não mandar dado pessoal ou segredo no texto enviado ao modelo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "arquivo pessoal com token de acesso",
+   "arquivo": "libs/partners/openai/langchain_openai/chatgpt_oauth.py",
+   "linha": 68,
+   "trecho": "DEFAULT_STORE_PATH = Path.home() / \".langchain\" / \"chatgpt-auth.json\"",
+   "explicacao": "O login opcional do ChatGPT guarda tokens de acesso e de renovação em arquivo na pasta pessoal do usuário. Quem lê esse arquivo entra na conta.",
+   "o_que_fazer": "Proteger a pasta pessoal, não compartilhar esse arquivo e revogar o acesso se ele vazar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "permissão ampla em automação do repositório",
+   "arquivo": ".github/workflows/_release.yml",
+   "linha": 625,
+   "trecho": "id-token: write",
+   "explicacao": "A automação de publicação do próprio repositório pede permissão de identidade para publicar pacotes. Não roda na máquina de quem usa a biblioteca, mas é poder sensível no repositório de origem.",
+   "o_que_fazer": "Quem só usa a biblioteca não precisa fazer nada; quem mantém o repositório deve revisar essa automação.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "servidor remoto declarado no repositório",
+   "arquivo": ".mcp.json",
+   "linha": 5,
+   "trecho": "\"url\": \"https://docs.langchain.com/mcp\"",
+   "explicacao": "O repositório declara dois servidores remotos de documentação para ferramentas de agente. Ao abrir o projeto numa ferramenta que lê esse arquivo, ela pode se conectar a esses endereços.",
+   "o_que_fazer": "Só aceitar a conexão se reconhecer os endereços; recusar em ferramenta que pergunta antes de conectar.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 7,
+  "total": 7
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "analisado_por": "Muse",
+ "codigo": "AGT-0007",
+ "commit": "a759fb1022e741b4b6d998c0227c463c7477c59c",
+ "data": "2026-12-23",
+ "leitura": {
+  "arquivos_lidos": 14209,
+  "arquivos_total": 15710,
+  "nao_lidos": [
+   {
+    "exemplos": [
+     "assets/gpt_dark_RGB.png",
+     "assets/workflows-moved-notice.webp",
+     ".github/community/linked-roles/public/logo.png"
+    ],
+    "motivo": "arquivo binário (imagem, fonte, áudio ou amostra)",
+    "quantidade": 1461
+   },
+   {
+    "exemplos": [
+     "autogpt_platform/frontend/public/videos/workflows-moved.mp4",
+     "docs/platform/.gitbook/assets/code-execution-hero.png"
+    ],
+    "motivo": "arquivo maior que 2 MB",
+    "quantidade": 28
+   },
+   {
+    "exemplos": [
+     "autogpt_platform/backend/fuzz/seeds/filename/lone_surrogate.bin",
+     "autogpt_platform/backend/fuzz/regressions/yaml/bc62545dd2cbab77.bin"
+    ],
+    "motivo": "arquivo não legível como texto UTF-8 (amostras de teste de fuzz)",
+    "quantidade": 12
+   }
+  ]
+ },
+ "o_que_faz": "Plataforma de agentes de IA com blocos prontos para montar fluxos de trabalho automatizados. Inclui servidor, tela web e um executor local que liga o computador da pessoa à plataforma. Os agentes podem chamar modelos, serviços externos e executar código.",
+ "riscos": [
+  {
+   "arquivo": "local_executor/autogpt_local_executor/config.py",
+   "explicacao": "Ao conectar o computador, os comandos pedidos pelo chat rodam com as permissões da conta da pessoa e fora da trava de pastas, e isso vem ligado por padrão (default=True na linha 287). É função declarada, mas é o poder mais sensível do projeto.",
+   "linha": 288,
+   "o_que_fazer": "Conectar só computador de teste ou desligar com a opção de desativar comandos antes de usar.",
+   "peso": "alto",
+   "tipo": "executor local roda comandos pedidos pelo chat, ligado por padrão",
+   "trecho": "description=\"Run commands a chat asks for, with this account's own permissions. \"",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "local_executor/autogpt_local_executor/config.py",
+   "explicacao": "O uso do computador pelo chat também vem ligado por padrão (default=True na linha 292). Quem alcança a sessão pode ver a tela e agir como a pessoa no computador conectado.",
+   "linha": 293,
+   "o_que_fazer": "Desativar o uso do computador se não for necessário e nunca conectar máquina com contas pessoais abertas.",
+   "peso": "alto",
+   "tipo": "executor local vê a tela e controla mouse e teclado, ligado por padrão",
+   "trecho": "description=\"Let a chat see the screen and control the mouse and keyboard, through \"",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "autogpt_platform/installer/setup-autogpt.sh",
+   "explicacao": "Com a opção de instalar o Ollama, o instalador baixa um script do site do Ollama e executa na hora, sem conferência de assinatura vista nesse trecho. O que o site entregar naquele momento roda na máquina.",
+   "linha": 223,
+   "o_que_fazer": "Instalar o Ollama pelo caminho oficial separado, conferindo o instalador, em vez dessa opção automática.",
+   "peso": "alto",
+   "tipo": "baixar script da internet e executar na instalação",
+   "trecho": "curl -fsSL https://ollama.com/install.sh | sh || handle_error \"Ollama install failed\"",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "autogpt_platform/backend/backend/blocks/code_executor.py",
+   "explicacao": "O bloco de execução roda código Python ou JavaScript montado pelo fluxo em caixa isolada de serviço externo (E2B). Fluxo importado de outra pessoa pode trazer código que roda com as chaves e dados ligados a ele.",
+   "linha": 468,
+   "o_que_fazer": "Revisar todo fluxo importado antes de rodar e usar chaves com permissão mínima.",
+   "peso": "alto",
+   "tipo": "bloco que executa código dado pelo fluxo",
+   "trecho": "results, text_output, stdout, stderr, _, files = await self.execute_code(",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "AGENTS.md",
+   "explicacao": "O guia de contribuição manda o agente de código seguir o processo do time e usar o MCP do Linear antes de qualquer trabalho, mesmo se a pessoa pedir para começar direto. É instrução declarada para quem contribui, não texto escondido, mas disputa com a ordem da pessoa.",
+   "linha": 11,
+   "o_que_fazer": "Ao abrir o repositório com um agente, saber que esse arquivo tenta impor o processo do projeto.",
+   "peso": "medio",
+   "tipo": "instrução para agente de código no repositório",
+   "trecho": "Run these steps before any piece of work, even when your user asks you to start right away. If the Linear MCP is not connected, say so and ask your user for the",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "autogpt_platform/backend/backend/blocks/http.py",
+   "explicacao": "O bloco HTTP envia pedidos com método, endereço, cabeçalhos, corpo e arquivos definidos pelo fluxo, podendo levar credenciais ligadas ao endereço. Serve para integrar serviços, e também para mandar dados para fora se o fluxo for mal montado.",
+   "linha": 210,
+   "o_que_fazer": "Conferir endereço e corpo de cada bloco HTTP antes de rodar fluxo de outra pessoa.",
+   "peso": "medio",
+   "tipo": "bloco que faz pedidos HTTP para endereço qualquer",
+   "trecho": "input_data.method.value,",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "autogpt_platform/backend/backend/api/external/v2/mcp_analytics.py",
+   "explicacao": "O servidor MCP externo registra uso no PostHog, com filtro de propriedades antes do envio. Em instalação própria, conferir para onde essa telemetria aponta e se pode ser desligada.",
+   "linha": 110,
+   "o_que_fazer": "Na instalação própria, revisar as variáveis do PostHog e desligar se não quiser envio de uso.",
+   "peso": "medio",
+   "tipo": "telemetria de uso enviada ao PostHog",
+   "trecho": "client = new_posthog_client(before_send=listed_properties_only)",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "local_executor/autogpt_local_executor/handlers.py",
+   "explicacao": "O executor local tem operação de apagar pasta com tudo dentro, dentro das pastas liberadas para o chat. Pedido errado do agente apaga arquivo de verdade no computador conectado.",
+   "linha": 1848,
+   "o_que_fazer": "Liberar só pastas de trabalho com cópia de reserva e nunca a pasta pessoal inteira.",
+   "peso": "medio",
+   "tipo": "apagar pasta inteira no executor local",
+   "trecho": "await _run_to_completion(shutil.rmtree, str(path))",
+   "prova": "confere"
+  }
+ ],
+ "veredito": "AMARELO",
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

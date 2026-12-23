@@ -1,0 +1,575 @@
+[
+ {
+  "commit": "c2b761e6b59a08233e5fb8292a9ddd4cf64cbba2",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 2,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/dmux-workflows/SKILL.md",
+    25,
+    "**Install:** <U+0060>npm install -g dmux<U+0060> or see [github.com/standardagents/dmux](https://github.com/standardagents/dmux)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/tdd-workflow/SKILL.md",
+    33,
+    "- Require human review for shell commands, chained commands, and network installers; reject them when they are destructive or fetch-and-execute remote code. Exa"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "docs/ja-JP/skills/agentic-os/SKILL.md",
+    218,
+    "<!-- ~/Library/LaunchAgents/com.agentic.daily-sync.plist -->"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "docs/ja-JP/skills/gateguard/SKILL.md",
+    142,
+    "- **機密対象:** <U+0060>.env<U+0060>/<U+0060>.env.*<U+0060>、<U+0060>*.pem<U+0060>・<U+0060>*.key<U+0060>・<U+0060>*.p12<U+0060>・<U+0060>*.pfx<U+0060>、<U+0060>id_rsa*<"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "docs/ja-JP/skills/perl-security/SKILL.md",
+    178,
+    "open my $fh, $path;        # $pathが\"|rm -rf /\"なら、コマンドを実行!"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "docs/ja-JP/skills/safety-guard/SKILL.md",
+    33,
+    "- chmod 777"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "docs/ja-JP/skills/perl-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/tdd-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "tests/hooks/capsule-recorder.test.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tests/hooks/gateguard-fact-force.test.js"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "docs/ja-JP/skills/agentic-os/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/dmux-workflows/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "docs/ja-JP/skills/gateguard/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/tdd-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "docs/ja-JP/skills/safety-guard/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".antigravity-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verification-loop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/es/the-security-guide.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "ecc2/src/observability/mod.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "scripts/ci/check-spec-freshness.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/lib/control-pane-actions.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".opencode/MIGRATION.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "manifests/pi-core.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/build-pi-core.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/lib/shell-substitution.test.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/unified-memory/conformance.cjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/context-profiles/ai-corpus.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docs/ja-JP/skills/agent-payment-x402/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/scripts/ito-cli-bridge.test.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/fal-ai-media/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/scripts/release-announce.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/docs-governance/scripts/audit-docs.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/workflows/ecc-pro-security-roadmap.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".antigravity-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/ci/scan-supply-chain-iocs.js"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "skills/taste-application/scripts/requirements-live.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "commands/prp-prd.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "scripts/hooks/governance-capture.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/ito-baskets/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/ci/ito-baskets-skill.test.js"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".kiro/skills/django-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "docs/zh-CN/skills/llm-trading-agent-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/lib/session-manager.test.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/eval-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "docker/gateguard-effectiveness/lib.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "docker/context-profiles/ai-eval-lib.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "scripts/hooks/block-no-verify.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/lib/antigravity-cli-bootstrap.test.js"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ]
+  ]
+ },
+ {
+  "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/dmux-workflows/SKILL.md",
+    25,
+    "**Install:** <U+0060>npm install -g dmux<U+0060> or see [github.com/standardagents/dmux](https://github.com/standardagents/dmux)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/tdd-workflow/SKILL.md",
+    33,
+    "- Require human review for shell commands, chained commands, and network installers; reject them when they are destructive or fetch-and-execute remote code. Exa"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "docs/ja-JP/skills/agentic-os/SKILL.md",
+    218,
+    "<!-- ~/Library/LaunchAgents/com.agentic.daily-sync.plist -->"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "docs/ja-JP/skills/perl-security/SKILL.md",
+    178,
+    "open my $fh, $path;        # $pathが\"|rm -rf /\"なら、コマンドを実行!"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "docs/ja-JP/skills/safety-guard/SKILL.md",
+    33,
+    "- chmod 777"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "docs/ja-JP/skills/perl-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/tdd-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "tests/hooks/capsule-recorder.test.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tests/hooks/gateguard-fact-force.test.js"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "docs/ja-JP/skills/agentic-os/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/dmux-workflows/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/tdd-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "docs/ja-JP/skills/safety-guard/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".antigravity-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verification-loop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/es/the-security-guide.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "ecc2/src/observability/mod.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "scripts/ci/check-spec-freshness.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/lib/control-pane-actions.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".opencode/MIGRATION.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "manifests/pi-core.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/build-pi-core.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/lib/shell-substitution.test.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/unified-memory/conformance.cjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/context-profiles/ai-corpus.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docs/ja-JP/skills/agent-payment-x402/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/scripts/ito-cli-bridge.test.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/fal-ai-media/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/scripts/release-announce.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/docs-governance/scripts/audit-docs.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/workflows/ecc-pro-security-roadmap.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".antigravity-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/ci/scan-supply-chain-iocs.js"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "skills/taste-application/scripts/requirements-live.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "commands/prp-prd.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "docs/ja-JP/skills/gateguard/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "scripts/hooks/governance-capture.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/ito-baskets/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/ci/ito-baskets-skill.test.js"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".kiro/skills/django-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "tests/hooks/insaits-security-monitor.test.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "docs/zh-CN/skills/llm-trading-agent-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/lib/session-manager.test.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/eval-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "docker/gateguard-effectiveness/lib.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "docker/context-profiles/ai-eval-lib.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "scripts/hooks/block-no-verify.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/lib/antigravity-cli-bootstrap.test.js"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "skills/skill-comply/tests/test_runner.py"
+   ]
+  ]
+ }
+]

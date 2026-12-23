@@ -1,0 +1,93 @@
+[
+ {
+  "commit": "c9beff7a94e96fb305b37160ff6e1690f9787abf",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "lib/crewai/src/crewai/flow/runtime/_actions.py",
+    393,
+    "exec(compile(module, filename, \"exec\"), namespace)  # nosec B102 # noqa: S102"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "lib/crewai/src/crewai/a2a/auth/client_schemes.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "lib/crewai/src/crewai/flow/runtime/_actions.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/cli/src/crewai_cli/crew_run_tui.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docs-broken-links.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "lib/crewai/src/crewai/a2a/utils/agent_card_signing.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "lib/cli/src/crewai_cli/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/cli/src/crewai_cli/skills/main.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/crewai-core/src/crewai_core/auth/oauth2.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/agents-md-eval.yml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "lib/devtools/src/crewai_devtools/agents_md_items.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "lib/crewai-tools/src/crewai_tools/tools/mysql_search_tool/mysql_search_tool.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lib/cli/src/crewai_cli/deploy/validate.py"
+   ]
+  ],
+  "cobertura": [
+   1210,
+   56269
+  ]
+ }
+]

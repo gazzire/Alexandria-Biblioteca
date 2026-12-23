@@ -1,0 +1,33 @@
+name: Publicar pagina
+on:
+  push:
+    branches: [main]
+    paths: [alexandria.html, .github/workflows/pagina.yml]
+  workflow_run:
+    workflows: [Robo de Alexandria]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pagina
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Separar somente a pagina
+        run: mkdir publico && cp alexandria.html publico/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: publico
+      - id: deploy
+        uses: actions/deploy-pages@v4

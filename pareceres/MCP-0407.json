@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "099d7e893e5058b7012babecdb50343047e84419",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "desktop/electron/main.js",
+    129,
+    "const term = pty.spawn(file, args, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "desktop/electron/main.js"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/test-session-rewrite.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/portability.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "INSTALLATION.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "ui/src/lib/shell.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test-approval.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/backup-manager.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test-policy.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "debug/test-e2e-policy.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test-policy-spelling.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/capture-screenshots.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/demo-env.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/ssh-manager.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/backup-manager.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/policy.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test-policy-forms.js"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "scripts/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "brand/social-preview.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "cli/lib/config.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/smoke-desktop.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/setup-hooks.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test-approval.js"
+   ]
+  ]
+ }
+]

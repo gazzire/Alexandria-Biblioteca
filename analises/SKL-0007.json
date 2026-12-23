@@ -1,0 +1,79 @@
+{
+ "codigo": "SKL-0007",
+ "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "É um conjunto de 26 skills de engenharia para agente de código, cobrindo especificação, planejamento, construção, teste, revisão e entrega. Traz também comandos, agentes revisores, ganchos opcionais e scripts de conferência do próprio repositório. A maior parte é texto de instrução em Markdown.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 299,
+  "arquivos_lidos": 299,
+  "nao_lidos": []
+ },
+ "riscos": [
+  {
+   "peso": "medio",
+   "tipo": "baixar da internet e executar pacote",
+   "arquivo": "skills/accessibility-engineering/scripts/audit-a11y.sh",
+   "linha": 33,
+   "trecho": "if npx --yes \"@axe-core/cli@$AXE_VERSION\" \"$TARGET\" --dir \"$TEMP_DIR\" --save axe-report.json >&2; then",
+   "explicacao": "O script de acessibilidade usa npx --yes e baixa e executa @axe-core/cli e pa11y nas versões fixadas nas linhas 15 e 16, contra a URL ou arquivo indicado. Quem controla o pacote baixado executa código na máquina.",
+   "o_que_fazer": "Rodar só se aceitar baixar esses dois pacotes; conferir as versões fixadas antes.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "gancho opcional que injeta instrução na sessão",
+   "arquivo": "hooks/session-start.sh",
+   "linha": 3,
+   "trecho": "# Injects the using-agent-skills meta-skill into a new session.",
+   "explicacao": "Se a pessoa ligar o script no gancho SessionStart, ele injeta o texto da meta-skill using-agent-skills no começo de cada sessão. O plugin não liga esse gancho sozinho, segundo o próprio arquivo, linhas 5 a 8.",
+   "o_que_fazer": "Ligar só se quiser essa instrução em toda sessão; ler a meta-skill antes.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "gancho opcional que busca endereço fora e devolve conteúdo guardado ao agente",
+   "arquivo": "hooks/sdd-cache-pre.sh",
+   "linha": 102,
+   "trecho": "STATUS=$(curl -sI -o /dev/null -w \"%{http_code}\" \\",
+   "explicacao": "Se ligado manualmente, o gancho de cache faz pedido HEAD com curl ao endereço público https que o agente ia buscar e, em acerto, entrega ao agente o conteúdo guardado de busca anterior. Conteúdo de página guardado volta como contexto do agente, então página maliciosa buscada antes pode tentar influenciar a sessão seguinte.",
+   "o_que_fazer": "Não ligar esse cache, ou limpar .claude/sdd-cache/ ao trocar de projeto ou de assunto.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "gancho opcional que reescreve arquivo do projeto",
+   "arquivo": "hooks/simplify-ignore.sh",
+   "linha": 4,
+   "trecho": "# PreToolUse Read   → backs up file, replaces blocks with BLOCK_<hash> in-place",
+   "explicacao": "Se ligado manualmente, esse gancho guarda cópia do arquivo, troca blocos marcados por marcadores no próprio arquivo durante a sessão e restaura no fim. Se a sessão cair sem o gancho Stop, o arquivo fica com marcadores e a restauração é manual, como o guia hooks/SIMPLIFY-IGNORE.md avisa.",
+   "o_que_fazer": "Ligar só em projeto em controle de versão e conferir o arquivo antes de gravar no git.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "avaliação que roda agente com edição e terminal pré-aprovados",
+   "arquivo": "scripts/run-evals.js",
+   "linha": 53,
+   "trecho": "const EXECUTOR_TOOLS = 'Read,Glob,Grep,Edit,Write,Bash,WebFetch,WebSearch';",
+   "explicacao": "A ferramenta de avaliação do mantenedor roda o Claude em pasta descartável com edição aceita sem pergunta e ferramentas pré-aprovadas, incluindo terminal e busca na web. É uso opcional de quem mantém o repositório, não da instalação comum das skills.",
+   "o_que_fazer": "Não rodar a avaliação em pasta com trabalho real nem com segredo ao alcance.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "comando que implementa o plano inteiro após uma aprovação",
+   "arquivo": ".claude/commands/build.md",
+   "linha": 11,
+   "trecho": "- **`/build auto`** — generate the plan if needed, get a single approval, then implement *every* task without stopping between them.",
+   "explicacao": "O comando /build auto, após uma única aprovação do plano, manda o agente implementar todas as tarefas sem parar entre elas, com um commit por tarefa. Ele manda parar em passo arriscado ou irreversível, mas a autonomia entre tarefas é ampla.",
+   "o_que_fazer": "Usar o /build tarefa a tarefa, ou aprovar o plano inteiro só depois de ler cada tarefa.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 6,
+  "total": 6
+ }
+}

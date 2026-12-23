@@ -1,0 +1,132 @@
+{
+ "analisado_por": "Muse",
+ "codigo": "AGT-0006",
+ "commit": "057f60fcab902d5505e53c5eab7da09e2d6b1e05",
+ "data": "2026-12-23",
+ "leitura": {
+  "arquivos_lidos": 50372,
+  "arquivos_total": 50636,
+  "nao_lidos": [
+   {
+    "exemplos": [
+     "docs/assets/readme-hero.jpg",
+     "docs/assets/star-history.png",
+     "docs/assets/feature-wall/mobile-companion-app-showcase.gif",
+     "docs/assets/readme-features/bots.webp",
+     "docs/assets/readme-features/chat-or-terminal.webp"
+    ],
+    "motivo": "binário (imagens e outros arquivos não textuais)",
+    "quantidade": 255
+   },
+   {
+    "exemplos": [
+     "config/reliability-gates.jsonc",
+     "src/renderer/src/i18n/locales/de.json",
+     "src/renderer/src/i18n/locales/es.json",
+     "src/renderer/src/i18n/locales/pt.json",
+     "src/renderer/src/i18n/locales/tr.json"
+    ],
+    "motivo": "maior que 2 MB (traduções da interface e arquivo de regras)",
+    "quantidade": 9
+   }
+  ]
+ },
+ "o_que_faz": "Ambiente de trabalho para agentes de código, com conversa, terminal e bots que recebem pedidos por Slack, Linear e GitHub e devolvem o trabalho para revisão. Roda agentes como Claude Code e Codex na máquina do usuário ou em máquinas remotas, com navegador embutido e aplicativo de celular. É um programa grande, com parte de computador, celular e nuvem.",
+ "riscos": [
+  {
+   "arquivo": "package.json",
+   "explicacao": "Ao instalar as dependências, dois scripts do projeto rodam sozinhos e recompilam partes nativas. Instalar já é executar código do projeto, antes de qualquer uso.",
+   "linha": 190,
+   "o_que_fazer": "Instalar só a partir do repositório oficial e, se possível, em máquina ou conta separada de teste.",
+   "peso": "alto",
+   "tipo": "script roda sozinho na instalação",
+   "trecho": "\"postinstall\": \"node config/scripts/workspace-package-build/build-workspace-packages.mjs && node config/scripts/native-build/node-addons/rebuild-native-deps.mjs",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "opencode.json",
+   "explicacao": "A configuração do agente libera tudo por padrão, e só pede confirmação para ler arquivo de ambiente e pasta externa. Agente trabalhando nesse projeto pode agir sem perguntar na maioria dos casos.",
+   "linha": 6,
+   "o_que_fazer": "Trocar a liberação geral por confirmação antes de usar agente nesse projeto.",
+   "peso": "alto",
+   "tipo": "permissão ampla para agente",
+   "trecho": "\"*\": \"allow\"",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "src/main/telemetry/posthog-transport.ts",
+   "explicacao": "O programa manda dados de uso para o serviço PostHog. Há código de consentimento e de desligamento no projeto, mas o envio existe e depende da escolha guardada nas configurações.",
+   "linha": 95,
+   "o_que_fazer": "Conferir e desligar o envio de dados de uso nas configurações, se não quiser mandar nada.",
+   "peso": "alto",
+   "tipo": "envio de dados de uso para fora",
+   "trecho": "host: 'https://us.i.posthog.com',",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "skills/orca-computer-use/SKILL.md",
+   "explicacao": "A skill manda o agente clicar, digitar e tirar foto da tela de programas do computador, inclusive navegador externo. É controle da máquina além da pasta do projeto.",
+   "linha": 4,
+   "o_que_fazer": "Só liberar esse uso com o programa alvo aberto de propósito e acompanhando o que o agente faz.",
+   "peso": "alto",
+   "tipo": "controla a tela e os programas do computador",
+   "trecho": "Drives the GUI of a local app window in the background through `orca computer`,",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "src/main/automations/dispatch/precheck-runner.ts",
+   "explicacao": "A checagem prévia das automações roda comando de texto no shell passando o ambiente inteiro do processo. Comando montado a partir de pedido externo merece conferência antes de rodar.",
+   "linha": 167,
+   "o_que_fazer": "Conferir quais comandos as automações podem disparar e quem pode pedir.",
+   "peso": "medio",
+   "tipo": "executa comando no shell com o ambiente inteiro",
+   "trecho": "shell: true,",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "src/main/node-runtime/managed-runtime-release-install.ts",
+   "explicacao": "O programa baixa versão nova do ambiente dele e executa o que baixou numa conferência de partida. Baixar e executar é o caminho normal de atualização, mas é código novo rodando na máquina.",
+   "linha": 235,
+   "o_que_fazer": "Manter a atualização vindo só do canal oficial e conferir a versão instalada depois.",
+   "peso": "medio",
+   "tipo": "baixa versão nova e executa para conferir",
+   "trecho": "/** The downloaded release ran in its check and refused to start, or answered as another version. */",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "src/main/browser-passwords/browser-password-vault-file.ts",
+   "explicacao": "O navegador embutido guarda nomes de usuário, sites e senhas num cofre selado do programa. Quem tiver acesso à conta do computador e ao cofre pode chegar nessas senhas.",
+   "linha": 12,
+   "o_que_fazer": "Não salvar senha importante nesse navegador e proteger a conta do computador.",
+   "peso": "medio",
+   "tipo": "guarda senhas do navegador em cofre próprio",
+   "trecho": "const VAULT_FORMAT = 'orca-browser-passwords-v1'",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "src/main/agent-hooks/installation/local-agent-hook-footprint-candidates.ts",
+   "explicacao": "Para acompanhar os agentes, o programa instala ganchos nos arquivos de configuração de outros agentes dentro da pasta do usuário, como Cursor e Claude. Isso muda o comportamento desses agentes fora do Orca.",
+   "linha": 76,
+   "o_que_fazer": "Conferir quais ganchos foram instalados e remover os que não quiser manter.",
+   "peso": "medio",
+   "tipo": "mexe na configuração de outros agentes na pasta do usuário",
+   "trecho": "cursor: { homeDir: '.cursor', configFiles: ['hooks.json'] },",
+   "prova": "confere"
+  },
+  {
+   "arquivo": ".github/workflows/node-server-tests.yml",
+   "explicacao": "Na automação de testes do repositório, um script é baixado da internet e executado direto no shell. Isso roda no ambiente de testes do GitHub, não na máquina de quem instala o programa.",
+   "linha": 732,
+   "o_que_fazer": "Nada para quem só usa o programa; quem copia essa automação deve fixar a origem e conferir o script.",
+   "peso": "medio",
+   "tipo": "baixar da internet e executar na automação do repositório",
+   "trecho": "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain stable",
+   "prova": "confere"
+  }
+ ],
+ "veredito": "AMARELO",
+ "conferencia": {
+  "confere": 9,
+  "total": 9
+ }
+}

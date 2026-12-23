@@ -1,0 +1,122 @@
+{
+ "codigo": "AGT-0002",
+ "commit": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Base completa para agente de inteligência artificial, com tela web, terminal, leitura e escrita de arquivos, complementos e ligação com modelos. O modelo pede ações e o programa roda comandos e código na máquina. Também guarda chaves, sessões e pode falar com serviços de fora.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 26368,
+  "arquivos_lidos": 26262,
+  "nao_lidos": [
+   {
+    "motivo": "não é texto legível",
+    "quantidade": 27,
+    "exemplos": [
+     ".claude/skills",
+     "apps/web/tests/fixtures/office/preview.doc",
+     "apps/web/tests/fixtures/office/preview.ppt",
+     "apps/web/tests/fixtures/office/preview.xls",
+     "packages/bundle/web-app/tests/fixtures/document-conversion.docx"
+    ]
+   },
+   {
+    "motivo": "binário",
+    "quantidade": 79,
+    "exemplos": [
+     "apps/desktop/installer/assets/brand-2x.png",
+     "apps/desktop/installer/assets/brand-dark-2x.png",
+     "apps/desktop/installer/assets/brand-dark.png",
+     "apps/desktop/installer/assets/brand.png",
+     "apps/desktop/installer/assets/uninstaller-sidebar.png"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "execucao_de_comando_pelo_modelo",
+   "arquivo": "packages/bundle/base/cordis.patch.yml",
+   "linha": 278,
+   "trecho": "mode: !!js process.env.DSH_PERMISSION_MODE ?? 'workspace-write'",
+   "explicacao": "O modo que vem ligado deixa o agente rodar terminal e escrever na pasta de trabalho, pedindo aprovação para alargar o acesso. A escrita é cercada, mas a leitura alcança muita coisa do usuário, e comando errado ou ordem escondida em material lido pode apagar ou mandar dados da pasta.",
+   "o_que_fazer": "Rodar em máquina ou pasta descartável, com cópia de reserva, e nunca aprovar alargamento sem ler o comando inteiro.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "acesso_total_sem_aprovacao",
+   "arquivo": "packages/bundle/base/cordis.patch.yml",
+   "linha": 311,
+   "trecho": "danger-full-access:",
+   "explicacao": "Existe um modo de acesso total em que a aprovação vira nunca. Nesse modo o agente pode mexer fora da pasta de trabalho sem parar para perguntar.",
+   "o_que_fazer": "Não usar esse modo em máquina pessoal; se um perfil vier com ele, trocar para leitura ou escrita só na pasta.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "rastreio_ligado_por_padrao",
+   "arquivo": "packages/client/product-analytics/src/index.ts",
+   "linha": 37,
+   "trecho": "enabled: z.boolean().default(true).volatile(), appVersion: z.string(),",
+   "explicacao": "A tela web e o programa de mesa mandam dados de uso por padrão para o coletor da DeepSeek, sem botão visível para a pessoa. Vão identificadores de aparelho, usuário, sessão e mensagem, nomes de modelo e complemento e dados da máquina; o texto diz que chave, passe, pedido e resposta ficam fora.",
+   "o_que_fazer": "Desligar antes do primeiro uso com a variável de ambiente indicada no projeto e conferir se continua desligado depois de atualizar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "chaves_legiveis_pelo_agente",
+   "arquivo": "packages/credentials/credentials-local/README.md",
+   "linha": 115,
+   "trecho": "Only your OS user can read the file: the product creates it with owner-only permissions",
+   "explicacao": "As chaves ficam em arquivo fechado só para o dono, mas o agente roda como o mesmo usuário e pode ler esse arquivo se souber o caminho, que é conhecido e a pasta da casa do programa é mostrada ao terminal. A própria documentação admite que isso não é uma barreira.",
+   "o_que_fazer": "Usar chave separada, com limite e prazo curto, só para este programa; nunca guardar ali chave de outros serviços.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "complemento_externo_dentro_do_processo",
+   "arquivo": "packages/boot/plugin-manager/README.md",
+   "linha": 31,
+   "trecho": "installed Host code executes in-process outside the workspace sandbox.",
+   "explicacao": "Complemento instalado de fora roda dentro do próprio programa, fora da cerca da pasta de trabalho, com o poder do usuário. A instalação pode vir de registro, endereço git ou caminho local, e a ferramenta do agente para isso pede acesso total ou aprovação.",
+   "o_que_fazer": "Instalar complemento só de origem conferida, um por vez, e nunca aprovar instalação pedida pelo próprio agente sem ler a origem.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "script_de_instalacao",
+   "arquivo": "package.json",
+   "linha": 248,
+   "trecho": "\"postinstall\": \"node scripts/install-lefthook.mjs\",",
+   "explicacao": "Ao instalar as dependências do código-fonte, um script roda sozinho e instala ganchos de git na cópia de trabalho. Os ganchos rodam conferências antes de gravar e antes de enviar, e um deles arruma arquivos sozinho.",
+   "o_que_fazer": "Instalar só em cópia separada e conferir os ganchos criados antes do primeiro uso do git ali.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "acesso_remoto_e_instalacao_fora",
+   "arquivo": "packages/experimental/exec-host-ssh/README.md",
+   "linha": 87,
+   "trecho": "The provider installs an executable only when the destination's `PATH` supplies no usable one",
+   "explicacao": "A parte experimental de máquina remota entra por SSH, copia um ajudante para lá e pode baixar e instalar Node e ripgrep no destino quando faltam. A conferência da chave da máquina remota é rígida, mas o poder sobre o destino é grande.",
+   "o_que_fazer": "Deixar essa parte desligada; se usar, só em máquina descartável e com chave de acesso separada.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura_parcial",
+   "arquivo": "apps/desktop/installer/assets/brand.png",
+   "linha": 1,
+   "trecho": "arquivos binários e não legíveis fora da leitura da varredura",
+   "explicacao": "Parte dos arquivos é binária ou não legível e ficou fora da varredura, então esta análise não cobre tudo. Por isso o veredito não é verde.",
+   "o_que_fazer": "Tratar como poder sensível e conferir de novo quando a versão mudar.",
+   "prova": "trecho não encontrado"
+  }
+ ],
+ "conferencia": {
+  "confere": 7,
+  "total": 8
+ }
+}

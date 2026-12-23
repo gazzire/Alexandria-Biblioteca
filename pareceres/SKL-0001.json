@@ -1,0 +1,417 @@
+[
+ {
+  "commit": "5b0339fb6130d6610f3a19ca1a024871574b67f5",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 2,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py",
+    24,
+    "exec(compile(source, implementation, \"exec\"), {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/boundary/process/verifierTerminalOwner.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bridge/agentenv/capture.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/real-recorded-crash.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "native/windows/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "website/public/get-started/index.html"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "website/locales/fa/messages.po"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "website/locales/ar/messages.po"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/application/releaseExposure/ReleaseExposureService.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/domain/vsix/vsixPackage.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bridge/pwndbg/launch_impl.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bridge/agentenv/test_capture.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bridge/mitmproxy/test_capture.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bridge/cutter/rea_bridge.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/uefi/UefiImageScan.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/cache-retention.yml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/verify/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "scripts/fixtures/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "scripts/verify/advertised-schemas/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/website_i18n.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/domain/evtxArchive/eventXml.test.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/domain/desktop/appExportPython.ts"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/hopperBookmarkMutationProbe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/ida/IdaJsonDiagnostic.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/host-apt-packages/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bridge/agentenv/capture.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ },
+ {
+  "commit": "6f7db65e4cf362e228affce6543fecc6314765a7",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py",
+    24,
+    "exec(compile(source, implementation, \"exec\"), {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/boundary/process/verifierTerminalOwner.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bridge/agentenv/capture.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/real-recorded-crash.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "native/windows/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "website/public/get-started/index.html"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "website/locales/fa/messages.po"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "website/locales/ar/messages.po"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/application/releaseExposure/ReleaseExposureService.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/domain/vsix/vsixPackage.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bridge/pwndbg/launch_impl.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bridge/agentenv/test_capture.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bridge/mitmproxy/test_capture.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bridge/cutter/rea_bridge.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/uefi/UefiImageScan.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/cache-retention.yml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/verify/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "scripts/fixtures/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "scripts/verify/advertised-schemas/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/website_i18n.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/domain/evtxArchive/eventXml.test.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/domain/desktop/appExportPython.ts"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/hopperBookmarkMutationProbe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/ida/IdaJsonDiagnostic.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/host-apt-packages/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bridge/agentenv/capture.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ },
+ {
+  "commit": "d497a2bbf4614c8db67a562298230e7a03cdf984",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py",
+    24,
+    "exec(compile(source, implementation, \"exec\"), {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/ci/install-required-node.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/verify/source-tokens.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bridge/pwndbg/launch_impl.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bridge/agentenv/test_solve_cleanup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/coverage-merge-provider.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/lib/browser-capture-metadata-budget-e2e.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bridge/agentenv/solve_cleanup.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/verify/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/application/DesktopBuildDoctor.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lib/windows-job-memory-limit.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4101,
+   11237
+  ]
+ }
+]

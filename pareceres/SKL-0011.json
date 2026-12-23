@@ -1,0 +1,121 @@
+[
+ {
+  "commit": "fe3465b6b85e76d86300a9883fbfbc3a3c4250d7",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/studio/src/hooks/useElementLifecycleOps.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/community/agent-wrapped/scripts/logs.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/aws-lambda/scripts/_s3-purge.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/cli/src/media-use/lib/probe.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/cli/src/audio/scripts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/test-skills-fresh.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/aws-lambda/scripts/check-sam-deploy.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/registry-target-paths.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/aws-lambda/scripts/probe-beginframe.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/audio/analysis/providers/api.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/studio/src/components/desktop-card/agentBrands.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/windows-window-probe.ps1"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/core/src/runtime/applyVariableBindings.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/cli/src/auto/editReach.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/cli/src/commands/lambda.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/aws-lambda/scripts/smoke.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cli/src/browser/linuxDeps.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cli/src/utils/checkCache.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/test-skills-fresh.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/cli/src/telemetry/lintStreaks.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3412,
+   12154
+  ]
+ }
+]

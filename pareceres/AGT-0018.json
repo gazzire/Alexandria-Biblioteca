@@ -1,0 +1,88 @@
+[
+ {
+  "commit": "a819819a0332ee4a34b00e0a27b804a354d2c748",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx",
+    66,
+    "if (example === 'asr') return curl + \" -F 'file=@sample.wav;type=audio/wav' --form-string \" + shellSingle('model=' + model)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/local-hub/agents/detect.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/aggregate.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/ui-preview.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "client.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "contracts/ofm-native/community-source.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".trae-html-share-packages/worker/dashboard.html.zip!worker/auth-github.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-macos.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/desktop/src-tauri/nsis-header.bmp"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   1050,
+   2133
+  ]
+ }
+]

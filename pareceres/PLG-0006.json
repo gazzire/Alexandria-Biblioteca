@@ -1,0 +1,215 @@
+[
+ {
+  "commit": "7c2121373f1000ac735b246de91e5301d6f8a565",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/boltz-api-cli/skills/boltz-cli-setup/SKILL.md",
+    31,
+    "curl -fsSL https://install.boltz.bio/boltz-api/install.sh | sh"
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/openai-developers/skills/build-chatgpt-app/SKILL.md",
+    250,
+    "- Expose the local server with a public HTTPS tunnel (for example <U+0060>ngrok http <port><U+0060>)"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md",
+    74,
+    "pip install git+https://github.com/twilio/twilio-agent-connect-python.git"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/boltz-api-cli/skills/boltz-cli-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/openai-developers/skills/build-chatgpt-app/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/data-analytics/src/analytics-app/scripts/package_utils.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/openai-developers/skills/openai-platform-api-key/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/higgsfield/skills/narrator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/plugin-creator/scripts/create_basic_plugin.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/build-ios-apps/skills/ios-ettrace-performance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/nvidia/skills/omniverse-cad-to-simready/references/preflight/scripts/preflight.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/figma/skills/figma-use/references/plugin-api-standalone.d.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/expo/skills/expo-api-routes/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/data-analytics/mcp/server.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/creative-production/skills/produce/helpers/logos/assets/logo-explorer-app/app.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "plugins/higgsfield/skills/faceless-channel/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "plugins/twilio-developer-kit/skills/twilio-voice-twiml/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/build-ios-apps/skills/ios-memgraph-leaks/scripts/summarize_memgraph_leaks.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/figma/hooks.json"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "plugins/creative-production/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/adobe/skills/adobe-batch-edit-photos/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/data-analytics/src/analytics-app/scripts/package_utils.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/nvidia/skills/aiq-research/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugins/codex-security/scripts/workbench_finding_workflows.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/daybreak-red-team/scripts/apparmor.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/cloudflare/commands/build-agent.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/codex-security/scripts/workbench_target.py"
+   ]
+  ],
+  "cobertura": [
+   2102,
+   5881
+  ],
+  "fora": {
+   "testes": [
+    120,
+    [
+     "plugins/plugin-eval/fixtures/multi-skill-plugin/skills/beta/SKILL.md",
+     "plugins/plugin-eval/fixtures/multi-skill-plugin/skills/alpha/SKILL.md",
+     "plugins/plugin-eval/fixtures/minimal-plugin/skills/minimal-plugin-skill/SKILL.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    24,
+    [
+     "plugins/product-design/templates/mobile-app/scripts/update-mobile-runtime-lock.mjs",
+     "plugins/public-equity-investing/skills/event-driven-analyzer/assets/monitoring_dashboard_template.csv",
+     "plugins/public-equity-investing/skills/scenario-sensitivity-generator/assets/trigger_metrics_template.csv"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "plugins/creative-production/mcp/vendor/ext-apps-app-with-deps.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3355,
+    [
+     "plugins/creative-production/mcp/server.bundle.mjs",
+     "plugins/nvidia/skills/omniverse-cad-to-simready/references/omni-asset-validate-physics/scripts/report_schema.json",
+     "plugins/zoom/skills/cobrowse-sdk/concepts/jwt-authentication.md"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "plugins/shopify/skills/shopify-liquid/locales/en.default.json",
+     "plugins/shopify/skills/shopify-liquid/locales/en.default.schema.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    272,
+    [
+     "plugins/creative-production/skills/produce/helpers/moodboards/assets/mood-board-app/components/empty-state-grid/assets/bg-make-logo-from-scratch-01.svg",
+     "plugins/zoom/assets/composer-icon.svg",
+     "plugins/zoom/assets/zoom-small.svg"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "plugins/daybreak-red-team/docs/PREPARED_CONTEXT.md",
+     "plugins/daybreak-red-team/docs/HOST_SETUP.md",
+     "plugins/daybreak-red-team/docs/SOURCE_AVAILABILITY.md"
+    ]
+   ]
+  }
+ }
+]

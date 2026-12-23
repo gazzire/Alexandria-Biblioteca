@@ -1,0 +1,89 @@
+{
+ "codigo": "SKL-0005",
+ "commit": "bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "É um conjunto de duas skills de design para agente de código, com textos de instrução, componentes, exemplos e scripts locais em Node. A skill principal ajuda a desenhar, montar e conferir sites, páginas e painéis no navegador local. A outra ajuda a escrever e revisar textos de sites e interfaces.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 3822,
+  "arquivos_lidos": 3019,
+  "nao_lidos": [
+   {
+    "motivo": "arquivo binário (imagem, fonte ou vídeo), não lido como texto: 682 webp, 53 png, 49 jpg, 17 woff2, 1 gif e 1 mp4",
+    "quantidade": 803,
+    "exemplos": [
+     "assets/readme-tastecode-dark.webp",
+     "assets/taste-skill-wordmark.png",
+     "assets/sponsors/kimi-icon.png"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "medio",
+   "tipo": "gancho que roda sozinho ao fim do turno",
+   "arquivo": "skills/taste-skill/SKILL.md",
+   "linha": 11,
+   "trecho": "command: 'for f in ${CLAUDE_SKILL_DIR:+\"$CLAUDE_SKILL_DIR/scripts/gate.mjs\"} ${CLAUDE_PLUGIN_ROOT:+\"$CLAUDE_PLUGIN_ROOT/scripts/gate.mjs\" \"$CLAUDE_PLUGIN_ROOT/s",
+   "explicacao": "A skill registra um gancho Stop no Claude Code que executa scripts/gate.mjs quando o agente termina um turno. Pelo código e pelo SECURITY.md, sem build armado ele sai sem escrever nem enviar nada; com build armado, roda conferências na página por até 9,5 minutos e grava resultado em .taste-skill/.",
+   "o_que_fazer": "Só instalar sabendo do gancho; conferir se há .taste-skill/build.json no projeto antes de abrir sessão nele.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "execução de programas locais",
+   "arquivo": "skills/taste-skill/scripts/lib/proc.mjs",
+   "linha": 47,
+   "trecho": "const r = spawnSync('powershell', ['-NoProfile', '-NonInteractive', '-Command', SNAPSHOT], { encoding: 'utf8', windowsHide: true, timeout: 15000, maxBuffer: 1 <",
+   "explicacao": "Os scripts executam programas da máquina: node nos próprios scripts, navegador Chrome, Edge ou Chromium, ffmpeg se existir e, no Windows, PowerShell para listar processos e taskkill para encerrar a árvore que a própria skill abriu. Não achei shell genérico nem comando vindo de página ou de arquivo do projeto.",
+   "o_que_fazer": "Rodar só em projeto conhecido e manter o navegador atualizado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "envio de dados para fora em comando explícito",
+   "arquivo": "skills/taste-skill/assets/components/fx-map/bake.mjs",
+   "linha": 63,
+   "trecho": "method: 'POST',",
+   "explicacao": "Em comandos explícitos, scripts buscam dados fora: fotos no Wikimedia e no Picsum, ícones no jsdelivr, fontes no Google Fonts e ruas no Overpass. A busca de fotos envia as palavras de busca e o mapa envia as coordenadas da área em POST; a lista de destinos é fechada em scripts/lib/net.mjs, linhas 13 a 23, e destino fora da lista é recusado.",
+   "o_que_fazer": "Não usar palavras de busca nem coordenadas que revelem cliente ou endereço privado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "servidor local que expõe a pasta da página",
+   "arquivo": "skills/taste-skill/scripts/lib/serve.mjs",
+   "linha": 196,
+   "trecho": "server.listen(p, '127.0.0.1');",
+   "explicacao": "A conferência sobe um servidor só em 127.0.0.1 e serve arquivos da pasta da página ao navegador local. Arquivo oculto como .env é recusado pelo código, mas a página conferida roda os próprios scripts e pode alcançar a rede, como em qualquer navegador.",
+   "o_que_fazer": "Conferir só página própria ou conhecida, em pasta só com o build, sem segredo dentro.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "escrita e apagamento de arquivos do projeto e de temporários",
+   "arquivo": "skills/taste-skill/scripts/effects.mjs",
+   "linha": 353,
+   "trecho": "for (const n of ['index.html', 'files.json', ...PUBLISH_PARTS]) fs.rmSync(path.join(out, n), { recursive: true, force: true });",
+   "explicacao": "Scripts escrevem páginas, relatórios e estado em .taste-skill/ e apagam de forma recursiva saídas e pastas temporárias próprias, como perfis de navegador e relatórios antigos. Não achei apagamento fora do projeto, da saída nomeada ou de temporário.",
+   "o_que_fazer": "Manter o projeto em controle de versão e revisar o que entrou em .taste-skill/ antes de compartilhar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "instalador que escreve na pasta pessoal do agente",
+   "arquivo": "install.sh",
+   "linha": 39,
+   "trecho": "--claude)      targets+=(\"$HOME/.claude/skills\") ;;",
+   "explicacao": "O install.sh cria ligação simbólica das skills dentro de ~/.claude/skills ou ~/.codex/skills, e a desinstalação remove só ligação que aponta para este repositório. Como é ligação, atualizar o repositório muda a skill instalada sem nova cópia.",
+   "o_que_fazer": "Preferir cópia revisada ou conferir cada atualização do repositório antes de usar a skill ligada.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 6,
+  "total": 6
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "codigo": "AGT-0013",
+ "commit": "03bfe95de760b7e77ac3082e7b45ab3739f44f3d",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Memória persistente para agentes de código, como Claude Code e outros. Ganchos capturam o que acontece nas sessões, um serviço local resume e guarda num banco, e a sessão seguinte recebe esse resumo. Tem sincronização opcional na nuvem do fabricante.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 5054,
+  "arquivos_lidos": 4952,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 93,
+    "exemplos": [
+     "tests/fixtures/prompt-import/home/.local/share/opencode/opencode.db",
+     "tests/fixtures/media-v1/corpus/chart.png",
+     "tests/fixtures/media-v1/corpus/dark-ui.png",
+     "tests/fixtures/media-v1/corpus/diagram.png",
+     "tests/fixtures/media-v1/corpus/generated-art.png",
+     "tests/fixtures/media-v1/corpus/nasa-apollo17-blue-marble.jpg",
+     "tests/fixtures/media-v1/corpus/screenshot-small-text.png",
+     "tests/fixtures/media-v1/corpus/terminal-error.png"
+    ]
+   },
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 9,
+    "exemplos": [
+     "plugin/ui/viewer-bundle.js",
+     "plugin/scripts/server-service.cjs",
+     "plugin/scripts/server-service.cjs.map",
+     "plugin/scripts/worker-dependencies.cjs",
+     "plugin/scripts/worker-dependencies.cjs.map",
+     "plugin/scripts/worker-service.cjs",
+     "plugin/scripts/worker-service.cjs.map",
+     "docs/public/cloud-sync-bees.gif"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "ganchos que rodam sozinhos a cada sessão",
+   "arquivo": "plugin/hooks.json",
+   "linha": 8,
+   "trecho": "\"command\": \"sh -c 'B=$(command -v bun",
+   "explicacao": "Ao instalar o plugin, comandos rodam sozinhos no início da sessão, a cada pedido, depois de cada ferramenta e no fim, chamando o arquivo empacotado worker-service.cjs. Esse arquivo tem mais de 2 MB e ficou entre os não lidos, então o que ele faz por dentro não foi conferido nesta leitura.",
+   "o_que_fazer": "Só instalar sabendo que ele roda sozinho; conferir a origem e a versão antes de atualizar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "captura do trabalho das sessões",
+   "arquivo": "plugin/hooks.json",
+   "linha": 54,
+   "trecho": "hook devin observation",
+   "explicacao": "O gancho depois de cada ferramenta registra a observação do trabalho para virar memória. Isso pode guardar trechos de código, comandos e resultados que passaram pela sessão.",
+   "o_que_fazer": "Revisar o que fica guardado e apagar memórias sensíveis; não usar em projeto com segredo sem avaliar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "atualização automática ligada de fábrica",
+   "arquivo": "src/shared/SettingsDefaultsManager.ts",
+   "linha": 1023,
+   "trecho": "CLAUDE_MEM_AUTO_UPDATE: 'true',",
+   "explicacao": "A atualização automática vem ligada: o programa pode baixar e instalar versão nova sozinho, pelo instalador via npx, sem a pessoa pedir na hora.",
+   "o_que_fazer": "Desligar CLAUDE_MEM_AUTO_UPDATE se quiser aprovar cada atualização.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "baixar da internet e executar na instalação",
+   "arquivo": "openclaw/SKILL.md",
+   "linha": 10,
+   "trecho": "curl -fsSL https://install.cmem.ai/openclaw.sh | bash",
+   "explicacao": "A instrução em uso manda baixar o instalador do site do fabricante e executar direto no terminal. Quem controla esse arquivo controla a máquina.",
+   "o_que_fazer": "Baixar, ler o instalador e só depois executar; nunca colar o comando sem ler.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "envio de conteúdo das sessões para provedor de IA",
+   "arquivo": "src/services/worker/GeminiProvider.ts",
+   "linha": 38,
+   "trecho": "const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models';",
+   "explicacao": "Para resumir as sessões, o conteúdo capturado é enviado ao provedor de IA escolhido (Google, Anthropic, OpenRouter e outros, conforme a configuração). O que passou pela sessão pode sair da máquina.",
+   "o_que_fazer": "Escolher o provedor com consciência e não capturar sessão com segredo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "baixar executável da internet",
+   "arquivo": "src/services/smart-file-read/tree-sitter-cli-provision.ts",
+   "linha": 193,
+   "trecho": "const response = await fetch(url, { signal: AbortSignal.timeout(timeoutMs), redirect: \"follow\" });",
+   "explicacao": "Baixa um executável auxiliar da internet e depois o torna executável. No código lido há conferência por soma sha256 do arquivo baixado, o que reduz a troca no caminho.",
+   "o_que_fazer": "Manter a conferência de soma; bloquear a rede se não quiser esse download.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "servidor local ouvindo porta",
+   "arquivo": "src/services/server/Server.ts",
+   "linha": 361,
+   "trecho": "server.listen(port, host);",
+   "explicacao": "Um serviço fica ouvindo numa porta da máquina para atender os ganchos e a tela de memórias. O endereço vem da configuração; se for aberto para a rede, outros aparelhos podem tentar falar com ele.",
+   "o_que_fazer": "Manter o endereço em localhost e não expor a porta.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura de chaves de arquivo próprio",
+   "arquivo": "src/shared/EnvManager.ts",
+   "linha": 105,
+   "trecho": "return process.env.CLAUDE_MEM_ENV_FILE ?? paths.envFile();",
+   "explicacao": "Lê chaves dos provedores de IA do arquivo ~/.claude-mem/.env. No código lido há cuidado de permissão restrita nas pastas próprias.",
+   "o_que_fazer": "Proteger esse arquivo como senha e usar chaves só deste uso.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "apagar pasta de forma recursiva",
+   "arquivo": "src/services/integrations/OpenClawInstaller.ts",
+   "linha": 278,
+   "trecho": "rmSync(extensionDirectory, { recursive: true, force: true });",
+   "explicacao": "Na desinstalação apaga a pasta da extensão inteira, de forma recursiva e forçada. No contexto é a pasta que a própria ferramenta instalou.",
+   "o_que_fazer": "Conferir a pasta antes de desinstalar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "sincronização na nuvem opcional",
+   "arquivo": "src/shared/SettingsDefaultsManager.ts",
+   "linha": 865,
+   "trecho": "CLAUDE_MEM_CLOUD_SYNC_HUB_URL: '',  // sync-hub base URL (e.g. https://sync.cmem.ai). Empty = sync OFF",
+   "explicacao": "A sincronização das memórias para a nuvem do fabricante vem desligada de fábrica, mas ao ligar as memórias guardadas saem da máquina para sync.cmem.ai.",
+   "o_que_fazer": "Só ligar se aceitar as memórias fora da máquina.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 10,
+  "total": 10
+ }
+}

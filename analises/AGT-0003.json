@@ -1,0 +1,132 @@
+{
+ "analisado_por": "Muse",
+ "codigo": "AGT-0003",
+ "commit": "6b9936c12c3a467713029e6b27bac4dfdefe9917",
+ "data": "2026-12-23",
+ "leitura": {
+  "arquivos_lidos": 32684,
+  "arquivos_total": 32933,
+  "nao_lidos": [
+   {
+    "exemplos": [
+     "apps/bootstrap-installer/public/nous-girl.png",
+     "apps/bootstrap-installer/src-tauri/icons/128x128.png",
+     "apps/bootstrap-installer/src-tauri/icons/128x128@2x.png",
+     "apps/bootstrap-installer/src-tauri/icons/32x32.png",
+     "apps/bootstrap-installer/src-tauri/icons/icon.ico"
+    ],
+    "motivo": "binário",
+    "quantidade": 208
+   },
+   {
+    "exemplos": [
+     "apps/bootstrap-installer/src-tauri/icons/icon.icns",
+     "apps/desktop/assets/icon-dark.icns",
+     "apps/desktop/assets/icon.icns",
+     "apps/desktop/packaging/dmg-volume.icns",
+     "apps/desktop/packaging/nous-dmg-2b.tiff"
+    ],
+    "motivo": "não é texto legível",
+    "quantidade": 41
+   }
+  ]
+ },
+ "o_que_faz": "Agente de inteligência artificial completo, com terminal, arquivos, navegador, memória, tarefas agendadas e mensageria em vários canais. Ele usa o modelo e as chaves que a pessoa configura e pode trabalhar em máquina local, contêiner ou servidor remoto por SSH. Tem travas de aprovação, lista de comandos proibidos e varredura de injeção, mas o poder entregue ao agente é amplo por desenho.",
+ "riscos": [
+  {
+   "arquivo": "README.md",
+   "explicacao": "A instalação oficial sugerida executa código vindo da rede sem a pessoa ler antes. Se o servidor ou a conta forem comprometidos, o código errado roda com a permissão da pessoa.",
+   "linha": 71,
+   "o_que_fazer": "Baixar o instalador, ler o conteúdo e conferir a origem antes de executar, ou instalar a partir do código já revisado neste commit.",
+   "peso": "alto",
+   "tipo": "baixar_e_executar_instalacao",
+   "trecho": "Instalação rápida indicada por script baixado da internet e executado direto no shell (comando omitido).",
+   "prova": "trecho não encontrado"
+  },
+  {
+   "arquivo": "tools/terminal_tool.py",
+   "explicacao": "O agente tem terminal de verdade e pode rodar comandos, mexer em arquivos e apagar coisas conforme as aprovações. Há lista de comandos proibidos e aprovação, mas um comando aprovado ou um modo sem aprovação pode causar dano real.",
+   "linha": 1716,
+   "o_que_fazer": "Manter aprovações ligadas, nunca usar o modo que dispensa aprovação, e preferir contêiner ou máquina separada para tarefas arriscadas.",
+   "peso": "alto",
+   "tipo": "execucao_de_comandos_pelo_agente",
+   "trecho": "def terminal_tool(",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "agent/credential_sources.py",
+   "explicacao": "Por padrão, ele pode adotar o login já guardado de outros programas de inteligência artificial no computador, incluindo arquivo de credencial e cofre do sistema. Isso amplia quem usa aquela conta e a renovação do acesso pode derrubar o login do outro programa.",
+   "linha": 45,
+   "o_que_fazer": "Desligar a adoção de logins externos na configuração e dar ao Hermes apenas login próprio, criado para ele.",
+   "peso": "alto",
+   "tipo": "leitura_de_login_de_outro_programa",
+   "trecho": "enabled = not isinstance(auth_cfg, dict) or bool(auth_cfg.get(\"adopt_external_logins\", True))",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "agent/vault_backends/browser.py",
+   "explicacao": "Com o perfil real do navegador ligado, ele copia sessões conectadas e pode usar senhas salvas do navegador da pessoa. O padrão vem desligado, mas ligado entrega contas pessoais ao agente.",
+   "linha": 15,
+   "o_que_fazer": "Manter o perfil real desligado. Se precisar, usar perfil de navegador separado, só com contas descartáveis.",
+   "peso": "alto",
+   "tipo": "senhas_e_sessoes_do_navegador_real",
+   "trecho": "resolve_password: o navegador preenche a senha salva e o Hermes lê o valor de volta no momento do preenchimento.",
+   "prova": "trecho não encontrado"
+  },
+  {
+   "arquivo": ".env.example",
+   "explicacao": "Ele aceita senha de administrador guardada em configuração e também trabalha por SSH em servidor remoto, inclusive com sugestão de administrador sem senha no remoto. Vazamento ou comando errado vira controle total da máquina.",
+   "linha": 273,
+   "o_que_fazer": "Não guardar senha de administrador, não liberar administrador sem senha, e usar chave SSH separada e limitada para esse agente.",
+   "peso": "alto",
+   "tipo": "senha_de_administrador_e_acesso_remoto",
+   "trecho": "If set, enables sudo commands by piping password via sudo -S.",
+   "prova": "trecho não encontrado"
+  },
+  {
+   "arquivo": "gateway/platforms/webhook.py",
+   "explicacao": "O canal de avisos externos, quando ligado, escuta em todas as interfaces de rede por padrão. Ele exige segredo, mas um segredo fraco ou vazado deixa gente de fora disparar o agente.",
+   "linha": 71,
+   "o_que_fazer": "Ligar esse canal só com segredo forte, atrás de rede privada ou com endereço local, e desligar quando não usar.",
+   "peso": "medio",
+   "tipo": "servidor_de_entrada_exposto",
+   "trecho": "DEFAULT_HOST = None",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "approval/context.py",
+   "explicacao": "Ele roda tarefas agendadas e responde em canais como WhatsApp, Telegram e outros sem a pessoa presente. O padrão sem humano é negar aprovação, o que ajuda, mas mudar esse padrão libera ação sozinha.",
+   "linha": 265,
+   "o_que_fazer": "Manter o padrão de negar sem humano, revisar tarefas agendadas e limitar quais pessoas podem falar com o agente em cada canal.",
+   "peso": "medio",
+   "tipo": "tarefas_sem_humano_e_mensageria",
+   "trecho": "_UNATTENDED_APPROVAL_PLATFORMS = frozenset({\"webhook\", \"msgraph_webhook\", \"api_server\"})",
+   "prova": "confere"
+  },
+  {
+   "arquivo": "package.json",
+   "explicacao": "Instalar dependências pode registrar ganchos no repositório, e extensões e habilidades de terceiros rodam com o poder do agente. Há varredura na instalação de extensões, mas ela não elimina o risco de código de terceiro.",
+   "linha": 21,
+   "o_que_fazer": "Instalar só extensão revisada, ler os avisos da varredura e nunca forçar instalação reprovada.",
+   "peso": "medio",
+   "tipo": "instalacao_de_extensoes_e_hospedeiro",
+   "trecho": "prepare: instala o lefthook quando há repositório git e não é ambiente de integração.",
+   "prova": "trecho não encontrado"
+  },
+  {
+   "arquivo": "hermes_cli/config_defaults.py",
+   "explicacao": "Conversas, arquivos lidos e resultados de ferramentas vão para o provedor de modelo escolhido. As métricas para a Nous vêm desligadas por padrão e pedem consentimento, mas ligar o envio manda dados de uso para fora.",
+   "linha": 2272,
+   "o_que_fazer": "Escolher provedor com regra clara de retenção, não mandar segredo em conversa e manter métricas desligadas se não houver necessidade.",
+   "peso": "medio",
+   "tipo": "envio_de_dados_ao_modelo_e_metricas",
+   "trecho": "\"endpoint\": \"https://telemetry.nousresearch.com/v1/telemetry\"",
+   "prova": "confere"
+  }
+ ],
+ "veredito": "AMARELO",
+ "conferencia": {
+  "confere": 5,
+  "total": 9
+ }
+}

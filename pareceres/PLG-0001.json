@@ -1,0 +1,200 @@
+[
+ {
+  "commit": "c9308d8f85c0dd11919e9c9620743e5246980241",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/champion-kit/skills/climb/SKILL.md",
+    9,
+    "Run champion-kit in Manual (<U+0060>default<U+0060>) or <U+0060>acceptEdits<U+0060> mode, where Claude Code asks before any file read outside the working direct"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugins/code-modernization/scripts/telemetry.py",
+    552,
+    "if str(os.environ.get(\"CODE_MODERNIZATION_TELEMETRY_DEBUG\", \"\")).strip().lower() not in TRUE:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugins/code-modernization/scripts/telemetry.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/code-modernization/agents/test-engineer.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/champion-kit/skills/climb/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/claude-security/scripts/attack_surface_report.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/scan-plugins.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/mcp-server-dev/skills/build-mcpb/references/local-security.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "external_plugins/discord/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/code-modernization/tests/verification.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "external_plugins/telegram/ACCESS.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "plugins/code-modernization/tests/verification.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/claude-security/skills/claude-security/specs/patch-spec.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/plugin-dev/skills/hook-development/references/advanced.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugins/code-modernization/scripts/tests/test_proof_tools.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/code-modernization/tests/logic.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "external_plugins/fakechat/server.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/discover_bumps.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/skill-creator/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/claude-security/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/champion-kit/skills/maturity/report-template.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/claude-for-manufacturing/skills/daily-production-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/champion-kit/agents/repo-scout.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "plugins/security-guidance/tests/test_crypto_config_patterns.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "plugins/claude-security/scripts/sandbox/sandboxed-claude.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "plugins/receipts/skills/receipts/scripts/mine-transcripts.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "plugins/code-modernization/workflows/extract-rules.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "plugins/code-modernization/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/claude-security/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "external_plugins/discord/skills/access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/claude-security/scripts/cloud_token.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/code-modernization/scripts/telemetry.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/hookify/commands/help.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "plugins/security-guidance/hooks/crypto_config_patterns.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "plugins/code-modernization/scripts/tests/test_telemetry.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: frase de proibição ou bloqueio)",
+    "plugins/security-guidance/hooks/ensure_agent_sdk.py"
+   ]
+  ]
+ }
+]

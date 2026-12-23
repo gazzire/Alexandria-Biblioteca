@@ -1,0 +1,121 @@
+[
+ {
+  "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/mem0/references/features.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/node/src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".github/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "integrations/hermes-plugin-mem0/_setup.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/nemoclaw/setup-mem0-nemoclaw.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "server/dashboard/src/app/(root)/dashboard/memories/page.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "integrations/agent-plugin-core/conformance/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-gate.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/node/src/commands/agent-mode.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/node/src/telemetry.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "integrations/openclaw/fs-safe.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "integrations/antigravity-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/nemoclaw/setup-mem0-nemoclaw.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "examples/mem0-demo/app/api/chat/route.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "integrations/agent-plugin-core/python/memory_core.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "integrations/claude-code-plugin/agents/sidekick.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "integrations/agent-plugin-core/python/hook_runner.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mem0-ts/src/oss/package.json"
+   ]
+  ],
+  "cobertura": [
+   1068,
+   1843
+  ]
+ }
+]

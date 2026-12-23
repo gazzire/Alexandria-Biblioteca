@@ -1,0 +1,200 @@
+[
+ {
+  "commit": "2bf55e6462a308027137e636b1c2732481784b53",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "docker/claude-mem/run.sh",
+    20,
+    "if security find-generic-password -s 'Claude Code-credentials' -w > \"$CREDS_FILE\" 2>/dev/null \\"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "openclaw/SKILL.md",
+    10,
+    "curl -fsSL https://install.cmem.ai/openclaw.sh | bash"
+   ],
+   [
+    "Envio de dado para fora",
+    "openclaw/src/index.ts",
+    567,
+    "const response = await fetch(<U+0060>https://api.telegram.org/bot${botToken}/sendMessage<U+0060>, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "openclaw/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "openclaw/src/index.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "docker/claude-mem/run.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/npx-cli/commands/devin-cloud-provision.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/render.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/devices.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/npx-cli/commands/uninstall.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/npx-cli/commands/install.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "openclaw/skills/do/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/npx-cli/commands/install.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "omp/hooks/claude-mem.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/services/integrations/grok-bot-untrusted-text.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/services/backup/snapshot-files.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/smoke-codex-experience.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/ag2/test_memory_workflow.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cowork/scripts/cmem-hook.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cowork/scripts/cmem-hook.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "plugin/ui/work-view/assets/brand-D57nMy3H.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/utils/redaction.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/owner.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/grok-bot-session-inject.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli/deliverables-capture.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "lab/repo/graph_trace.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/services/worker/http/middleware.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "services/sync-api/src/index.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/evidence.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "claude-mem-cursor/skills/agent-cost-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/crewai/memory_workflow.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/bug-report/index.ts"
+   ]
+  ],
+  "cobertura": [
+   2051,
+   5054
+  ]
+ }
+]

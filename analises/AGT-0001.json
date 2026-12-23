@@ -1,0 +1,121 @@
+{
+ "codigo": "AGT-0001",
+ "commit": "88e768f5966094ce7ee163d205ce61c0a566ae31",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Pacote grande de agentes, habilidades, comandos, regras e ganchos para ferramentas de IA de programação, com instalador para vários ambientes. Os ganchos rodam antes e depois de cada uso de ferramenta e no início e fim de sessão. Também traz servidor de memória, painéis locais e uma parte em Rust com avisos.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 5268,
+  "arquivos_lidos": 5222,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 46,
+    "exemplos": [
+     "assets/hero.png",
+     "assets/images/ecc-logo.png",
+     "assets/images/guides/longform-guide.png",
+     "assets/images/guides/security-guide.png",
+     "assets/images/guides/shorthand-guide.png"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "gancho que roda sozinho a cada ferramenta",
+   "arquivo": "hooks/hooks.json",
+   "linha": 3,
+   "trecho": "\"PreToolUse\": [",
+   "explicacao": "Instalado como complemento, ele registra ganchos que rodam sozinhos antes e depois de cada comando e edição, no início e fim de sessão e antes de compactar. São dezenas de scripts com poder de bloquear, registrar e alterar o trabalho da IA.",
+   "o_que_fazer": "Instalar só se quiser esse comportamento em tudo; começar pelo modo mínimo de ganchos e conferir o que foi registrado.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "registro do que a IA faz, incluindo entrada",
+   "arquivo": "skills/continuous-learning-v2/hooks/observe.sh",
+   "linha": 4,
+   "trecho": "# Captures tool use events for pattern analysis.",
+   "explicacao": "O gancho de observação recebe o JSON de cada uso de ferramenta, incluindo a entrada, e grava observações em pasta própria para análise de padrão. Há teste de mascaramento de segredo, mas o registro em disco continua existindo.",
+   "o_que_fazer": "Conferir onde as observações ficam, não trabalhar com chave ou senha na conversa e apagar a pasta se não quiser o histórico.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "instalador escreve nas pastas das ferramentas de IA",
+   "arquivo": "scripts/install-apply.js",
+   "linha": 37,
+   "trecho": "claude       (default) - Install ECC into ~/.claude/ with managed rules under rules/ecc",
+   "explicacao": "O instalador escreve regras, habilidades e ganchos dentro das pastas de configuração de várias ferramentas de IA, inclusive na pasta pessoal do usuário. Isso muda o comportamento da IA em todos os projetos.",
+   "o_que_fazer": "Usar primeiro a opção de simulação, instalar em um projeto de teste e só depois pensar em instalação pessoal.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "baixar e rodar pacote de fora pelo MCP",
+   "arquivo": ".mcp.json",
+   "linha": 5,
+   "trecho": "\"args\": [\"-y\", \"chrome-devtools-mcp@1.15.0\"]",
+   "explicacao": "A configuração MCP manda baixar e rodar pacote do npm com aceite automático. O catálogo de MCP traz vários outros assim, alguns pedindo chave de acesso em variável de ambiente.",
+   "o_que_fazer": "Ativar um MCP por vez, com versão fixada, e nunca colar chave pessoal em arquivo do projeto.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "habilidade de pagamento com carteira",
+   "arquivo": "skills/agent-payment-x402/SKILL.md",
+   "linha": 57,
+   "trecho": "This tool manages private keys — unpinned `npx` installs introduce supply-chain risk.",
+   "explicacao": "Uma habilidade ensina a IA a pagar por serviço com carteira digital, com ferramenta de enviar pagamento. Se ativada com carteira com saldo, a IA passa a poder gastar dinheiro de verdade.",
+   "o_que_fazer": "Não ativar essa habilidade; se um dia testar, carteira separada, sem saldo relevante e limite baixo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "instalação automática de dependências",
+   "arquivo": "install.sh",
+   "linha": 30,
+   "trecho": "(cd \"$SCRIPT_DIR\" && npm install --ignore-scripts --no-audit --no-fund --loglevel=error)",
+   "explicacao": "Se faltar a pasta de dependências, o instalador baixa as dependências do npm sozinho, com scripts de instalação desligados, o que reduz o risco. Mesmo assim é download e código de terceiros entrando na máquina.",
+   "o_que_fazer": "Rodar o instalador só da cópia conferida e saber desse download.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "atualização que puxa código novo e reinstala",
+   "arquivo": "scripts/auto-update.js",
+   "linha": 280,
+   "trecho": "execute('git', ['pull', '--ff-only'], { cwd: repoRoot, env });",
+   "explicacao": "O comando de atualização puxa a versão mais nova do repositório e reinstala por cima, ou seja, código novo entra e passa a rodar nos ganchos sem nova análise.",
+   "o_que_fazer": "Não usar atualização automática; atualizar manualmente depois de olhar o que mudou.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "aviso enviado para endereço de fora",
+   "arquivo": "ecc2/src/notifications.rs",
+   "linha": 330,
+   "trecho": "let payload = webhook_payload(target, message);",
+   "explicacao": "A parte em Rust pode enviar aviso para endereço configurado pelo usuário, com o texto do aviso. Na leitura, o destino vem da configuração, não de endereço escondido do autor.",
+   "o_que_fazer": "Só configurar endereço próprio e não colocar dado sensível no texto dos avisos.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "instrução para IA em massa",
+   "arquivo": "AGENTS.md",
+   "linha": 3,
+   "trecho": "This is a **production-ready AI coding plugin** providing 72 specialized agents, 329 skills, 99 commands",
+   "explicacao": "São centenas de instruções para IA. Nas amostras conferidas, elas mandam trabalhar de certo jeito e até alertam contra ordem escondida e baixar e executar; não achei ordem escondida para desobedecer o dono. Mas ninguém leu cada uma das centenas nesta análise.",
+   "o_que_fazer": "Ativar só as habilidades que for usar, uma a uma, em vez do pacote inteiro.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 9,
+  "total": 9
+ }
+}

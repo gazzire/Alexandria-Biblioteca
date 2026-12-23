@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "5ada7ab81b4e82423b78b95f71a716182730f8b8",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "agent-skill/Scrapling-Skill.zip!Scrapling-Skill/SKILL.md",
+    109,
+    "| --verify / --no-verify                     |    None    | Whether to verify SSL certificates (default: True)                                                  "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "agent-skill/Scrapling-Skill.zip!Scrapling-Skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scrapling/core/ai/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cleanup.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/locales/ar/assets"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/changelog.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_url_scheme_validation.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/cli/test_shell_functionality.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scrapling/spiders/cache.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/ai/test_browser_network.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".bandit.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/fetchers/test_url_validation.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scrapling/cli.py"
+   ]
+  ]
+ }
+]

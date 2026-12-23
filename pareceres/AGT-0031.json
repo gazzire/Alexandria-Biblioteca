@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "4bab469fa87246679a299596e619e730a174e1f9",
+  "data": "2026-12-23",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 3,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/w3c-compliant/references/rule.md",
+    399,
+    "entry: bash -c 'for file in \"$@\"; do curl -H \"Content-Type: text/html; charset=utf-8\" --data-binary \"@$file\" \"https://validator.w3.org/nu/?out=text\" | grep -q \""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/w3c-compliant/references/rule.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/token-storage-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "configs/config-next/package.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/audit-comparison/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/data/mentions.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/actions/audit/action.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/mcp/src/utils/pagination.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/app/(site)/(account)/profile/profile-form.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/audits/2026-10-04-mcp-validation/performance.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/content-security-policy/references/rule.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README-OLD.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/accessible-authentication/references/rule.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/https/references/rule.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/audits/2026-10-04-mcp-validation/assets/checklist-interaction.webm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

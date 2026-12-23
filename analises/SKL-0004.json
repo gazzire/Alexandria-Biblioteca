@@ -1,0 +1,114 @@
+{
+ "codigo": "SKL-0004",
+ "commit": "31479eb0b95cfd92aacf575fd0c2779d468694fd",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Conjunto de habilidades para agentes de código, com papéis de planejamento, revisão, teste em navegador e entrega de código. Traz também um navegador controlado pelo agente, uma trava contra comandos destrutivos e scripts locais que as habilidades chamam ao abrir e ao fechar.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 6059,
+  "arquivos_lidos": 6037,
+  "nao_lidos": [
+   {
+    "motivo": "binário (imagem e ícone)",
+    "quantidade": 19,
+    "exemplos": [
+     "docs/images/hero-loop.gif",
+     "docs/images/github-2026.png",
+     "extension/icons/icon-128.png"
+    ]
+   },
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 2,
+    "exemplos": [
+     "CHANGELOG.md",
+     "lib/diagram-render/dist/diagram-render.html"
+    ]
+   },
+   {
+    "motivo": "link simbólico, não baixado no checkout (aponta para open-gstack-browser)",
+    "quantidade": 1,
+    "exemplos": [
+     "connect-chrome"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "script local roda ao abrir a habilidade",
+   "arquivo": "SKILL.md",
+   "linha": 22,
+   "trecho": "!`~/.claude/skills/gstack/bin/gstack-skill-load start --skill \"gstack\" --model \"claude\"`",
+   "explicacao": "Cada habilidade manda rodar um script local logo na abertura, antes do trabalho pedido. É instrução em uso, declarada no arquivo da habilidade, e esse script prepara sessão, checagem de atualização e registro de uso.",
+   "o_que_fazer": "Só instalar de fonte conferida e revisar o que mudou a cada atualização, pois o script roda em toda abertura.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "instalação baixa programa da internet e executa",
+   "arquivo": "setup",
+   "linha": 924,
+   "trecho": "curl --connect-timeout 15 --max-time 300 --retry 2 -fsSL \"$url\" -o \"$(_bun_path \"$bun_tmp/bun.zip\")\" || curl_rc=$?",
+   "explicacao": "Na instalação, se faltar o Bun ou ele for antigo e o usuário confirmar, o instalador baixa o Bun do GitHub, confere a soma de verificação fixada no código e só então descompacta e usa. Também instala habilidades e ganchos no agente de código.",
+   "o_que_fazer": "Rodar a instalação só com confirmação consciente, sem o modo automático, e conferir a origem antes de aceitar o download.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "acesso remoto ao navegador do agente",
+   "arquivo": "browse/src/server.ts",
+   "linha": 456,
+   "trecho": "tunnelListener = await ngrok.forward(forwardOpts);",
+   "explicacao": "Recurso opcional abre um túnel pela internet até uma porta separada do navegador controlado pelo agente, com consentimento e token de acesso. Quem tiver o endereço e o token comanda esse navegador de fora.",
+   "o_que_fazer": "Não ligar o túnel sem necessidade, fechar ao terminar e nunca compartilhar endereço e token.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "importação de cookies de sessão",
+   "arquivo": "browse/src/write-commands.ts",
+   "linha": 714,
+   "trecho": "await page.context().addCookies(cookies);",
+   "explicacao": "O navegador do agente importa cookies de um arquivo, ou seja, sessões já logadas de sites. Com isso o agente navega como o usuário nesses sites, e o próprio código bloqueia código de página em outros domínios para reduzir vazamento.",
+   "o_que_fazer": "Importar só cookies de sites necessários, de arquivo próprio, e apagar a sessão ao terminar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "envio de telemetria com opção do usuário",
+   "arquivo": "bin/gstack-telemetry-sync",
+   "linha": 224,
+   "trecho": "-X POST \"${SUPABASE_URL}/functions/v1/telemetry-ingest\" \\",
+   "explicacao": "Se o usuário ligar a telemetria, registros de uso das habilidades são enviados para um servidor Supabase do projeto. Por padrão vem desligada e o código sai sem enviar quando o nível é desligado.",
+   "o_que_fazer": "Manter desligada se não quiser enviar registro de uso; conferir o nível na configuração.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "agente filho sem pedir permissão em script de teste",
+   "arquivo": "scripts/skill-gates-smoke.ts",
+   "linha": 130,
+   "trecho": "const proc = Bun.spawn([claude, '-p', sc.prompt, '--settings', settingsFile, '--permission-mode', 'bypassPermissions', '--output-format', 'json', '--max-turns',",
+   "explicacao": "Script de teste do próprio projeto chama o agente de código pulando os pedidos de permissão. Não é o caminho normal de uso das habilidades, mas rodar esse script dá poder amplo ao agente na pasta de teste.",
+   "o_que_fazer": "Não rodar os scripts de teste do projeto na pasta de trabalho real.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "habilidade de entrega com escrita e terminal liberados",
+   "arquivo": "ship/SKILL.md",
+   "linha": 7,
+   "trecho": "- Bash",
+   "explicacao": "A habilidade de entrega declara terminal, leitura, escrita e edição entre as ferramentas permitidas, para revisar, testar e abrir a proposta de mudança no GitHub. É o funcionamento declarado dela, com poder de alterar e enviar código.",
+   "o_que_fazer": "Usar só em repositório próprio, revisar a proposta antes de aceitar e nunca deixar envio direto sem conferência.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 7,
+  "total": 7
+ }
+}

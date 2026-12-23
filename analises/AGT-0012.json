@@ -1,0 +1,112 @@
+{
+ "codigo": "AGT-0012",
+ "commit": "68dd14f0b5203a086dac0f50acee6b3322e4bd7f",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Agente de IA que navega na web num Chrome de verdade, local ou na nuvem do fabricante. O modelo escreve código Python e esse código roda na máquina para clicar, digitar e ler páginas. Também tem servidor MCP e telemetria de uso.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 149,
+  "arquivos_lidos": 143,
+  "nao_lidos": [
+   {
+    "motivo": "binário",
+    "quantidade": 6,
+    "exemplos": [
+     "static/NiceHack69.png",
+     "static/accuracy_by_model_dark.png",
+     "static/accuracy_by_model_light.png",
+     "static/browser-use-dark.png",
+     "static/browser-use.png",
+     "static/hard_benchmark_v2.jpg"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "execução de código escrito pelo modelo",
+   "arquivo": "browser_use/repl/worker.py",
+   "linha": 1214,
+   "trecho": "return exec(code_obj, ns)",
+   "explicacao": "O código que o modelo escreve roda direto na máquina, com as permissões do usuário. É o funcionamento anunciado do produto, mas uma página maliciosa que influencie o modelo pode virar comando local.",
+   "o_que_fazer": "Rodar em máquina ou conta separada, sem arquivos pessoais, e revisar as tarefas dadas ao agente.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "envio de telemetria para fora",
+   "arquivo": "browser_use/telemetry/service.py",
+   "linha": 390,
+   "trecho": "request = urllib.request.Request(f'{POSTHOG_HOST}/batch/', data, headers)",
+   "explicacao": "Dados de uso vão para o PostHog (eu.i.posthog.com): modelo, passos, custo, tempo e endereços visitados sem a parte depois do ponto de interrogação, segundo o próprio código, que também tenta apagar chaves do texto antes de enviar. Vem ligado e tem desligamento por ANONYMIZED_TELEMETRY=false.",
+   "o_que_fazer": "Desligar com ANONYMIZED_TELEMETRY=false se não quiser esse envio.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "baixar da internet e executar, com envio de cookies",
+   "arquivo": "skills/cloud/references/sessions.md",
+   "linha": 92,
+   "trecho": "curl -fsSL https://browser-use.com/profile.sh | sh",
+   "explicacao": "A instrução em uso manda baixar um roteiro do site do fabricante e executar na hora, para subir os cookies do navegador local para um perfil na nuvem. Quem controla esse arquivo controla a máquina e recebe as sessões logadas.",
+   "o_que_fazer": "Não executar sem ler o roteiro antes; tratar perfil na nuvem como entrega das sessões logadas.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "baixar da internet e executar na instalação de desenvolvimento",
+   "arquivo": "bin/setup.sh",
+   "linha": 31,
+   "trecho": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+   "explicacao": "O roteiro de preparo do ambiente baixa o instalador do uv e executa direto, sem conferência de assinatura no trecho lido.",
+   "o_que_fazer": "Instalar o uv pelo caminho oficial conferido antes de rodar o preparo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura de chave de acesso",
+   "arquivo": "browser_use/auth.py",
+   "linha": 208,
+   "trecho": "key = os.environ.get('BROWSER_USE_API_KEY')",
+   "explicacao": "Lê a chave do fabricante do ambiente ou do cofre local do login. É esperado para usar a nuvem, mas a chave fica ao alcance do processo do agente.",
+   "o_que_fazer": "Usar chave própria só deste uso e revogar se vazar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "envio de arquivo local para navegador remoto",
+   "arquivo": "browser_use/remote_upload.py",
+   "linha": 83,
+   "trecho": "files = [Path(p).read_bytes() for p in paths]",
+   "explicacao": "Arquivo local escolhido para envio é lido inteiro e mandado em pedaços para a página, inclusive em navegador remoto na nuvem.",
+   "o_que_fazer": "Só enviar arquivo que pode sair da máquina.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "apagar pasta de perfil do navegador",
+   "arquivo": "browser_use/cli.py",
+   "linha": 716,
+   "trecho": "shutil.rmtree(udd, ignore_errors=True)",
+   "explicacao": "Apaga de forma recursiva a pasta do Chromium próprio antes de abrir um perfil novo. No contexto é a pasta criada pela ferramenta, não pasta do usuário.",
+   "o_que_fazer": "Não apontar a ferramenta para perfil pessoal importante.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "execução de código pelo servidor MCP",
+   "arquivo": "browser_use/mcp/cli_mcp.py",
+   "linha": 1006,
+   "trecho": "exec(code, ns)",
+   "explicacao": "O servidor MCP também executa o código recebido do cliente de IA na máquina local.",
+   "o_que_fazer": "Só ligar o MCP em cliente de IA de confiança.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 8,
+  "total": 8
+ }
+}

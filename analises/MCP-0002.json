@@ -1,0 +1,145 @@
+{
+ "codigo": "MCP-0002",
+ "commit": "20ad16ddcc12d8f49cade3a229a7b5d017f1e4ad",
+ "data": "2026-12-23",
+ "analisado_por": "Muse",
+ "o_que_faz": "Liga o agente ao Chrome de verdade para abrir páginas, clicar, preencher, tirar foto da tela, ler rede e console e medir desempenho. Vem como servidor MCP e como ferramenta de terminal, com skills que ensinam o agente a usar. O agente enxerga e mexe no navegador que estiver ligado a ele.",
+ "veredito": "AMARELO",
+ "leitura": {
+  "arquivos_total": 454,
+  "arquivos_lidos": 451,
+  "nao_lidos": [
+   {
+    "motivo": "maior que 2 MB",
+    "quantidade": 1,
+    "exemplos": [
+     "tests/fixtures/example.heapsnapshot"
+    ]
+   },
+   {
+    "motivo": "binário",
+    "quantidade": 2,
+    "exemplos": [
+     "tests/trace-processing/fixtures/basic-trace.json.gz",
+     "tests/trace-processing/fixtures/web-dev-with-commit.json.gz"
+    ]
+   }
+  ]
+ },
+ "riscos": [
+  {
+   "peso": "alto",
+   "tipo": "executar script livre na página",
+   "arquivo": "src/tools/script.ts",
+   "linha": 26,
+   "trecho": "name: 'evaluate_script',",
+   "explicacao": "A ferramenta roda JavaScript livre dentro da página aberta, e essa capacidade nasce ligada. Numa página com login, o script lê e age com a sessão da pessoa, e pode mandar dado para fora pela própria página.",
+   "o_que_fazer": "Ligar com a avaliação de script desligada quando não precisar e nunca usar em página com login sem necessidade clara.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "leitura de cookie e cabeçalho de sessão",
+   "arquivo": "src/tools/network.ts",
+   "linha": 125,
+   "trecho": "Useful for inspecting request headers (including 'Cookie') and response headers (including 'Set-Cookie' and directives).",
+   "explicacao": "O agente pode ler os cabeçalhos completos dos pedidos da página, inclusive cookie de sessão. A opção de esconder cabeçalho sensível nasce desligada, em src/config/mcp-options.ts linha 281.",
+   "o_que_fazer": "Ligar a opção de esconder cabeçalho sensível e não usar em navegador com contas pessoais abertas.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "envio de arquivo local para a página",
+   "arquivo": "src/tools/input.ts",
+   "linha": 636,
+   "trecho": "await handle.uploadFile(...filePaths);",
+   "explicacao": "A ferramenta de envio entrega à página arquivos do computador indicados pelo agente. Arquivo pessoal indicado por engano, ou por ordem escondida numa página, sai para o site.",
+   "o_que_fazer": "Aprovar cada envio com o caminho completo na tela e manter os arquivos pessoais fora das pastas liberadas.",
+   "prova": "confere"
+  },
+  {
+   "peso": "alto",
+   "tipo": "ligação ao Chrome pessoal da pessoa",
+   "arquivo": "src/config/browser-options.ts",
+   "linha": 27,
+   "trecho": "autoConnect: {",
+   "explicacao": "Com autoConnect, browserUrl ou wsEndpoint, o agente entra no Chrome já aberto, com perfil, contas e sessões da pessoa. Sem isso, o padrão abre perfil temporário separado.",
+   "o_que_fazer": "Usar o perfil temporário separado. Só ligar no Chrome pessoal com decisão clara e por pouco tempo.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "estatística de uso mandada para fora por padrão",
+   "arquivo": "src/config/mcp-options.ts",
+   "linha": 181,
+   "trecho": "usageStatistics: {",
+   "explicacao": "A coleta de estatística de uso nasce ligada e o envio vai para o endereço do Google em src/telemetry/watchdog/ClearcutSender.ts linha 72. Leva uso das ferramentas, tempos e dados do ambiente, com identificador de sessão.",
+   "o_que_fazer": "Iniciar com a estatística desligada, pela opção --no-usage-statistics.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "endereço da página mandado para fora por padrão",
+   "arquivo": "src/config/mcp-options.ts",
+   "linha": 174,
+   "trecho": "performanceCrux: {",
+   "explicacao": "A medição de desempenho nasce ligada para mandar o endereço das páginas medidas para a API CrUX do Google. Endereço interno ou com dado na parte final sai junto.",
+   "o_que_fazer": "Iniciar com --no-performance-crux quando medir página interna ou com dado no endereço.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "leitura do ambiente de outros processos",
+   "arquivo": "src/BrowserManager.ts",
+   "linha": 204,
+   "trecho": "const result = execSync(",
+   "explicacao": "No Linux sem tela definida, o código roda comando que lê o ambiente de todos os processos da mesma pessoa para achar a variável DISPLAY. O ambiente de processo pode carregar chave, embora o filtro só guarde o DISPLAY.",
+   "o_que_fazer": "Definir DISPLAY antes de iniciar, para esse caminho não rodar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "navegação para arquivo local por padrão",
+   "arquivo": "src/config/mcp-options.ts",
+   "linha": 194,
+   "trecho": "fileNavigations: {",
+   "explicacao": "Abrir endereço file: nasce permitido, então o agente pode mandar o navegador abrir arquivo do computador e ler o que aparecer. Há opção para desligar, mas ela não fecha outros caminhos do navegador.",
+   "o_que_fazer": "Desligar a navegação para arquivo local quando o trabalho for só na web.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "processo solto para conferir atualização",
+   "arquivo": "src/utils/check-for-updates.ts",
+   "linha": 89,
+   "trecho": "const child = child_process.spawn(",
+   "explicacao": "Ao iniciar, o servidor grava arquivo de cache na pasta da pessoa e solta processo separado que consulta o registro do npm pela versão mais nova. Só avisa, não instala sozinho.",
+   "o_que_fazer": "Desligar a conferência pela variável CHROME_DEVTOOLS_MCP_NO_UPDATE_CHECKS se não quiser essa saída de rede.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "credenciais de autenticador virtual listáveis",
+   "arquivo": "src/McpPage.ts",
+   "linha": 708,
+   "trecho": "const credentials = await model.getCredentials(authenticator.id);",
+   "explicacao": "A parte de WebAuthn lista as credenciais do autenticador virtual criado para teste, com os dados delas. São credenciais de teste criadas pela ferramenta, não as chaves pessoais da pessoa.",
+   "o_que_fazer": "Usar só em teste e apagar o autenticador virtual ao terminar.",
+   "prova": "confere"
+  },
+  {
+   "peso": "medio",
+   "tipo": "apagar pasta temporária da gravação",
+   "arquivo": "src/tools/screencast.ts",
+   "linha": 112,
+   "trecho": "await fs.rm(path.dirname(resolvedPath), {",
+   "explicacao": "Se a gravação de tela falhar e o caminho tiver sido gerado pela própria ferramenta, ela apaga a pasta temporária inteira. Caminho indicado pela pessoa não entra nesse apagamento.",
+   "o_que_fazer": "Indicar o caminho da gravação quando quiser guardar o arquivo mesmo com falha.",
+   "prova": "confere"
+  }
+ ],
+ "conferencia": {
+  "confere": 11,
+  "total": 11
+ }
+}
