@@ -43,6 +43,17 @@ Cada item tem ❤️ gostei, 💬 comentário e ❌ não indico, registrados com
 
 O robô `moderador.py` esconde (não apaga) ofensa, acusação sem prova e spam. Ele usa listas de palavras, então pode errar.
 
+## Cores
+
+| Cor | Significa |
+|---|---|
+| 🟢 Verde | Nenhum risco encontrado pelas regras |
+| 🟡 Amarelo | Confira antes de instalar |
+| 🔴 Vermelho | Alerta automático, a confirmar |
+| 🔵 Azul | Ainda não examinado |
+
+Nenhuma cor garante que o projeto é isento de risco.
+
 ## Sobre o parecer
 
 - Vale só para o commit examinado. Se o projeto mudar, há novo exame e comparação.
