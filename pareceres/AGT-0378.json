@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "36bd77447f9f8d457b251bc8d6693e5be7cbdc4e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "Build30/Season 1/03_Week/16_Day-Code-Execution-Sandbox/sandbox/guard.py",
+    43,
+    "code = compile(source, 'main.py', 'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "Build30/Season 1/03_Week/16_Day-Code-Execution-Sandbox/sandbox/guard.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "Build30/Season 1/03_Week/19_Day-Guardrails-Prompt-Injection/data/injection_phrases.txt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "workshop-webinar/workshops/July-15-2025/customer_support_rag/evaluation.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "1_Foundations of AI Engineering/013_Project Lab/resume_analyzer/app.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Build30/Season 1/03_Week/19_Day-Guardrails-Prompt-Injection/data/samples.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "Build30/Season 1/03_Week/19_Day-Guardrails-Prompt-Injection/guard/patterns.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Build30/Season 1/03_Week/16_Day-Code-Execution-Sandbox/break_it.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Build30/Season 1/04_Week/29_Day-Portfolio-Forge/scripts/make_demo_repo.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "2_Mastering Large Language Models/19_20_Cloud vs On-Prem and HQ query bot/hr_query_bot/frontend/src/App.js"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "2_Mastering Large Language Models/17_LLM on Local and Project/amazon_sentiment_pipeline/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "6_Agentic Workflows/39_ReAct Agent/calculator_agent.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "1_Foundations of AI Engineering/012_MLops end-to-end project/insurance -claim-prediction-mlops/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "2_Mastering Large Language Models/19_20_Cloud vs On-Prem and HQ query bot/hr_query_bot/frontend/public/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Build30/Season 1/03_Week/19_Day-Guardrails-Prompt-Injection/data/samples.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "1_Foundations of AI Engineering/012_MLops end-to-end project/insurance -claim-prediction-mlops/claim/components/data_ingestion.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "Build30/Season 1/03_Week/19_Day-Guardrails-Prompt-Injection/guard/patterns.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "Build30/Season 1/03_Week/20_Day-Agent-Showcase/guardrail.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "Build30/Season 1/03_Week/20_Day-Agent-Showcase/evals/golden_set.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "1_Foundations of AI Engineering/012_MLops end-to-end project/insurance -claim-prediction-mlops/.github/workflows/cicd.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "1_Foundations of AI Engineering/012_MLops end-to-end project/insurance -claim-prediction-mlops/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1005,
+   1151
+  ],
+  "fora": {
+   "testes": [
+    38,
+    [
+     "Build30/Season 1/03_Week/llm-cost-calculator/tests/test_smoke.py",
+     "Build30/Season 1/03_Week/18_Day-Eval-Harness-Golden-Sets/tests/conftest.py",
+     "Build30/Season 1/04_Week/30_Day-Showcase-Builder/tests/test_llm.py"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "4_Fine-Tuning/36_The Project Lab/legal-llm-fine-tuning/docs/legal_boundaries.md",
+     "4_Fine-Tuning/36_The Project Lab/legal-llm-fine-tuning/docs/metrics.md",
+     "4_Fine-Tuning/36_The Project Lab/legal-llm-fine-tuning/docs/problem_brief.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    34,
+    [
+     "1_Foundations of AI Engineering/010_Machine Learning/1_Regression Analysis/1_Linear Regression with one Variable/areas.csv",
+     "1_Foundations of AI Engineering/010_Machine Learning/1_Regression Analysis/1_Linear Regression with one Variable/homeprices.csv",
+     "1_Foundations of AI Engineering/6_NumPy Pandas Hands-On/Pandas/indore.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    57,
+    [
+     "1_Foundations of AI Engineering/010_Machine Learning/1_Regression Analysis/2_Multiple Linear Regression/ee.png",
+     "1_Foundations of AI Engineering/010_Machine Learning/1_Regression Analysis/2_Multiple Linear Regression/rr.png",
+     "2_Mastering Large Language Models/19_20_Cloud vs On-Prem and HQ query bot/hr_query_bot/frontend/src/logo.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "1_Foundations of AI Engineering/7_AI Ecosystem/AI Ecosystem.pptx",
+     "1_Foundations of AI Engineering/012_MLops end-to-end project/live-session.rar",
+     "3_Retrieval-Augmented Generation (RAG)/29_RAG Production/rag_financial/chroma_db/b3623145-6184-4d5a-a4d6-cf4629c5115b/data_level0.bin"
+    ]
+   ]
+  }
+ }
+]

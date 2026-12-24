@@ -1,0 +1,175 @@
+[
+ {
+  "commit": "4a9cec1b910203aa16f481aafa38e2cfd40fc8ef",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "examples/ts-react-chat/package.json",
+    19,
+    "\"@ngrok/ngrok\": \"^1.7.0\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "examples/ts-react-chat/package.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".source/workflows/coverage.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "packages/ai-sandbox/src/policy.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "evals/harbor/tanstack_ai.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/ts-group-chat/src/components/UserSelector.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/ai-skills/src/testing/index.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/react/secure-sandbox-tools/src/routes/api.sandbox-demo.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/ts-react-chat/src/routes/generations.audio.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "codemods/ag-ui-compliance/__testfixtures__/no-imports.input.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/ai-sandbox/src/ngrok.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/sandbox-web/vite.config.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-scripts/ai-review/run.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/ai-code-mode/skills/ai-code-mode/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/pr-description/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/ai-harness/src/first-party/coding/workspace.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/ts-react-chat/src/sandbox-triage.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/ai-acp/src/permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/ai-claude-code/src/adapters/policy-map.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "packages/ai-acp/src/adapters/compatible.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/ts-react-chat/src/sandbox-triage.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "evals/harbor/report.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "testing/e2e/package.json"
+   ]
+  ],
+  "cobertura": [
+   3550,
+   7336
+  ],
+  "fora": {
+   "testes": [
+    2159,
+    [
+     "packages/ai-skills/tests/fixtures/skills/beta/SKILL.md",
+     "packages/ai-skills/tests/fixtures/skills/alpha/SKILL.md",
+     "packages/ai-skills/tests/fixtures/skills/gamma/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    1035,
+    [
+     "docs/harness/agents.md",
+     ".agents/skills/docs/SKILL.md",
+     ".claude/skills/docs/SKILL.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    473,
+    [
+     "packages/ai-harness/src/log.ts",
+     "packages/ai-client/src/connection-adapters.ts",
+     "packages/ai-devtools/src/styles/use-styles.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    111,
+    [
+     "examples/ts-react-search/public/favicon.ico",
+     "examples/ts-react-search/public/logo192.png",
+     "examples/ts-react-search/public/logo512.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "evals/harbor/results/sonnet-terminalbench.jsonl",
+     "evals/harbor/results/sonnet-multiwrite.jsonl",
+     "evals/harbor/results/sonnet-disposable-read.jsonl"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,257 @@
+[
+ {
+  "commit": "8a99c4e46026c9c61e408b866bf28fd8ba61f722",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "bundled/skills/autonomous-builder/SKILL.md",
+    425,
+    "# WARNING: --dangerously-skip-permissions bypasses all user confirmations"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "bundled/skills/evaluating-code-models/references/issues.md",
+    17,
+    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "bundled/skills/evaluating-code-models/references/issues.md",
+    17,
+    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
+   ],
+   [
+    "Envio de dado para fora",
+    "bundled/skills/vercel-deploy/scripts/deploy.sh",
+    239,
+    "RESPONSE=$(curl -s -X POST \"$DEPLOY_ENDPOINT\" -F \"file=@$TARBALL\" -F \"framework=$FRAMEWORK\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/contracts/src/vgo_contracts/host_runtime_readiness.py",
+    63,
+    "env_value = str(os.environ.get(env_name) or \"\").strip() if env_name else \"\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/contracts/src/vgo_contracts/host_runtime_readiness.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "bundled/skills/vercel-deploy/scripts/deploy.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "bundled/skills/autonomous-builder/references/multi-layer-security.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "bundled/skills/evaluating-code-models/references/issues.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "bundled/skills/autonomous-builder/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "bundled/skills/evaluating-code-models/references/issues.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/vgo-cli/src/vgo_cli/commands.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bundled/skills/.system/skill-installer/scripts/install-skill-from-github.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/bootstrap/sync-local-compat.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "bundled/skills/autonomous-builder/references/multi-layer-security.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bundled/skills/denario/references/llm_configuration.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bundled/skills/markdown-mermaid-writing/references/markdown_style_guide.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "bundled/skills/autonomous-builder/references/multi-layer-security.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "bundled/skills/error-resolver/patterns/network.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/vgo-cli/src/vgo_cli/hosts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/verification-core/src/vgo_verify/test_baseline_audit.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bundled/skills/generate-image/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bundled/skills/adaptyv/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/vgo-cli/src/vgo_cli/commands.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "bundled/skills/security-best-practices/references/javascript-general-web-frontend-security.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bundled/skills/perplexity-search/references/openrouter_setup.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "bundled/skills/scientific-schematics/references/README.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "bundled/skills/algorithmic-art/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "bundled/skills/autonomous-builder/references/multi-layer-security.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "bundled/skills/security-best-practices/references/python-django-web-server-security.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bundled/skills/autonomous-builder/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "bundled/skills/LQF_Machine_Learning_Expert_Guide/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/contracts/src/vgo_contracts/git_provenance.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bundled/skills/autonomous-builder/assets/supervisor-template.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "bundled/skills/autonomous-builder/assets/auto-continue.ps1"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "bundled/skills/error-resolver/replay/README.md"
+   ]
+  ],
+  "cobertura": [
+   2392,
+   2900
+  ],
+  "fora": {
+   "documentação": [
+    107,
+    [
+     "docs/cases/ml-experiment/reproduce/reproduce.ps1",
+     "bundled/skills/doc/SKILL.md",
+     "docs/cases/ml-experiment/reproduce/create_data_audit.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     "scripts/verify/vibe-generate-skills-lock.ps1",
+     "bundled/skills/digital-brain/network/interactions.jsonl",
+     "bundled/skills/digital-brain/content/ideas.jsonl"
+    ]
+   ],
+   "testes": [
+    314,
+    [
+     "tests/_python_source_roots.py",
+     "tests/__init__.py",
+     "tests/runtime_neutral/test_repo_config_contract.py"
+    ]
+   ],
+   "código de terceiros": [
+    10,
+    [
+     "vendor/mirrors/.gitkeep",
+     "vendor/upstreams/.gitkeep",
+     "third_party/NOTICE.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    40,
+    [
+     "bundled/skills/vscode-release-notes-writer/images/vscode-insiders-banner-medium.png",
+     "bundled/skills/vercel-deploy/assets/vercel-small.svg",
+     "bundled/skills/sentry/assets/sentry-small.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    21,
+    [
+     "config/capability-catalog.json",
+     "bundled/skills/security-best-practices/references/javascript-typescript-react-web-frontend-security.md",
+     "bundled/skills/security-best-practices/references/javascript-typescript-nextjs-web-server-security.md"
+    ]
+   ]
+  }
+ }
+]

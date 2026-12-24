@@ -1,0 +1,131 @@
+[
+ {
+  "commit": "534b577efe27fb4cb379ed19e43926ddf486c154",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.kali",
+    69,
+    "RUN /opt/venv/bin/pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile.kali",
+    69,
+    "RUN /opt/venv/bin/pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Envio de dado para fora",
+    "pentestagent/runtime/runtime.py",
+    111,
+    "\"ngrok\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "pentestagent/runtime/runtime.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile.kali"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.kali"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pentestagent/interface/main.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pentestagent/tools/mcp_agent.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.kali"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_command_injection.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_command_injection.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_api_key_leakage.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/security/test_command_injection.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_api_key_leakage.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pentestagent/interface/main.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pentestagent/mcp/transport.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pentestagent/agents/prompts/pa_agent.jinja"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "tests/security/test_prompt_injection.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_command_injection.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_prompt_injection.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_agent_loop.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/setup.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "pentestagent/runtime/runtime.py"
+   ]
+  ]
+ }
+]

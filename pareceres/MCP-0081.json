@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "7c16da17a3e037866eb9179ed22495c090c017da",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/stealth_browser_mcp/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/stealth_browser_mcp/browser_launcher.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_packaging.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/stealth_browser_mcp/network_interceptor.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/stealth_browser_mcp/browser_launcher.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/stealth-benchmark.yml"
+   ]
+  ]
+ }
+]

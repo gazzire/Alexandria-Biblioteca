@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "615d3196cb8d69641df11424bf77111712619dfb",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "design-systems/library/rive/DESIGN.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/import_library.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/cli.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "evals/out/blind-2026-08-25/billing-settings/index.html"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/design-critic.md"
+   ]
+  ],
+  "cobertura": [
+   2014,
+   2839
+  ],
+  "fora": {
+   "testes": [
+    127,
+    [
+     "tests/fixtures/bad/bare-paths/.claude/skills/leaky/SKILL.md",
+     "tests/fixtures/bad/drifted-agents/AGENTS.md",
+     "tests/fixtures/bad/drifted-agents/CLAUDE.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    181,
+    [
+     ".github/brand/xias-mark-dark.svg",
+     ".github/brand/xias-mark.svg",
+     ".github/brand/xias-logo-dark.svg"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "docs/BRANCHING.md",
+     "docs/HOMEBREW.md",
+     "docs/AGENTS-SETUP.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    507,
+    [
+     "design-systems/library/drizzle/DESIGN.md",
+     "design-systems/library/ns-nl/DESIGN.md",
+     "design-systems/library/shadcn/DESIGN.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

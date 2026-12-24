@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "2750739bd69c539f2f533ed34c22d039f8c5b503",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    3,
+    "registry=https://registry.npmmirror.com/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/lib/cdp-chrome-launch.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/readme-shots.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/host/pack/importer.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/client/model/pack.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/client/canvas.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/client/htmlPreview.spec.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

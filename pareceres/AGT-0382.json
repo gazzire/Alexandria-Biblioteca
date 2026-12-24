@@ -1,0 +1,205 @@
+[
+ {
+  "commit": "7246d755facb682422c029f07f881a31ed2a6843",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/process-manager/runners/LocalCommandRunner.ts",
+    152,
+    "ptyProcess = pty.spawn(shellPath, ptyArgs, {"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/renderer/constants/cuePatterns.ts",
+    297,
+    "'Maestro runs a local HTTP listener (default port 17997, loopback only) that turns an inbound POST into a Cue run. Any service that can send a webhook works: Gi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/process-manager/runners/LocalCommandRunner.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/renderer/constants/cuePatterns.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src/main/process-manager/utils/spawnCwd.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/mermaid-corpus-sweep.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/rebuild-and-verify-native.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install-maestro-p/maestro-p-install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-maestro-p/maestro-p-install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/shared/emojiUtils.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/main/cue/config/cue-config-normalizer.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/showcase/capture.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/main/agents/claude-reset-grants.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/main/cue/cue-webhook-server.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/app-lifecycle/main-window-navigation.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-maestro-p/maestro-p-install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/cli/commands/completions.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/shared/autorunMarkers.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/cli/commands/pianola.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli/commands/doctor.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/main/preload/sshRemote.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/main/ipc/handlers/process/resolve-claude-spawn-context.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/main/utils/agent-args.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/install-maestro-p/maestro-p-install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/maestro-p/open-tool-calls.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/maestro-p/add-dir-prompt.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/main/agents/claudeSpawnCore.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3253,
+   6486
+  ],
+  "fora": {
+   "testes": [
+    2485,
+    [
+     "src/__tests__/cli/commands/reference.test.ts",
+     "src/__tests__/renderer/components/QuickActionsModal/commands/statsIndexingCommands.test.ts",
+     "src/__tests__/main/agents/remoteMaestroPCache.test.ts"
+    ]
+   ],
+   "documentação": [
+    219,
+    [
+     "docs/assets/theme-hint.js",
+     "docs/.mintignore",
+     "docs/assets/made-with-maestro.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/cli/services/agent-run-lock.ts",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    374,
+    [
+     "src/renderer/utils/groupChatExport.ts",
+     "src/renderer/hooks/agent/useMergeSession.ts",
+     "src/main/services/marketplace-service.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    153,
+    [
+     "src/renderer/assets/file-explorer-rich-icons/npm.svg",
+     "src/renderer/assets/file-explorer-rich-icons/markdown.svg",
+     "src/renderer/assets/file-explorer-rich-icons/yaml.svg"
+    ]
+   ]
+  }
+ }
+]

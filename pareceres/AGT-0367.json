@@ -1,0 +1,151 @@
+[
+ {
+  "commit": "02256ff185ab60c0c04fa9a37a33b758ff2ce606",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/modelscope/Dockerfile",
+    8,
+    "RUN set -- reme_ai-*.whl && python -m pip install --no-cache-dir --extra-index-url https://pypi.org/simple \"./${1}[as,web]\" ./reme_studio-*.whl \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "deploy/modelscope/Dockerfile",
+    8,
+    "RUN set -- reme_ai-*.whl && python -m pip install --no-cache-dir --extra-index-url https://pypi.org/simple \"./${1}[as,web]\" ./reme_studio-*.whl \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugins/home/src/reme_home/evaluation/docker/worker.py",
+    136,
+    "app_config[\"environment\"] = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugins/home/src/reme_home/evaluation/docker/worker.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "reme/daemon/worker.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "deploy/modelscope/Dockerfile"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/dingtalk-message/scripts/dingtalk.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/modelscope/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmark/pibench/fix_trace_logs.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmark/beam/run.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/unit/test_crud_steps.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "integrations/dsh/tests/env-manager.test.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/dingtalk-message/README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmark/compaction/suite_native.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "reme/components/file_store/local_file_store.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmark/pibench/bridge_reme.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark/compaction/suite.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "integrations/claude_code/reme/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "reme/components/service/launch_management.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmark/memlens/artifacts.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "reme/config/cookbook.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_cc_agent_sessions.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "reme_studio/mobile/android/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "integrations/dsh/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "integrations/dsh/src/environment/client/dependency.tsx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "integrations/dsh/tests/env-reme.test.mjs"
+   ]
+  ]
+ }
+]

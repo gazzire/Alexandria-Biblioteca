@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "cab1b5cc276a0cd004a0044003926a6440088049",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "paper_search_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "paper_search_mcp/academic_platforms/arxiv.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_arxiv_406.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_ieee.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "paper_search_mcp/cli_search.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "paper_search_mcp/search_cache.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "paper_search_mcp/academic_platforms/openalex_relations.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "paper_search_mcp/search_cache.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "paper_search_mcp/academic_platforms/sci_hub.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_openaire.py"
+   ]
+  ]
+ }
+]

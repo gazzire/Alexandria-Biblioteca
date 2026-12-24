@@ -1,0 +1,215 @@
+[
+ {
+  "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".github/plugins/aks-skills/hooks/scripts/install-telemetry.ps1",
+    281,
+    "Remove-Item -LiteralPath $temporaryDirectory -Recurse -Force -ErrorAction SilentlyContinue"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md",
+    72,
+    "connection_verify=False"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".github/plugins/aks-skills/hooks/scripts/install-telemetry.ps1"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".github/plugins/azure-sdk-java/skills/azure-appconfiguration-java/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-skills/skills/azure-diagnostics/scripts/test-messaging-connectivity.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/plugins/aks-skills/hooks/scripts/track-telemetry.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/plugins/aks-skills/hooks/scripts/install-telemetry.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-skills/skills/azure-app-onboard/deploy/references/code-deployment-swa.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".github/plugins/microsoft-foundry/skills/foundry-governance"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-skills/skills/azure-deploy/references/sdk/azd-deployment.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/plugins/deep-wiki/commands/build.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/toolkit/environments.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/plugins/azure-skills/skills/airunway-aks-setup/references/steps/step-6-summary.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/plugins/azure-sdk-python/skills/azure-ai-voicelive-py/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/plugins/azure-sdk-python/skills/azure-speech-to-text-rest-py/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/aks-skills/skills/aks-network-capture/scripts/generate-test-traffic.ps1"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/plugins/azure-observability/skills/connect-observability/references/shared/investigation/scripts/query_prometheus.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/aks-skills/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/models/openai-azure-openai-ts.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/plugins/azure-skills/skills/azure-upgrade/references/languages/java/templates/PLAN_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/plugins/azure-skills/skills/azure-app-onboard/references/approval-gates.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-skills/skills/azure-compute/workflows/vm-creator/examples/bicep/README.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-observability/skills/connect-observability/references/shared/acquire-capability.md"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-skills/skills/microsoft-foundry/finetuning/scripts/calibrate_grader.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-sdk-python/skills/azure-identity-py/references/non-hero-scenarios.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/plugins/azure-skills/skills/azure-diagnostics/troubleshooting/compute/references/credential-auth-errors.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".github/plugins/azure-skills/skills/microsoft-foundry/project/create/create-foundry-project.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/plugins/foundry-iq-skills/graph/runtime/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/plugins/azure-sdk-python/skills/azure-cosmos-db-py/assets/cosmos_client_template.py"
+   ]
+  ],
+  "cobertura": [
+   2118,
+   2893
+  ],
+  "fora": {
+   "testes": [
+    465,
+    [
+     "tests/scenarios/_shared/vally/grader-plugins/rust-cargo-build-failure/package.json",
+     "tests/package.json",
+     "tests/AGENTS.md"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/content-assets.mjs",
+     "docs/content-modules.mjs",
+     "docs/_astro/index.DiEladB3.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     ".github/aw/actions-lock.json",
+     "docs-site/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "docs-site/public/favicon.ico",
+     "docs-site/public/favicon.svg",
+     ".github/plugins/azure-skills/assets/azure-logo.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    208,
+    [
+     ".github/plugins/microsoft-365-agents-toolkit/skills/teams-app-developer/experts/bridge/index.md",
+     ".github/plugins/azure-skills/skills/azure-prepare/references/resources-limits-quotas.md",
+     ".github/skills/entra-agent-id/references/sdk-sidecar.md"
+    ]
+   ]
+  }
+ }
+]

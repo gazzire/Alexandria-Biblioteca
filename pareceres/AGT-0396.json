@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "9c62dc0f25cf8cdcf46eb858e9310cd57414ddd3",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/real-e2e-test/SKILL.md",
+    49,
+    "PERMISSION_MODE=\"bypassPermissions\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/check_pr_policy.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/real-e2e-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/evidence/pr/418-cursor-transcript-only/seed_and_capture.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/evidence/pr/418-cursor-transcript-only/seed_and_capture.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_viewer_user_input_provenance.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".agents/evidence/pr/pr139/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "claude_tap/proxy.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test_viewer_contracts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bedrock_support.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "claude_tap/viewer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/evidence/pr/480/capture_header_redaction.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/evidence/pr/335/e2e_safety_chain.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/check_pr_policy.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "claude_tap/trace_store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "claude_tap/certs.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "claude_tap/cli_clients.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "claude_tap/cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/run_real_e2e_tmux.sh"
+   ]
+  ]
+ }
+]

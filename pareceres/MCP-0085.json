@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "0076c14f369a5210aeaec4ab3b2080672b389a49",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/browser.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/LocalFileAccess.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/cloak.en.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/DebuggerContext.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/evaluate-tool-routing.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/run-tests.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/tool-reference.md"
+   ]
+  ]
+ }
+]

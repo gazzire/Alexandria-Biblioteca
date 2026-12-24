@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "a0850786e72aa23b92862f9f1635b0de506fe206",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/social-readers/skills/telegram-reader/SKILL.md",
+    36,
+    "| macOS / Linux | <U+0060>curl -sSL https://docs.iyear.me/tdl/install.sh \\| sudo bash<U+0060> |"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/social-readers/skills/telegram-reader/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/data-providers/skills/finance-sentiment/references/api_reference.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/social-readers/skills/linkedin-reader/references/commands.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/data-providers/skills/fintel-data/references/api-reference.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "opencli-plugins/tradingview/lib/cdp.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "opencli-plugins/hyperliquid/lib/api.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "opencli-plugins/tradingview/launch.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/skill-creator/skills/skill-creator/references/dynamic-calling.md"
+   ]
+  ]
+ }
+]

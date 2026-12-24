@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "8d117dc617baeee3d8bacff160667d321059cade",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/preload/types.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/src/main/host/customWallpaperStore.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/scripts/start-windows-e2e-dev.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/agent/daemon/providerregistry/claude_code.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/main/developerLogsAgentSessions.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/scripts/generate-release-summary.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/scripts/generate-release-summary.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "services/tuttid/service/agentstatus/npm_registry.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/desktop/src/renderer/src/features/workspace-workbench/ui/useWorkspaceAgentDecisionNotifications.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4610,
+   8293
+  ],
+  "fora": {
+   "testes": [
+    2070,
+    [
+     "tools/fixtures/workspace-file-manager-external-vite/package.json",
+     "tools/fixtures/ui-system-external-vite/package.json",
+     "packages/workbench/surface/src/react/hooks/useWorkbenchSnap.test.ts"
+    ]
+   ],
+   "traduções": [
+    88,
+    [
+     "packages/workspace/app-center/src/i18n/index.ts",
+     "packages/agent/gui/app/renderer/i18n/locales/en.websiteNode.ts",
+     "packages/connector/renderer/src/ui/i18n/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1081,
+    [
+     "packages/agent/gui/agent-gui/agentGuiNode/model/agentGuiNodeTypes.ts",
+     "packages/agent/daemon/runtime/process_transport.go",
+     "services/tuttid/service/cli/providers/issuemanager/issues.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    242,
+    [
+     "services/tuttid/integration/testdata/agent-extensions/hermes/assets/icon.svg",
+     "services/tuttid/integration/testdata/agent-extensions/kimi-code/assets/icon.svg",
+     "packages/agent/gui/app/renderer/assets/icons/folder-filled.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "skills-lock.json",
+     "apps/mobile/ios/Podfile.lock",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    199,
+    [
+     "docs/adr/0007-subagent-lane-owner-callid.md",
+     "docs/conventions/troubleshooting/windows-e2e-dev-build.md",
+     "docs/adr/README.md"
+    ]
+   ]
+  }
+ }
+]

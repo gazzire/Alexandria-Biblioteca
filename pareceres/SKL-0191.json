@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "ce59ae7296420ff03b30f8178b13c136b9f0086a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/connectors/_http.py",
+    47,
+    "\"exec(compile(_module_source, _module_path, 'exec', dont_inherit=True), \""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/connectors/_http.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/adapters/codex-behavior-adapter.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/audit-loop.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/agent-compatibility.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/publish-skillhub.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/build-release-assets.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_isolated_evals.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/adapters/codex-behavior-adapter.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "ad/activate/ad-account-auditor/references/auditor-runtime.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "evals/list-segment-builder/cases.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/run-isolated-evals.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/run-isolated-evals.py"
+   ]
+  ]
+ }
+]

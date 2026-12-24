@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "cd638283495b52b02872c8d139fc2277ed1339a5",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/run.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/index_skills.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "evals/runs/003-skeleton/judge-raw/gpt/duel.skeleton.150.248.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/judge.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/lib.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/judge.py"
+   ]
+  ],
+  "cobertura": [
+   4708,
+   5506
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    158,
+    [
+     "evals/runs/001-open-brief/zenstory-ai__drama-skills/run-1/output/.short-drama/project.lock",
+     "evals/runs/001-open-brief/zenstory-ai__drama-skills/run-1/output/创作者决策/rhythm-profile.jsonl",
+     "evals/runs/001-open-brief/zenstory-ai__drama-skills/run-1/output/输入/rhythm.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "web/static/favicon.svg",
+     "web/static/blocking.svg",
+     "web/static/learning.svg"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "web/i18n/zh.json",
+     "web/i18n/pairs.json",
+     "web/i18n/en.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    556,
+    [
+     "evals/runs/003-skeleton/Tomsawyerhu__Chinese-WebNovel-Skill/run-2/output/验尸官的婚礼_全剧骨架.md",
+     "evals/runs/003-skeleton/judge-raw/opus/duel.skeleton.648.873.json",
+     "evals/runs/003-skeleton/jtydhr88__screenwriting-skills/run-2/output/全剧骨架.md"
+    ]
+   ]
+  }
+ }
+]

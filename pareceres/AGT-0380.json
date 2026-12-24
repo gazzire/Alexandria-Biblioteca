@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "dfe3aa844b6a9381786280e206a6e096806a4c2d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/gateway/crates/crypto/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/free-disk/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/web/src/lib/screens/onboarding/cli-commands.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/gateway/crates/ca/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/gateway/crates/dbproxy-postgres/src/classify.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/gateway/crates/common/src/exec_run.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/api/src/lib/crypto-old-keys.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/gateway-e2e/src/api.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "scripts/lib/sensitive-data.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "apps/web/next.config.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/gateway-e2e/src/gateway.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/api/src/routes/migrate-nanoclaw.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/gateway/crates/server/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/gateway/crates/dbproxy-postgres/src/server.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/api/src/apps/circleback.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/free-disk/action.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2181,
+   3204
+  ],
+  "fora": {
+   "testes": [
+    856,
+    [
+     "packages/api/src/providers/hooks/audit-retention.test.ts",
+     "apps/web/src/hooks/use-just-pointed-at.test.ts",
+     "apps/web/src/hooks/use-devices.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "apps/web/src/hooks/use-wrong-code-lock.ts",
+     "packages/api/src/services/devices-lock.ts",
+     "packages/api/src/testing/hold-vault-lock.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    158,
+    [
+     "apps/web/public/icons/vercel.svg",
+     "apps/web/public/icons/vercel-light.svg",
+     "assets/brand/mark.svg"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/development.md",
+     "docs/vault-integration.md",
+     "docs/self-hosting.md"
+    ]
+   ]
+  }
+ }
+]

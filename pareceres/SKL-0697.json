@@ -88,5 +88,95 @@
     "tests/test_v11_features.py"
    ]
   ]
+ },
+ {
+  "commit": "ab93cc8bf74396617c6583db1dbce7b59e856f36",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/extract_source.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/cloudrun-mcp/compiler_worker.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_p0_correct_and_hooks.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_cloudrun_mcp.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/vault_eval.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_compiler_suite.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/vault_graph.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/cloudrun-mcp/compiler_worker.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/demo.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_extract_hardening.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_v1_release_gates.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "sidecars/vault_graph/launcher.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/hooks/auto_sync_vault.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_v11_features.py"
+   ]
+  ]
  }
 ]

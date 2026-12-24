@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "03c9b31684c178dff0a4139811626411083cebf6",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/integration/dta/test_dta_calc_integration.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/sql/test_safe_sql.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/integration/test_docker_image.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/unit/sql/test_safe_sql.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ]
+  ]
+ }
+]

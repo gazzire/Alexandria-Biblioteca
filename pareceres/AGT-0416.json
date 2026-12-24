@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "d4aa1628f0711b45afed43b102b5422789724adb",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "sdk/typescript/src/guard/prompt-injection.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/scripts/uninstall.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/scripts/install-local.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cli/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/internal/coding/install/install.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/client/src/constants/api-reference.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/release.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/bedrock-chat-app/app.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "openlit-controller/internal/engine/lifecycle.go"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "cli/internal/coding/install/marketplace/plugins/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/scripts/install-local.sh"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "examples/typesafe-jev-python-app/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/client/src/lib/platform/coding-agents/queries.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "sdk/python/src/openlit/guard/prompt_injection.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-ebpf/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cli/internal/coding/hook/claudecode/handle.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "cli/gen/semconv.ts"
+   ]
+  ],
+  "cobertura": [
+   2174,
+   3510
+  ],
+  "fora": {
+   "documentação": [
+    485,
+    [
+     "docs/package.json",
+     "docs/AGENTS.md",
+     "docs/latest/openlit/developer-resources/api-reference/endpoint/rule-engine/evaluate.mdx"
+    ]
+   ],
+   "testes": [
+    809,
+    [
+     "src/client/src/__tests__/lib/platform/agents/version-where.test.ts",
+     "src/client/src/__tests__/lib/platform/agents/provider-normalize.test.ts",
+     "src/client/src/__tests__/lib/platform/agents/config.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "src/client/public/images/connectors/langgraph.svg",
+     "src/client/public/images/connectors/clickhouse.svg",
+     "src/client/public/images/connectors/claude.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "examples/typesafe-jev-ts-app/package-lock.json",
+     "examples/openai-agents-js-app/package-lock.json",
+     "sdk/typescript/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/opamp-server/opamp-server"
+    ]
+   ]
+  }
+ }
+]

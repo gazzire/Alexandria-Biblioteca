@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "bcf087c4fed4e91889d76d81a54f5e70d4884b42",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yaml",
+    229,
+    "test: [\"CMD-SHELL\", \"bash -c 'exec 3<>/dev/tcp/localhost/7280 && echo -e \\\"GET /health/livez HTTP/1.0\\\\r\\\\nHost: localhost\\\\r\\\\n\\\\r\\\\n\\\" >&3 && grep -q true <&3"
+   ],
+   [
+    "Envio de dado para fora",
+    "testdata/alertmanager.yml",
+    25,
+    "- api_url: 'https://hooks.slack.com/services/test'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yaml"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "testdata/alertmanager.yml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "tools/datasource_schemas/yesoreyeram-infinity-datasource_schema.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/test-install-scripts.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-install-scripts.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/dbo11y_contract_test.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "ui/mcp-apps/dist/app.html"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "grafana_url_override_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "testdata/elasticsearch-seed.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ui/mcp-apps/app/loadRenderer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ui/mcp-apps/harness/host.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude-plugin/install-binary.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tools/notebooks_unit_test.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "tools/alerting_external_contact_points.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/alerting_external_write_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-bench/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/draft-release/SKILL.md"
+   ]
+  ]
+ }
+]

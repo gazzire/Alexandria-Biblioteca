@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "f4db7102c6c7d8e5203da2b3bb9d1f128b201279",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".kokoro/release.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/oauth_security_test.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "analytics_mcp/tools/client.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    ".kokoro/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "commit": "1fabba81ef4b856a0f8a9b8bf72a88618f868b10",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    24,
+    "- Never skip the pre-commit hook with <U+0060>--no-verify<U+0060>. It runs <U+0060>eslint --fix<U+0060> and <U+0060>prettier --write<U+0060>."
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/api/src/modules/telegram/service.ts",
+    74,
+    "res = await fetch(<U+0060>https://api.telegram.org/bot${botToken}/getMe<U+0060>, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/messages/fa/settings.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/api/src/modules/telegram/service.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/api/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/web/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/api/src/modules/getting-started/texts/fa.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/api/src/modules/getting-started/texts/fa.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "charts/itsaplan/templates/job-minio-init.yaml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/modules/attachments/storage.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/modules/agents/invocation/service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/security-audit/ATTACK-CLASSES.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/security-audit/ATTACK-CLASSES.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/api/src/modules/git/connections-provider.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/auth/src/instance.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/runner/src/presets.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4574,
+   5535
+  ],
+  "fora": {
+   "testes": [
+    644,
+    [
+     "apps/web/src/features/teams/hooks/useEmailForm.test.ts",
+     "apps/web/src/features/teams/hooks/useCredentialForm.test.ts",
+     "apps/web/test/setup.ts"
+    ]
+   ],
+   "documentação": [
+    41,
+    [
+     "docs/dev/agents.md",
+     "apps/web/src/app/[workspaceSlug]/(home)/-/docs/[projectRef]/[documentId]/page.tsx",
+     "apps/web/src/app/[workspaceSlug]/(home)/-/docs/team/[teamRef]/[documentId]/page.tsx"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "apps/web/src/i18n/cookie.ts",
+     "apps/web/src/i18n/request.ts",
+     "apps/web/src/i18n/accept-language.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    24,
+    [
+     "apps/web/public/icon.svg",
+     "assets/coolify-button.svg",
+     "assets/teams/naas-labs.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    245,
+    [
+     "packages/db/drizzle/meta/0019_snapshot.json",
+     "packages/db/drizzle/meta/0020_snapshot.json",
+     "packages/db/drizzle/meta/0021_snapshot.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
+ }
+]

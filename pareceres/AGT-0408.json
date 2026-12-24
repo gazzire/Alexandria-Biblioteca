@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "3c757cf0cb804faf533c7db5fe2146d467ca5339",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".agents/skills/code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "build.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deps/init/prepare.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deps/init/prepare.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/check_deb.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "rust/http-client/src/bridge.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check_deb.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "gdb-macros/auto-analysis.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "deps/init/wasm/rust.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "rust/http-client/src/testdata/bad-key.der"
+   ]
+  ],
+  "cobertura": [
+   2523,
+   7758
+  ],
+  "fora": {
+   "testes": [
+    772,
+    [
+     "rust/logger/tests/facade_conflict.rs",
+     "rust/storage-io/tests/creation_cleanup.rs",
+     "tests/mysqltest/cases/ai_function/include/ai_column_mock.py"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "src/oblib/lib/locale/ob_locale.cpp",
+     "src/oblib/lib/locale/ob_locale_type.h",
+     "src/oblib/lib/locale/ob_locale_type.cc"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4417,
+    [
+     "src/sql/das/ob_domain_id.cpp",
+     "src/share/geo/ob_geo_func_buffer.cpp",
+     "src/storage/ob_tablet_stat_mgr.cpp"
+    ]
+   ],
+   "documentação": [
+    19,
+    [
+     "docs/requirements.txt",
+     "docs/developer-guide/en/contributing.md",
+     "docs/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "package/pkg/assets/loading.svg",
+     "package/pkg/assets/active.svg",
+     "package/pkg/assets/stopped.svg"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "bazel/third_party/BUILD.bazel",
+     "bazel/third_party/archives.bzl",
+     "bazel/third_party/repositories.bzl"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "src/sql/engine/expr/ob_expr_neg_result_type.map",
+     "src/sql/engine/expr/ob_expr_round_result_type.map",
+     "src/sql/engine/expr/ob_expr_sum_result_type.map"
+    ]
+   ]
+  }
+ }
+]

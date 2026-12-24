@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "4884fc0918c9643d1195a1b5c7231c65c41d5133",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/codegraphcontext/cli/config_manager.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/create-bundle.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/generate-bundle-on-demand.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/codegraphcontext/cli/main.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/codegraphcontext/cli/registry_commands.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/codegraphcontext/viz/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-pypi.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/codegraphcontext/cli/setup_wizard.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/codegraphcontext/core/backend_migration.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/relate_hackathon/evidence/relate-proof.zip!graph/nodes/0-262144-58fd2dc96d445b2f71c5418eb0be318e.parquet"
+   ]
+  ],
+  "cobertura": [
+   442,
+   1441
+  ],
+  "fora": {
+   "testes": [
+    806,
+    [
+     "tests/fixtures/sample_projects/sample_project_deadcode_node_modules/package.json",
+     "tests/fixtures/sample_projects/sample_project_c/Makefile",
+     "tests/fixtures/sample_projects/sample_project_typescript/package.json"
+    ]
+   ],
+   "documentação": [
+    115,
+    [
+     "docs/hooks/mcp_catalog.py",
+     "docs/docs/javascripts/mermaid-init.js",
+     "docs/BUNDLES.md"
+    ]
+   ],
+   "código de terceiros": [
+    11,
+    [
+     "tests/fixtures/sample_projects/sample_project_php/vendor/composer/autoload_psr4.php",
+     "tests/fixtures/sample_projects/sample_project_php/vendor/composer/autoload_namespaces.php",
+     "tests/fixtures/sample_projects/sample_project_php/vendor/composer/installed.php"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    61,
+    [
+     "website/public/logo-copilot.svg",
+     "website/public/logo-cursor.svg",
+     "extensions/vscode/media/cgc.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "extensions/vscode/package-lock.json",
+     "website/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "website/public/wasm/tree-sitter-swift.wasm",
+     "website/public/wasm/tree-sitter-c_sharp.wasm",
+     "website/public/wasm/tree-sitter-kotlin.wasm"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "13d417362667a8d0b7f9dd674b622fd36d9d2b39",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "bbx.sh",
+    2362,
+    "bash -c \"exec 6<>/dev/tcp/127.0.0.1/$((port+i))\" 2>/dev/null && return 1"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "bbx.sh",
+    3989,
+    "cat \"${ssh_key_file}.pub\" >> \"${HOME}/.ssh/authorized_keys\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "bbx.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "bbx.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "npm-installer/bin/bbx.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "windows-scripts/bbx.ps1"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/npm-publish.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bbx.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/psgallery-release.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bbx.sh"
+   ]
+  ]
+ }
+]

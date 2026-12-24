@@ -1,0 +1,196 @@
+[
+ {
+  "commit": "7677369aeded6a0cec0d4fd6057ce2a2c7ca4741",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".claude/skills/release-sample-sweep/scripts/sweep-sample.sh",
+    263,
+    "(exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null && exec 3<&- 3>&- && return 0"
+   ],
+   [
+    "Envio de dado para fora",
+    "modules/channels/src/main/java/org/atmosphere/channels/telegram/TelegramChannel.java",
+    53,
+    "private static final String BOT_API = \"https://api.telegram.org/bot\";"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".claude/skills/release-sample-sweep/scripts/sweep-sample.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "modules/channels/src/main/java/org/atmosphere/channels/telegram/TelegramChannel.java"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "modules/ai/src/main/java/org/atmosphere/ai/governance/rag/EmbeddingInjectionClassifier.java"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/validate-atmosphere-doc-version.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/bilan/bilan.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/npx/index.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "modules/quarkus-admin-extension/runtime/src/main/resources/META-INF/resources/atmosphere/console/assets/katex-CcJ8jLyH.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "modules/quarkus-admin-extension/runtime/src/main/resources/META-INF/resources/atmosphere/console/assets/katex-CcJ8jLyH.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "modules/quarkus-admin-extension/runtime/src/main/java/org/atmosphere/quarkus/admin/runtime/AtmosphereConsoleServlet.java"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "modules/integration-tests/mcp-conformance/run.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "atmosphere.js/src/transports/webtransport.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "atmosphere.js/src/transports/long-polling.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "scripts/test-channels-manual.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "atmosphere.js/scripts/build-dts.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "modules/ai/src/main/java/org/atmosphere/ai/governance/compliance/ComplianceMatrix.java"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "modules/coordinator/pom.xml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "modules/durable-sessions/src/main/java/org/atmosphere/session/DurableSessionInterceptor.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "modules/ai/src/main/java/org/atmosphere/ai/llm/CleartextApiKeyPolicy.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "modules/ai/src/main/java/org/atmosphere/ai/governance/rag/InjectionClassifier.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/bilan.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/goldfish-reviewer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/remote-work/remote-work.sh"
+   ]
+  ],
+  "cobertura": [
+   2649,
+   5169
+  ],
+  "fora": {
+   "testes": [
+    2251,
+    [
+     "modules/ai/src/test/resources/META-INF/skills/spec-test-without-frontmatter/SKILL.md",
+     "modules/ai/src/test/resources/fixtures/openclaw/AGENTS.md",
+     "modules/ai/src/test/resources/fixtures/openclaw/skills/example-skill/SKILL.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    238,
+    [
+     "modules/spring-boot3-starter/src/main/resources/META-INF/resources/atmosphere/console/assets/index-D6jdrCGG.js",
+     "samples/chat/src/main/webapp/atmosphere/console/assets/index-D6jdrCGG.js",
+     "samples/embedded-jetty-websocket-chat/src/main/webapp/atmosphere/console/assets/index-D6jdrCGG.js"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "samples/spring-boot-rag-chat/src/main/resources/docs/atmosphere-overview.md",
+     "samples/spring-boot-rag-chat/src/main/resources/docs/atmosphere-getting-started.md",
+     "docs/DOCS.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "modules/spring-boot-starter/frontend/src/assets/logo.svg",
+     "modules/spring-boot-starter/src/main/resources/META-INF/resources/atmosphere/favicon.png",
+     "modules/spring-boot3-starter/src/main/resources/META-INF/resources/atmosphere/favicon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "e2e/package-lock.json",
+     "modules/integration-tests/package-lock.json",
+     "modules/spring-boot-starter/frontend/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

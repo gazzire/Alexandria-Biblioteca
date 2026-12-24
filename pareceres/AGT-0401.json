@@ -1,0 +1,166 @@
+[
+ {
+  "commit": "6d884c6ac2aaf6dcd8ff0c0b5e9fb05eca043677",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "crates/agentero-agent/src/registry/templates.rs",
+    449,
+    "\"npm i -g @opencode/cli  ·  https://opencode.ai/v2\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "crates/agentero-agent/src/registry/templates.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/agentero-agent/src/acp/launch.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/agentero-core/src/features/sync/git.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/agentero-agent/src/registry/templates.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/agentero-agent/src/registry/lifecycle.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/agentero-core/src/features/paper/analyze/layout/hosted/llamaparse.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/notify-landing.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/components/viewer/texlive/render/resources.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/agentero-core/src/features/paper/analyze/layout/hosted/mineru.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/release/scripts/collect-release-context.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/agentero-core/src/features/paper/import/sources/zotero/codec.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/lib/agent/prompt-display.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/agentero-core/src/remote.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/lib/vault/remote/remote-vault.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "src/components/workspace/paper-note-switcher.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/agentero-agent/src/registry/lifecycle.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2443,
+   3321
+  ],
+  "fora": {
+   "documentação": [
+    182,
+    [
+     "docs/package.json",
+     "docs/postcss.config.mjs",
+     "docs/lib/site.ts"
+    ]
+   ],
+   "traduções": [
+    32,
+    [
+     "src/i18n/locales/zh-CN/settings.json",
+     "src/i18n/locales/en/settings.json",
+     "src/i18n/i18next.d.ts"
+    ]
+   ],
+   "testes": [
+    476,
+    [
+     "test/helpers/timers.ts",
+     "test/helpers/native-pdfium.ts",
+     "test/helpers/deferred.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    52,
+    [
+     "src/generated/bindings.ts",
+     "src-tauri/rtex/tex/rtex-json.lua",
+     "templates/vault/notes/zh-CN/03 Markdown 与双链.md"
+    ]
+   ],
+   "código de terceiros": [
+    44,
+    [
+     "src/lib/writing/templates/vendor/cvpr/sec/3_finalcopy.tex",
+     "src/lib/writing/templates/vendor/cvpr/fig/teaser.tex",
+     "src/lib/writing/templates/vendor/cvpr/sec/0_abstract.tex"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    89,
+    [
+     "src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-20x20@1x.png",
+     "src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-29x29@1x.png",
+     "src-tauri/icons/ios/AppIcon-20x20@1x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "scripts/acp-adapters/package-lock.json",
+     "Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

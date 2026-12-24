@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "26f79dcb85a39cfb11d623abfe59ffcb9f2bda61",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "liteflow-testcase-el/liteflow-testcase-el-rule-db-etcd-springboot/src/test/resources/tls/client-key.pem"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "liteflow-testcase-el/liteflow-testcase-el-agent-harness/src/test/java/com/yomahub/liteflow/agent/harness/filesystem/GuardedLocalFilesystemTest.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "liteflow-agent/liteflow-agent-core/src/main/java/com/yomahub/liteflow/agent/harness/sandbox/ProjectionValidatingSandboxClient.java"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "pom.xml"
+   ]
+  ]
+ }
+]

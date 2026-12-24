@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "f899abce6d7add180bce23f9413791fc6e7f9896",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "tools/live/bob-live.py",
+    599,
+    "s.connect((\"192.0.2.1\", 9))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "tools/live/bob-live.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/live/bob-live.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/blender_bench.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tools/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "bench/test_live.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/mcp/bob-mcp.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bench/test_live.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/live_view.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/blender_bench.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/install.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/native/test_install.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dist/bob-linux-x86_64"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "83b3e6e0d8d6831a890e4df73435a3987b086e20",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "Sidekick/Logic/Inference/llama.cpp/LlamaServer+Chat.swift",
+    199,
+    "request.setValue(\"nil\", forHTTPHeaderField: \"ngrok-skip-browser-warning\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "Sidekick/Logic/Inference/llama.cpp/LlamaServer+Chat.swift"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Sidekick/Localizable.xcstrings"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Sidekick/Views/Chat/Conversation/Controls/Input Field/PromptInputField.swift"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Sidekick.xcodeproj/project.xcworkspace/xcuserdata/bj.xcuserdatad/UserInterfaceState.xcuserstate"
+   ]
+  ],
+  "cobertura": [
+   370,
+   465
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "Sidekick/Views/Chat/Conversation/Canvas/Snapshot/SnapshotCopyButton.swift",
+     "Sidekick/Views/Chat/Conversation/Canvas/Snapshot/SnapshotTextEditor.swift",
+     "Sidekick/Views/Chat/Conversation/Canvas/Snapshot/SnapshotExportButton.swift"
+    ]
+   ],
+   "código de terceiros": [
+    27,
+    [
+     "Sidekick/Resources/ChatMarkdownWebView/vendor/katex-auto-render.min.js",
+     "Sidekick/Resources/ChatMarkdownWebView/vendor/markdown-it.min.js",
+     "Sidekick/Resources/ChatMarkdownWebView/vendor/highlight.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    62,
+    [
+     "Sidekick/Assets.xcassets/Images/Vector Graphics/mindmap.imageset/mindmap.svg",
+     "Sidekick/Sidekick.icon/Assets/bubble.left.and.text.bubble.right.fill@10x.png",
+     "Docs Images/Features/Experts/selectExpertMenu.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "Sidekick/Logic/Inference/llama.cpp/build/bin/libllama-server-impl.dylib",
+     "Sidekick/Logic/Utilities/Tools/MermaidRenderer/Resources/bin/mermaid-cli",
+     "Sidekick/Logic/Inference/llama.cpp/build/bin/gguf-parser"
+    ]
+   ]
+  }
+ }
+]

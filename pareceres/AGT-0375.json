@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "97da6f8de06c13efd02e22573164415a38c60e91",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "cli/lab.go",
+    303,
+    "test: [ \"CMD\", \"/bin/bash\", \"-c\", \"cat < /dev/null > /dev/tcp/localhost/8000\" ]"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "internal/poc/safety.go",
+    36,
+    "regexp.MustCompile(<U+0060>(?i)/etc/shadow|id_rsa|\\.aws/credentials|\\.ssh/<U+0060>), // sensitive-file targets"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "cli/lab.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/poc/recipes.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "internal/poc/safety.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/agent/exploit/agent.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/agent/exploit/shellparse_test.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "internal/engine/live_verifiers_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/agent/exploit/agent.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "internal/agent/exploit/executor_safemode_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "deploy/vscode/src/extension.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "internal/swarm/verify/oracle.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "internal/integrations/slack/client.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "internal/attackgraph/build_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/completion.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "chains/sonicwall-sma1000-ssrf-rce.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/completion.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/agent/exploit/exposedfilespec.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/swarm/agents/exploit.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "internal/decisionlog/decisionlog_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/doctor.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "internal/agent/exploit/executor_safemode_test.go"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/package.json"
+   ]
+  ]
+ }
+]

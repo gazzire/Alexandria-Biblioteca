@@ -1,0 +1,101 @@
+[
+ {
+  "commit": "989a46aead90f218b99ed1ef9d913e8ee3fc9dfb",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/qa/capture-motion.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/deploy/optimize-dist.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/agent-gemini-live.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/qa/capture-motion.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "config/sourceArchive.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/plugins/pluginSandboxBridge.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/deploy.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/bgm/default.m4a"
+   ]
+  ],
+  "cobertura": [
+   360,
+   1988
+  ],
+  "fora": {
+   "testes": [
+    108,
+    [
+     "tests/headDirections.test.mjs",
+     "tests/speechEndpoint.test.mjs",
+     "tests/creator.test.mjs"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "src/i18n/translations.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1411,
+    [
+     "public/characters/kuroha/parts/eye_R_highlight_main.png",
+     "public/characters/nukoruku/parts/eye_L_lashes_lower.png",
+     "public/characters/nukoruku/parts/eye_R_highlight_main.png"
+    ]
+   ],
+   "documentação": [
+    105,
+    [
+     "docs/README.zh-CN.md",
+     "docs/README.en.md",
+     "docs/nano-banana.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "public/mediapipe/wasm/vision_wasm_internal.wasm"
+    ]
+   ]
+  }
+ }
+]

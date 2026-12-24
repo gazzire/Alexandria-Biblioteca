@@ -1,0 +1,157 @@
+[
+ {
+  "commit": "60db3af376712c9019b83d88a38b0fac63290ebb",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/argent-cli/src/link.ts",
+    136,
+    "or tunnel (ngrok, cloudflared, nginx). The"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/argent-cli/src/link.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/tool-server/src/tools/clipboard/platforms/ios.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/argent-tools-client/src/auto-capture.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "packages/argent-cli/src/lens-pty.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/windows-e2e.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/archive/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/argent-installer/src/utils.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/wayland-e2e.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/argent-mcp/src/mcp-server.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/argent-cli/src/lens.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/argent-tools-client/src/link-config.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/archive/src/index.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/configuration-core/src/secrets.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/ci/e2e-chromium-page.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/tool-server/src/tools/clipboard/platforms/ios.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e-device-smoke.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/tool-server/src/tools/flows/script/flow-script-executor.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/argent-cli/src/link.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/tool-server/src/utils/ios-profiler/Argent.tracetemplate"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/argent-alias/package.json"
+   ]
+  ],
+  "cobertura": [
+   1030,
+   2317
+  ],
+  "fora": {
+   "testes": [
+    1068,
+    [
+     "packages/tool-server/test/fixtures/electron-smoke-app/package.json",
+     "scripts/ci/vega-vvd-test.sh",
+     "packages/tool-server/test/helpers/failed-spawn.ts"
+    ]
+   ],
+   "documentação": [
+    211,
+    [
+     "packages/docs/package.json",
+     "packages/docs/scripts/encode-video.sh",
+     "packages/docs/scripts/AGENTS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/tool-server/src/utils/keyed-lock.ts",
+     "packages/tool-server/src/utils/uiautomator-lock.ts",
+     "bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "packages/tool-server/src/tools/screen-recording/assets/watermark.svg",
+     "packages/ios-device-runner/ArgentRunner/ArgentRunnerUITests/Assets.xcassets/RunnerIcon.imageset/RunnerIcon.png",
+     "assets/banner.png"
+    ]
+   ]
+  }
+ }
+]

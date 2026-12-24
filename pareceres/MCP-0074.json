@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "a8259998fae41e42771ac5f7a56aa0b0c9eaf8bd",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "core/utils.py",
+    371,
+    "\"/etc/shadow\","
+   ],
+   [
+    "Envio de dado para fora",
+    "gdrive/drive_helpers.py",
+    1002,
+    "f\"  curl -H 'Content-Type: {mime_type}' --upload-file \\\"/path/to/file\\\" '{upload_url}'\\n\\n\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "gdrive/drive_helpers.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "core/utils.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "core/utils.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "auth/client_secrets.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "auth/credential_store.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "core/utils.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/auth/test_oauth_config_client_secret_file.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/core/test_well_known_cache_control_middleware.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/core/test_server_instructions.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "gmail/gmail_tools.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_validate_file_path.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "auth/oauth21_session_store.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/managing-google-workspace/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/core/test_server_instructions.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/gmail/test_batch_modify_label_verification.py"
+   ]
+  ]
+ }
+]

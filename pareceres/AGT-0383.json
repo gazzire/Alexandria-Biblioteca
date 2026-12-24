@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "84328b693a097ead4323d9d02d5d6259787c8680",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "tools/release/publish-github-packages.sh",
+    12,
+    "printf '%s\\n' '@open-wa:registry=https://npm.pkg.github.com' > \"$temp_dir/npmrc\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "tools/release/publish-github-packages.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".dockerignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/docker/scripts/postinstall.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/schema/client_migration_doc.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "bin/oas-type-schemas.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/dashboard-neo/src/lib/studio/messages.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "concepts/worker.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/dashboard-neo/src/lib/hooks/use-calling.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "demo/server.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/docker/scripts/postinstall.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "concepts/06-poster/src/pages/index.astro"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "concepts/worker.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bin/config-schema.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/dashboard-neo/public/calling/greeting.wav"
+   ]
+  ],
+  "cobertura": [
+   1681,
+   3204
+  ],
+  "fora": {
+   "testes": [
+    124,
+    [
+     "apps/dashboard-neo/src/lib/hooks/use-health.test.ts",
+     "tools/regression/fixtures/startup.cjs",
+     "tools/regression/fixtures/startup.mjs"
+    ]
+   ],
+   "documentação": [
+    1104,
+    [
+     "apps/docs/package.json",
+     "apps/docs/src/lib/cn.ts",
+     "apps/docs/src/components/ui/popover.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    271,
+    [
+     "concepts/02-live-reply/public/mark.svg",
+     "concepts/01-first-run/brand/mark.svg",
+     "concepts/01-first-run/brand/mark-app.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    24,
+    [
+     "packages/wa-automate/dist+_/cli.cjs.map",
+     "packages/wa-automate/dist+_/cli-runtime-bsknHPgO.d.cts.map",
+     "packages/wa-automate/dist+_/index.d.cts.map"
+    ]
+   ]
+  }
+ }
+]

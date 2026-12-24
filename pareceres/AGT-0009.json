@@ -186,5 +186,99 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3e218566f2d6b0534ae47c30f834e23b57a4c545",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "libs/partners/openai/langchain_openai/chatgpt_oauth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/_release.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libs/langchain_v1/langchain/agents/middleware/file_search.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "libs/standard-tests/langchain_tests/unit_tests/chat_models.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "libs/core/langchain_core/messages/block_translators/google_genai.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "libs/partners/fireworks/langchain_fireworks/llms.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/tools/git-restore-mtime"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "libs/langchain_v1/langchain/agents/middleware/shell_tool.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "libs/partners/openai/langchain_openai/chat_models/codex.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "libs/langchain_v1/langchain/agents/middleware/_execution.py"
+   ]
+  ],
+  "cobertura": [
+   2038,
+   3197
+  ],
+  "fora": {
+   "testes": [
+    1135,
+    [
+     "libs/langchain/tests/unit_tests/evaluation/agents/__init__.py",
+     "libs/langchain_v1/tests/unit_tests/agents/__init__.py",
+     "libs/langchain/tests/unit_tests/agents/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     ".github/images/logo-dark.svg",
+     ".github/images/logo-light.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "libs/standard-tests/uv.lock",
+     "libs/partners/ollama/uv.lock",
+     "libs/partners/openrouter/uv.lock"
+    ]
+   ]
+  }
  }
 ]

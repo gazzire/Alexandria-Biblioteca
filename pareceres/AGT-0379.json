@@ -1,0 +1,157 @@
+[
+ {
+  "commit": "498941a5d542fc281c9ea95eefb7cfbb157d3c12",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/benchmark/trulens/benchmark/generate/generate_test_set.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/run_benchmark.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".azure_pipelines/templates/build-conda-packages.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".azure_pipelines/templates/env-setup.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/feedback/trulens/feedback/command_safety.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/trulens-dataset-curation"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "DEVELOPMENT.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/feedback/trulens/feedback/command_safety.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/expositional/frameworks/langchain/langgraph_functional.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/core/trulens/core/utils/serial.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/expositional/frameworks/openai_agent_sdk/openai_agent_sdk_snowflake_tools/frontend/src/App.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/experimental/EDD/src/rag_loop/loop.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "tools/systemd/trulens.service"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "examples/experimental/dev_notebook.ipynb"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/core/trulens/.agents/skills/trulens-notebook-execution/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/connectors/snowflake/trulens/connectors/snowflake/dao/run.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".azure_pipelines/templates/env-setup.yaml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "examples/experimental/EDD/.agents/skills/qdrant-clients-sdk/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/feedback/trulens/feedback/command_safety.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/expositional/vector_stores/hnsw/hnswlib_truera/embedding.bin"
+   ]
+  ],
+  "cobertura": [
+   916,
+   1604
+  ],
+  "fora": {
+   "testes": [
+    394,
+    [
+     "tests/__init__.py",
+     "tests/docs_notebooks/__init__.py",
+     "tests/e2e/__init__.py"
+    ]
+   ],
+   "documentação": [
+    217,
+    [
+     "docs/javascript/tablesort.js",
+     "docs/javascript/config.js",
+     "docs/conf.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "package-lock.json",
+     "examples/expositional/use_cases/data/prompt_management_fixture.jsonl",
+     "examples/experimental/EDD/evals/seed.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    45,
+    [
+     "examples/experimental/langgraph_saved_images/UK_GDP_2018_2023.png",
+     "examples/experimental/langgraph_saved_images/UK_GDP_Last_5_Years.png",
+     "examples/experimental/langgraph_saved_images/gdp_growth_g7_countries.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "examples/expositional/vector_stores/hnsw/hnswlib_trubot/embedding.bin",
+     "examples/experimental/end2end_apps/trubot/hnswlib_trubot/embedding.bin"
+    ]
+   ]
+  }
+ }
+]

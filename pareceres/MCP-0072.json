@@ -1,0 +1,108 @@
+[
+ {
+  "commit": "020b55ed8ed6cfb646e9bbf40aa3e37606a0b30e",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/cleanup_cache.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_feedback_enhanced/server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/mcp_feedback_enhanced/web/static/js/modules/logger.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build_desktop.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-desktop.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src-tauri/python/mcp_feedback_enhanced_desktop/desktop_app.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   108,
+   192
+  ],
+  "fora": {
+   "testes": [
+    37,
+    [
+     "tests/unit/__init__.py",
+     "tests/integration/__init__.py",
+     "tests/fixtures/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "src/mcp_feedback_enhanced/web/static/js/vendor/purify.min.js",
+     "src/mcp_feedback_enhanced/web/static/js/vendor/marked.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "src-tauri/icons/32x32.png",
+     "src/mcp_feedback_enhanced/web/static/icon.svg",
+     "src/mcp_feedback_enhanced/web/static/icon-192.png"
+    ]
+   ],
+   "documentação": [
+    33,
+    [
+     "docs/zh-CN/cache-management.md",
+     "docs/zh-TW/cache-management.md",
+     "docs/en/cache-management.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "src/mcp_feedback_enhanced/web/locales/zh-CN/translation.json",
+     "src/mcp_feedback_enhanced/web/locales/zh-TW/translation.json",
+     "src/mcp_feedback_enhanced/web/locales/en/translation.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/mcp_feedback_enhanced/desktop_release/mcp-feedback-enhanced-desktop-linux"
+    ]
+   ]
+  }
+ }
+]

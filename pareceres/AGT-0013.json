@@ -989,5 +989,271 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c16f5c82a4a46d98985a29c83a8be276883b78e5",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "cowork/scripts/cmem-hook.mjs",
+    302,
+    "/(?<=\\\\[nrt]|\\b|\\bbot)[0-9]{6,16}:A[A-Za-z0-9_-]{34}(?![\\w-])/g,              // Telegram bot tokens, bare or in api.telegram.org/bot<token>/ URLs"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "docker/claude-mem/run.sh",
+    20,
+    "if security find-generic-password -s 'Claude Code-credentials' -w > \"$CREDS_FILE\" 2>/dev/null \\"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "openclaw/SKILL.md",
+    10,
+    "curl -fsSL https://install.cmem.ai/openclaw.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "openclaw/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "cowork/scripts/cmem-hook.mjs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "docker/claude-mem/run.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/npx-cli/commands/devin-cloud-provision.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/render.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/devices.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/npx-cli/commands/uninstall.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/npx-cli/commands/install.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "openclaw/skills/do/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/npx-cli/commands/install.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "omp/hooks/claude-mem.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/services/integrations/grok-bot-untrusted-text.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/services/backup/snapshot-files.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/smoke-codex-experience.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/ag2/test_memory_workflow.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cowork/scripts/cmem-hook.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cowork/scripts/cmem-hook.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "plugin/ui/work-view/assets/brand-ByFv2D8n.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/utils/redaction.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/owner.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/grok-bot-session-inject.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "lab/repo/test_corpus_trace.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli/deliverables-capture.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "lab/repo/graph_trace.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/services/worker/http/middleware.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "services/sync-api/src/index.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "claude-mem-cursor/skills/agent-cost-report/scripts/acr/evidence.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/utils/redaction.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "claude-mem-cursor/skills/agent-cost-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/crewai/memory_workflow.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/bug-report/index.ts"
+   ]
+  ],
+  "cobertura": [
+   2030,
+   5136
+  ],
+  "fora": {
+   "testes": [
+    2574,
+    [
+     "tests/services/smart-file-read/fixtures/signature-boundaries.sh",
+     "tests/evals/read-gate/scaffold-gate-on.sh",
+     "tests/evals/read-gate/scaffold-gate-off.sh"
+    ]
+   ],
+   "traduções": [
+    30,
+    [
+     "src/ui/i18n/index.ts",
+     "src/ui/i18n/locale.ts",
+     "src/ui/i18n/errors.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "src/shared/ledger-lock.ts",
+     "services/viewer-host/bun.lock",
+     "services/sync-api/bun.lock"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "src/integrations/dsh-plugin/vendor/sdk.mjs",
+     "src/integrations/dsh-plugin/vendor/sdk.d.mts",
+     "src/integrations/dsh-plugin/vendor/README.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    158,
+    [
+     "plugin/scripts/codex-capture.cjs",
+     "plugin/sqlite/SessionStore.js",
+     "plugin/scripts/context-read-worker.cjs"
+    ]
+   ],
+   "documentação": [
+    230,
+    [
+     "docs/docker.md",
+     "docs/adr/2026-10-12-billing-bom-json.md",
+     "docs/adr/2026-10-12-gemini-duration-finite.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    81,
+    [
+     "integrations/eve/template/apps/web/public/eve.svg",
+     "integrations/eve/template/apps/web/app/icon.svg",
+     "plugin/ui/icon-thick-notes.svg"
+    ]
+   ]
+  }
  }
 ]

@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "a253cd1bd6fc80d02df51ff1fcfc86fc875967fb",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/ralph-cli/src/bot.rs",
+    608,
+    "let url = format!(\"https://api.telegram.org/bot{}/getMe\", token);"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/ralph-cli/src/bot.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "specs/pi-agent-support/research/05-pi-cli-flags.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/ralph-web-server/src/runner/ProcessSupervisor.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/workflows/verify-tui-ux.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/advanced/context-management.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/ralph-e2e/src/mock_cli.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/ralph-tools/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".ralph/specs/feature-parity.spec.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".cursor/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/ralph-web-server/src/runner/ProcessSupervisor.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/ralph-web-server/src/api/rest.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/ralph-web-server/src/runner/ProcessSupervisor.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/ralph-api/tests/rpc_v1_planning_config_preset_collection.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/ralph-web-server/src/runner/PromptWriter.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/dsh-ralph-orchestrator/tests/native-rpc.test.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/ralph-adapters/src/cli_backend.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".hooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ]
+ }
+]

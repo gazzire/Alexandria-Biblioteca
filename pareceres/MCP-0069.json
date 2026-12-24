@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "b6007b0fd9948cc763cbba48a8077ad660645d7c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "eng/common/scripts/Verify-Readme.ps1",
+    85,
+    "Write-Host \"pip install setuptools wheel --quiet --index-url $FeedUrl\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tools/Azure.Mcp.Tools.KeyVault/src/Commands/Secret/SecretCreateCommand.cs"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "eng/common/scripts/Verify-Readme.ps1"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "eng/npm/wrapper/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "eng/common/pipelines/templates/jobs/apireview-hub-generate-artifact-base.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "servers/Fabric.Mcp.Server/TROUBLESHOOTING.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "eng/common/mcp/azure-sdk-mcp.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/doc-gap-detector.lock.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tools/Fabric.Mcp.Tools.Docs/src/Resources/fabric-rest-api-specs/contents/platform/examples/connections/CreateCloudConnectionWithKeyPair.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "eng/pypi/test_azure_launcher.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "eng/common/scripts/skill-eval-coverage/github.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eng/common/pipelines/templates/jobs/eval-shard.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".vscode/cspell.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/doc-gap-detector.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/doc-gap-detector.lock.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/Azure.Mcp.Tools.Compute/src/Commands/Vm/VmCreateCommand.cs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "tools/Azure.Mcp.Tools.ResiliencyAgent/src/Services/ArtifactWriter.cs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "eng/common/TestResources/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "eng/common/TestResources/setup-environments.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "eng/pypi/test_azure_launcher.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "eng/common/testproxy/dotnet-devcert.pfx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "tools/Azure.Mcp.Tools.Monitor/src/Instrumentation/Detectors/PythonInstrumentationDetector.cs"
+   ]
+  ],
+  "cobertura": [
+   5442,
+   7249
+  ],
+  "fora": {
+   "testes": [
+    1714,
+    [
+     "eng/tools/McpHillClimber/fixtures/functions-vnet/app/package.json",
+     "tools/Azure.Mcp.Tools.VirtualDesktop/tests/test-resources-post.ps1",
+     "servers/Azure.Mcp.Server/tests/test-resources-post.ps1"
+    ]
+   ],
+   "documentação": [
+    55,
+    [
+     "eng/common/scripts/docs/Update-DocsMsPackages.ps1",
+     "eng/common/scripts/docs/Service-Level-Readme-Automation.ps1",
+     "eng/common/scripts/docs/Update-DocsMsPackageMonikers.ps1"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "eng/common/scripts/eval/publisher/pnpm-lock.yaml",
+     "eng/common/scripts/skill-eval-coverage/pnpm-lock.yaml",
+     ".github/aw/actions-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "eng/images/microsofticon.png",
+     "eng/common/docgeneration/assets/logo.svg",
+     "servers/Azure.Mcp.Server/images/vsix/ListServers.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    16,
+    [
+     "tools/Fabric.Mcp.Tools.Docs/src/Resources/item-definitions/ontology-definition.md",
+     "tools/Fabric.Mcp.Tools.Docs/src/Resources/fabric-rest-api-specs/contents/platform/definitions/platform.json",
+     "tools/Azure.Mcp.Tools.ResilienceManagement/src/Services/ResilienceManagementService.cs"
+    ]
+   ]
+  }
+ }
+]

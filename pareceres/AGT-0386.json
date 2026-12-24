@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "efb64518cb5e3b2d6a12b58b253ddc10d35b215e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "containers/Containerfile.docling",
+    23,
+    "torch torchvision --index-url https://download.pytorch.org/whl/cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "containers/Containerfile.docling"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-container.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "containers/Containerfile.base"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-container.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dev-tools/install/install_trustgraph.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dev-tools/explainable-ai/index.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "trustgraph-base/trustgraph/api/api.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "trustgraph-flow/trustgraph/direct/cassandra_kg.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-container.yaml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "containers/Containerfile.torch"
+   ]
+  ],
+  "cobertura": [
+   1090,
+   2166
+  ],
+  "fora": {
+   "testes": [
+    447,
+    [
+     "tests/contract/__init__.py",
+     "tests/integration/__init__.py",
+     "tests/unit/test_chunking/__init__.py"
+    ]
+   ],
+   "traduções": [
+    12,
+    [
+     "trustgraph-base/trustgraph/i18n/packs/__init__.py",
+     "trustgraph-base/trustgraph/i18n/__init__.py",
+     "trustgraph-base/trustgraph/i18n/packs/zh-cn.json"
+    ]
+   ],
+   "documentação": [
+    602,
+    [
+     "docs/tech-specs/policy-test-data/prototype/load_and_dump.py",
+     "docs/tech-specs/policy-test-data/prototype/test_named_graphs.py",
+     "docs/tech-specs/policy-test-data/aerosentinel-contexts.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "diagrams/provenance.svg",
+     "diagrams/ontology.svg",
+     "diagrams/platform.svg"
+    ]
+   ]
+  }
+ }
+]

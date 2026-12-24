@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "338caa9617da7f3db5173950aa41258e6c8e6bd9",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/install.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "website/hugo.toml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "serv/web/build/assets/QueryEditor-Cth-zY4c.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "serv/web/build/assets/QueryEditor-Cth-zY4c.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "cmd/tmpl/dev.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/env-image-smoke.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "serv/web/src/services/agent.js"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "training/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/deeporg.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "serv/fstable_s3.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/lib/smoke-common.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1353,
+   2257
+  ],
+  "fora": {
+   "testes": [
+    735,
+    [
+     "tests/hostedemu/snowflake/internal/sfparser/regenerate.sh",
+     "serv/mcp_db_readiness_test.go",
+     "serv/mcp_js_runtime_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    64,
+    [
+     "hostedemu/snowflake/internal/sfparser/snowflake_parser.go",
+     "website/content/benchmarks/deeporg/runs/20260808t005514-b4bb1850.md",
+     "serv/web/src/index.css"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "website/static/vendor/tabler-icons/NOTICE.txt",
+     "website/static/vendor/tabler-icons/tabler-icons.woff2"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    88,
+    [
+     "website/public/logos/yugabytedb.svg",
+     "website/static/logos/yugabytedb.svg",
+     "website/public/logos/oracle.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "package-lock.json",
+     "website/package-lock.json",
+     "serv/web/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/proposals/ax-training-hooks.md",
+     "docs/DESIGN-MCP.md",
+     "docs/DESIGN-STORE-POSTGRES.md"
+    ]
+   ]
+  }
+ }
+]

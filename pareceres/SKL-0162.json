@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "6387184647075556203cc0d64a56a583809ae563",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/fast_agent/llm/provider/openai/codex_oauth.py",
+    225,
+    "explicit = str(os.environ.get(\"CODEX_AUTH_JSON_PATH\") or \"\").strip()"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/fast_agent/tools/shell_command.py",
+    73,
+    "\"--extra-index-url\","
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/fast_agent/ui/live/fullscreen.py",
+    231,
+    "os.dup2(sink.fileno(), fd)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/fast_agent/ui/live/fullscreen.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/fast_agent/llm/provider/openai/codex_oauth.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/fast_agent/llm/provider/openai/codex_oauth.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/fast_agent/tools/shell_command.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/workflows-md/hf-api-agent/hf_api_tool.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "publish/hf-inference-acp/src/hf_inference_acp/agents.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/run_token_accounting_harbor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/fast_agent/a2a/content.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/mcp/events/playground/app.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/docker-shell/interactive.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/fast_agent/batch/input.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/fast_agent/privacy/privacy_filter_onnx.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/herdr/evals.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/fast_agent/cli/commands/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1329,
+   3713
+  ],
+  "fora": {
+   "testes": [
+    1379,
+    [
+     "tests/unit/fast_agent/hooks/__init__.py",
+     "tests/unit/fast_agent/commands/test_cli_completion_help.py",
+     "tests/unit/fast_agent/commands/test_model_capabilities.py"
+    ]
+   ],
+   "documentação": [
+    979,
+    [
+     "docs/docs/a2a/snippets/start-fake-server.sh",
+     "docs/docs/a2a/snippets/cli-hello-command.sh",
+     "docs/docs/a2a/snippets/cli-files-command.sh"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "docs/docs/assets/vendor/asciinema-player/asciinema-player.min.js",
+     "docs/docs/assets/vendor/asciinema-player/README.md",
+     "docs/docs/assets/vendor/asciinema-player/catppuccin.css"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "examples/ptc/assets/swatch-attach.png",
+     "examples/tensorzero/demo_images/shrimp.png",
+     "scripts/docs_fixtures/alpine-sunrise.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "examples/ptc/contract_panel/scenarios/contrast.jsonl",
+     "examples/ptc/contract_panel/controls.jsonl",
+     "examples/ptc/contract_panel/scenarios/search.jsonl"
+    ]
+   ]
+  }
+ }
+]

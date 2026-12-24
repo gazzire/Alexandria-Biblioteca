@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "55956ed581988154a0c870f61d29b5bd9ffe81b2",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "harness-audit/SKILL.md",
+    98,
+    "- **Permissions:** Commit <U+0060>.claude/settings.json<U+0060> with explicit <U+0060>permissions.allow<U+0060> for read-only and verify commands and <U+0060>pe"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "plugins/code-craftsmanship/skills/technical-documentation/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "harness-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/compare/compare.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/37signals-way"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "evals/tasks/technical-documentation/prompt.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/code-craftsmanship/skills/technical-documentation/references/audit-checklist.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "evals/compare/tasks/technical-documentation.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/systems-architecture/skills/high-perf-browser/references/core-web-vitals.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/compare/compare.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "grow-website/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/compare/compare.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/code-craftsmanship/skills/harness-audit/references/remediation-workflow.md"
+   ]
+  ],
+  "cobertura": [
+   2220,
+   2602
+  ],
+  "fora": {
+   "documentação": [
+    1,
+    [
+     "docs/ARTIFACT-REGISTRY.md"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     "evals/compare/tasks/mom-test.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    45,
+    [
+     "evals/compare/tasks/inspired-product.json",
+     "evals/compare/tasks/clean-code.json",
+     "evals/compare/tasks/high-output-management.json"
+    ]
+   ]
+  }
+ }
+]

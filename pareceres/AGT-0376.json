@@ -1,0 +1,106 @@
+[
+ {
+  "commit": "bb4ebff96d1dd9627476f4df1f081ad017de6305",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    147,
+    "--index-url https://download.pytorch.org/whl/cu132"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "open_terminal/cli.py",
+    169,
+    "s.connect((\"8.8.8.8\", 80))"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "open_terminal/utils/runner.py",
+    305,
+    "pty.spawn(executable, cmdline=cmdline, cwd=cwd or os.getcwd(), env=env_block)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "open_terminal/utils/runner.py"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "open_terminal/cli.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "open_terminal/agents/sessions.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "open_terminal/utils/user_isolation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "open_terminal/browser/chrome.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "open_terminal/bridge.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Dockerfile.alpine"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "open_terminal/cloudflare.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "open_terminal/utils/setup.py"
+   ]
+  ]
+ }
+]

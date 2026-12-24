@@ -1,0 +1,208 @@
+[
+ {
+  "commit": "9b929de6662a18e31ef9a0fb05af34a67864f4fa",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "agentcc-gateway/internal/mcp/tool_identity.go",
+    32,
+    "case \"remote.mcp.pipedream.net\":"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "futureagi/simulate/management/commands/count_partner_phone_target_agents.py",
+    139,
+    "target = str(os.environ.get(TARGET_SETTING) or \"\").strip()"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "futureagi/tfc/management/commands/deployment_status.py",
+    35,
+    "os.dup2(sink.fileno(), descriptor)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "futureagi/tfc/management/commands/deployment_status.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "futureagi/simulate/management/commands/count_partner_phone_target_agents.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "agentcc-gateway/internal/mcp/tool_identity.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "frontend/src/sections/account/account-change-password.jsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "e2e/harness/install-turn/consumer.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/backend-test-packages/database/seed.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "services/omega-hub-checker/runner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/building-ui"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/src/sections/common/Values/CodeLines.jsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "deploy/helm/futureagi/hack/check.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agentcc-gateway/scripts/scenarios/67_m11_protocol_2026.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "e2e/drivers/test_error_feed_mail.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/auth/context/jwt/utils.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agentcc-gateway/scripts/billing-scenarios/lib.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "frontend/src/sections/gateway/monitoring/CreateChannelDialog.jsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/merge-queue/test_cloud_preflight.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "frontend/src/sections/simulate/environments/workspace/scenarios/SurfaceTaskChips.jsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "frontend/src/auth/context/jwt/refresh-credential.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "futureagi/ee/falcon_ai/disconnect.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agentcc-gateway/scripts/scenarios/97a_cn_release_proof_static.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "agentcc-gateway/internal/guardrails/sysprompt/sysprompt.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "e2e/scripts/skills-journey-worker.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "futureagi/agentic_eval/setup.py"
+   ]
+  ],
+  "cobertura": [
+   8583,
+   40325
+  ],
+  "fora": {
+   "código de terceiros": [
+    43,
+    [
+     "services/omega-hub-checker/vendor/omega-hub/template/base/package.json",
+     "services/omega-hub-checker/vendor/omega-hub/template/mcp/package.json",
+     "services/omega-hub-checker/vendor/omega-hub/template/plugin/package.json"
+    ]
+   ],
+   "testes": [
+    12712,
+    [
+     "services/omega-hub-checker/test/fixtures/curl-probe/package.json",
+     "services/omega-hub-checker/test/fixtures/good/package.json",
+     "futureagi/omega_hub/tests/fixtures/entries/first-agent/package.json"
+    ]
+   ],
+   "documentação": [
+    2476,
+    [
+     "futureagi/ai_tools/tools/docs/__init__.py",
+     "futureagi/ai_tools/tools/docs/get_page.py",
+     "futureagi/ai_tools/tools/docs/ask_docs.py"
+    ]
+   ],
+   "traduções": [
+    26,
+    [
+     "frontend/src/locales/index.js",
+     "frontend/src/locales/localization-provider.jsx",
+     "agentcc-gateway/internal/translation/anthropic/content_json.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "e2e/demo/compare-lock.mjs",
+     "deploy/release-statements.lock",
+     "services/omega-hub-checker/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    14680,
+    [
+     "futureagi/tracer/services/eval_tasks/sampling/unit_scope.py",
+     "frontend/src/sections/gateway/guardrails/EditGuardrailDialog.jsx",
+     "agentcc-gateway/internal/budget/seed.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1793,
+    [
+     "frontend/public/assets/transparent.png",
+     "frontend/src/assets/brand-logos/vercel_ai.svg",
+     "frontend/public/assets/icons/apps/vercel-mcp.svg"
+    ]
+   ]
+  }
+ }
+]

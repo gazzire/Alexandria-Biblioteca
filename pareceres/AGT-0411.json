@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "0ace207cec069ab1d52e2c2761afcab50fa285f4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    3,
+    "\"defaultMode\": \"bypassPermissions\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/core/launchd-config.py",
+    99,
+    "encoded = render(args.project, args.path, dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/core/launchd-config.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/core/openai-compatible-agent.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/deep-research/scripts/research_engine.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/devops/references/gcloud-services.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_windows_messages.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".claude/skills/security-audit/references/secrets-management.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/field-return-audit/tests/test_audit.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dashboard/center_runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/isolation_fixture.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/devops/references/cloudflare-workers-apis.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/devops/references/cloudflare-workers-apis.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/code-review-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "i18n/messages.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/macos/install-daemon.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_daemon_installers.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/deep-research/templates/report_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/security-audit/references/api-security.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "i18n/zh-CN/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_engine_adapters.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/devops/references/gcloud-platform.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dashboard/center_recovery.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/core/engine-adapters.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/core/auto-loop.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_engine_adapters.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/field-return-audit/examples/合成巡检示例/出发基线.sqlite"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "commit": "862cdab48f55ac787b6b1e3b2b614583a6f460e1",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "lessons/T02-L02-pytorch-core-idioms/lesson.py",
+    77,
+    "subprocess.run([*_install, *([\"--index-url\", _index] if _index else []),"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "lessons/T07-L02-mcp-from-the-wire-up/lesson.py",
+    1886,
+    "compile(script, \"mcp_server.py\", \"exec\")   # a SyntaxError surfaces here, not in the child"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "lessons/T07-L02-mcp-from-the-wire-up/lesson.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "lessons/T02-L02-pytorch-core-idioms/lesson.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/brand_svgs.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "flagships/humanoid-lab/lessons/F15-L06-control-loop-in-c/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "programmes/model-risk/lessons/P04-L08-explainability-evidence/lesson.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lessons/T07-L07-build-a-sandbox-you-would-trust/lesson.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lessons/T07-L07-build-a-sandbox-you-would-trust/lesson.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "flagships/humanoid-lab/lessons/F15-L01-first-contact/lesson.ipynb"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "binder/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "flagships/humanoid-lab/lessons/F15-L04-standing-balance/assets/stander.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "lessons/T07-L08-mcp-vetting/lesson.ipynb"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lessons/T07-L07-build-a-sandbox-you-would-trust/lesson.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "lessons/T08-L05-text-to-sql-you-can-trust/lesson.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/verify_portable.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "tools/notebooks.py"
+   ]
+  ],
+  "cobertura": [
+   478,
+   670
+  ],
+  "fora": {
+   "testes": [
+    1,
+    [
+     "tools/lesson_template/tests/test_lesson.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    110,
+    [
+     "brand/readme/mark-dark.svg",
+     "brand/readme/mark-light.svg",
+     "brand/areas/t04-icon-dark.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    81,
+    [
+     "lessons/T10-L08-threat-model-an-agent/lesson.ipynb",
+     "programmes/document-intelligence/lessons/P02-L02-layout-reading-order/lesson.ipynb",
+     "lessons/T08-L02-failure-taxonomy/lesson.ipynb"
+    ]
+   ]
+  }
+ }
+]

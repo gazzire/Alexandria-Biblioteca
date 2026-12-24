@@ -1,0 +1,247 @@
+[
+ {
+  "commit": "8bc53cc6bb75f17e545a09f41b979038586c7874",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/ouroboros/boundary/footprint.py",
+    382,
+    "exec(compile({harness!r}, \"<string>\", \"exec\"), {{\"__name__\": \"__main__\"}})"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/ouroboros/cli/commands/mcp.py",
+    378,
+    "dump_cmd = 'python3 -c \"import os,json,sys; json.dump(dict(os.environ), sys.stdout)\"'"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "src/ouroboros/cli/commands/setup.py",
+    5042,
+    "\"Install it (curl -fsSL https://x.ai/cli/install.sh | bash), set \""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/ouroboros/evaluation/detector.py",
+    889,
+    "\"--index-url\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "src/ouroboros/cli/commands/setup.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/ouroboros/cli/commands/mcp.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/ouroboros/cli/commands/mcp.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/help/TROUBLESHOOTING.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/ouroboros/boundary/footprint.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/ouroboros/cli/commands/mcp.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/ouroboros/evaluation/detector.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/_lib/checkpoint.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.ko.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".claude/skills/threat-model/bootstrap.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/ouroboros/cli/commands/plugin.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/ouroboros/gui/jobs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/ouroboros/harness/wrapper_receipt.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/ouroboros/runtime/_confine_exec.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/threat-model/bootstrap.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/ouroboros/gui/service.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/auto/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/_lib/checkpoint.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/ouroboros/orchestrator/capabilities/pm_schemas.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/ouroboros/dashboard_web/reader.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/ouroboros/core/security.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/threat-model/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/probe-copilot-acp.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/manual-synapse-smoke.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/ouroboros/config/untrusted_env.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/ouroboros/cli/commands/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1082,
+   2462
+  ],
+  "fora": {
+   "testes": [
+    1178,
+    [
+     "tests/unit/plugin/agents/__init__.py",
+     "tests/unit/agents/__init__.py",
+     "tests/canonical/evidence/issue-1450-20260715-162447-736593/pair-1/arm-y/workdir/package.json"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "gui/src/i18n/index.ts",
+     "gui/src/i18n/message.ts",
+     "gui/src/i18n/zh.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "integrations/dsh-plugin/package-lock.json",
+     "crates/ouroboros-tui/Cargo.lock",
+     "gui/bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "gui/public/favicon.svg",
+     "src/ouroboros/gui/static/favicon.svg"
+    ]
+   ],
+   "documentação": [
+    189,
+    [
+     "docs/images/PLACEHOLDER_README.md",
+     "docs/auto-live-kanban/implementation.md",
+     "docs/auto-live-kanban/architecture.md"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "5a5d1d389a76117b9ff95e3e68b671a595897a96",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/troubleshoot-connection/SKILL.md",
+    66,
+    "rm -f ~/.figma-console-mcp/ports/*.json \"${TMPDIR:-/tmp}\"/figma-console-mcp-*.json /tmp/figma-console-mcp-*.json"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/troubleshoot-connection/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/code-connect/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/core/codeconnect/exec-port.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/codeconnect/capture-cli-fixtures.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/diagrams/plugin-scripts.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/html-import/naming.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/assets/export-plan.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/evals/judges/evidence.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/evals/judges/jev.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "figma-desktop-bridge/code.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "figma-desktop-bridge/ui.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/core/codeconnect/cli-scrub.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/core/codeconnect/cli-config.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/html-import/naming.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/svg/malicious-nul.svg"
+   ]
+  ]
+ }
+]

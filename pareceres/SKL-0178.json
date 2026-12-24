@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "98f21f10cd776bebf35706a97bf9327a1815dde4",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "extensions/gentle-agents.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "extensions/gentle-ai.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "odd/tasks/guard-compound-rm.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/bootstrap.cmd"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "lib/gentle-shell-desktop.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lib/update-status.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "extensions/gentle-ai.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "assets/design-canvas/canvas-api.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/design-canvas/index.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "lib/auto-permission-classifier.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "assets/orchestrator-full-delegation-card.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/installer-server.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "extensions/gentle-ai.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "scripts/bundled-install.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "assets/agents/jd-judge-a.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "extensions/gentle-ai.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "extensions/gentle-ai.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/sounds/attention.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1052,
+   2022
+  ],
+  "fora": {
+   "testes": [
+    826,
+    [
+     "tests/fixtures/windows-pipe-availability.ps1",
+     "tests/fixtures/v0.14/assets/agents/review-risk.md",
+     "tests/fixtures/v0.13/assets/agents/review-risk.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "lib/review-lock.ts",
+     "web/tower/pnpm-lock.yaml",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "herdr/mods/gentle-tabs/icons/win-min.svg",
+     "herdr/mods/gentle-tabs/icons/win-close.svg",
+     "herdr/mods/gentle-tabs/icons/win-max.svg"
+    ]
+   ],
+   "documentação": [
+    64,
+    [
+     "docs/background-jobs-stop.md",
+     "docs/assets/brand/terminal-divider.svg",
+     "docs/ci-performance.md"
+    ]
+   ]
+  }
+ }
+]

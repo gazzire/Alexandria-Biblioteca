@@ -1,0 +1,230 @@
+[
+ {
+  "commit": "0aee47cf1d1e8da142749f98b3927033063d0e00",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/web/lib/docs-content.generated.ts",
+    6,
+    "\"getting-started.md\": \"<p>LazyCodex is most useful as a harness for complex codebases: project memory, planning, execution, verified completion, skills, hooks, "
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/omo/AGENTS.md",
+    41,
+    "- Stage only the files you changed; no <U+0060>git add -A<U+0060> or <U+0060>git add .<U+0060>. No <U+0060>git commit --no-verify<U+0060>, no force pushes, and "
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/omo/skills/lsp-setup/SKILL.md",
+    148,
+    "Run with [Bun](https://bun.sh): <U+0060>curl -fsSL https://bun.sh/install | bash<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/omo/skills/lsp-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/web/lib/docs-content.generated.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/omo/skills/github/scripts/src/wire.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/omo/skills/ultimate-browsing/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/omo/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/omo/skills/ast-grep/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/omo/components/lazycodex-executor-verify/dist/cli.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/omo/skills/ast-grep/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/omo/skills/browser/runtime/omowright/index.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "plugins/omo/skills/frontend/scripts/perfection/lighthouse-audit.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "plugins/omo/skills/lsp-setup/references/julia/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "plugins/omo/skills/browser/runtime/omowright/index.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/web-deploy.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/omo/components/bootstrap/dist/cli.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/omo/components/telemetry/dist/cli.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/lazycodex-ai.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/omo/skills/ultimate-browsing/engine/content_safety.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/omo/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/omo/skills/ast-grep/references/cli.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/omo/components/ultrawork/skills/ulw-plan/scripts/plan-templates.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/omo/components/lsp-daemon/dist/cli.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/omo/skills/github/scripts/src/repo-extras.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "plugins/omo/skills/github/scripts/src/env.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "plugins/omo/skills/ultimate-browsing/engine/content_safety.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "plugins/omo/skills/browser/scripts/browser-engine-guard.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "plugins/omo/components/ulw-loop/dist/codex-goal-instruction.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/omo/skills/ast-grep/references/install.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/omo/skills/lsp-setup/scripts/verify-lsp.ts"
+   ]
+  ],
+  "cobertura": [
+   1637,
+   1869
+  ],
+  "fora": {
+   "código de terceiros": [
+    62,
+    [
+     "plugins/omo/skills/frontend/references/designpowers/vendor/agents/design-scout.md",
+     "plugins/omo/skills/frontend/references/designpowers/vendor/agents/accessibility-reviewer.md",
+     "plugins/omo/skills/frontend/references/designpowers/vendor/agents/design-critic.md"
+    ]
+   ],
+   "testes": [
+    64,
+    [
+     "plugins/omo/skills/ast-grep/tests/smoke.ps1",
+     "plugins/omo/skills/ast-grep/tests/smoke.sh",
+     "plugins/omo/skills/frontend/scripts/perfection/fixtures/draft-guard/positive/jsx-edges.tsx"
+    ]
+   ],
+   "documentação": [
+    25,
+    [
+     "packages/web/components/docs/docs-toc.tsx",
+     "packages/web/components/docs/docs-prev-next.tsx",
+     "packages/web/app/docs/page.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "plugins/omo/components/rules/src/session-state-lock.ts",
+     "plugins/omo/skills/github/scripts/src/conversation-lock.ts",
+     "plugins/omo/components/ulw-loop/dist/state-lock.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    14,
+    [
+     "plugins/omo/dist/cli/index.js",
+     "plugins/omo/skills/ulw-research/references/research-collection.md",
+     "plugins/omo/skills/frontend/references/design/theverge.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    60,
+    [
+     "packages/web/app/icon.svg",
+     ".github/assets/omo-icon-light.svg",
+     "packages/web/app/apple-icon.png"
+    ]
+   ]
+  }
+ }
+]
