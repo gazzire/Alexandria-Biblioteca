@@ -1,92 +1,94 @@
-<p align="center"><img src="imagens/capa.gif" alt="Alexandria, a grande biblioteca do GitHub" width="960"></p>
+<p align="center"><img src="imagens/capa.gif" alt="Alexandria, the great library of GitHub" width="960"></p>
 
-# Alexandria, a Grande Biblioteca do GitHub
+<a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge" alt="Ler em Português"></a>
 
-**Acesse: https://gazzire.github.io/Alexandria-Biblioteca/**
+# Alexandria, the Great Library of GitHub
 
-Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
+**Visit: https://gazzire.github.io/Alexandria-Biblioteca/** (site in Portuguese)
 
-| Parte | Arquivo | O que faz |
+GAZIRE's collection of skills, agents and MCP servers, used by FUSION.
+
+| Part | File | What it does |
 |---|---|---|
-| Porteiro | `porteiro.py` | Busca, explica o que o item faz e mostra o risco |
-| Atalaia | [gazzire/Atalaia](https://github.com/gazzire/Atalaia) | Examina sem executar (commit fixado em `porteiro.py`) |
-| Filtro | `contexto.py` | Separa o que o projeto faz do que ele só cita. Prova em `prova.py` |
-| Robô | `robo.py` | Duas vezes por dia traz novidades e reexamina o que mudou |
-| Revisor | `revisor.py` | Opcional e pago: IA comenta os alertas altos, sem mudar o veredito |
-| Conferidor | `conferir.py` | Barra ficha com campo faltando, código repetido ou senha |
+| Doorman | `porteiro.py` | Searches, explains what each item does and shows the risk |
+| Atalaia | [gazzire/Atalaia](https://github.com/gazzire/Atalaia) | Examines without executing (commit pinned in `porteiro.py`) |
+| Filter | `contexto.py` | Separates what a project does from what it only mentions. Proof in `prova.py` |
+| Robot | `robo.py` | Twice a day brings in new items and re-examines what changed |
+| Reviewer | `revisor.py` | Optional and paid: AI comments on high alerts, without changing the verdict |
+| Checker | `conferir.py` | Blocks records with a missing field, a repeated code or a password |
 
-## Como usar
+## How to use it
 
-- No navegador: baixe `alexandria.html` e abra com dois cliques. O robô o atualiza todo dia.
-- No Claude Code: abra esta pasta e aceite o servidor MCP `porteiro` (`.mcp.json`).
-- No terminal: `python3 porteiro.py buscar postgres` e `python3 porteiro.py consultar MCP-0002`.
+- In the browser: download `alexandria.html` and double-click it. The robot updates it every day.
+- In Claude Code: open this folder and accept the `porteiro` MCP server (`.mcp.json`).
+- In the terminal: `python3 porteiro.py buscar postgres` and `python3 porteiro.py consultar MCP-0002`.
 
-## Ligar o revisor
+## Turning on the reviewer
 
-Em **Settings → Secrets and variables → Actions** do repositório:
+In the repository's **Settings → Secrets and variables → Actions**:
 
-1. Secret `ANTHROPIC_API_KEY` com a chave.
-2. Variable `REVISOR` com o valor `sim`.
-3. Opcional: variable `REVISOR_MODELO` (padrão `claude-opus-5-6`; o mais barato é `claude-haiku-5-5`).
+1. Secret `ANTHROPIC_API_KEY` with the key.
+2. Variable `REVISOR` with the value `sim`.
+3. Optional: variable `REVISOR_MODELO` (default `claude-opus-5-6`; the cheapest is `claude-haiku-5-5`).
 
-Para o porteiro usar o revisor no seu computador: `pip install anthropic` e defina `REVISOR=sim` e `ANTHROPIC_API_KEY` no ambiente.
+For the doorman to use the reviewer on your computer: `pip install anthropic` and set `REVISOR=sim` and `ANTHROPIC_API_KEY` in the environment.
 
-## Destaques
+## Highlights
 
-Plugins, skills e MCPs publicados pela Anthropic, pela OpenAI e pelo Google (incluindo Gemini) entram todos, aparecem primeiro e são examinados antes. A estrela indica quem publicou, não ausência de risco.
+Plugins, skills and MCP servers published by Anthropic, OpenAI and Google (including Gemini) are all included, appear first and are examined first. The star shows who published it, not the absence of risk.
 
-## Análises externas
+## External analyses
 
-Arquivos de outra IA vão em `analises/<CODEX>.json`. Rode `python3 conferir_analises.py --gravar`: só aparece o risco cujo trecho bate com o arquivo no commit informado. Não muda o parecer do Atalaia.
+Files from another AI go in `analises/<CODEX>.json`. Run `python3 conferir_analises.py --gravar`: only risks whose excerpt matches the file at the given commit are shown. It does not change Atalaia's verdict.
 
-## Comentários
+## Comments
 
-Cada item tem ❤️ gostei, 💬 comentário e ❌ não indico, registrados como Issues do GitHub. Vale o último voto de cada pessoa. Os comentários são de responsabilidade de quem os escreve e não representam a opinião da Alexandria. Não publique ofensas nem acusações sem prova. Para denunciar ou contestar, abra uma Issue. Comentário nunca muda a cor do parecer.
+Each item has ❤️ liked, 💬 comment and ❌ do not recommend, recorded as GitHub Issues. Each person's latest vote counts. Comments are the responsibility of their authors and do not represent Alexandria's opinion. Do not post insults or unproven accusations. To report or dispute, open an Issue. A comment never changes the verdict color.
 
-O robô `moderador.py` esconde (não apaga) ofensa, acusação sem prova e spam. Ele usa listas de palavras, então pode errar.
+The robot `moderador.py` hides (does not delete) insults, unproven accusations and spam. It uses word lists, so it can get things wrong.
 
-## Cores
+## Colors
 
-| Cor | Significa |
+| Color | Meaning |
 |---|---|
-| 🟢 Verde | Nenhum risco encontrado pelas regras |
-| 🟡 Amarelo | Confira antes de instalar |
-| 🔴 Vermelho | Alerta automático, a confirmar |
-| 🔵 Azul | Ainda não examinado |
+| 🟢 Green | No risk found by the rules |
+| 🟡 Yellow | Check before installing |
+| 🔴 Red | Automatic alert, to be confirmed |
+| 🔵 Blue | Not examined yet |
 
-Nenhuma cor garante que o projeto é isento de risco.
+No color guarantees that a project is free of risk.
 
-## Sobre o parecer
+## About the verdict
 
-- Vale só para o commit examinado. Se o projeto mudar, há novo exame e comparação.
-- Projeto gigante tem exame parcial (`cobertura.py`), informado no parecer, e nunca sai verde.
-- Verde não é garantia. Vermelho significa "confira antes".
-- O histórico fica em `pareceres/<CODEX>.json`.
+- It applies only to the examined commit. If the project changes, there is a new examination and comparison.
+- A giant project gets a partial examination (`cobertura.py`), stated in the verdict, and is never green.
+- Green is not a guarantee. Red means "check first".
+- The history is kept in `pareceres/<CODEX>.json`.
 
-## Fichas
+## Records
 
-- `fichas/{mcp,skill,agente}/<CODEX>-<nome>.md`, uma por repositório.
-- Códigos `MCP-`, `SKL-` e `AGT-`. O `indice.csv` é refeito sozinho.
-- Fichas novas do robô ficam com a descrição original e a etiqueta `tradução pendente`.
-- Mercado financeiro não entra.
+- `fichas/{mcp,skill,agente}/<CODEX>-<name>.md`, one per repository.
+- Codes `MCP-`, `SKL-` and `AGT-`. `indice.csv` rebuilds itself.
+- New records from the robot keep the original description and the tag `tradução pendente` (translation pending).
+- Financial markets are not included.
 
-## Créditos
+## Credits
 
-- Direção: gazzire
-- Código: Claude Code
-- Análises externas (pasta `analises/`): Muse
+- Direction: gazzire
+- Code: Claude Code
+- External analyses (`analises/` folder): Muse
 
-## De onde vêm as novidades
+## Where new items come from
 
-O robô traz projetos de quatro fontes, duas vezes por dia:
+The robot brings in projects from four sources, twice a day:
 
-1. Repositórios das empresas destacadas (Anthropic, OpenAI e Google).
-2. [Em alta no GitHub](https://github.com/trending), no dia e na semana.
-3. Listas *awesome* da comunidade, começando pelos de mais estrelas.
-4. Temas do GitHub, por número de estrelas.
+1. Repositories of the highlighted companies (Anthropic, OpenAI and Google).
+2. [GitHub Trending](https://github.com/trending), daily and weekly.
+3. Community *awesome* lists, starting with the most starred.
+4. GitHub topics, by number of stars.
 
-Entrar no catálogo não é recomendação: cada item ainda passa pelo exame de risco.
+Being in the catalog is not a recommendation: every item still goes through the risk examination.
 
-## Tradução
+## Translation
 
-O robô traduz sozinho as fichas novas (`traduzir.py`, modelos do Argos Translate). É tradução de máquina e pode ter erros.
+The robot translates new records on its own (`traduzir.py`, Argos Translate models). It is machine translation and may contain errors.
