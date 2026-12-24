@@ -3,7 +3,7 @@
 - CODEX: PLG-0020
 - Categoria: Plugin
 - Status: SÓ CATÁLOGO
-- Etiquetas: plugin, tradução pendente
+- Etiquetas: plugin, tradução automática
 - Data de entrada: 2026-12-24
 - Origem: robô (empresa googlecloudplatform)
 - Link: https://github.com/GoogleCloudPlatform/data-agent-kit-plugin
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-23
 
 ## O que faz
+
+Toda a sua pilha de dados em sua ferramenta de agente favorita.
+
+## Descrição original
 
 Your entire data stack in your favorite agentic tool.

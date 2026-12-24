@@ -3,7 +3,7 @@
 - CODEX: PLG-0032
 - Categoria: Plugin
 - Status: SÓ CATÁLOGO
-- Etiquetas: plugin, tradução pendente
+- Etiquetas: plugin, tradução automática
 - Data de entrada: 2026-12-24
 - Origem: robô (empresa googlecloudplatform)
 - Link: https://github.com/GoogleCloudPlatform/alloydb-omni-plugin
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-21
 
 ## O que faz
+
+Habilidades para AlloyDB Omni
+
+## Descrição original
 
 Skills for AlloyDB Omni
