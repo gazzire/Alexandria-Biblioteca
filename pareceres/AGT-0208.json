@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "26e9c0adf6636a7a139cdfea634b5fa6e1ec660f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/api.Dockerfile",
+    19,
+    "RUN npm config set registry https://registry.npmmirror.com --global \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/frontend.Dockerfile",
+    15,
+    "RUN pnpm install --frozen-lockfile --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/frontend.Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/api.Dockerfile"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "backend/test/integration/sandbox/test_container_sandbox.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/yuxi/infrastructure/document_parsing/engines/rapid_ocr.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/test/e2e/test_agent_lifecycle_extended_e2e.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/cube/Dockerfile.user"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/ci/test_docker_image_scripts.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/test/unit/stream_smoother.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/test/integration/sandbox/test_cube_user_environment.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/real-provider-probe.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "docker/cube/browser_display.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/test/integration/api/test_chat_router.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/test/e2e/conftest.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/system-tests.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/test/e2e/test_cube_agent_execution_e2e.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/test/integration/api/test_browser_viewer_runner.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cube-hosted-probe.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/test/e2e/test_cube_agent_execution_e2e.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/system-tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/test/data/xls-cell-preservation.xls"
+   ]
+  ]
+ }
+]

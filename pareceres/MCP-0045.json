@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "05210d75036ba8ab47374d4bea2f8ff76f565e49",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "bench/agents/README.md",
+    110,
+    "Every session starts in an empty folder with the agent's defaults and nothing of the user's: Claude Code with <U+0060>--setting-sources project,local<U+0060>, <"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "mcp-app-server/src/http-security.js"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "bench/agents/README.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp-app-server/test/explore.test.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "mcp-app-server/test/selection.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp-app-server/test/release-workflows.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-app-server-image.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/agents/render.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp-app-server/src/tools-list-hash.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mcp-app-server/src/shared.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/agents/lib/sessions.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcp-tool-server/vendor/libavoid/libavoid.wasm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp-tool-server/package.json"
+   ]
+  ]
+ }
+]

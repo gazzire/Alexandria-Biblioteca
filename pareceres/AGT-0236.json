@@ -1,0 +1,149 @@
+[
+ {
+  "commit": "f7f64a96bbe4aef5031b8e0145730439fdc4790c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    41,
+    "- **Windows spawn fixes** (in <U+0060>electron/main.cjs<U+0060>): <U+0060>spawnDetached()<U+0060> uses <U+0060>cmd /c<U+0060> on Windows (not <U+0060>bash -lc<U"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/server/provider-usage.ts",
+    123,
+    "<U+0060>security find-generic-password -s \"${CLAUDE_KEYCHAIN_SERVICE}\" -w 2>/dev/null<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/server/provider-usage.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/server/provider-usage.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-hermesworld-static.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-dashboard-service.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "electron/main.cjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/swarm-lifecycle-sweep.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/screens/chat/chat-screen.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/components/agent-chat/AgentChatModal.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "electron/main.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/routes/api/preview-file.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ]
+  ],
+  "cobertura": [
+   834,
+   1181
+  ],
+  "fora": {
+   "testes": [
+    129,
+    [
+     "src/screens/gateway/hooks/use-conductor-gateway.test.ts",
+     "src/screens/chat/hooks/use-auto-session-title.test.ts",
+     "src/screens/chat/hooks/use-streaming-message.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "electron/server-bundle.cjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    120,
+    [
+     "public/providers/nousresearch.png",
+     "public/assets/hermesworld/art/hermesworld-sigil.svg",
+     "public/assets/hermesworld/art/hermesworld-app-icon.svg"
+    ]
+   ],
+   "documentação": [
+    94,
+    [
+     "docs/hermesworld/name-reservations.sql",
+     "docs/agent-authored-ui-state.md",
+     "docs/conductor-bug-log.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "playground-ws-worker/pnpm-lock.yaml",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

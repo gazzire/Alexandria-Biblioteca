@@ -1,0 +1,176 @@
+[
+ {
+  "commit": "339c8a0d2488f6eaa9072b8e3e0f807f529f2f1f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/live-proof/run-slack-telegram-channel-smoke.sh",
+    335,
+    "local base=\"https://api.telegram.org/bot${OSAURUS_TELEGRAM_BOT_TOKEN}\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/live-proof/run-slack-telegram-channel-smoke.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "Packages/OsaurusCore/Services/Channels/ChannelRemoteSafetyGate.swift"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "Packages/OsaurusCore/PrivacyFilter/Views/PrivacyCustomRuleEditor.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/benchmark/ingest_longmemeval.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "Packages/Vendor/OsaurusTEE/OsaurusTEEFFI.xcframework/macos-arm64/OsaurusTEEFFI.framework/Headers"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Packages/OsaurusCore/PrivacyFilter/Core/PrivacyRulePresets+Global.swift"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Packages/OsaurusCore/Models/AgentChannel/N8nSetupFlow.swift"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/live-proof/probe-vision-admission-edge-cases.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/release/test_release_appcast.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Packages/OsaurusCLI/Sources/OsaurusCLICore/Commands/Bench.swift"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "Packages/OsaurusCore/PrivacyFilter/Core/PrivacyRulePresets+Americas.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Packages/OsaurusCore/AppleApps/Shortcuts/ShortcutsTools.swift"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "Packages/OsaurusCore/Folder/FileCopyTool.swift"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Packages/OsaurusCore/BuiltInSkills/personal-organizer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "Packages/OsaurusCore/Services/Sync/SyncWorkflowOutput.swift"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "Packages/OsaurusCore/Services/Workflow/HTTPNodeExecutor.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "Packages/OsaurusCore/Services/Event/WebhookProviderProfile.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/release/install_cli_symlink.sh"
+   ]
+  ],
+  "cobertura": [
+   2321,
+   6619
+  ],
+  "fora": {
+   "traduções": [
+    23,
+    [
+     "scripts/i18n/lint-swift-literals.sh",
+     "scripts/i18n/check.sh",
+     "scripts/i18n/merge-locale.py"
+    ]
+   ],
+   "testes": [
+    2413,
+    [
+     "Packages/OsaurusEvals/Fixtures/Coding/js-ledger/package.json",
+     "Packages/OsaurusEvals/Fixtures/Coding/cases/sh-check-hides-failure/check.sh",
+     "Packages/OsaurusEvals/Fixtures/Coding/shell-tools/check.sh"
+    ]
+   ],
+   "documentação": [
+    287,
+    [
+     "docs/examples/login-with-osaurus/package.json",
+     "docs/examples/osaurus-bundle-example/skills/triage-ticket/SKILL.md",
+     "docs/examples/osaurus-bundle-example/uninstall.sh"
+    ]
+   ],
+   "código de terceiros": [
+    64,
+    [
+     "Packages/Vendor/OsaurusTEE/Package.swift",
+     "Packages/Vendor/OsaurusSync/Package.swift",
+     "Packages/OsaurusCore/PrivacyFilter/Vendor/PrivacyFilterKit/Model/PrivacyFilterModel.swift"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1414,
+    [
+     "Packages/OsaurusCore/PrivacyFilter/Core/PrivacyRulePresets+AsiaPacific.swift",
+     "Packages/OsaurusCore/Managers/SkillImportPolicy.swift",
+     "Packages/OsaurusEvals/Sources/OsaurusEvalsKit/ContextOptimizer.swift"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    88,
+    [
+     "Packages/OsaurusCore/Resources/Assets.xcassets/provider-logo-anthropic.imageset/anthropic.svg",
+     "Packages/OsaurusCore/Resources/Assets.xcassets/provider-logo-xai.imageset/xai.svg",
+     "Packages/OsaurusCore/Resources/Assets.xcassets/provider-logo-gemini.imageset/gemini.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "results/text_stream_chunks.jsonl",
+     "results/tool_stream_chunks.jsonl",
+     "results/osaurus-vs-ollama-lmstudio-batch.results.csv"
+    ]
+   ]
+  }
+ }
+]

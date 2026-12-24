@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "2998ac77ebbca59544e88a27f34bfb830db9d924",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/commands/init.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/utils/__tests__/bundle-id-injection.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/snapshot-tests/preflight/xcode-state.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/__tests__/warden-watchdog.test.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/utils/sentry.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/warden-sweep/scripts/_utils.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/integrations/xcode-tools-bridge/__tests__/registry.integration.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/benchmarks/claude-ui/claude-invocation.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

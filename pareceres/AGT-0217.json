@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "f61066538db5b455173130680db3542bdc3c88fd",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/agent-autoloop/SKILL.md",
+    114,
+    "**只会发文字的(钉钉、企微的群机器人,Slack、Discord 的 Webhook)**:用 <U+0060>plugins/webhook/channel.ts<U+0060>,<U+0060>config.json<U+0060> 的通道项写 <U+0060>\"use\": \"webhook\"<U+0060>、<"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/agent-autoloop/SKILL.md",
+    245,
+    "2. 每台干活的电脑:服务器上 <U+0060>agent-autoloop key new worker <名字><U+0060>,电脑上 <U+0060>curl -fsSL https://raw.githubusercontent.com/KKKKhazix/agent-autoloop/main/instal"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/agent-autoloop/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/agent-autoloop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install-smoke.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/delivery-review.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/channel.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "kernel/credentials.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/webhook/channel.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/main.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "host/service.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/install.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/events.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/example-plugins.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/claude/agent.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/adapters.test.ts"
+   ]
+  ]
+ }
+]

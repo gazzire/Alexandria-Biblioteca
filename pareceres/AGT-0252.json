@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "593316aa0f8ccd88bdf745c92b24a50641701973",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "solutions/social-listening/xiaohongshu-search-full/scripts/extract-note-detail.py",
+    75,
+    "shareCount: interact.shareCount || null,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "solutions/social-listening/xiaohongshu-search-full/scripts/extract-note-detail.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/sync-browser-act.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "solutions/ecommerce/airbnb-search-listing/scripts/search-listing.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/community-activity.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "solutions/social-listening/xiaohongshu-auto-posting/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "browser-act/SKILL.md"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,101 @@
+[
+ {
+  "commit": "1203780672777e731b300d5fcc25d9d8efcbb21b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/create-melonjs/lib/mcp.js",
+    379,
+    "<U+0060>melonjs is not installed in ${dir}: install it (npm install), or see https://melonjs.github.io/melonJS/llms.txt<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/create-melonjs/lib/mcp.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/examples/scripts/thumbnails.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/create-melonjs/lib/run.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/melonjs/src/audio/backend/types.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/create-melonjs/template-3d/src/data/model/cube.glb"
+   ]
+  ],
+  "cobertura": [
+   1671,
+   3281
+  ],
+  "fora": {
+   "testes": [
+    967,
+    [
+     "packages/melonjs/tests/public/data/misc/plain.js",
+     "packages/melonjs/tests/public/data/misc/name with space.js",
+     "packages/spine-plugin/tests/webgl-inherit.spec.ts"
+    ]
+   ],
+   "código de terceiros": [
+    5,
+    [
+     "packages/gltf-compression-plugin/vendor/basis/basis_transcoder.d.ts",
+     "packages/gltf-compression-plugin/vendor/basis/basis_transcoder.js",
+     "packages/gltf-compression-plugin/vendor/basis/README.md"
+    ]
+   ],
+   "documentação": [
+    4,
+    [
+     "packages/melonjs/scripts/docs/api-entry.ts",
+     "packages/melonjs/scripts/docs/copy-page.js",
+     "packages/melonjs/scripts/docs/copy-page.css"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    618,
+    [
+     "packages/examples/public/assets/ui/img/PNG/grey_sliderVertical.png",
+     "packages/examples/public/assets/ui/img/PNG/grey_sliderHorizontal.png",
+     "packages/examples/public/assets/ui/img/PNG/grey_arrowUpWhite.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "packages/melonjs/CHANGELOG.md",
+     "packages/examples/public/assets/compressedTextures/shannon-dxt5.dds",
+     "packages/examples/public/assets/gltf/platformer-diorama.glb"
+    ]
+   ]
+  }
+ }
+]

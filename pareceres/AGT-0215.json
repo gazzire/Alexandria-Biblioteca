@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "613c86743cc912c1dbbbf7a8c54ac472184b5b05",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/earshot/SKILL.md",
+    522,
+    "pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"                 # makes sounds: no model, no GPU"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/earshot/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "earshot/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "earshot/audio.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "eval/timeline/run_eval.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "earshot/audio.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/fast-tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "earshot/data/drums/bongo-high-1.npz"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/fast-tests.yml"
+   ]
+  ],
+  "cobertura": [
+   1195,
+   1487
+  ],
+  "fora": {
+   "testes": [
+    78,
+    [
+     "tests/test_media_paths.py",
+     "tests/test_video_cache.py",
+     "tests/test_video_frame_differences.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     ".github/sponsor.svg"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/TESTING.md",
+     "docs/CREDITS_FIT.md",
+     "docs/DESIGN.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    196,
+    [
+     "earshot/data/resyn/envelope-tear-1.npz",
+     "earshot/data/resyn/drill-electric-2.npz",
+     "earshot/data/resyn/tape-roll-2.npz"
+    ]
+   ]
+  }
+ }
+]

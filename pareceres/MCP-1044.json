@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "4791f6bf46553cd46e2aef6ed8e6c0275745c208",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/services/webhook.py",
+    219,
+    "elif host in {\"hooks.slack.com\", \"hooks.slack-gov.com\"} and path.lower().startswith("
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/services/webhook.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/ai/chatgpt_auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/daily-run.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_wechat.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/ai/chatgpt_auth.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_webhook.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/release.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/horizon/references/automation.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/assets/architecture.graffle"
+   ]
+  ]
+ }
+]

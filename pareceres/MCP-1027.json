@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "ed13a4371f8b9c232d9b4eb2d53aa3253661e5e9",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/engine/release-hygiene-lint.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/sync-site.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/readme/README_fa.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "src/shields/deception/canary-honeypot.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/redteam/empirical-rea-validation.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/apple-plist-dotnet-shield.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/blind-llm-agents/references/format-wasm.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "challenge/archive/v5/bla-crackme.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/blind-llm-agents/references/format-javascript.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "challenge/archive/v5/bla-crackme.cjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/engine/release-hygiene-lint.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/untested-modules-contract.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/weave-agent-instruction.test.ts"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/format-contracts-p1.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/engine/lane-independence-lint.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/shields/javascript/ast-shield.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/weave-agent-instruction.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "challenge/v6/hardened/core.wasm.gz"
+   ]
+  ]
+ }
+]

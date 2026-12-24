@@ -1,0 +1,141 @@
+[
+ {
+  "commit": "8e51f3b8fef2bd3bc2d199fde7fd3697dc4fed8f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "session/ios/src/resident_tests/borrowed_simulator.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "web/src/address_check.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "host/linux/src/desktop/reader/bundle.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "toolchain/api/src/android_sdk.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "android/hybrid/build.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/site/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "host/linux/src/desktop/direct/interaction_tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "host/linux/src/font_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "cli/src/ops/feedback/redact_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "data/seam/src/request_tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apple/tool/src/development.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apple/account-origin/src/carrier.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/hybrid/build.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "session/ios/src/resident_tests/borrowed_simulator.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/src/ops/release/xcode.rs"
+   ]
+  ],
+  "cobertura": [
+   4239,
+   20117
+  ],
+  "fora": {
+   "testes": [
+    8557,
+    [
+     "semantics/fixtures/motion/package.json",
+     "semantics/fixtures/location/package.json",
+     "js/ts-build/tests/corpus/library-bundle/deps/tiny-schema/package.json"
+    ]
+   ],
+   "documentação": [
+    499,
+    [
+     "docs/site/package.json",
+     "docs/site/pages/agents.md",
+     "docs/site/AGENTS.md"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "modules/packages/translation/swift/Status.swift",
+     "modules/packages/translation/swift/Translate.swift",
+     "modules/packages/translation/swift/Pair.swift"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    38,
+    [
+     "web/serve/build-lock.mjs",
+     "js/ibex/sdk-matrix/traces/count.jsonl",
+     "js/ibex/sdk-matrix/traces/dates.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6696,
+    [
+     "web/src/static_pages.rs",
+     "apple/swift/Shortcuts.swift",
+     "android/tool/src/delivery.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "apps/web-fixture/nodes/image.svg",
+     "apps/plant-life/assets/icons/storefront.svg",
+     "apps/duo-lab/assets/icons/split.svg"
+    ]
+   ]
+  }
+ }
+]

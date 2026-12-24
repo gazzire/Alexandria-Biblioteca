@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "179949837e89331fe42e0798aa40ec3c811b874e",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/adb_pubkey.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/openvpn/vars"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "properties.example"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "tools/id_rsa"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "tools/rsync.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

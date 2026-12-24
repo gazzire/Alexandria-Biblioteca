@@ -1,0 +1,106 @@
+[
+ {
+  "commit": "bd457d0345cce36d7b107cc5e79b4b0474549ab0",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "api/src/utils/context.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api/src/modules/files/files.controller.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "api/src/services/commands/ax.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/src/plugins/browser-socket/page-screencast.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/extensions/recorder/src/background.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/src/services/selenium.service.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "api/selenium/driver/chromedriver2"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   246,
+   325
+  ],
+  "fora": {
+   "testes": [
+    61,
+    [
+     "api/src/services/commands/records.test.ts",
+     "api/src/services/commands/reads.test.ts",
+     "api/src/modules/commands/commands.guard.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "api/src/services/cdp/utils/profile-lock.ts",
+     "api/extensions/recorder/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "ui/public/icon.png",
+     ".github/assets/steel-logo.svg",
+     "ui/public/icon.svg"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "docs/README.md",
+     "docs/TROUBLESHOOTING.md",
+     "docs/DEVELOPMENT_SETUP.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "api/selenium/server/selenium-server.jar"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "commit": "fe528b4beb1532ece9925b21359a4b4b3694b6cb",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "benchmark/check_deepswe_v1.py",
+    40,
+    "compile(raw, path.name, \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmark/runtime/codex_readiness.py",
+    240,
+    "result = check_native_receiver(dict(os.environ), total_seconds=args.total_seconds,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmark/runtime/codex_readiness.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "loopx/control_plane/goals/botmux_transport.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "benchmark/check_deepswe_v1.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/workbench/packages/daemon/src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/workbench/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/claude-goalmode-hook-policy-smoke.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/workbench/packages/daemon/bin/limi"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "loopx/install_contract.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "benchmark/frontiercs2-single-host-v1/local_runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmark/runtime/sforge_entry.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/anti_entropy/compare_arms.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/workbench/packages/daemon/src/attachments.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/presentation/site/scripts/analytics-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/loopx-control-plane/package.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "loopx/hosts/claude_goal_mode/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/workbench/scripts/install-service.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "loopx/slash_command_files.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "loopx/capabilities/public_safe_outbound/scan_cli.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/workbench/packages/web/src/hosts.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/claude-install-optin-smoke.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/workbench/packages/daemon/src/desktop.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "loopx/control_plane/collaboration/peer_mailbox.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/workbench/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "loopx/hosts/claude_goal_mode/commands/loopx.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/workbench/packages/daemon/bin/legacy-env.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmark/deepswe-gptxhigh-v1/goal_claude.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/workbench/package.json"
+   ]
+  ],
+  "cobertura": [
+   3103,
+   10298
+  ],
+  "fora": {
+   "testes": [
+    3623,
+    [
+     "tests/fixtures/change_quality/oracles/rust/AGENTS.md",
+     "tests/fixtures/change_quality/oracles/python/AGENTS.md",
+     "tests/fixtures/change_quality/oracles/typescript/AGENTS.md"
+    ]
+   ],
+   "documentação": [
+    1368,
+    [
+     "docs/rewrite_capability_links.py",
+     "docs/gen_capability_pages.py",
+     "docs/capability_docs.py"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "apps/workbench/packages/ext-autotitle/src/i18n/index.ts",
+     "apps/workbench/packages/ext-board/src/i18n/index.ts",
+     "apps/workbench/packages/ext-autotitle/src/i18n/zh.ts"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "scripts/vendor/fold_meter/verify_vendor.py",
+     "scripts/vendor/fold_meter/prepare_assets.py",
+     "scripts/vendor/fold_meter/assets.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1992,
+    [
+     "benchmark/edgebench/prompts.py",
+     "loopx/control_plane/quota/monitor_poll_provider.ts",
+     "deprecated/dashboard/src/features/personal-workspace/goal-amendment-settings.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    176,
+    [
+     "apps/workbench/packages/web/src/assets/loo-icon-paper.svg",
+     "apps/workbench/packages/web/src/assets/loo-icon-blue.svg",
+     "apps/workbench/packages/web/src/assets/loo-icon-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "benchmark/edgebench/studies/portfolio-ten-arm-20261006/data/scores.csv",
+     "packages/loopx-jev/uv.lock",
+     "examples/dsh-loopx-demo/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

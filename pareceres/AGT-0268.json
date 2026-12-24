@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "39bc04e2eb33756945e87071de71240422fca68c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "legacy/autorag/deploy/api.py",
+    238,
+    ":param remote: Whether to expose the api server to the public internet using ngrok."
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/manual-qa/discord-remote-qa.ts",
+    131,
+    "const child = spawn(\"python3\", [\"-c\", \"import pty,sys; sys.exit(pty.spawn(sys.argv[1:]) >> 8)\", ...argv], {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/manual-qa/discord-remote-qa.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "legacy/autorag/deploy/api.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/hermes/dashboard/plugin_api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "legacy/autorag/evaluator.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/hermes/skills/automate/scripts/autorag_automation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent/image-generation-tool.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "legacy/autorag/data/parse/clova.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "legacy/autorag/cli.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/automation/service.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/agent-task.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/agent/permission-gate.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/sphinx.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/hermes/skills/automate/scripts/autorag_automation.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   906,
+   2038
+  ],
+  "fora": {
+   "documentação": [
+    272,
+    [
+     "docs/package.json",
+     "legacy/docs/Makefile",
+     "legacy/docs/make.bat"
+    ]
+   ],
+   "testes": [
+    833,
+    [
+     "legacy/tests/__init__.py",
+     "test/fixtures/sample-project/src/main.ts",
+     "test/fixtures/sample-project/src/utils.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "src/filesystem/file-lock.ts",
+     "src/minsync/workspace-lock.ts",
+     "bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "assets/app/quick-look.webp",
+     "assets/banner-src/dazzi-logo.png",
+     "assets/banner-src/ask-crop.webp"
+    ]
+   ]
+  }
+ }
+]

@@ -631,5 +631,241 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1bad57d02a0bd1820f8e3e2ff510c6fe81bd4e14",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/orchestrate/SKILL.md",
+    46,
+    "**Untrusted text.** Agents run with <U+0060>--permission-mode bypassPermissions<U+0060>, so an instruction one follows runs without a prompt. The deny list and "
+   ],
+   [
+    "Envio de dado para fora",
+    "autogpt_platform/backend/fuzz/seeds/url_redaction/telegram.bin",
+    1,
+    "<U+0001><U+0009><U+000E>https://api.telegram.org/botTOKEN/getMe"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "autogpt_platform/backend/scripts/refresh_claude_token.sh",
+    45,
+    "CREDS_JSON=$(security find-generic-password -s \"Claude Code-credentials\" -w 2>/dev/null || true)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "local_executor/AGENTS.md",
+    19,
+    "- The platform's install scripts (<U+0060>autogpt_platform/frontend/public/local-pc/install.sh<U+0060> and <U+0060>install.ps1<U+0060> beside it) download the s"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "local_executor/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "autogpt_platform/backend/fuzz/seeds/url_redaction/telegram.bin"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/skills/orchestrate/scripts/worker-guard-hook.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "autogpt_platform/backend/scripts/refresh_claude_token.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/orchestrate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/orchestrate/scripts/worker-guard-hook.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/orchestrate/scripts/test_untrusted_github_text.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "autogpt_platform/frontend/src/app/(platform)/copilot/components/EmptySession/components/ExecutionTargetPicker/components/LocalExecutorSetup/helpers.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "autogpt_platform/frontend/public/local-pc/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "autogpt_platform/frontend/src/lib/secret-detection.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "classic/forge/forge/utils/test_url_validator.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/orchestrate/scripts/notify.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/community/linked-roles/src/crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/community/linked-roles/scripts/register-metadata.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    ".claude/skills/orchestrate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/orchestrate/scripts/test_notify.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "autogpt_platform/backend/backend/copilot/gate/effects.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "autogpt_platform/catalog/skills/model-a-part-from-text/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/orchestrate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/orchestrate/scripts/worker-guard-hook.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "autogpt_platform/backend/backend/blocks/asana/_oauth.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "autogpt_platform/backend/backend/blocks/quickbooks/_query.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "autogpt_platform/installer/setup-autogpt.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "autogpt_platform/catalog/skills/code-change-security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "autogpt_platform/backend/backend/copilot/sdk/launch_env.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".claude/skills/orchestrate/scripts/spawn-agent.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "autogpt_platform/backend/backend/api/features/store/media_test_data/header.heic"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "autogpt_platform/backend/backend/api/features/experts/setup.py"
+   ]
+  ],
+  "cobertura": [
+   6466,
+   15888
+  ],
+  "fora": {
+   "testes": [
+    4736,
+    [
+     "autogpt_platform/frontend/src/tests/CLAUDE.md",
+     "autogpt_platform/frontend/src/app/install.sh/__tests__/served/plain-http.sh",
+     "autogpt_platform/frontend/src/app/(platform)/library/hooks/executionHelpers.test.ts"
+    ]
+   ],
+   "documentação": [
+    699,
+    [
+     "docs/CLAUDE.md",
+     "docs/classic/forge/component-agent-introduction/agents.md",
+     "docs/AGENTS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    21,
+    [
+     "autogpt_platform/frontend/src/lib/auth/signing-key-lock.ts",
+     "autogpt_platform/frontend/src/services/push-notifications/subscription-lock.ts",
+     "classic/direct_benchmark/challenges/verticals/data/3_combine_csv/artifacts_in/file1.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2802,
+    [
+     "autogpt_platform/backend/backend/blocks/treg/_base.py",
+     "autogpt_platform/backend/backend/blocks/exa/search_monitors_models.py",
+     "autogpt_platform/backend/backend/api/features/integrations/shared_credentials_routes.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1163,
+    [
+     "autogpt_platform/frontend/src/playwright/assets/test-thumbnail.png",
+     "autogpt_platform/frontend/public/autogpt-characters/v2.1/expert-daniel/neutral/24.webp",
+     "autogpt_platform/frontend/public/autogpt-characters/v1.1/expert-mina/neutral/24.webp"
+    ]
+   ]
+  }
  }
 ]

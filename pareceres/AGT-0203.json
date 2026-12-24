@@ -1,0 +1,186 @@
+[
+ {
+  "commit": "6259bd83275040bf64e3e4fe2daa7e305b738d2a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/skills/accelerate-sales-engineer/SKILL.md",
+    4,
+    "compatibility: Stream CLI (getstream), Slack, Node 22, cloudflared or ngrok"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/accelerate-sales-engineer/SKILL.md",
+    41,
+    "curl -fsSL https://getstream.io/cli.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/accelerate-sales-engineer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/skills/accelerate-sales-engineer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "acceleration/internal/connectors/schemes/oauth2code/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "acceleration/cmd/router/replicate.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/agents-insights-report/scripts/agentsrepo.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/pr-review/scripts/generated.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".cursor/install.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/stream"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".cursor/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/provider_audit/test_audit.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/agents-insights-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/provider_audit/test_audit.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "acceleration/cmd/phone/main.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/agents-insights-report/scripts/agents_probe.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".cursor/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "acceleration/internal/agent/clock.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "acceleration/internal/connectors/core/provider_text.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".cursor/environment.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/skills/agents-insights-report/scripts/envfile.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/skills/commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "acceleration/internal/agent/testdata/audiofloor/andlisbon.ogg"
+   ]
+  ],
+  "cobertura": [
+   2323,
+   4212
+  ],
+  "fora": {
+   "documentação": [
+    6,
+    [
+     ".claude/skills/docs/SKILL.md",
+     "acceleration/docs/stream-tenancy.md",
+     "acceleration/docs/routing.md"
+    ]
+   ],
+   "testes": [
+    1809,
+    [
+     "acceleration/internal/store/race_off_test.go",
+     "acceleration/internal/metered/testdata/tree/internal/llm/unsuited/unsuited_test.go",
+     "acceleration/internal/store/race_on_test.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "acceleration/internal/knowledge/extract/testdata/corrupt.pdf",
+     "acceleration/internal/knowledge/extract/testdata/columns.pdf",
+     "examples/voice_agents/crew_assistant/knowledge/closing-procedures.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "acceleration/internal/sts/muse/testdata/safety.jsonl",
+     "acceleration/internal/sts/muse/testdata/delegation_answered.jsonl",
+     "skills-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    37,
+    [
+     "acceleration/internal/knowledge/extract/testdata/figures.odt",
+     ".factory/features/tool_call_improvements.md",
+     "acceleration/internal/agent/testdata/audiofloor/stop.ogg"
+    ]
+   ]
+  }
+ }
+]

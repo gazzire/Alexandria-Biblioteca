@@ -1,0 +1,221 @@
+[
+ {
+  "commit": "b81594c282b6539231d993704f04bac281a5ef8e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "experimental/curator/raven_adapter/validate.py",
+    11,
+    "compile(text, path, \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "raven/acp_client/windows.py",
+    372,
+    "child_env = dict(kwargs[\"env\"]) if kwargs.get(\"env\") is not None else dict(os.environ)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "raven/node/install.py",
+    599,
+    "f\"{take_index}{{ {pip} {shlex.quote(rg)} || {again}{pip} --extra-index-url {protocol.PUBLIC_INDEX} \""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "raven/utils/install_process.py",
+    240,
+    "os.dup2(sink.fileno(), sys.stdout.fileno())"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "raven/utils/install_process.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "raven/acp_client/windows.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "raven/security/redact.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "raven/providers/litellm_setup.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "experimental/curator/raven_adapter/validate.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "raven/node/install.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agents/raven-oncall/plugins/oncall-flow/oncall_flow/backends.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "raven/agent/subagent/acp_registry_presets.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "beta.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "raven/__init__.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "evolver/applier/path_guard.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/appworld/batch.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "demos/skill_retrieval/skills/image-gen/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/raven-oncall/plugins/oncall-flow/oncall_flow/proposer.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/raven-code/plugins/code-flow/code_flow/completion_gates.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agents/raven-oncall/plugins/oncall-flow/oncall_flow/backends.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "raven/agent/tools/machine_exec.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agents/raven-code/plugins/code-flow/code_flow/tools/exec.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agents/raven-oncall/plugins/oncall-flow/oncall_flow/docker_backend.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "raven/rpc/methods/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "raven/market/vetting.py"
+   ]
+  ],
+  "cobertura": [
+   2289,
+   5188
+  ],
+  "fora": {
+   "testes": [
+    1910,
+    [
+     "tests/fixtures/vendored_fork/raven-ppt/Raven-PPT/raven/templates/AGENTS.md",
+     "tests/__init__.py",
+     "tests/integration/__init__.py"
+    ]
+   ],
+   "traduções": [
+    8,
+    [
+     "raven/i18n/__init__.py",
+     "ui-tui/src/i18n/index.ts",
+     "ui-web/src/i18n/t.ts"
+    ]
+   ],
+   "documentação": [
+    224,
+    [
+     "docs-site/docs/javascripts/toc-progress.js",
+     "docs/examples/subject_runtime.json",
+     "docs-site/docs/index.zh.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    537,
+    [
+     "ui-tui/src/components/subagentsHub.tsx",
+     "ui-tui/src/components/episodeView.tsx",
+     "raven/rpc/spine.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    210,
+    [
+     "ui-web/src/assets/agents/opencode.svg",
+     "ui-web/src/assets/providers/tencentcloud.svg",
+     "ui-web/src/assets/providers/vllm.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "benchmarks/pinchbench/assets/quarterly_sales.csv",
+     "benchmarks/skill_evals/queries.jsonl",
+     "ui-tui/packages/hermes-ink/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

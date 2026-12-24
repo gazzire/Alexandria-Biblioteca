@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "efafcc1ea68370fcf864009ed9376b00e9fa2503",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/scripts/tests/qmd-mcp.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/scripts/tests/session-start.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".claude/scripts/tests/session-start.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".claude/scripts/lib/mcp-exposure.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/scripts/tests/mcp-capture.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/scripts/lib/git.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/commands/om-humanize.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    ".claude/scripts/lib/qmd.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".claude/scripts/tests/memory-write.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/brag-spotter.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/scripts/tests/qmd.test.ts"
+   ]
+  ]
+ }
+]

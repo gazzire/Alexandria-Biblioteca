@@ -1,0 +1,141 @@
+[
+ {
+  "commit": "5727abb16e128bde099900a6422f40922e56963b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/web/src/panels/PrSetupDialog.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/build-binary/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/src/update.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/server/src/auth/detectAccounts.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/src/chat/attachments.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/src/transport/attachments.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/pi-thinkrail-workflow/skills/reviewing-a-pr/brief-template.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/pi-thinkrail-workflow/skills/brainstorming/amending-specs.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/web/src/panels/PrSetupDialog.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "pi-extensions/session-insights/src/exports.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/apt-packages/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/server/src/git/git.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2177,
+   3624
+  ],
+  "fora": {
+   "testes": [
+    1252,
+    [
+     "e2e/fixtures/extensions/broken-server/package.json",
+     "e2e/fixtures/extensions/throwing-card/package.json",
+     "e2e/fixtures/extensions/incompatible/package.json"
+    ]
+   ],
+   "traduções": [
+    23,
+    [
+     "packages/locales/package.json",
+     "packages/server/src/locales/index.ts",
+     "apps/web/src/i18n/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    166,
+    [
+     "apps/web/public/custom-icons/file-diff-line.svg",
+     "apps/web/public/custom-icons/file-diff-fill.svg",
+     "packages/shared/assets/icon.iconset/icon_16x16.png"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "apps/website/src/pages/docs/index.astro",
+     "apps/website/src/pages/docs/[slug].astro",
+     "apps/website/content/docs/DOCS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
+ }
+]

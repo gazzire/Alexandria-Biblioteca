@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "167540811036784b143c201b8e2995f9b50a775d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/chinese-git-workflow/SKILL.md",
+    509,
+    "npm config set registry https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/chinese-git-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/chinese-git-workflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/superpowers-zh.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/audit.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".codex/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/brainstorm-server/ws-protocol.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit-fork-allowances.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/chinese-git-workflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/bump-version.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/claude-code/test-document-review-system.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "site/md.mjs"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,181 @@
+[
+ {
+  "commit": "7cab53e9434b76f74112fd3303152c668d6dd2dc",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "mcp_servers/slack_atlas/go.mod",
+    20,
+    "golang.ngrok.com/ngrok/v2 v2.0.0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "mcp_servers/slack_atlas/go.mod"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "mcp_servers/context7/packages/mcp/mcpb/context7.mcpb!node_modules/zod/src/v3/tests/string.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/google_gemini_cli-klavis/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/google_gemini_cli-klavis/index.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "mcp_servers/google_sheets_toolathlon/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mcp_servers/arxiv_latex/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp_servers/context7/packages/mcp/mcpb/context7.mcpb!node_modules/zod/src/v3/tests/string.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "mcp_servers/context7/packages/mcp/mcpb/context7.mcpb!node_modules/zod/src/v3/tests/string.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "mcp_servers/slack/.env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "mcp_servers/local/word/setup_mcp.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/klavis-sandbox/klavis_sandbox.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp-clients/src/mcp_clients/mcp_client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/klavis-sandbox/klavis_gmail_mcp_sandbox.ipynb"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "mcp-clients/.env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/klavis-sandbox/klavis_sandbox_execution.ipynb"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "mcp_servers/context7/.github/workflows/canary-release.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mcp_servers/quickbooks/tools/invoices.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mcp_servers/context7/packages/cli/src/commands/skill.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp_servers/mongodb/src/common/config.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcp_servers/local/powerpoint/mcp_all_tools_templates_effects_demo.pptx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp_servers/12306/package.json"
+   ]
+  ],
+  "cobertura": [
+   2176,
+   3756
+  ],
+  "fora": {
+   "testes": [
+    366,
+    [
+     "mcp_servers/hugging_face/packages/app/transport_test.sh",
+     "mcp_servers/google_docs/tests/__init__.py",
+     "mcp_servers/github_official/internal/ghmcp/server_test.go"
+    ]
+   ],
+   "traduções": [
+    18,
+    [
+     "mcp_servers/github_mcpmark/pkg/translations/translations.go",
+     "mcp_servers/github_official/pkg/translations/translations.go",
+     "mcp_servers/github/pkg/translations/translations.go"
+    ]
+   ],
+   "documentação": [
+    1051,
+    [
+     "docs/api-reference/sandbox/google_cloud/dump-google-cloud.mdx",
+     "docs/api-reference/sandbox/google_cloud/initialize-google-cloud.mdx",
+     "mcp_servers/local/excel/docs/CNAME"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    55,
+    [
+     "package-lock.json",
+     "mcp_servers/local/Poste.io/package-lock.json",
+     "mcp_servers/postgres/devenv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    89,
+    [
+     "mcp_servers/github_official/pkg/octicons/icons/project-dark.png",
+     "mcp_servers/github_official/pkg/octicons/icons/apps-dark.png",
+     "mcp_servers/github_official/pkg/octicons/icons/file-dark.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "mcp_servers/github/github-mcp-server"
+    ]
+   ]
+  }
+ }
+]

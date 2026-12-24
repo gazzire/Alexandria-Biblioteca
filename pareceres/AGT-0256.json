@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "b6a9653bf169bd55fcad55e974858928fb8be379",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/Everywhere.Linux/Update/linux-update.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/cnb-release-sync.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "tools/linux-installer/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/Everywhere.Linux/Update/linux-update.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/Everywhere.Core/Assets/EmojiBase/Es.bin"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/Everywhere.Linux/Update/linux-update.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/cnb-release-sync.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/github_release.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/Everywhere.Core/Chat/ChatService.ToolApproval.cs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/Everywhere.Mac/Interop/NativeHelper.cs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mods/Everywhere.Mods.Creator/Everywhere.local.props.example"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/package-linux/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/update-server-publish.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/Everywhere.Core/Assets/EmojiBase/De.bin"
+   ]
+  ],
+  "cobertura": [
+   2414,
+   3119
+  ],
+  "fora": {
+   "testes": [
+    415,
+    [
+     "tests/Everywhere.Automation.WebView.Probe/Verify-Retrieval.ps1",
+     "tools/linux-installer/tests/test_repository_manifest.py",
+     "tests/linux-update/test_transport.py"
+    ]
+   ],
+   "traduções": [
+    157,
+    [
+     "tools/i18n/catalog.py",
+     "tools/i18n/validate.py",
+     "tools/i18n/format.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    53,
+    [
+     "tools/sign_windows/Program Files 64/Certum/SimplySign Desktop/proCertum SmartSign/proCertumSmartSign.ico",
+     "tools/sign_windows/Program Files 64/Certum/SimplySign Desktop/proCertum SmartSign/proCertumSmartSign.png",
+     "src/Everywhere.Core/Assets/Icons/zai-dark.svg"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "docs/Modding.md",
+     "docs/Development/CredentialStorage.md",
+     "docs/Automation/Investigations/2026-09-07-WebView-Parent-Conflict.md"
+    ]
+   ]
+  }
+ }
+]

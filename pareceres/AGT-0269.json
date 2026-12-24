@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "e07007faad9e5bd3fdae02473367fd4ccd73ee6a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "rootfs-init/sandstorm-agent.py",
+    111,
+    "GUEST_ENV = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "rootfs-init/sandstorm-agent.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "rootfs-init/sandstorm-agent.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/sandstorm-core/src/master/api.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/baremetal/setup-gvisor.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bench/baremetal/setup.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "crates/sandstorm-core/tests/backends.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packaging/install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "bench/baremetal/setup-gvisor.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packaging/tests/test_install_paths.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/sandstorm-core/src/node/mod.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/assets/charts/compare-dark.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/baremetal/compare.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packaging/install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/sandstorm-core/src/node/bundle.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/sandstorm-core/src/node/agent.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bench/baremetal/compare.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "sdk/mcp/tests/test_tls.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "sdk/typescript/src/tls.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "sdk/typescript/tests/tls.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bench/fleet/results/2026-10-28/v12/f10/mixed40-1.jsonl.gz"
+   ]
+  ]
+ }
+]

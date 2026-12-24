@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "044c60a68c92f0d73ab165881ad9d303416bb9d3",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packaging/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/extraction/site-extractors/amazon.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/extraction/site-extractors/amazon.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/cli/tui/actions/verify-e2e.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/gated-social-mcp-companion/run-hybrid-research.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sdks/python/src/wigolo/_local.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/search/engines/bing.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "site/go-worker/src/index.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "sdks/python/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/referee/measure-size.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/fetch/cdp-direct.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli/tui/state/propagation.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/fetch/http-client.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/referee/runner.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/wigolo-demo.webm"
+   ]
+  ],
+  "cobertura": [
+   939,
+   2097
+  ],
+  "fora": {
+   "testes": [
+    1066,
+    [
+     "tests/fixtures/plugins/bad-json/package.json",
+     "tests/fixtures/plugins/no-main/package.json",
+     "tests/fixtures/plugins/valid-both/package.json"
+    ]
+   ],
+   "documentação": [
+    19,
+    [
+     "site/src/app/docs/layout.tsx",
+     "site/src/components/docs/SearchDialog.tsx",
+     "site/src/app/docs/[[...slug]]/page.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    67,
+    [
+     "site/public/logos/microsoft.png",
+     "assets/sponsors/agentapigate.svg",
+     "site/public/sponsors/agentapigate.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "examples/sdk-typescript-research/package-lock.json",
+     "examples/vercel-ai-sdk-tools/package-lock.json",
+     "sdks/typescript/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

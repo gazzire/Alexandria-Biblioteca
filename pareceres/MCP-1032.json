@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "f3fbf79f1a9b597130554910b369d8959c749987",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/cpp/server/backends/backend_utils.cpp",
+    2510,
+    "\"--index-url\", index_url, spec},"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/cpp/server/routes/anthropic/messages.cpp"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/cpp/server/backends/backend_utils.cpp"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/cleanup-processes-windows/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/build-macos-dmg/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/cleanup-ci-paths-windows/action.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "src/app/src/renderer/vendor/model-viewer.min.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "setup.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/benchmark-regression.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/api_image_edits.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/api_image_edits.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/cpp_server_build_test_release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/setup-venv/action.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/cpp/postinst-full-mac"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/cpp/include/lemon/cloud_provider_registry.h"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/capture-server-logs/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/validate_backend_bench.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/actions/install-lemonade-deb/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/app/src-tauri/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-venv/action.yml"
+   ]
+  ],
+  "cobertura": [
+   974,
+   1510
+  ],
+  "fora": {
+   "testes": [
+    368,
+    [
+     "test/__init__.py",
+     "test/utils/__init__.py",
+     "src/app/tests/mcp-runtime.runtime.cjs"
+    ]
+   ],
+   "documentação": [
+    148,
+    [
+     "docs/assets/persona-demo/developers/_persona.js",
+     "docs/assets/persona-demo/people/_persona.js",
+     "docs/assets/persona-demo/developers/routing.js"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "src/app/src/vendor/model-viewer.min.js",
+     "src/app/src/renderer/vendor/model-viewer.min.js.sha256",
+     "src/app/src/vendor/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "src/cpp/resources/schemas/schema-lock.json",
+     "src/web-app/package-lock.json",
+     "src/app/src-tauri/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "src/app/src-tauri/icons/32x32.png",
+     "src/app/assets/logo.svg",
+     "src/app/src-tauri/icons/128x128.png"
+    ]
+   ]
+  }
+ }
+]

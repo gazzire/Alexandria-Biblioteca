@@ -1,0 +1,151 @@
+[
+ {
+  "commit": "bf7b3b2810c6f8345c4fdf284f61f205a9c17dae",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/src/metadata/snapshot.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/greptimedb-development-docker-image/scripts/image_config.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/generate_certs.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/runner-scale-sets/query-regression/ecs-image/bootstrap-runner-host.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/buildx/centos/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/check-install-script.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/common/datasource/src/object_store/gcs.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/oswal-s3-bench-run.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".agents/review-context/test_review_context.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/runner-scale-sets/query-regression/ecs-image/build-ecs-image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/pr-review-reminder.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/review-context/test_review_context.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/common/base/src/secrets.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/runner-scale-sets/query-regression/ecs-image/build-ecs-image.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/common/meta/src/kv_backend/util.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".github/scripts/metric-snapshot-fixture.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/runner-scale-sets/query-regression/Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/run-compat.py"
+   ]
+  ],
+  "cobertura": [
+   2166,
+   4911
+  ],
+  "fora": {
+   "documentação": [
+    83,
+    [
+     "docs/how-to/memory-profile-scripts/scripts/get_flamegraph_tool.sh",
+     "docs/how-to/memory-profile-scripts/scripts/find_compiled_jeprof.sh",
+     "docs/how-to/memory-profile-scripts/scripts/gen_from_collapse.sh"
+    ]
+   ],
+   "testes": [
+    1859,
+    [
+     "src/servers/tests/ssl/gen-certs.sh",
+     "tests/perf/AGENTS.md",
+     "tests/compatibility/AGENTS.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    672,
+    [
+     "src/pipeline/src/error.rs",
+     "src/common/meta/src/cache/container.rs",
+     "src/query/src/optimizer/count_wildcard.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "flake.lock",
+     ".github/scripts/package-lock.json",
+     "cyborg/pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "src/common/runtime/resources/rdme-exp.png"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "5e93a3cf1969cd0ab67be3e9f0386e2bd7192612",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/session/handoff_adopt.go",
+    443,
+    "pty.spawnW, pty.spawnH = rec.SpawnW, rec.SpawnH"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/session/handoff_adopt.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "e2e/tui/wanbench/run.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/guios/adblock/convert.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "trp/sdk/python/tuios_trp/sshsig.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "assets/record-demo.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "internal/risk/builtin.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/tuios/update.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "e2e/tui/testdata/fakecrush/main.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "trp/sdk/typescript/src/keys.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "e2e/tui/kittylive/main.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/fuzz/gen.go"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "sketch/internal/util/unicode.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cmd/guios/hosts_view.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cmd/tuios/daemon_app.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "internal/envvars/page.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/tuios-mobile/phone/machines.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/dial/sshlink.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "trp/sdk/typescript/src/keys.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "trp/sdk/python/examples/list_and_read.py"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "internal/app/contextmenu.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/apt-install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "harness/resume_values.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "harness/launch.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/diffview/lexers/toml.xml.z"
+   ]
+  ],
+  "cobertura": [
+   4170,
+   11025
+  ],
+  "fora": {
+   "documentação": [
+    88,
+    [
+     "docs/design/live-handoff-probes/linux/run.sh",
+     "docs/design/live-handoff-probes/measure/daemon_heap.sh",
+     "docs/design/live-handoff-probes/linux/memfd.go"
+    ]
+   ],
+   "testes": [
+    3713,
+    [
+     "scripts/go-test-lanes-test.sh",
+     "internal/tmuxcompat/main_windows_test.go",
+     "internal/app/race_enabled_test.go"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "cmd/guios/locales/doc.go",
+     "cmd/guios/locales/catalog_gen.go",
+     "cmd/guios/locales/zh-Hans.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1802,
+    [
+     "cmd/tuios-web/main.go",
+     "internal/app/sidebar_session.go",
+     "ui/kit/markdown.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "e2e/tui/.lock",
+     "internal/transcriptview/testdata/codex-legacy.jsonl",
+     "clienttests/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1229,
+    [
+     "cmd/guios/icons/si-opencode.svg",
+     "cmd/guios2/slot/icons/si-opencode.svg",
+     "internal/guios/fileicons/svg/lang-markdown.svg"
+    ]
+   ]
+  }
+ }
+]

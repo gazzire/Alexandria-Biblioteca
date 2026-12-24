@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "240423f155871c2748a59cab0d15aa5b2914fbda",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/make-bot-ui/SKILL.md",
+    89,
+    "curl -fsSL https://tailscale.com/install.sh | sudo sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/make-bot-ui/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/make-bot-ui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/statechart/scripts/test/lean-render.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/statechart/scripts/janitor.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/statechart/scripts/test/labels.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/poteto-mode/scripts/bootstrap.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/make-bot-ui/SKILL.md"
+   ]
+  ]
+ }
+]

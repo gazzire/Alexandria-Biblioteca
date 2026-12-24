@@ -1,0 +1,215 @@
+[
+ {
+  "commit": "09cf2927540e5becf22f89bbf3aff23ff7c7d2f8",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/Dockerfile.reef",
+    68,
+    "PIP_CONSTRAINT= pip install --no-cache-dir --no-deps --index-url https://flashinfer.ai/whl/cu130 \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.reef",
+    68,
+    "PIP_CONSTRAINT= pip install --no-cache-dir --no-deps --index-url https://flashinfer.ai/whl/cu130 \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "reef/execution/sandbox/harbor_cli.py",
+    76,
+    "return dict(os.environ) | {\"TYPER_STANDARD_TRACEBACK\": \"1\"}"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "reef/harness/tree/validate.py",
+    157,
+    "compile(text, f\"{location.name}.py\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "reef/execution/sandbox/harbor_cli.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.reef"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "reef/harness/tree/validate.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/Dockerfile.reef"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "reef/config/parsing.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "reef/harness/adapters/codex/bundled_models.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "reef/harness/runners/native/enforce.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "recipes/openclawrl/examples/openclawrl/harness/agent.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "reef/config/loading.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "recipes/sao/examples/ceobench/harness/harbor_agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "recipes/sao/recipe/src/replies.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "recipes/beta/reefine/examples/run.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "recipes/sao/examples/ceobench/results/2026-09-14-trained-qwen3.6-27b-seed42/manifest.json"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "recipes/tttd/examples/guidance_ttt/judges/requirements-ale-bench.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check_community_files.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "reef/harness/adapters/codex/bundled_models.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "reef/harness/adapters/codex/bundled_models.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "reef/storage/sql/scenario/sqlite.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "recipes/meta_harness/examples/terminus/reef_terminus/runner.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "recipes/tttd/examples/tttd/harbor/circle_packing_26/environment/score.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "reef/artifact/git_lfs_workspace.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "reef/storage/sql/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   1855,
+   2995
+  ],
+  "fora": {
+   "testes": [
+    935,
+    [
+     "tests/harness/data/harness_goldens/pi/pi-agent/settings.json",
+     "tests/harness/data/harness_goldens/claude/plugin/commands/summarize.md",
+     "tests/harness/data/harness_goldens/claude/plugin/.claude-plugin/plugin.json"
+    ]
+   ],
+   "documentação": [
+    177,
+    [
+     "docs/site/CLAUDE.md",
+     "docs/site/AGENTS.md",
+     "docs/site/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "recipes/sao/examples/ceobench/results/2026-09-14-trained-qwen3.6-27b-seed42/holds.csv",
+     "recipes/tttd/examples/tttd/results/formal-8x64-v3-erdos/summary.csv",
+     "recipes/tttd/examples/tttd/results/formal-8x64-v3-packing/summary.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12,
+    [
+     "recipes/sdpo/examples/sciknoweval/results/2026-09-28-chemistry-qwen3-8b/learning_curve.png",
+     "recipes/opd/examples/math/results/2026-10-13-aime24-qwen3-8b-32b/learning_curve.png",
+     "recipes/tttd/examples/tttd/results/formal-8x64-v3-erdos/best_solution_history.png"
+    ]
+   ]
+  }
+ }
+]

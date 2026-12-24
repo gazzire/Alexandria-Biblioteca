@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "3175100d9eb9fa28dddd5a99b4462eb053893e9f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "supabase/functions/notify/index.ts",
+    10,
+    "const telegramUrl = <U+0060>https://api.telegram.org/bot${token}/sendMessage<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "supabase/functions/notify/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/backend/src/bundler/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/app/api/user/profile/route.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/backend/src/server/editor.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/backend/src/video-converter.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/backend/bun.lockb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/web/package.json"
+   ]
+  ]
+ }
+]

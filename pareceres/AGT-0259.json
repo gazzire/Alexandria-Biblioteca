@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "edc023c5a072be702ec743a79f5e32ce64fa8c6c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "commands/update-github.md",
+    95,
+    "- <U+0060>--no-verify<U+0060> - Skip pre-commit hooks"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/latex-conference-template-organizer/SKILL.md",
+    508,
+    "rm -f *.aux *.log *.out *.bbl *.blg"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/uv-package-manager/SKILL.md",
+    56,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/uv-package-manager/SKILL.md",
+    681,
+    "echo 'export PATH=\"$HOME/.cargo/bin:$PATH\"' >> ~/.bashrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/latex-conference-template-organizer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/uv-package-manager/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hooks/security-guard.js"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/uv-package-manager/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "commands/update-github.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/security-guard.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "commands/create_project.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/hook-development/references/advanced.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "hooks/security-guard.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/test_security_guard.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/hook-development/references/advanced.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_granola_ingest.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/repo_sanity.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/command-development/references/documentation-patterns.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "hooks/security-guard.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/ml-paper-writing/templates/README.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/code-reviewer.md"
+   ]
+  ]
+ }
+]

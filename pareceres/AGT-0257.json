@@ -1,0 +1,141 @@
+[
+ {
+  "commit": "16ac32432cc54ad02807e8976aa9e70407e2038a",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/moss-pikachu/MossPikachu/Resources/moss_worker.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-agno-moss.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "examples/cookbook/daytona/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/moss-llamaindex/backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/zo-computer/zo-skill/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/moss-md-indexer/example/search-index.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "packages/moss-md-indexer/example/search-index.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/moss-bun/examples.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/cookbook/langflow/test_integration.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "moss-live-labs/community-demos/voice-agents/bharat-benefits/bot.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/agora-custom-llm-moss/server/src/llm.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "apps/agora-moss/server.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "apps/agora-moss/env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/langchain-release.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/inference/retell/README.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/cookbook/moss-cognee-daytona/main.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/livekit-moss-vercel/agent-react/fonts/CommitMono-400-Italic.otf"
+   ]
+  ],
+  "cobertura": [
+   1159,
+   1422
+  ],
+  "fora": {
+   "testes": [
+    48,
+    [
+     "apps/agora-moss/tests/__init__.py",
+     "packages/agora-moss/tests/__init__.py",
+     "packages/sim-moss/tests/__init__.py"
+    ]
+   ],
+   "documentação": [
+    59,
+    [
+     "examples/cookbook/sim/docs/faq.md",
+     "packages/vitepress-plugin-moss/demo-site/documentation/docs/reference/python/interfaces/ModelRef.md",
+     "packages/vitepress-plugin-moss/demo-site/documentation/docs/reference/js/type-aliases/ISODate.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    94,
+    [
+     "apps/next-js/public/vercel.svg",
+     "apps/moss-llamaindex/frontend/public/X.svg",
+     "apps/next-js/public/window.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    61,
+    [
+     "apps/ten-moss/bench/queries.jsonl",
+     "apps/agora-custom-llm-moss/data/knowledge.jsonl",
+     "apps/ten-moss/data/knowledge.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "benchmarks/bench_100k_docs.json"
+    ]
+   ]
+  }
+ }
+]

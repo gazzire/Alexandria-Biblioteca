@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "cc23e0c32bcaccc548d8a8015afcedd5455fc3e8",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/sn-image-to-layers/scripts/host.py",
+    150,
+    "os.execve(python, cmd, dict(os.environ, TEXT_PYTHON=str(python)))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/sn-image-to-layers/scripts/host.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/sn-deep-research/workbench-runtime/bin/sensenova-ppt-workbench.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/sn-da-excel-workflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/sn-image-to-layers/scripts/runtime/src/immutable-files.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Biweekly Report.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/sn-deep-research/workbench-runtime/dist/assets/MarkdownArtifactViewer-C7xIspsK.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/sn-image-studio/scripts/configuration.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/sn-deep-research/workbench-runtime/dist-server/index.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/sn-deep-research/workbench-runtime/dist-server/index.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/sn-code-video/scripts/audio_check.sh"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/sn-image-studio/scripts/agent_bridge.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/sn-image-to-layers/scripts/runtime/src/pptx-template.pptx"
+   ]
+  ]
+ }
+]

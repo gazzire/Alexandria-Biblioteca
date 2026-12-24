@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "052b3412b47232c95fdde79713845a70bb0ff8ab",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/ai-workspace-common/src/components/canvas/integration-docs/utils.ts",
+    364,
+    "curl += <U+0060> \\\\\\n  -F \"${field.name}=@${field.value}\"<U+0060>;"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/ai-workspace-common/src/components/canvas/integration-docs/utils.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/config/paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/api/src/modules/common/object-storage/backend/fs.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/en/changelog/v0.5.0.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/auto-label-linear-issue.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/modules/auth/auth.service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/modules/auth/auth-cli.controller.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/api/scripts/build.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/ai-workspace-common/src/hooks/use-pending-voucher-claim.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/api/load-tests/run-all.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

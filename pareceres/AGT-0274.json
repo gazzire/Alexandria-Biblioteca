@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "348806b86710023b2455640345aa2d053126f155",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "blade-cli/src/main/java/dev/bladejava/cli/New.java",
+    218,
+    "CMD [\"/bin/bash\", \"-c\", \"exec 3<>/dev/tcp/127.0.0.1/${PORT:-9000} && printf 'GET /health HTTP/1.0\\\\\\\\r\\\\\\\\n\\\\\\\\r\\\\\\\\n' >&3 && head -n 1 <&3 | grep -q 200\"]"
+   ],
+   [
+    "Envio de dado para fora",
+    "blade-cli/src/main/resources/dev/bladejava/cli/blade",
+    90,
+    "wget -q -T 20 -c -O \"$part\" \"$url\" || { rm -f \"$part\"; wget -q -T 20 -O \"$part\" \"$url\"; } || unreachable \"$url\" \"$name\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "blade-cli/src/main/java/dev/bladejava/cli/New.java"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "blade-cli/src/main/resources/dev/bladejava/cli/blade"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "blade/src/main/java/dev/bladejava/internal/web/Mcp.java"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "site/helper/record.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "blade-cli/src/main/java/dev/bladejava/cli/Build.java"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mvnw.cmd"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/windows-smoke.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/make.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "site/src/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/windows-smoke.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "e2e/first-hour.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "blade/src/main/resources/dev/bladejava/internal/web/admin/account.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/drift.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "blade-cli/pom.xml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "blade/src/test/java/dev/bladejava/test/SettingsTest.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "blade/src/test/java/dev/bladejava/test/SettingsTest.java"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "site/helper/record.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "site/cutout/out/boots-big.avif"
+   ]
+  ]
+ }
+]

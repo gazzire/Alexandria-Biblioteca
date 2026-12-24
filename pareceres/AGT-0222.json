@@ -1,0 +1,200 @@
+[
+ {
+  "commit": "ba50a40bf1fdfa0940acbd0c00ea6f702524439d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/build-agent-rootfs.sh",
+    376,
+    "\"$rootfs_dir/etc/shadow\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/smolvm-paths/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/smolvm-pack/src/assets.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "lib/libkrun.1.dylib"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/build-libkrun-linux.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/smolvm-s3fs/src/sigv4.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/smolvm-agent/src/main.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/api/mod.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/vm/rosetta.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/smolvm-s3fs/src/fs.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/no-ai-attribution.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/smolvm-registry/src/client.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/api/mod.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/ssh/identity.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/secrets.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/smolvm-registry/src/client.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/build-crun.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/rosetta/rosetta-wrapper"
+   ]
+  ],
+  "cobertura": [
+   629,
+   1176
+  ],
+  "fora": {
+   "código de terceiros": [
+    260,
+    [
+     "vendor/tar/tests/archives/sparse-n.sh",
+     "vendor/smoltcp/ci.sh",
+     "vendor/smoltcp/src/iface/rpl/mod.rs"
+    ]
+   ],
+   "documentação": [
+    134,
+    [
+     "docs/docker-in-machine/scripts/create-docker-machine.sh",
+     "docs/branch-and-checkpoint/scripts/schedule.sh",
+     "docs/branch-and-checkpoint/scripts/restore.sh"
+    ]
+   ],
+   "testes": [
+    131,
+    [
+     "deploy/k3s/e2e-test.sh",
+     "tests/bench_guest_cpu_quota.sh",
+     "tests/test_engine_seeded_start.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "crates/smolvm-network/fuzz/Cargo.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "assets/logo.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "lib/vulkan-guest-driver/aarch64/libvulkan_virtio.so",
+     "lib/vulkan-guest-driver/x86_64/libvulkan_virtio.so"
+    ]
+   ]
+  }
+ }
+]

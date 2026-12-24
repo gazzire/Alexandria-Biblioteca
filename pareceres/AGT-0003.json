@@ -963,5 +963,346 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "9286307440b6863055f4bba3e2e643b0f7beead5",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/desktop/scripts/probe-prepared-native.mjs",
+    21,
+    "const terminal = pty.spawn(shell, args, { cols: 80, rows: 24, cwd: process.cwd(), env: process.env })"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "gateway/bridged_env.py",
+    82,
+    "live = dict(os.environ)"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "hermes_cli/AGENTS.md",
+    208,
+    "<U+0060>~/Library/LaunchAgents<U+0060> glob; the whole launchd backend — plist refresh, <U+0060>launchctl<U+0060> bootstrap/kickstart,"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md",
+    88,
+    "terminal(command=\"agy -p 'Implement the change described in TASK.md and run the tests' --dangerously-skip-permissions\", workdir=\"/path/to/repo\", background=true"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "optional-skills/autonomous-ai-agents/grok/SKILL.md",
+    37,
+    "- The official installer <U+0060>curl -fsSL https://x.ai/cli/install.sh | bash<U+0060> also"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "optional-skills/creative/comfyui/SKILL.md",
+    419,
+    "pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu130"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "optional-skills/creative/comfyui/SKILL.md",
+    419,
+    "pip install torch torchvision torchaudio --extra-index-url https://download.pytorch.org/whl/cu130"
+   ],
+   [
+    "Envio de dado para fora",
+    "optional-skills/devops/pinggy-tunnel/SKILL.md",
+    25,
+    "- The host has SSH but no <U+0060>cloudflared<U+0060> / <U+0060>ngrok<U+0060> binary, and installing one would be overkill"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/desktop/scripts/probe-prepared-native.mjs"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "optional-skills/payments/stripe-link-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "optional-skills/autonomous-ai-agents/grok/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "gateway/bridged_env.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "optional-skills/devops/pinggy-tunnel/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "optional-skills/mlops/lambda-labs/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "hermes_cli/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "optional-skills/creative/comfyui/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "optional-skills/productivity/here-now/scripts/drive.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "pm/_venv_entry.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "optional-skills/research/darwinian-evolver/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "optional-skills/autonomous-ai-agents/antigravity-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "optional-skills/creative/comfyui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "acp_adapter/session.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/codeql/canaries/python/extended.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/desktop/scripts/update-relaunch-waiter.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "approval/detection/windows_hardline.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "evals/update_streaming/watchdog.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ui-tui/src/lib/emoji.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "optional-skills/creative/ascii-art/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: frase de proibição ou bloqueio)",
+    "tui_gateway/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "hermes_cli/sqlite_runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/child_cache_marker/launch.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "acp_adapter/gateway_media.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/electron/profile-api-redial.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/setup-pm/prune/index.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/platforms/slack/file_urls.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hermes_platform/resolver/known_dirs.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: frase de proibição ou bloqueio)",
+    "hermes_cli/gateway_launchd_runtime.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/desktop/src/lib/realtime-socket-vendors.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent/vault_backends/base.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/desktop/electron/desktop-ssh-budgets.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "scripts/ci/test_sshd_container_setup.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "optional-skills/creative/comfyui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "evals/compaction/scripts/reconstruct_lineage.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "evals/gemini_type_array_probe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "agent/redact_discord.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "approval/detection/__init__.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/core_tool_deferral/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/desktop_rig/scenarios/approval_why_line.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "hermes_cli/setup.py"
+   ]
+  ],
+  "cobertura": [
+   6060,
+   33081
+  ],
+  "fora": {
+   "testes": [
+    14325,
+    [
+     "apps/desktop/src/app/gateway/hooks/primary-runtime-connection-id.test.ts",
+     "tests/install/e2e-assets/ts-prefix.ps1",
+     "tests/install/e2e-assets/ts-prefix.sh"
+    ]
+   ],
+   "documentação": [
+    972,
+    [
+     "apps/docs/scripts/check_generated_skill_docs.sh",
+     "apps/docs/package.json",
+     "apps/docs/postcss.config.mjs"
+    ]
+   ],
+   "traduções": [
+    488,
+    [
+     "web/src/i18n/index.ts",
+     "apps/desktop/src/i18n/types_external_open.ts",
+     "apps/desktop/src/i18n/types_data_policy.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    19,
+    [
+     "scripts/build/pnpm-lock.mjs",
+     "apps/desktop/electron/singleton-lock.ts",
+     "scripts/build/node-deps-lock.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11021,
+    [
+     "ui-tui/packages/hermes-ink/src/ink/layout/yoga.ts",
+     "apps/desktop/src/store/tool-view.ts",
+     "evals/token_accounting/worktree_prompt_prefix.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    145,
+    [
+     "assets/install-mobile.svg",
+     "assets/install-desktop.svg",
+     "assets/install-cli.svg"
+    ]
+   ],
+   "código de terceiros": [
+    51,
+    [
+     "plugins/config_backends/remote/vendor/SOURCE.json",
+     "plugins/config_backends/remote/vendor/conformance/config-resolution/null-over-empty-mapping-supplies-nothing.json",
+     "plugins/config_backends/remote/vendor/conformance/config-resolution/group-absent-level-skipped.json"
+    ]
+   ]
+  }
  }
 ]

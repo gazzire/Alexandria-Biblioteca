@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "c90301100650df0bf8f67155c47d9f713194fe6d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "SKILL.md",
+    1284,
+    "cd \"$VAULT\" && claude --dangerously-skip-permissions \\"
+   ],
+   [
+    "Envio de dado para fora",
+    "integrations/telegram-journal/telegram_journal.py",
+    77,
+    "API = f\"https://api.telegram.org/bot{TOKEN}\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "integrations/telegram-journal/telegram_journal.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "integrations/telegram-journal/telegram_journal.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "references/ai-first-rules.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/validate-ai-first.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/platform-home.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_platform_home.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/checkin.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "integrations/obsidian-mcp-server/vault_ops.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/upgrade_check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bash_pinned.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/eval/longmemeval_bench.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "integrations/telegram-journal/telegram_journal.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hooks/obsidian_idle_save.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "integrations/telegram-journal/setup.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "integrations/telegram-journal/com.user.telegram-journal.plist.example"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "integrations/telegram-journal/com.user.telegram-journal.plist.example"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "integrations/telegram-journal/telegram_journal.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_untrusted_source_handling.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/setup.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/vault_checkpoint.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_bg_agent_hook.py"
+   ]
+  ]
+ }
+]

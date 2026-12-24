@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "28291d7a8bca7df58bfb24a32fa5d47ccf1ddcdc",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/commands/delete-session.md",
+    16,
+    "rm -rfv ~/.claude/projects/*/\"$ARGUMENTS\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/commands/delete-session.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/develop/alx-claude-code-eviscerate/lib.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/commands/delete-session.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "tools/develop/model-fingerprint/fingerprint.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "public/workers/pdf.worker.min.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/common/components/speechrecognition/AudioRecorderEngine.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "tools/jobs/llm-registry-sync/llm-registry.sync.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "next.config.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/modules/aix/server/dispatch/wiretypes/_upstream/gemini.deep-research.guide.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/modules/llms/server/openai/openai.access.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/code/grep-history.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/audio/asrx-test-known-universe.ogg"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1626,
+   1775
+  ],
+  "fora": {
+   "testes": [
+    36,
+    [
+     "src/modules/llms/server/openai/models/minimax.models.test.ts",
+     "src/common/stores/llms/model.domains.editorial.test.ts",
+     "src/modules/editor/codemirror/codemirror.text.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "public/vendor/sheetjs/xlsx-0.20.3.mini.min.js",
+     "public/vendor/sheetjs/.gitattributes",
+     "public/vendor/sheetjs/LICENSE"
+    ]
+   ],
+   "documentação": [
+    70,
+    [
+     "docs/deploy-authentication.md",
+     "docs/k8s/big-agi-deployment.yaml",
+     "docs/docker/docker-compose-browserless.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "public/icons/favicon-16x16.png",
+     "public/icons/favicon-32x32.png",
+     "public/icons/icon-voicechat-96x96.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

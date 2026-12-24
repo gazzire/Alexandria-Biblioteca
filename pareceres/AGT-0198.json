@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "e92899f231ba34bbf646a6a6d15c03802ad99178",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "harness-plugin-core/src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "connectors/discord/src/honcho_discord/export.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "integrations/agent-plugin/dist/hook.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/push-gcp-registry-prod.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "connectors/follower/test_follow.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integrations/agent-plugin/dist/hook.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "harness-plugin-core/src/oauth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "connectors/follower/follow.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "integrations/agent-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "migrations/versions/05486ce795d5_make_session_name_required_on_messages.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/honcho-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "honcho-cli/src/honcho_cli/local/env.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "honcho-cli/src/honcho_cli/commands/setup.py"
+   ]
+  ],
+  "cobertura": [
+   709,
+   1610
+  ],
+  "fora": {
+   "documentação": [
+    208,
+    [
+     "docs/package.json",
+     "docs/posthog-consent.js",
+     "docs/snippets/integrations-catalog.jsx"
+    ]
+   ],
+   "testes": [
+    677,
+    [
+     "hermes-plugin-honcho/tests/pyproject.toml",
+     "connectors/common/tests/__init__.py",
+     "connectors/discord/tests/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "harness-plugin-core/bun.lock",
+     "integrations/cursor/bun.lock",
+     "integrations/agent-plugin/bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "integrations/cursor/assets/logo.svg",
+     "assets/honcho.svg",
+     "integrations/agent-plugin/assets/icon.png"
+    ]
+   ]
+  }
+ }
+]

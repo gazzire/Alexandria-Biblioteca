@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "985aa2de9cadd2eb9320418b669da98ed69fba30",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/structures/webhooks.config.dto.ts",
+    74,
+    "example: 'https://webhook.site/11111111-1111-1111-1111-11111111',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/structures/webhooks.config.dto.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/apps/chatwoot/i18n/locales/fa-IR.yaml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/apps/chatwoot/i18n/locales/fa-IR.yaml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "src/apps/chatwoot/client/ContactService.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/api/media.controller.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/python/whatsapp_download_files_bot.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "docker-compose/chatwoot/.waha.env"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".precommit/validate_commit_message.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/dev.likeapro.opus"
+   ]
+  ]
+ }
+]

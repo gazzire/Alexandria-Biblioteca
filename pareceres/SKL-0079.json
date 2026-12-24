@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "76220f66c69300be9c226463e27ef6d29d6c6dd3",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/publish-editor.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/canvas-editor/src/core/preview.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/popost/assets/canvas/assets/index-Dc4qgNYJ.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/release/smoke-install.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/popost/assets/canvas/assets/es-C_Ha8SM2.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/canvas-editor/src/storage/local-store.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eslint.config.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/popost/assets/video/examples/hf/aurora.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "skills/popost/src/update/check.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   2215,
+   2733
+  ],
+  "fora": {
+   "testes": [
+    369,
+    [
+     "packages/canvas-editor/src/smoke.test.ts",
+     "packages/canvas-editor/src/ui/logic/reference-comparison.test.ts",
+     "skills/popost/tests/video/one-change.test.ts"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "packages/canvas-editor/src/ui/i18n/index.tsx",
+     "packages/canvas-editor/src/ui/i18n/zh.ts",
+     "packages/canvas-editor/src/ui/i18n/en.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "skills/popost/src/video/generate/speech-lock.ts",
+     "package-lock.json"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "docs/editor-rewrite/tools/parity_local_server.py",
+     "docs/editor-rewrite/tools/frame_check.py",
+     "docs/editor-rewrite/tools/parity_check.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "skills/popost/assets/mock/mock_result.png",
+     "skills/popost/references/video-examples/showcase/assets/pattern.svg",
+     "skills/popost/assets/fonts/editorial-serif/fraunces-latin-wght-normal.woff2"
+    ]
+   ],
+   "passou do limite de leitura": [
+    126,
+    [
+     "skills/popost/assets/video/examples/hf/code-typing.html",
+     "skills/popost/assets/video/examples/hf/pull-to-refresh.html",
+     "skills/popost/assets/video/examples/hf/chat-thread.html"
+    ]
+   ]
+  }
+ }
+]

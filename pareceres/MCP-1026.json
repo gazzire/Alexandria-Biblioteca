@@ -1,0 +1,173 @@
+[
+ {
+  "commit": "705729fb6278f25c3e3d457abef384975a259e70",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apps/server/static/openapi-yaml.ts",
+    2,
+    "ponents/schemas/openstatus.notification.v1.NotificationData'\\n        monitorIds:\\n          type: array\\n          items:\\n            type: string\\n          "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/server/static/openapi-yaml.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/ssh-server/main.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/web/public/.well-known/agent-skills/openstatus-api/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/proto/package.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/dashboard/src/app/(dashboard)/developers/cli/page.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/workflows/dx.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/dashboard/src/data/alert-sources.client.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/api/src/router/blob.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/dashboard/src/app/(dashboard)/monitors/[id]/nav-actions.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "apps/dashboard/src/components/forms/subscriber/form.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/web/scripts/compress-images.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/services/src/audit/list.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/dashboard/src/app/onboarding/_steps/step-1.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/ssh-server/main.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/checker/cmd/private/main.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/web/src/app/(landing)/play/cdn-checker/api/route.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "charts/openstatus/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker-publish-dev.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "apps/dashboard/.env.example"
+   ]
+  ],
+  "cobertura": [
+   4434,
+   5910
+  ],
+  "fora": {
+   "traduções": [
+    7,
+    [
+     "packages/locales/package.json",
+     "apps/status-page/src/i18n/config.ts",
+     "apps/status-page/src/i18n/routing.ts"
+    ]
+   ],
+   "testes": [
+    816,
+    [
+     "apps/dashboard/src/hooks/use-monitor-visibility.test.ts",
+     "tooling/oxlint/fixtures/client/db-barrel-server.good.ts",
+     "apps/checker/pkg/queue/export_test.go"
+    ]
+   ],
+   "documentação": [
+    181,
+    [
+     "apps/web/src/components/content/docs/drawer.tsx",
+     "apps/web/src/components/content/docs/shell.tsx",
+     "apps/web/src/components/content/docs/page.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    407,
+    [
+     "apps/dashboard/public/vercel.svg",
+     "apps/dashboard/public/window.svg",
+     "apps/dashboard/public/file.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "packages/proto/buf.lock",
+     "infra/openstatus.lock",
+     "apps/private-location/dofigen.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    54,
+    [
+     "packages/db/drizzle/meta/0072_snapshot.json",
+     "packages/db/drizzle/meta/0074_snapshot.json",
+     "packages/db/drizzle/meta/0073_snapshot.json"
+    ]
+   ]
+  }
+ }
+]

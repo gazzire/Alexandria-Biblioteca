@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "d44ddef23f90059fb17999d3095db4240e98f955",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "taskweaver/chat/console/chat.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "website/docs/llms/ollama.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "taskweaver/code_interpreter/code_executor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "taskweaver/ext_role/web_explorer/planner.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "auto_eval/evaluator.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "taskweaver/code_interpreter/code_interpreter/code_generator_prompt.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "taskweaver/ces/environment.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "auto_eval/cases/anomaly_detection/anomaly_detection.db"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

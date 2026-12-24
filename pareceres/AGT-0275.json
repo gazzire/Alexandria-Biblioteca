@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "7ded638197191e3ddc2182e78352b635a3cfb8c4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/command-surface/src/schema/command-overrides.ts",
+    192,
+    "'Expose the local daemon HTTP contract through a tunnel-friendly reverse proxy.\\n\\nRun this on the host that has access to simulators/devices, expose the printe"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/command-surface/src/schema/command-overrides.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/command-surface/src/schema/command-overrides.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/contracts/src/credential-transport.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/apple-runner/src/legacy-xctest-device-set.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/setup-fixture-app/fetch-artifact.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/platform-android/src/apksim/interactions.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/apple-runner/src/runner-transport.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "packages/react-native/src/companion/client-companion-tunnel-worker.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/test-app/foldable/duo-pose-semantic.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/command-surface/src/schema/command-overrides.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/platform-apple/src/system/runtime.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/cli/cloud-response.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/apple-runner/src/runner-toolchain-identity.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/dogfood/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mutation/coverage-scope.ts"
+   ]
+  ],
+  "cobertura": [
+   3178,
+   7095
+  ],
+  "fora": {
+   "documentação": [
+    205,
+    [
+     "docs/agents/triage-labels.md",
+     "docs/agents/web-backend.md",
+     "docs/agents/device-foldable.md"
+    ]
+   ],
+   "testes": [
+    3427,
+    [
+     "src/cli/commands/shared.test.ts",
+     "src/cli/commands/connection-lease-transaction.test.ts",
+     "src/cli/commands/connection-presentation.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "scripts/check-affected/host-lock.ts",
+     "packages/kernel/src/keyed-lock.ts",
+     "packages/host-kit/src/internal/process-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    275,
+    [
+     "packages/capture-kit/src/network-traffic.ts",
+     "apple/runner/AgentDeviceRunner/AgentDeviceRunnerUITests/RunnerTests+Alert.swift",
+     "packages/daemon-contracts/src/device-claims.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "website/src/fonts/GeistMono-Regular.woff2",
+     "website/src/fonts/GeistMono-Medium.woff2",
+     "website/src/fonts/Switzer-Regular.woff2"
+    ]
+   ]
+  }
+ }
+]

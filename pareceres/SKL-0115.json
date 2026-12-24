@@ -1,0 +1,201 @@
+[
+ {
+  "commit": "033d17bcb1a0b8fe98fa29b2b5de181d67253e17",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.build.linux",
+    3,
+    "RUN npm config set registry https://registry.npmmirror.com"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/ci/smoke-linux-deb.sh",
+    36,
+    "const child = pty.spawn('/bin/sh', ['-c', 'printf pty-ready'])"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/main/remote/channels/telegram/telegramClient.ts",
+    130,
+    "this.baseUrl = <U+0060>https://api.telegram.org/bot${botToken}<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/ci/smoke-linux-deb.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/main/remote/channels/telegram/telegramClient.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/main/agent/dim/review/jevPermissionQuestions.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/cli/args.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile.build.linux"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "resources/skills/xlsx/recalc.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build/icnsmaker.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/main/tool/permission/commandPermissionService.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "resources/cdn/infographic.min.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "resources/cdn/infographic.min.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/main/mcp/mcpOAuthManager.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/deepchat-data-import/references/sqlite-access.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/cli/transport.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "native/dim-host/src/permissions.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/agent/dim/review/jevPermissionQuestions.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/main/agent/dim/review/jevPermissionQuestions.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/main/skill/index.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/_package-linux.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/main/app/composition.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/renderer/src/assets/mcp-icons/higress.avif"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2404,
+   4767
+  ],
+  "fora": {
+   "traduções": [
+    555,
+    [
+     "src/renderer/src/i18n/zh-TW/mcp.json",
+     "src/renderer/src/i18n/zh-CN/mcp.json",
+     "src/renderer/src/i18n/zh-HK/mcp.json"
+    ]
+   ],
+   "testes": [
+    1093,
+    [
+     "test/mocks/electron-toolkit-utils.ts",
+     "test/main/cli/publicText.test.ts",
+     "test/main/lib/monotonicTime.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    108,
+    [
+     "resources/cdn/babel.min.js",
+     "src/renderer/settings/components/BedrockProviderSettingsDetail.vue",
+     "src/renderer/src/pages/plugins/skills/SkillInstallDialog.vue"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    575,
+    [
+     "resources/acp-registry/icons/minimax-code.svg",
+     "resources/acp-registry/icons/kimchi.svg",
+     "resources/acp-registry/icons/stakpak.svg"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/README.md",
+     "docs/rules/issue-maintenance.md",
+     "docs/decisions/observability.md"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "plugins/cua/vendor/cua-driver/upstream.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "resources/dim-runtime-lock.json",
+     "resources/dim-native-host-lock.json",
+     "resources/dim-plugin-runtime/pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

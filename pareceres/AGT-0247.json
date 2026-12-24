@@ -1,0 +1,130 @@
+[
+ {
+  "commit": "fc74d079a18c8124b2627ca4717f5a9c269267db",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "julep/cli/dev.py",
+    401,
+    "previous = dict(os.environ)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "julep/execution/_wasm/executor_component.py",
+    49,
+    "exec(compile(source, \"<wasm-pure>\", \"exec\"), namespace, namespace)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "julep/cli/dev.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "julep/cli/dev.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "julep/execution/_wasm/executor_component.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "julep/artifact_store.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tooling/sandbox-k8s/setup.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "spikes/wasm_pure/runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "julep/server/local.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/episode_summarizer/harness.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "julep/mcp_auth.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/episode_summarizer/harness.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/episode_summarizer/harness.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "julep/execution/projection_store.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "julep/execution/_wasm/wasi_wheels/regex/regex/_regex.cpython-314-wasm32-wasi.so"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "docs-site/package.json"
+   ]
+  ],
+  "cobertura": [
+   290,
+   699
+  ],
+  "fora": {
+   "testes": [
+    317,
+    [
+     "tests/fixtures/memmcp/brief_draft.ctx/skills/natural-writing/SKILL.md",
+     "tests/cli/__init__.py",
+     "tests/golden/__init__.py"
+    ]
+   ],
+   "documentação": [
+    89,
+    [
+     "docs-site/app/docs/layout.tsx",
+     "docs-site/app/docs/[[...slug]]/page.tsx",
+     "docs-site/content/docs/development/meta.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "spikes/wasm_pure/uv.lock",
+     "docs-site/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "julep/execution/_wasm/executor.wasm"
+    ]
+   ]
+  }
+ }
+]

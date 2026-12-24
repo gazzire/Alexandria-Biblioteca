@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "896282dfdf8bf8b5e8b3921f278ee7ba68edfc1c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    28,
+    "--index-url https://download.pytorch.org/whl/cpu \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/zotero_mcp/cli.py",
+    79,
+    "if str(os.environ.get(\"ZOTERO_NO_CLAUDE\", \"\")).lower() in (\"1\", \"true\", \"yes\"):"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/zotero_mcp/cli.py",
+    233,
+    "A tunnel or reverse proxy (ngrok, Cloudflare Tunnel, nginx) forwards its"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/zotero_mcp/cli.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/zotero_mcp/cli.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/zotero_mcp/cli.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugin/DESIGN.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin/test/agent/opencode.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugin/src/agent/runtime.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugin/src/zotero/doctor.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugin/src/ui/skills-model.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "plugin/DESIGN.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "plugin/src/zotero/context.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "plugin/test/ui/titles.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugin/test/ui/corpus.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/measure_context_cost.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_http_host_origin_guard.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugin/src/ui/economy.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/check_openai_ratelimits.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_http_host_origin_guard.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugin/scripts/build.mjs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/profile_recent_items.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_issue_431_server_wedge.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "plugin/test/live/translate.live.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugin/test/node-spawner.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugin/src/locales/de.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "plugin/src/agent/backends.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "plugin/test/agent/session.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/legacy_indexes/pre017.zip!chroma_db/3c9f682a-bdaa-47df-b9dc-2aa49ecf490d/data_level0.bin"
+   ]
+  ]
+ }
+]

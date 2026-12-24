@@ -1,0 +1,204 @@
+[
+ {
+  "commit": "e1838319889c30c76535996228d34e30fdd37be5",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "packages/daemon/assets/plugins/openrig-core/hooks/scripts/activity-relay.cjs",
+    58,
+    "const CLAUDE_PERMISSION_MODES = new Set([\"default\", \"plan\", \"acceptEdits\", \"auto\", \"dontAsk\", \"bypassPermissions\"]);"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "packages/daemon/specs/agents/shared/skills/core/openrig-upgrade/SKILL.md",
+    278,
+    "<U+0060>launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/local.openrig.daemon.plist<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/bootstrap-product-factory-vps.sh"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "packages/daemon/specs/agents/shared/skills/core/openrig-upgrade/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "packages/daemon/assets/plugins/openrig-core/hooks/scripts/activity-relay.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/bin-wrapper.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/src/commands/bundle.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/daemon/context-packs-src/help/help.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/cli/src/commands/setup.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/bootstrap-product-factory-vps.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/daemon/src/adapters/pi-readiness.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/lib/file-transfer.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/daemon/specs/agents/apps/vault-specialist/skills/vault-user/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/daemon/assets/claude-team-permissions.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/commands/acp.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "demo/scripts/common.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/daemon/assets/plugins/openrig-core/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/daemon/src/domain/hosts/home-dialer.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/cli/src/commands/file.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/cli/src/commands/ps.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/daemon/src/domain/agent-starter-resolver.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cli/src/commands/host.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "packages/daemon/assets/plugins/openrig-core/skills/openrig-skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cli/src/lib/bundle-source.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/daemon/src/adapters/non-interruptive.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/daemon/src/adapters/yolo-mode.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/cli/package.json"
+   ]
+  ],
+  "cobertura": [
+   2391,
+   6957
+  ],
+  "fora": {
+   "testes": [
+    3813,
+    [
+     "packages/daemon/test/fixtures/scenarios/agents/wrapped-worker/skills/extra/SKILL.md",
+     "packages/daemon/test/fixtures/scenarios/agents/stock-worker/skills/base/SKILL.md",
+     "packages/studio/test/fixtures/messy-queue/seed.sh"
+    ]
+   ],
+   "código de terceiros": [
+    14,
+    [
+     "packages/studio/web/shell/vendor/lit-html/directive.js",
+     "packages/studio/web/shell/vendor/lit-html/directives/unsafe-html.js",
+     "packages/studio/web/shell/vendor/lit-html/directives/live.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "packages/daemon/assets/pi-account-lock.cjs",
+     "scripts/gate-lane-lock.mjs",
+     "packages/cli/src/daemon-start-lock.ts"
+    ]
+   ],
+   "documentação": [
+    173,
+    [
+     "docs/reference/runner-conformance/fake-acp-agent.mjs",
+     "docs/reference/claude-stopfailure-recovery/recovery.mjs",
+     "docs/reference/community-harness-examples/dsh/openrig-dsh-runner.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    439,
+    [
+     "packages/daemon/src/domain/gateway/relay-inbound.ts",
+     "packages/studio/web/shell/app.mjs",
+     "packages/daemon/src/domain/bundle-behaviour.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    113,
+    [
+     "packages/studio/web/kit/icons/minus.svg",
+     "packages/studio/web/kit/icons/check.svg",
+     "packages/studio/web/kit/icons/chevron-down.svg"
+    ]
+   ]
+  }
+ }
+]

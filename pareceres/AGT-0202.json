@@ -1,0 +1,298 @@
+[
+ {
+  "commit": "12ae98542d0355fa86f8f7f5a678d33bb1678c80",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "ods/bin/ods-host-agent.py",
+    4016,
+    "child_env[\"TMPDIR\"] = str(os.environ[\"TMPDIR\"])"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "ods/bin/ods-mdns.py",
+    122,
+    "s.connect((\"8.8.8.8\", 80))"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "ods/bin/pixel_provider/advice_runtime.py",
+    236,
+    "'--index-url','https://pypi.org/simple','--report',str(report),'-r',str(requirements)])"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "ods/bin/pixel_source_upgrade.py",
+    65,
+    "exec(compile(value['renderer'], 'pixel-runtime-budget.py', 'exec'), {'__name__': '__main__'})"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "ods/extensions/library/services/chromadb/compose.yaml",
+    30,
+    "exec 3<>/dev/tcp/127.0.0.1/8000;"
+   ],
+   [
+    "Envio de dado para fora",
+    "ods/scripts/showcase.sh",
+    138,
+    "echo \"  curl -X POST ${WHISPER_URL}/asr -F 'audio_file=@${EXAMPLES_DIR}/sample-audio.wav'\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "ods/extensions/library/services/chromadb/compose.yaml"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "ods/bin/ods-mdns.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "ods/bin/ods-host-agent.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "ods/scripts/showcase.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "ods/bin/ods-host-agent.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "ods/extensions/services/dashboard-api/routers/dashboard_session.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "ods/bin/pixel_source_upgrade.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "ods/bin/pixel_provider/advice_runtime.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "ods/bin/macos_native_service.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/comfyui-image.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "ods/SECURITY.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "ods/extensions/library/services/audiomass/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/comfyui-image.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "ods/config/ape/policy.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "ods/get-ods.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ods/extensions/services/pixel-agent/host/preview_inspection_capsule.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "ods/installers/lib/cloud-config-permissions.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "ods/.env.example"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "ods/extensions/services/pixel-agent/host/access_mode_worker.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_release_source.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ods/bin/macos_bridge_service.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ods/bin/ods-host-agent.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "ods/extensions/services/pixel-agent/host/openclaw-image-envelope.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check-commit-identities.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ods/bin/ods-host-agent.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "ods/bin/macos_native_service.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "ods/installers/macos/install-macos.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "ods/extensions/services/pixel-agent/example-projects/elf-of-doom/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "ods/extensions/services/hermes/SOUL.md.template"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ods/extensions/services/pixel-agent/plugin/activity-display.mjs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "ods/extensions/services/token-spy/db.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/test_list_unwired_tests.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/code-review.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "ods/bin/model_switchboard/wsl_runtime.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "ods/installers/phases/06-directories.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "ods/extensions/services/ape/main.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "ods/extensions/services/dashboard-api/routers/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/security-runtime.yml"
+   ]
+  ],
+  "cobertura": [
+   2477,
+   6038
+  ],
+  "fora": {
+   "código de terceiros": [
+    1315,
+    [
+     "ods/vendor/pixel/deploy/work-runner/private-entrypoint.sh",
+     "ods/vendor/pixel/tests/run.sh",
+     "ods/vendor/pixel/scripts/smoke-test.sh"
+    ]
+   ],
+   "testes": [
+    2050,
+    [
+     "ods/tests/test-uninstall-mdns-unit.sh",
+     "ods/tests/test-restore-data-transaction-contract.sh",
+     "ods/tests/contracts/test-port-contracts.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "ods/installers/lib/model-lifecycle-lock.sh",
+     "ods/installers/lib/dashboard-lock.py",
+     "ods/extensions/services/pixel-agent/runtime-source/source-lock.json"
+    ]
+   ],
+   "documentação": [
+    149,
+    [
+     "ods/docs/WSL2-GPU-TROUBLESHOOTING.md",
+     "ods/docs/history/reviews/README.md",
+     "ods/docs/architecture/HARDWARE-CLASSES.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "ods/extensions/services/dashboard/public/ods.svg",
+     "ods/extensions/services/dashboard/public/osmantic-os.svg",
+     "ods/extensions/services/dashboard/public/huggingface-logo.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "ods/installers/macos/PIXEL-NATIVE.md",
+     "ods/.env.schema.json",
+     "ods/config/model-library.json"
+    ]
+   ]
+  }
+ }
+]

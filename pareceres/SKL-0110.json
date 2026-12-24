@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "33c0c744b09ba5c8c0f73b0ec12cbedbc8806412",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/dotnet/skills/setup-local-sdk/SKILL.md",
+    25,
+    "- Can be deleted to revert (<U+0060>rm -rf .dotnet/<U+0060> or <U+0060>Remove-Item -Recurse -Force .\\.dotnet<U+0060>)."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/dotnet/skills/setup-local-sdk/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/evaluation-run.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "eng/dashboard/purge-replay-sessions.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/devops-health-check.lock.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/dotnet-maui/skills/dotnet-maui-doctor/references/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/gh-aw-upgrade.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/dotnet-diag/skills/apple-crash-symbolication/scripts/Symbolicate-Crash.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "eng/evaluation/test_token_failover.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "eng/agentic-workflows/test_copilot_proxy.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/improve-skill-quality/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/scripts/pr-triage-act.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/devops-health-check.lock.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/devops-health-check.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/dotnet-diag/skills/dotnet-trace-collect/references/dotnet-trace-collect-linux.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/dotnet-test/agents/code-testing-builder.agent.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "eng/evaluation/judge-replay.py"
+   ]
+  ],
+  "cobertura": [
+   655,
+   4080
+  ],
+  "fora": {
+   "testes": [
+    3414,
+    [
+     "tests/dotnet-test/test-authoring/fixtures/find-untested-sources/polyglot-pairing/src/powershell/Discount.ps1",
+     "tests/dotnet-msbuild/find-repeated-work-within-one-build/exists-sentinel-race/build.sh",
+     "tests/dotnet-msbuild/find-repeated-work-within-one-build/git-stamp/build.sh"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "docs/dotnet-experimental/exp-test-maintainability-design-notes.md",
+     "docs/agentic-workflows.md",
+     "docs/design/pr-triage-workflows.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     ".github/aw/actions-lock.json",
+     "eng/evaluation-tools/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

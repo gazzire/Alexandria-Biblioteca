@@ -1,0 +1,266 @@
+[
+ {
+  "commit": "8bea1b54723f2c113caff5ec3aee4d35bade285c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "local/.claude/skills/agent-observability/scripts/core/envfile.py",
+    12,
+    "env_cwd = str(os.environ.get(\"CODEBUDDY_PROJECT_DIR\") or \"\").strip()"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "local/.codebuddy/agents/architect.md",
+    6,
+    "permissionMode: bypassPermissions"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "local/.codebuddy/hooks/approve-safe-commands.py",
+    52,
+    "\"rm -rf /\","
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "local/scripts/test-permission-hook.py",
+    25,
+    "\"cat $(printenv HOME)/.ssh/id_rsa\","
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "scripts/install-address.py",
+    110,
+    "probe.connect(('192.0.2.1', 80))"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/install.sh",
+    155,
+    "if (exec 3<>\"/dev/tcp/127.0.0.1/$port\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/install.sh"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "local/.codebuddy/hooks/approve-safe-commands.py"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "scripts/install-address.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "local/.claude/skills/agent-observability/scripts/core/envfile.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "local/scripts/test-permission-hook.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "local/scripts/test-permission-hook.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "local/.codebuddy/agents/architect.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "local/.claude/skills/agent-observability/scripts/core/agent_identity.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "local/scripts/test-permission-hook.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "local/.agents/skills/devflow-codex"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "local/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/bind-cli.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/runtime/inert_text.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/runtime/conversation_sandbox.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy/bind-cli.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "internal/runtime/conversation_zcode.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "chatbot/src/RichContent.jsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "chatbot/src/AgentBrowser.jsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/lib/fixtures.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/knowledge/oauth.go"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "local/.codebuddy/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/bind-cli.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/gitwork/review.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "e2e/local.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/bind-cli.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "internal/runtime/hooks.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/gitwork/workbranch.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "internal/runtime/provider_agentcli.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "local/scripts/build-classic-hosts.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "local/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1834,
+   4228
+  ],
+  "fora": {
+   "código de terceiros": [
+    51,
+    [
+     "web/vscode-web/node_modules/jschardet/scripts/show-size-changes.sh",
+     "web/vscode-web/node_modules/jschardet/scripts/run-workflow.sh",
+     "web/vscode-web/node_modules/@vscode/vscode-languagedetection/cli/index.js"
+    ]
+   ],
+   "documentação": [
+    90,
+    [
+     "docs/api/embed.go",
+     "docs/upstream-sync.md",
+     "docs/architecture.md"
+    ]
+   ],
+   "testes": [
+    1484,
+    [
+     "local/tests/e2e/fixtures/patches/slugify.py",
+     "web/issue_attachments_test.go",
+     "local/tests/e2e/fixtures/sample_project/slugify.py"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "internal/locale/messages.go",
+     "internal/locale/locale.go",
+     "internal/locale/messages.en.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    572,
+    [
+     "web/monaco/vs/assets/editor.worker-lj3bdIIn.js",
+     "web/vscode-web/extensions/markdown-math/dist/browser/extension.js",
+     "web/vscode-web/extensions/markdown-math/notebook-out/katex.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    187,
+    [
+     "chatbot/src/assets/provider-logos/opencode.svg",
+     "web/images/credentials/opencode.svg",
+     "chatbot/src/assets/provider-logos/trae.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "e2e/package-lock.json",
+     "webtest/package-lock.json",
+     "local/tools/tcmcp/web/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "f62d849350816588b1c6294e7914bbe4d8b84072",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/mcp_agent/workflows/deep_orchestrator/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_agent/app.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/cloud/chatgpt_apps/basic_app/web/yarn.lock"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/advanced/temporal.mdx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/usecases/mcp_marketing_assistant_agent/posts/linkedin_content_20250725_163333.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/usecases/mcp_instagram_gift_advisor/mcp_agent.secrets.yaml.example"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_agent/server/app_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/oauth/protected_by_oauth/registration.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "examples/basic/agent_factory/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/format.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "examples/basic/oauth_basic_agent/requirements.txt"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/mcp_agent/workflows/deep_orchestrator/prompts.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/workflows/llm/test_augmented_llm_anthropic.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp_agent/cli/cloud/commands/deploy/wrangler_wrapper.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mcp_agent/cli/cloud/commands/deploy/wrangler_wrapper.py"
+   ]
+  ]
+ }
+]

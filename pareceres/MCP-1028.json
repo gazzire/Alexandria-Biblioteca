@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "6ec88c44602c873c11c1b9c61462fe37aab40af9",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cli/src/repowise/cli/commands/search_cmd.py",
+    389,
+    "before = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cli/src/repowise/cli/commands/search_cmd.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/core/src/repowise/core/generation/page_generator/reuse.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/repowise/cli/_helpers/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/core/src/repowise/core/agents/identity.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/repowise/core/ingestion/lightweight_imports/godot.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/cli/src/repowise/cli/commands/doctor_cmd/_checks/settings.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/api-client/src/chat.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/repowise/cli/_helpers/markers.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "packages/ui/src/dead-code/finding-cells.tsx"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/cli/src/repowise/cli/commands/doctor_cmd/_checks/index_data.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/claude-code/commands/ask.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/core/src/repowise/core/providers/llm/claude_cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cli/src/repowise/cli/commands/hook_cmd.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/ui/src/health/map/use-area-source.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/core/src/repowise/core/agent_prompts/setup.py"
+   ]
+  ],
+  "cobertura": [
+   3884,
+   9479
+  ],
+  "fora": {
+   "testes": [
+    4215,
+    [
+     "tests/unit/agents/__init__.py",
+     "tests/fixtures/coverage_stacks/node_monorepo/packages/b/package.json",
+     "tests/fixtures/coverage_stacks/node_bun/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "tests/fixtures/cpuprofile_js/vendor/tinydep/package.json",
+     "tests/fixtures/cpuprofile_js/vendor/tinydep/index.js",
+     "tests/fixtures/evidence/errors/native_app/third_party/minijson/minijson.cpp"
+    ]
+   ],
+   "documentação": [
+    126,
+    [
+     "docs/design/no-raw-hex-check.sh",
+     "packages/vscode/webview/src/views/docs/main.tsx",
+     "packages/ui/src/docs/index.ts"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "packages/web/src/i18n/fallback.ts",
+     "packages/web/src/i18n/config.ts",
+     "packages/web/src/i18n/time-zone.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/types/src/serve-lock.ts",
+     "package-lock.json",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1197,
+    [
+     "packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py",
+     "packages/types/src/git.ts",
+     "packages/web/src/components/zoom/zoom-since.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    46,
+    [
+     ".github/assets/bench/file-coverage-dark.svg",
+     ".github/assets/bench/file-coverage.svg",
+     ".github/assets/bench/agent-output-tokens-dark.svg"
+    ]
+   ]
+  }
+ }
+]

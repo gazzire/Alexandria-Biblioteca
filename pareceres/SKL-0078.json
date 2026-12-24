@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "808b521c84823b7631ddad72049358ef2b0605ac",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/story-setup/UPGRADING.md",
+    128,
+    "1. 升级 OpenCode:先卸载旧包 <U+0060>npm rm -g opencode-ai<U+0060>,再 <U+0060>npm i -g @opencode/cli<U+0060>(或 <U+0060>curl -fsSL https://opencode.ai/v2/install | bash<U"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/browser-cdp/scripts/setup-cdp-chrome.js"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/story-setup/UPGRADING.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/bench/metrics.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/bench/deploy.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/hosts.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/story-setup/UPGRADING.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/story-long-scan/scripts/aggregate-rank.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test-long-analyze-runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/bench/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/test-scan-runtime.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/story-short-scan/scripts/heiyan-booklist-scraper.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/_test_helpers.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".zcode-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/test-delivery-contract.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/browser-cdp/scripts/setup-cdp-chrome.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cross-platform.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/story-setup/references/templates/agents/narrative-writer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/bench/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/bench/judge.py"
+   ]
+  ]
+ }
+]

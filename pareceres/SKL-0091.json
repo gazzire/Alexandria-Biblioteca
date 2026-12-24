@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "1a2fe31195bf7a302bc4ff799e6b1117bdaa4ac6",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/build/Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crypto/crypto.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/tao-uat-tests.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/tao-uat-tests.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/app/public/assets/libsui.min.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/agent-tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "integrations/testdata/test.docx"
+   ]
+  ],
+  "cobertura": [
+   968,
+   1398
+  ],
+  "fora": {
+   "testes": [
+    375,
+    [
+     "openapi/oauth/user_test.go",
+     "openapi/event/export_test.go",
+     "setup/check_test.go"
+    ]
+   ],
+   "documentação": [
+    39,
+    [
+     "cmd/doc/doc.go",
+     "cmd/doc/runtime.go",
+     "cmd/doc/process.go"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "i18n/i18n.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "e2e/app/seeds/invitation_codes.csv",
+     "e2e/app/seeds/roles.csv",
+     "e2e/app/seeds/types.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "yao/data/icons/404.png",
+     "yao/data/icons/icon.png",
+     "yao/data/icons/icon.ico"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "integrations/testdata/test.pptx"
+    ]
+   ]
+  }
+ }
+]

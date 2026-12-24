@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "6d3a702f86e941dd62af285cda80dd8900d29551",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/notebooklm_tools/services/downloads.py",
+    269,
+    "if configured := str(os.environ.get(\"NOTEBOOKLM_DOWNLOAD_DIR\") or \"\").strip():"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/notebooklm_tools/services/downloads.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/smoke_credential_store.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "desktop-extension/run_server.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/services/test_pipeline_path_traversal.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/cli/test_setup_claude_desktop.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/notebooklm_tools/core/credential_store.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/notebooklm_tools/core/base.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop-extension/run_server.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/notebooklm_tools/services/downloads.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/services/test_download_containment.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/notebooklm_tools/mcp/tools/sources.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/smoke_credential_store.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/services/test_sources.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/smoke_credential_store.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/notebooklm_tools/cli/commands/setup.py"
+   ]
+  ]
+ }
+]

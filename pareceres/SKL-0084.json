@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "0c97c9234ead3cbd1f4d7c7326916129fae9a95f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cmd/gmapssaas/cmdprovision/provision.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile.saas"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.saas"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "infra/cloudinit/cloudinit.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "PROVISION"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "admin/static/pico.min.css"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "local/test_ssh_key"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/safehttp/client_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "web/static/spec/spec.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "docs/benchmarks/run.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/benchmarks/run.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "infra/cloudinit/cloudinit.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/gmapssaas/cmdprovision/provision.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "infra/vps/scripts.go"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/google-maps-scraper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/mcpserver/cities.tsv.gz"
+   ]
+  ]
+ }
+]

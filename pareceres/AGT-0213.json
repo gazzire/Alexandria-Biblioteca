@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "f96095604b87c0541e02d8652237a6d79481a9a6",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/codex-huge-context/SKILL.md",
+    127,
+    "exec /usr/bin/security find-generic-password \\"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/fleet-maintenance/SKILL.md",
+    211,
+    "- failed Brew services and role-specific LaunchAgents/daemons"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/xurl/SKILL.md",
+    54,
+    "curl -fsSL https://raw.githubusercontent.com/xdevplatform/xurl/main/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/xurl/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/codex-huge-context/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/fleet-maintenance/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/codex-huge-context/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/oracle/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/browser-tools-profile.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/release-mac-app/scripts/lib/mac_release.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills/autoreview"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/windows.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/codex-first/references/launch-details.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "AGENTS.MD"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/nano-banana-pro/scripts/test_generate_image.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/browser-tools.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/cloudflare-registrar/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/browser-tools-classname.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ]
+ }
+]

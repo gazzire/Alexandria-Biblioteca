@@ -1,0 +1,183 @@
+[
+ {
+  "commit": "87c83fba5bd7ee2711b323f5580934651270f7dc",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup-windows-env.bat",
+    239,
+    "echo         npm config set registry https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup-windows-env.bat"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "SKILLs/xlsx/recalc.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/ios/scripts/audit_open_source.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/android/app/src/main/java/com/youdao/lobsterai/RemoteApprovalDanger.kt"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/android/app/src/androidTest/java/com/youdao/lobsterai/RemoteCodeActionsTest.kt"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/ios/scripts/navigation-regression/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dsh-bundles/lobsterai-channels/plugins/drivers/discord.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dsh-bundles/lobsterai-channels/plugins/channels-service.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "SKILLs/docx/ooxml/scripts/pack.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "SKILLs/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/support/windows-gateway-diagnostics/collect-connection.ps1"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/main/libs/skillSecurity/skillSecurityPromptAudit.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/main/libs/lobsterBrowserMcpServer.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityPromptAudit.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/fix-mac-icon-display.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "SKILLs/skill-creator/scripts/run_eval.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/main/libs/mediaAssetPersistence.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3253,
+   7673
+  ],
+  "fora": {
+   "testes": [
+    1691,
+    [
+     "tests/windowsGatewayDiagnostics.helpers.ps1",
+     "tests/windowsNetworkFilterDiagnostics.helpers.ps1",
+     "tests/windowsConnectionDiagnostics.helpers.ps1"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "scripts/dsh-patches/0.2.2-rc.5/19-credential-lock.cjs",
+     "scripts/dsh-patches/0.3.0-rc.2/19-credential-lock.cjs",
+     "scripts/dsh-patches/0.3.0-rc.3/19-credential-lock.cjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1607,
+    [
+     "dsh-bundles/lobsterai-channels/plugins/drivers/dingtalk.mjs",
+     "src/main/remote/remoteHistoryStore.ts",
+     "src/renderer/components/scheduledTasks/utils.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    938,
+    [
+     "apps/harmony/entry/src/main/resources/base/media/start_blank.svg",
+     "apps/harmony/entry/src/main/resources/base/media/audio_play.svg",
+     "apps/harmony/entry/src/main/resources/base/media/video_play.svg"
+    ]
+   ],
+   "código de terceiros": [
+    67,
+    [
+     "apps/ios/vendor/tabler-icons/icons/filled/player-stop.svg",
+     "apps/ios/vendor/tabler-icons/icons/outline/check.svg",
+     "apps/ios/vendor/tabler-icons/icons/outline/chevron-down.svg"
+    ]
+   ],
+   "documentação": [
+    104,
+    [
+     "apps/ios/docs/privacy.md",
+     "apps/ios/docs/licenses/heroicons.txt",
+     "docs/server-integration/2026-10-15-model-busy-message.md"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "aa79534d6dbd5da538096be53edbf29ce5bdfd25",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "evolution/code/int_bridge.py",
+    390,
+    "exec(compile(src, \"<bridge:\" + key + \">\", \"exec\"), g)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "evolution/verification/pytest_evidence.py",
+    13,
+    "_LAUNCH_ENVIRONMENT = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "evolution/verification/pytest_evidence.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "evolution/verification/pytest_evidence.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "evolution/code/int_bridge.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evolution/core/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/grade_git_pair.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_dataset_builder.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_external_importers.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/grade_git_pair.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/verification/test_changed_first.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evolution/code/int_bridge.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/verification/test_grade_git_pair.py"
+   ]
+  ]
+ }
+]

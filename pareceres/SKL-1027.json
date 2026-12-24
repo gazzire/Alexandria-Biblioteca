@@ -1,0 +1,189 @@
+[
+ {
+  "commit": "89b3b354b947a4a19d5f729591f52c4542526eb4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md",
+    74,
+    "if (Test-Path -LiteralPath $d) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue }"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
+    106,
+    "bash <(curl -sSL https://storage.googleapis.com/cloud-samples-data/adc/setup_adc.sh)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md",
+    100,
+    "pip install -vv --index-url https://{location}-python.pkg.dev/{project_id}/{repository}/simple/ {package}"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md",
+    100,
+    "pip install -vv --index-url https://{location}-python.pkg.dev/{project_id}/{repository}/simple/ {package}"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/cloud/secops-hunt/references/02_ransomware_and_ecrime_operations.md",
+    55,
+    "| **Unauthorized RMM, <U+0060>PORTLIGHT<U+0060> & SSH Reverse Tunnel Execution (<U+0060>Scattered Spider<U+0060> / <U+0060>Gunra<U+0060> <U+0060>AA26-222A<U+006"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/cloud/secops-logging-best-practices/references/03_linux_cloud_and_kubernetes_logging.md",
+    98,
+    "| **4. Linux Reverse Shell & <U+0060>/dev/tcp<U+0060> Execution (<U+0060>T1059.004<U+0060>)**|<U+0060>($e.metadata.log_type = \"AUDITD\" or $e.metadata.log_type ="
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/cloud/secops-logging-best-practices/references/03_linux_cloud_and_kubernetes_logging.md"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/cloud/secops-hunt/references/02_ransomware_and_ecrime_operations.md"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "skills/cloud/secops-hunt/references/03_edge_appliances_and_zero_day_exploitation.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/developers/gerrit-code-review/scripts/gerrit.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/cloud/cloud-network-insights/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/cloud/google-cloud-solution-multi-agent-security/assets/model-armor-payload.json"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/cloud/apigee-agent-gateway-governance/scripts/compile_check.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/cloud/google-cloud-developer/skills/finding-google-skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/cloud/mldiagnostics-infra-setup/references/slurm-and-custom-vms.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/cloud/developing-genkit-go/references/getting-started.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/cloud/google-cloud-developer/skills/retrieving-developer-knowledge/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/cloud/cloud-trace-querying/scripts/get_trace_project/tests/project_resolver_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/cloud/api-gateway-backend-security-and-rate-limiting/scripts/check_quota_metrics.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/cloud/agent-platform-eval-flywheel/scripts/endpoint_evaluation.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/link-checker.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/cloud/agent-platform-architecture/references/agent_gateway_and_act.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/cloud/developing-genkit-python/references/dev-workflow.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/cloud/cloud-logging-finops/assets/report_template.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/cloud/api-gateway-openapi-spec-authoring/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/cloud/gke-basics/references/client-library-usage.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/developers/gerrit-code-review/scripts/gerrit.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/cloud/bigquery-migration-data-exporter/assets/export_databricks_tables_template.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/ads/google-ads-api-mcp-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/cloud/cloud-trace-querying/scripts/get_trace_project/tests/integration_test.py"
+   ]
+  ]
+ }
+]

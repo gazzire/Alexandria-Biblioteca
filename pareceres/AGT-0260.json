@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "959ad281c05a05c678b0774a81ac85d772ff62b4",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "compatibility-verifier/checkoutAndBuild.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "compatibility-verifier/checkoutAndBuild.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "pinot-integration-tests/src/test/resources/examples/batch/ssb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "pinot-controller/src/main/resources/app/components/Homepage/Operations/AddPartionComponent.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/scripts/.pinot_quickstart.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "compatibility-verifier/test_server_readiness.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "compatibility-verifier/test_server_readiness.py"
+   ]
+  ],
+  "cobertura": [
+   4024,
+   8033
+  ],
+  "fora": {
+   "testes": [
+    2836,
+    [
+     "pinot-segment-spi/src/test/java/org/apache/pinot/segment/spi/memory/PinotByteBufferTest.java",
+     "pinot-core/src/test/java/org/apache/pinot/core/operator/transform/function/IsDistinctFromTransformFunctionTest.java",
+     "pinot-core/src/test/java/org/apache/pinot/core/operator/transform/function/IsNotDistinctFromTransformFunctionTest.java"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1113,
+    [
+     "pinot-common/src/main/java/org/apache/pinot/common/metrics/ServerMeter.java",
+     "pinot-segment-spi/src/main/java/org/apache/pinot/segment/spi/memory/PagedPinotOutputStream.java",
+     "pinot-core/src/main/java/org/apache/pinot/core/query/aggregation/function/ParentExprMinMaxAggregationFunction.java"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    50,
+    [
+     "pinot-tools/src/main/resources/examples/batch/colocated/userGroups/rawdata/p4.csv",
+     "pinot-tools/src/main/resources/examples/batch/lookup/userGroupsDim/rawdata/p4.csv",
+     "pinot-tools/src/main/resources/examples/batch/colocated/userGroups/rawdata/p5.csv"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "docs/dev/index.md",
+     "docs/dev/glossary.md",
+     "docs/dev/contributing-to-dev-docs.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "pinot-controller/src/main/resources/favicon.ico",
+     "pinot-connectors/pinot-spark-3-connector/documentation/images/spark-pinot-connector-executor-server-interaction.jpg"
+    ]
+   ]
+  }
+ }
+]

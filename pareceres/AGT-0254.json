@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "547ce63b89c22b91f08e98742d0bb8e3e7278e1b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/providers/ngrok/definition.ts",
+    5,
+    "const service = \"ngrok\";"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/providers/ngrok/definition.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/providers/rakuraku_seisan/actions.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/add-provider"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/build-binary.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/providers/app_store_connect/definition.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/providers/alipay/runtime.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/local-http/app_store_connect.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-binary.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5892,
+   8566
+  ],
+  "fora": {
+   "testes": [
+    471,
+    [
+     "src/server/trigger-conformance.test.ts",
+     "src/providers/provider-runtime.litellm-network.test.ts",
+     "src/providers/serpwiz/runtime.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/server/oauth/client-lock.ts",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2120,
+    [
+     "src/providers/ninjapear/actions.ts",
+     "src/providers/fly/runtime.ts",
+     "src/providers/descript/runtime.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "assets/deployment-options/weeny-cloud.svg",
+     "assets/deployment-options/repocloud.svg",
+     "assets/deployment-options/zopday.svg"
+    ]
+   ],
+   "documentação": [
+    45,
+    [
+     "docs/catalog-format.md",
+     "docs/releasing.md",
+     "docs/sdk-cli.md"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "web/src/locales/zh-CN.json",
+     "web/src/locales/zh-TW.json",
+     "web/src/locales/en.json"
+    ]
+   ]
+  }
+ }
+]

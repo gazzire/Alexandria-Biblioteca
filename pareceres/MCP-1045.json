@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "585017521a010ee065ae05993462da38a5f99dbc",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/audit_layout.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/audit_layout.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "js/atlas_boot.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "js/atlas_feedback.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit_hant.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/jiangshan-atlas/scripts/jiangshan.py"
+   ]
+  ],
+  "cobertura": [
+   299,
+   712
+  ],
+  "fora": {
+   "testes": [
+    28,
+    [
+     "scripts/tests/boundary_worker.js",
+     "scripts/tests/test_pr_tier_a_guard.js",
+     "scripts/tests/harness.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "scripts/search-pinyin/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    306,
+    [
+     "assets/terrain/7/107/50.webp",
+     "assets/favicon.svg",
+     "assets/terrain/7/107/51.webp"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/camera-performance.md",
+     "docs/zh-hant-changes.md",
+     "docs/zh-hant-worklog.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    75,
+    [
+     "data/atlas/wudai/s_wudai_d.geojson",
+     "data/atlas/tang/s_tang_a2.geojson",
+     "data/atlas/donghan/s_donghan_d1.geojson"
+    ]
+   ]
+  }
+ }
+]

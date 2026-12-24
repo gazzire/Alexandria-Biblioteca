@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/gepa-optimize-anything/SKILL.md",
+    97,
+    "npm install -g @anthropic-ai/claude-code   # or: curl -fsSL https://claude.ai/install.sh | bash"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".claude/skills/gepa-optimize-anything/SKILL.md",
+    97,
+    "npm install -g @anthropic-ai/claude-code   # or: curl -fsSL https://claude.ai/install.sh | bash"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/gepa/adapters/dspy_full_program_adapter/full_program_adapter.py",
+    139,
+    "compile(candidate_src, \"<string>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/gepa-optimize-anything/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".claude/skills/gepa-optimize-anything/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/gepa/adapters/dspy_full_program_adapter/full_program_adapter.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/gepa/gskill/gskill/mini_swe_agent_config/original_mini.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/adrs/can_be_late/utils/wandb_auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build_and_release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/docs/guides/contributing.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/gepa/oa/sandbox.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/gepa/adapters/anymaths_adapter/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/gepa/oa/sandbox.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/run_tests.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_optimize_anything_autoresearch_engine.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_image.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/docs/blog/posts/2026-07-30-parallel-proposals/images/concept_sampling.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/gepa-optimize-anything/references/gotchas.md"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/docs/blog/posts/2026-02-18-introducing-optimize-anything/images/gemini-3-pro-best-pelican.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/gepa/oa/engines/autoresearch.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/adrs/can_be_late/utils/wandb_auth.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/adrs/can_be_late/utils/simulation.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/gepa-optimize-anything/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/gepa/adapters/terminal_bench_adapter/terminal_bench_adapter.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/skills/gepa-optimize-anything/references/api.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/gepa/gskill/gskill/evaluate/claude_code.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/legacy_test_state.bin"
+   ]
+  ]
+ }
+]

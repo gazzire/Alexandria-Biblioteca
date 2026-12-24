@@ -1,0 +1,158 @@
+[
+ {
+  "commit": "f6ea1608d1e40396051484cff6b45424b4011e83",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "workers/notification/providers/slack_webhook.py",
+    74,
+    "if \"hooks.slack.com\" in url:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "workers/notification/providers/slack_webhook.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/global_api_deployment_key/views.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/connector-ops/SKILL.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/dockerfiles/worker-unified.Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release-branch-ci.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "workers/shared/infrastructure/config/worker_config.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/release/test_autorc.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/account_v2/test_user_profile.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/account_v2/test_product_preference.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-branch-ci.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/adapter-ops/scripts/init_embedding_adapter.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/mcp_server/registry.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tools/classifier/requirements.txt"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/mcp_server/sanitize.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".claude/skills/connector-ops/assets/templates/test_integration.py.template"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/adapter-ops/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/release/test_backport.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/release/backport.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/check_pq_tls.py"
+   ]
+  ],
+  "cobertura": [
+   3039,
+   4196
+  ],
+  "fora": {
+   "testes": [
+    908,
+    [
+     "tests/e2e/ui/package.json",
+     "tests/e2e/ui-v1/package.json",
+     "frontend/src/hooks/usePromptOutput.test.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "docker/scripts/uv-lock-gen/uv-lock.sh",
+     "unstract/agent-kv-schema/uv.lock",
+     "unstract/flags/uv.lock"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "frontend/test-fixtures/v1-boundary/cases/bundle-v1-cjs-v0/vendor/cjs-lib/index.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    168,
+    [
+     "frontend/test-fixtures/v1-boundary/cases/v0-tsx-imports-entry/src/v1/assets/logo.svg",
+     "frontend/test-fixtures/v1-boundary/cases/v1-allowed-imports/src/v1/assets/logo.svg",
+     "frontend/src/assets/dashboard.svg"
+    ]
+   ],
+   "documentação": [
+    62,
+    [
+     "docs/assets/book-demo-button-blue.svg",
+     "docs/assets/3rd_party/mistral_ai.png",
+     "docs/assets/3rd_party/anyscale.png"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "commit": "12b66261055b87eeeb8e644dbdd0984b08e095b1",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/deskcomm-instalar/SKILL.md",
+    38,
+    "| **Já tem servidor?** | Sem servidor: o <U+0060>comecar.sh<U+0060>, no computador da pessoa, nomeia o plano (2 vCPU / 4 GB, 80 GB, Ubuntu 22.04/24.04, datacent"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    ".agents/skills/deskcomm-instalar/SKILL.md",
+    158,
+    "<U+0060>crontab -e<U+0060> → <U+0060>0 3 * * *  cd /caminho/deskcommcrm && bash hostgator-setup-kit/backup.sh<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/deskcomm-instalar/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/guardar-chave-asaas-sandbox.sh"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".agents/skills/deskcomm-instalar/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "app/api/v1/assistente-gerencial/automacao/route.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "experiments/extensoes/runtime/container/quota-workloads.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "hostgator-setup-kit/_i18n.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "hostgator-setup-kit/_common.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "components/importacao/ErrosDaImportacao.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "app/api/v1/webchat/mensagens/route.ts"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "curso/semear/admin-cobranca.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "curso/semear/credenciais.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "lib/messaging/media/nome-para-envio.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "app/app/hotelaria/hoteis/_components/AbaConexao.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "curso/semear/admin-cobranca.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/api/v1/channels/official/embedded-signup/route.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "curso/configuracao.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "docker/scheduler/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "hostgator-setup-kit/backup.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/guardar-chave-asaas-sandbox.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lib/automation/sanitizar-resumo-para-a-equipe.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "lib/auth/cron-auth.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "lib/automation/sanitizar-resumo-para-a-equipe.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "hostgator-setup-kit/_common.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/gov-implementer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lib/env-de-teste.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/skills-embutidas/provar.mjs"
+   ]
+  ],
+  "cobertura": [
+   4167,
+   15034
+  ],
+  "fora": {
+   "testes": [
+    6696,
+    [
+     "lib/ai/agents/teste-identidade-schema.test.ts",
+     "tests/shell/atualizacao-pull-policy-do-env-novo.test.sh",
+     "tests/shell/oracle-arm64-runbook.test.sh"
+    ]
+   ],
+   "traduções": [
+    50,
+    [
+     "lib/i18n/catalogos-embutidos.navegador.ts",
+     "hooks/i18n/useT.ts",
+     "lib/i18n/catalogos-embutidos.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2649,
+    [
+     "hooks/campanhas/useCampanhas.ts",
+     "lib/channels/meta/template-sync.ts",
+     "scripts/bootstrap-owner.ts"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "public/vendor/leaflet/leaflet.js",
+     "public/vendor/leaflet/LICENSE",
+     "public/vendor/leaflet/leaflet.css"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "evidence/canais/baseline/gates.csv",
+     "evidence/canais/fase2/gates.csv",
+     "evidence/canais/task1/gates.csv"
+    ]
+   ],
+   "documentação": [
+    528,
+    [
+     "docs/testing/followup-reactivity-experimento-pareado.csv",
+     "docs/brand/deskcomm-icon.svg",
+     "docs/architecture/roteamento-remetente.architecture.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    932,
+    [
+     "evidence/marca/favicon-produto.png",
+     "evidence/marca/favicon-revendedor.png",
+     "evidence/agenda-grade-externa/gerente.png"
+    ]
+   ]
+  }
+ }
+]

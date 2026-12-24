@@ -1,0 +1,208 @@
+[
+ {
+  "commit": "3065853127b223e54ad207b45bb29f8bfda23239",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    99,
+    "- <U+0060>git reset --hard<U+0060>, <U+0060>git checkout .<U+0060>, <U+0060>git clean -fd<U+0060>, <U+0060>git stash<U+0060>, <U+0060>git add -A<U+0060>, <U+006"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "apps/p2/voice-server/Dockerfile",
+    6,
+    "RUN pip install --no-cache-dir torch==2.14.1 pocket-tts==3.3.0 --extra-index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/p2/voice-server/Dockerfile",
+    6,
+    "RUN pip install --no-cache-dir torch==2.14.1 pocket-tts==3.3.0 --extra-index-url https://download.pytorch.org/whl/cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/p2/voice-server/Dockerfile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/coding-agent/src/core/mcp-config-schema.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "apps/p2/voice-server/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/roam/src/api/v1/testing/chromium-path.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/p2-mac/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/roam-windows/Package/contents.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/roam/plugins/ssh/managed-key.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/roam/src/config/places.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/codemode/examples/cloudflare/agent/src/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".pi/extensions/import-repro.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/p2/plugins/backup/radius-remote.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "apps/p2/src/hosts/principals.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/p2/plugins/envs/sandbox-host.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/p2/plugins/ports/tool.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/roam/plugins/ssh/messages.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/roam/plugins/ssh/address-fields.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/roam/plugins/ssh/contract.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/roam/plugins/sign-in/contract.server.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "apps/p2/plugins/sharing/contract.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/p2/src/runtime/logs.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/env/daemon/src/http/testdata/leaf.key.der"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4139,
+   10593
+  ],
+  "fora": {
+   "testes": [
+    4723,
+    [
+     "packages/chord/test/examples/50-plugin-imports/plugins/notes/package.json",
+     "packages/chord/test/examples/50-plugin-imports/plugins/peek/package.json",
+     "packages/chord/test/examples/50-plugin-imports/plugins/search/package.json"
+    ]
+   ],
+   "traduções": [
+    317,
+    [
+     "apps/roam/plugins/translations/plugin.json",
+     "apps/roam/plugins/translations/catalogs/es/preferences.ts",
+     "apps/roam/plugins/translations/catalogs/fr/preferences.ts"
+    ]
+   ],
+   "documentação": [
+    321,
+    [
+     "apps/roam/docs/recipes/rc-team/plugin.json",
+     "apps/roam/docs/recipes/rc-gauge/plugin.json",
+     "apps/roam/docs/recipes/rc-counter/plugin.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "apps/p2/src/runtime/process-lock.ts",
+     "apps/p2/src/runtime/session-lock.ts",
+     "apps/roam/plugins/radius/account-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "packages/coding-agent/src/core/export-html/vendor/marked-cjk-friendly.min.js",
+     "packages/coding-agent/src/core/export-html/vendor/marked.min.js",
+     "packages/coding-agent/src/core/export-html/vendor/highlight.min.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    952,
+    [
+     "apps/roam/src/config/publisher.ts",
+     "apps/roam/plugins/backup/restore-card.tsx",
+     "apps/roam/plugins/transcript/mention-chip.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    118,
+    [
+     "apps/roam-mac/App/AppIcon.icon/Assets/pi-logo.svg",
+     "apps/roam-mac/App/AppIconDev.icon/Assets/pi-logo.svg",
+     "apps/roam-windows/Package/Assets/dev/Square44x44Logo.targetsize-16.png"
+    ]
+   ]
+  }
+ }
+]

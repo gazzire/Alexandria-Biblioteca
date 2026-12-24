@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "0485b89d17428f4277b5450c421182a46c382544",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/reinstall.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/reinstall.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/reinstall.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/update.ps1"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/electron/core/files.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/electron/core/manager.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/electron/core/process.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/fs-read.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   188,
+   452
+  ],
+  "fora": {
+   "testes": [
+    207,
+    [
+     "test/run-docker-test.sh",
+     "test/docker/run-edge-cases.sh",
+     "test/integration/Dockerfile"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "apps/desktop/src/blockrun-icon.svg",
+     "apps/desktop/src/blockrun-app-icon.svg",
+     "apps/desktop/src/openclaw-x-avatar.jpg"
+    ]
+   ],
+   "documentação": [
+    45,
+    [
+     "docs/vision.md",
+     "docs/troubleshooting.md",
+     "docs/anthropic-third-party-harness-changes.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "apps/desktop/package-lock.json",
+     "package-lock.json",
+     "dist/router/index.js.map"
+    ]
+   ]
+  }
+ }
+]

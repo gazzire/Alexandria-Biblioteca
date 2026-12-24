@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "b13918b8656d55efb4be042fbafa634cbd0efc62",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src-tauri/src/docker_relay.rs",
+    67,
+    "if command -v bash >/dev/null 2>&1; then exec bash -c 'exec 3<>/dev/tcp/127.0.0.1/{port}; cat <&3 & r=$!; cat <&0 >&3 & w=$!; wait -n; kill $r $w 2>/dev/null'; "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src-tauri/src/docker_relay.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/src/askpass/tests.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src-tauri/src/pool_manager.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/src/connection_import/mysql_workbench.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/tabularis-run-macos/scripts/down.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/create-plugin/templates/rust-driver/justfile.tmpl"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/src/ai_activity_tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/web-ui/src/utils/aiActivity.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/web-ui/src/api/transports/httpTransport.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/wdio.conf.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src-tauri/src/application/operations.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/src/askpass/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src-tauri/src/connection_import/mod.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src-tauri/src/connection_import/importer_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "packages/web-ui/src/utils/text.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src-tauri/src/ssh_tunnel.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/web-ui/src/components/ssh/SshConnectionsManager.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src-tauri/src/schema_notes_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/web-ui/src/utils/notebookUndo.ts"
+   ]
+  ],
+  "cobertura": [
+   1905,
+   3122
+  ],
+  "fora": {
+   "testes": [
+    931,
+    [
+     "src-tauri/tests/fixtures/eof_ignoring_plugin.sh",
+     "tests/fixtures/seed_postgres_e2e.sh",
+     "packages/web-ui/tests/hooks/pluginClipboard.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    131,
+    [
+     "src-tauri/vendor/sqlx-mysql/src/io/mod.rs",
+     "src-tauri/vendor/sqlx-mysql/src/protocol/text/mod.rs",
+     "src-tauri/vendor/sqlx-mysql/src/protocol/statement/mod.rs"
+    ]
+   ],
+   "traduções": [
+    20,
+    [
+     "packages/web-ui/src/i18n/registryLocale.ts",
+     "packages/web-ui/src/i18n/localeBackend.ts",
+     "packages/web-ui/src/i18n/config.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    95,
+    [
+     "packages/web-ui/public/fonts/dejavu-sans-mono.woff2",
+     "packages/web-ui/public/fonts/hack-regular.woff2",
+     "plugins/ai-assistants/packages/gemini/icon.svg"
+    ]
+   ],
+   "documentação": [
+    35,
+    [
+     "docs/architecture/decisions/README.md",
+     "docs/web/README.md",
+     "docs/web/WEB_MODE_UPGRADES.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "e2e/pnpm-lock.yaml",
+     "src-tauri/Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

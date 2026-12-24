@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "47bf7a57871699750e84531d1e30dc5074693fbe",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "client/transport/oauth.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "client/transport/oauth_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/sse_full_queue_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_conformance.py"
+   ]
+  ]
+ }
+]

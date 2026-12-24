@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "edcb13dbbcd3c29489eaa2480a6f60ee4cb1f3ec",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/actions/cleanup-runner/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/datahaven-production.Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "test/docs/deployment.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/datahaven-production.Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "test/cli/handlers/deploy/cleanup.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test/utils/types.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "test/cli/handlers/contracts/verify.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "contracts/deployments/state-diff.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "test/cli/handlers/contracts/upgrade.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "deploy/charts/node/README.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "deploy/charts/relay/values.yaml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "operator/precompiles/erc20-balances/ERC20.sol"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "test/e2e/suites/native-token-transfer.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/actions/cleanup-runner/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "docker/datahaven-dev.Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "operator/primitives/bridge/test_data/receive_validators_message.bin"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "test/package.json"
+   ]
+  ]
+ }
+]

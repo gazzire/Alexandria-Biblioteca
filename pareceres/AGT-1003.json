@@ -1,0 +1,201 @@
+[
+ {
+  "commit": "9f19d7c66013ff9c61b926db6692305a2e327562",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".repos/alchemy/packages/alchemy/src/Runtime/TerminalNode.ts",
+    57,
+    "const terminal = pty.spawn(file, args, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".repos/alchemy/packages/alchemy/src/Runtime/TerminalNode.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packaging/aur/scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".repos/alchemy/packages/alchemy/src/Auth/Paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/launch-video/scripts/render.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".repos/alchemy/benchmark/container/contexts/microvm-bun/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/marketing/vercel.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".repos/alchemy/packages/aws/src/Scheduler/ListSchedules.ts"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "apps/mobile-nitro/src/cloud/config.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".repos/alchemy/scripts/with-fake-profiles.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".repos/alchemy/demos/effect-prezzy/scenes/02-d1.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".repos/alchemy/examples/gcp-pubsub-fanout/src/resources.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".repos/alchemy/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    ".repos/alchemy/packages/cloudflare-runtime/src/vite/forwarded-host.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/launch-video/scripts/cut.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".repos/alchemy/packages/rivet/src/AWS/Ec2ControlPlane.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packaging/aur/scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "apps/web/src/components/files/useFileCopy.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "packages/client-runtime/src/state/deviceHubAccess.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/client-runtime/src/pullRequestReferences.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/on-create.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".repos/alchemy/packages/aws/src/Local/TestServices.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    ".repos/alchemy/examples/prisma-tanstack-start/package.json"
+   ]
+  ],
+  "cobertura": [
+   14653,
+   41423
+  ],
+  "fora": {
+   "testes": [
+    12606,
+    [
+     ".repos/alchemy/packages/integration-tests/test/Docker/dockerfile-conformance/cases/buildkit-negative-empty_dockerfile/Dockerfile",
+     ".repos/alchemy/packages/integration-tests/test/Docker/dockerfile-conformance/cases/empty-file/Dockerfile",
+     ".repos/alchemy/packages/integration-tests/test/Docker/dockerfile-conformance/cases/from-empty/Dockerfile"
+    ]
+   ],
+   "código de terceiros": [
+    117,
+    [
+     ".repos/alchemy/packages/cloudflare-runtime/src/rolldown/test/fixtures/cloudflare-imports/node_modules/@fixtures/cloudflare-builtins/package.json",
+     ".repos/alchemy/packages/cloudflare-runtime/src/rolldown/test/fixtures/module-resolution/node_modules/@fixtures/module-resolution-package/package.json",
+     ".repos/alchemy/packages/cloudflare-runtime/src/rolldown/test/fixtures/module-resolution/node_modules/@fixtures/legacy-main-fields-package/package.json"
+    ]
+   ],
+   "documentação": [
+    1097,
+    [
+     "apps/docs/package.json",
+     "apps/docs/components.ts",
+     ".repos/alchemy/examples/aws-router/apps/docs/vite.config.ts"
+    ]
+   ],
+   "traduções": [
+    60,
+    [
+     "apps/mobile/src/i18n/messages.ts",
+     "apps/mobile/src/i18n/testing.ts",
+     "apps/mobile/src/i18n/locales.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "scripts/lib/dev-runner-lock.ts",
+     ".repos/effect/flake.lock",
+     ".repos/alchemy/benchmark/container/report/summary.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11968,
+    [
+     ".repos/alchemy/packages/aws/src/EMRContainers/JobRunEventSource.ts",
+     "apps/server/src/persistence/Migrations/168_TurnPlanningIndexes.ts",
+     "apps/mobile/src/features/cloud/cloudAccountService.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    886,
+    [
+     "apps/marketing/public/pfps/ex0t1clol.webp",
+     "apps/mobile-nitro/src/features/settings/sourceControlIcons/gitcafe.svg",
+     "apps/mobile/modules/t3-widget-expiry/android/src/main/res/drawable-xxhdpi/t3_widget_hatch_tile.png"
+    ]
+   ]
+  }
+ }
+]

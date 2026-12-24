@@ -1,0 +1,130 @@
+[
+ {
+  "commit": "0a774abb615a326a2679bde770e2506306abf0df",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/tokscale-cli/src/antigravity.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.zh-cn.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/tokscale-cli/src/tui/ui/widgets.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/tokscale-cli/src/amp.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/post-discord-release.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/cla/check.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/frontend/src/app/(main)/groups/[slug]/GroupDetailClient.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/tokscale-cli/src/commands/usage/claude.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/tokscale-cli/src/commands/autosubmit.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/tokscale-cli/src/commands/usage/helpers.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/tokscale-core/src/sessions/claudecode.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/tokscale-cli/src/commands/usage/copilot.rs"
+   ]
+  ],
+  "cobertura": [
+   903,
+   1493
+  ],
+  "fora": {
+   "código de terceiros": [
+    10,
+    [
+     "crates/tokscale-cli/vendor/foundation-models-c/Sources/FoundationModelsCDeclarations/FoundationModelsCDeclarations.c",
+     "crates/tokscale-cli/vendor/foundation-models-c/Package.swift",
+     "crates/tokscale-cli/vendor/foundation-models-c/Sources/fm-c-example/main.c"
+    ]
+   ],
+   "testes": [
+    277,
+    [
+     "packages/frontend/__tests__/support/sqlCte.ts",
+     "packages/frontend/__tests__/components/landingFooterLegal.test.tsx",
+     "packages/frontend/__tests__/components/groupReportingSettings.test.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    279,
+    [
+     "packages/frontend/public/vercel.svg",
+     "packages/frontend/public/assets/v2/agents/9router.svg",
+     "packages/frontend/public/assets/v2/agents/client-mux.webp"
+    ]
+   ],
+   "documentação": [
+    15,
+    [
+     "docs/plans/tui-cache-hit-rate-integration.md",
+     "docs/dsh-transcripts.md",
+     "docs/stealth/ai-v2.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Cargo.lock",
+     "bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "README.ko.md",
+     "README.md",
+     "README.ja.md"
+    ]
+   ]
+  }
+ }
+]

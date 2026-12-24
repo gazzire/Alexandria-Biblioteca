@@ -1,0 +1,190 @@
+[
+ {
+  "commit": "dc10cc11235552f2aef80d5d4893bfe3a2980464",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "install.sh",
+    435,
+    "if nc -z \"$gw_host\" \"$gw_port\" 2>/dev/null || (echo > \"/dev/tcp/$gw_host/$gw_port\") 2>/dev/null; then"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/app/api/integrations/route.ts",
+    701,
+    "const res = await fetch(<U+0060>https://api.telegram.org/bot${token}/getMe<U+0060>, { signal: AbortSignal.timeout(5000) })"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "install.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/app/api/integrations/route.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/lib/skill-registry.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/deployment.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skills/mission-control-installer/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/scan-credentials.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/lib/__tests__/skill-security.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/mc-cli.cjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/components/panels/webhook-panel.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/scan-credentials.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ops/mc-provisioner-daemon.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/lib/__tests__/agent-runtime-install-security.test.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/hermes-profile-path.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/lib/__tests__/skill-security.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/lib/injection-guard.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/injection-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/lib/provider-subscriptions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/lib/task-dispatch.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/lib/__tests__/skill-security.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

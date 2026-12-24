@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "44de077b2bf93d4a36b6958362f08bafbc2ae404",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "NotchBuddy/Sources/App/TelegramLink.swift",
+    958,
+    "guard let url = URL(string: \"https://api.telegram.org/bot\\(token)/\\(method)\") else { throw TGError.badURL }"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "NotchBuddy/Sources/App/TelegramLink.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "NotchBuddy/Sources/App/HookServer.swift"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "NotchBuddy/Sources/Phone/DemoMode.swift"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "windows/hook/src/reply.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "android/app/src/main/kotlin/com/coucou/android/core/ShareDraft.kt"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "NotchBuddy/Sources/App/PortfolioController.swift"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "windows/src-tauri/src/net.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "android/relay/src/protocol.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "NotchBuddy/Sources/App/HookServer.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "NotchBuddy/Sources/App/HookServer.swift"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "android/app/src/main/kotlin/com/coucou/android/app/AppModel.kt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "windows/src-tauri/src/files.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/measure-flow-subscription.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "windows/src-tauri/src/phone_link/tests.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "windows/src-tauri/src/launch.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "NotchBuddy/Resources/sounds/annoyed.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "brain/package.json"
+   ]
+  ],
+  "cobertura": [
+   1192,
+   1640
+  ],
+  "fora": {
+   "documentação": [
+    43,
+    [
+     "docs/AGENTS.md",
+     "docs/.nojekyll",
+     "docs/media/botan.svg"
+    ]
+   ],
+   "testes": [
+    292,
+    [
+     "android/relay/tests/env.d.ts",
+     "android/app/src/test/kotlin/com/coucou/android/AttributionTest.kt",
+     "tests/IslandTypeStubs.swift"
+    ]
+   ],
+   "traduções": [
+    21,
+    [
+     "windows/src/i18n/i18n.ts",
+     "android/i18n/translations/zh-Hans.json",
+     "android/i18n/app-strings.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    84,
+    [
+     "NotchBuddy/Assets.xcassets/Room/RoomLogoVercel.imageset/vercel.svg",
+     "NotchBuddy/PhoneAssets.xcassets/BotanSign.imageset/botan-sign-white.svg",
+     "windows/screenshots/pill-hover-after.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "flake.lock",
+     "windows/package-lock.json",
+     "relay/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "NotchBuddy/Resources/Localizable.xcstrings"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "c53b12bf995074b62357f6622bc7ac7003af2038",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/bridge_via_tunnel.py",
+    127,
+    "env=bridge_environment(dict(os.environ), port, token)).returncode"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/bridge_via_tunnel.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/bridge_via_tunnel.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "python/bridge_mcp_ghidra/cli.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "python/bridge_mcp_ghidra/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".env.template"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/Dockerfile.bridge"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".vscode/tasks.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/test/java/com/xebyte/offline/SafePathsTest.java"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_bridge_cli.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/conformance/mcp_client.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/java/com/xebyte/core/MalwareSecurityService.java"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "pom.xml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "ghidra_scripts/Repair_ClearCallReturnOverrides.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/unit/test_bridge_utils.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "ghidra_scripts/BatchDocumentFunctions.java"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "ghidra_scripts/Analyze_VerifyThiscallConventions.java"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

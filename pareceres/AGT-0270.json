@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "0250f94991d043e1976b77b1403ef2498723b644",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "connectors/dataforseo/endpoints/labs/labs-keyword-suggestions/endpoint.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "openspec/changes/add-connector-suzanne/specs/connector-testing/spec.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/coverage/check.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "connectors/leewou/endpoints/creators-report/fixtures/happy.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-catalog.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "connectors/ahrefs/endpoints/batch-analysis/batch-analysis/endpoint.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "connectors/octen/endpoints/broad-search/fixtures/happy.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "connectors/minimax/schema/h3-video.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "connectors/dataforseo/endpoints/labs/labs-keyword-suggestions/endpoint.ts"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "connectors/octen/endpoints/extract/fixtures/happy.json"
+   ]
+  ]
+ }
+]

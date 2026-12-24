@@ -1,0 +1,195 @@
+[
+ {
+  "commit": "87ec616bfa3d247e6c7051c9dd599b6cc10e4b97",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "site/src/pages/faq.astro",
+    497,
+    "<li>Check that your tunnel (Cloudflare, ngrok, etc.) is still running and the URL has not changed.</li>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "site/src/pages/faq.astro"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/ha_mcp/_vendor/fastmcp/client/auth/client_credentials.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/contrib-pr-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/dev-ha-env/hold.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-haos-test-image.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/src/scripts/setup-wizard/instructions.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "site/src/pages/guide-linux.astro"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "site/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/ha_mcp/_vendor/fastmcp/cli/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/dev-ha-env/emulators/zha_emulated/radio.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/dev-ha-env/hold.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/dev-ha-env/hold.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "site/src/pages/faq.astro"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/issue-intake/intake.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/ha_mcp/policy/middleware.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/sync-integration-mirror.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "custom_components/ha_mcp_tools/const.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/ha_mcp/_vendor/fastmcp/server/middleware/usage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/codex-run/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/bat-adhoc/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/stand_in_lists_ratchet.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "custom_components/ha_mcp_tools/llm_api.py"
+   ]
+  ],
+  "cobertura": [
+   1335,
+   3175
+  ],
+  "fora": {
+   "testes": [
+    1678,
+    [
+     "tests/renovate/package.json",
+     "tests/zwave_mock/package.json",
+     "tests/js/package.json"
+    ]
+   ],
+   "documentação": [
+    23,
+    [
+     "docs/agents/home-assistant-apps.md",
+     "docs/agents/issue-intake.md",
+     "docs/agents/slash-agent.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "site/public/logos/opencode.svg",
+     "site/public/logos/antigravity.svg",
+     "site/public/logos/claude-code.svg"
+    ]
+   ],
+   "traduções": [
+    91,
+    [
+     "homeassistant-addon-webhook-proxy-dev/mcp_proxy_dev/translations/en.json",
+     "homeassistant-addon-webhook-proxy/mcp_proxy/translations/en.json",
+     "homeassistant-addon-webhook-proxy/translations/en.yaml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     ".github/dev-ha-env/emulators/matter_device/package-lock.json",
+     "site/package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

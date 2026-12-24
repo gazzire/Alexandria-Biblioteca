@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "7b47cc1d79e1644903b331c55e63c1ae504664b2",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "vendored/kleros/kleros-v1-juror/scripts/v1-juror.ts",
+    362,
+    "<U+0060>curl -sS -X POST -H 'Content-Type: application/json' --data-binary @${shellQuote(bodyFile)} ${JUSTIFICATION_POST_URL}<U+0060>;"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "vendored/nansen/nansen-mpp-payment/SKILL.md",
+    34,
+    "curl -fsSL https://tempo.xyz/install | bash"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "vendored/sendaifun/metengine/SKILL.md",
+    55,
+    "# Add to crontab: crontab -e"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "vendored/nansen/nansen-mpp-payment/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "vendored/kleros/kleros-v1-juror/scripts/v1-juror.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "vendored/okx/okx-dapp-discovery/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "vendored/sendaifun/metengine/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "vendored/coinbase/agentic-wallet/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "vendored/primus/web-template-capture/scripts/capture_site.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "vendored/genlayer/integration-tests/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "vendored/solana/solana-dev/references/common-errors.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "vendored/heurist/heurist-mesh-skill/references/x402-payment.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "vendored/altlayer/altllm-portal-api-keys/references/cli-reference.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/notify-website.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "vendored/jupiter/integrating-jupiter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "vendored/0g/0g-compute/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "vendored/genlayer/write-contract/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "vendored/chaingpt/agent-wallet/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "vendored/antseed/antseed-connect/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "vendored/arkhai/fulfill-git-escrow/SKILL.md"
+   ]
+  ]
+ }
+]

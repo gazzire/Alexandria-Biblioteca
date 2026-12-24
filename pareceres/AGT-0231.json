@@ -1,0 +1,216 @@
+[
+ {
+  "commit": "f158c66d2ff87efd943b54aca26ff1e82e6bc288",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "desktop/electron/scripts/nsis/test-legacy-environment-faults-native.py",
+    32,
+    "ENV = dict(os.environ, NSISDIR=str(NSIS))"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/opensquilla/sandbox/file_policy.py",
+    84,
+    "\"/etc/shadow\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/opensquilla/sandbox/python_code_runner.py",
+    21,
+    "code = compile(args[0], \"<string>\", \"exec\", dont_inherit=True)"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "src/opensquilla/skills/bundled/sub-agent/SKILL.md",
+    60,
+    "For **Claude Code** (<U+0060>claude<U+0060> CLI), use <U+0060>--print --permission-mode bypassPermissions<U+0060> instead."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "desktop/electron/scripts/nsis/test-legacy-environment-faults-native.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/opensquilla/sandbox/file_policy.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/opensquilla/sandbox/python_code_runner.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/opensquilla/gateway/token_store.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "src/opensquilla/skills/bundled/sub-agent/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/scripts/verify-release-windows-signed-update.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/prestage-release-to-oss.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/opensquilla/tools/builtin/shell_policy.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "desktop/electron/scripts/gateway-entry.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/reconcile-v058-draft-oss.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/electron/scripts/live-html-visual-evidence.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/electron/scripts/test-browser-host-navigation-electron.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/audit_dependencies.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/opensquilla/safety/injection_guard.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Formula/opensquilla.rb"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/opensquilla/safety/injection_guard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/opensquilla/sandbox/path_validation.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/opensquilla/engine/elevation_triage.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "migrations/V014__meta_skill_run_steps_allow_user_input.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/opensquilla/scheduler/prompt_safety.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/opensquilla/skills/bundled/pptx/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/bundle_test_shards.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/electron/scripts/smoke-gateway.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "desktop/electron/package.json"
+   ]
+  ],
+  "cobertura": [
+   3114,
+   7426
+  ],
+  "fora": {
+   "testes": [
+    3040,
+    [
+     "desktop/electron/scripts/fixtures/native-attachments/package.json",
+     "desktop/electron/scripts/fixtures/desktop-zoom-shortcuts/package.json",
+     "desktop/electron/scripts/fixtures/desktop-reload-shortcuts/package.json"
+    ]
+   ],
+   "documentação": [
+    69,
+    [
+     "docs/agents.md",
+     "docs/contributing-docs.md",
+     "docs/mcp-server.md"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "opensquilla-webui/src/i18n/index.ts",
+     "opensquilla-webui/src/locales/zh-Hans.json",
+     "opensquilla-webui/src/locales/en.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1163,
+    [
+     "opensquilla-webui/src/composables/chat/useChatSlashCommands.ts",
+     "src/opensquilla/channels/telegram.py",
+     "opensquilla-webui/e2e/support/real-conversation-gateway.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "opensquilla-webui/src/assets/workspace-apps/cursor.svg",
+     "opensquilla-webui/src/assets/account/recharge-arrow.png",
+     "opensquilla-webui/src/assets/workspace-apps/sublime.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "src/opensquilla/cli/tui/opentui/package/bun.lock",
+     "desktop/electron/package-lock.json",
+     "opensquilla-webui/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "535a07dbb7aee887924c53767d985c09d405319d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/workspace/ignore.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/config/paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/auth/store.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: padrão de busca)",
+    "src/execution/sanitize.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/execution-output.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/workspace.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/poc-client.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/tunnel/provider.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/c2c.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/workspace/ignore.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/git.test.ts"
+   ]
+  ]
+ }
+]

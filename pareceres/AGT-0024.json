@@ -1,10 +1,10 @@
 [
  {
   "commit": "497369ce8b090225285708bc6aaa2e2f89926465",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -278,6 +278,48 @@
   "cobertura": [
    3606,
    9319
-  ]
+  ],
+  "fora": {
+   "testes": [
+    2125,
+    [
+     "tests/fixtures/status-forwarding/plugins/ruflo-bad/hooks/register.ts",
+     "v3/@claude-flow/shared/__tests__/hooks/index.ts",
+     "tests/docker-regression/scripts/run-benchmark-tests.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    97,
+    [
+     "v3/@claude-flow/cli/src/memory/stats-file-lock.ts",
+     "ruflo/src/mcp-bridge/test-security-lock.js",
+     "verification/linux/performance.jsonl"
+    ]
+   ],
+   "documentação": [
+    1044,
+    [
+     "docs/assets/readme/badges/generate.py",
+     "docs/protocol/verify-vectors.mjs",
+     "docs/recipes/rvf-mcp-search.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2306,
+    [
+     "v3/@claude-flow/cli/src/ruvector/output-verifier.ts",
+     "v3/@claude-flow/cli/src/services/context-delegation.ts",
+     "v3/@claude-flow/mcp/src/transport/websocket.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    137,
+    [
+     "phone-host/bundle/assets/a69a2edb5b6c60b8433d5b6d23c69f520ccd8a602f3f60e7996e489718bc175c.png",
+     "phone-host/bundle/assets/c76c2913b058e2fde9a694d305356bc3bb48e68f46f73169d20e7ce2d3aafc41.png",
+     "phone-host/bundle/assets/708a79cf561b8a2a4850ce0254584d3a5231046be08fb7fadf4b6edfdb31178b.png"
+    ]
+   ]
+  }
  }
 ]

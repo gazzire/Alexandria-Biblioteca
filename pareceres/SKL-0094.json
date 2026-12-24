@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "36630542c4b1325336e7cb7f14457fc0bec46750",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/qa/feats/pygments/patch.py",
+    20,
+    "compile(output, 'pygments/lexer.py', 'exec')"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/leaks/python.ts",
+    330,
+    "os.dup2(silent.fileno(), 1)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/leaks/python.ts"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/qa/feats/pygments/patch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/fa-lang-node/src/closed_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/fa-profiles/src/device.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/qa/feats/vscode/differential.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/fa-measure/src/outputs.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "crates/fa-lang-python/scaffold/build.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/fa-lang-node/rt/outside.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/fa-graph/src/tables.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/fa-graph/src/tables.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/private-files.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/v4-snapshot.test.mjs"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/matrix-check.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "crates/fa-lang-python/rt/fast_hooks.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/fa-sys/src/git.rs"
+   ]
+  ]
+ }
+]

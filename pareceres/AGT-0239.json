@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "f370a6c7085e52ed9749c53820ff495584ecfbf2",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/n8n-self-hosting/SKILL.md",
+    91,
+    "- Firewall, proxy config and cron belong to the host owner. <U+0060>crontab -l<U+0060> printing"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/n8n-workflow-patterns/webhook_processing.md",
+    402,
+    "- Use webhook.site for testing"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/n8n-workflow-patterns/webhook_processing.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/n8n-self-hosting/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/INSTALLATION.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/n8n-self-hosting/CREDENTIAL_OVERWRITES.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/n8n-code-javascript/BUILTIN_FUNCTIONS.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/n8n-code-javascript/BUILTIN_FUNCTIONS.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/n8n-workflow-patterns/scheduled_tasks.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/n8n-code-javascript/ERROR_PATTERNS.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/n8n-self-hosting/SKILL.md"
+   ]
+  ]
+ }
+]

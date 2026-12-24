@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "3a264665cbe7c9a4a1dedf67ddb5e7f9b3340567",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_atlassian/utils/io.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/unit/jira/test_config.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/mcp_atlassian/jira/config.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mcp_atlassian/utils/io.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/cloud/test_adf_write.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_atlassian/jira/customer_requests.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/mcp_atlassian/confluence/v2_adapter.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/mcp_atlassian/utils/credential_command.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/mcp_atlassian/confluence/attachments.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/unit/jira/test_attachments.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/post-create.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mcp_wire_probe.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mcp_atlassian/utils/ssl.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/conftest.py"
+   ]
+  ]
+ }
+]

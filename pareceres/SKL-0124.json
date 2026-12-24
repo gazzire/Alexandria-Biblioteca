@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "f4f9e2b6ac58f71da8e2bbd9fde34e65390a7ae8",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/automationbuilder/builder.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/install-windows.test.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "electron/sensitive/frame-heuristics.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/ai-provider-store.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "common/microsoft-signin-hint.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "electron/skillbuilder/instructions.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/install-windows-dependencies.test.mjs"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "commit": "208936255772598e9e64f83a5f6873ea882c474f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/hooks/guard-commit.mjs",
+    11,
+    "// heredoc bodies are skipped: a commit message mentioning --no-verify is text,"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "skills/dcc/3dsmax/scenario-3dsmax-archviz/scripts/archviz_plan.py",
+    153,
+    "compile(out, \"<archviz chunk>\", \"exec\")  # fail on the runner, not inside 3ds Max"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/dcc/maya/scenario-maya-expert/scripts/mx_run.py",
+    109,
+    "out = dict(os.environ if base is None else base)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/dcc/maya/scenario-maya-expert/scripts/mx_run.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "skills/dcc/3dsmax/scenario-3dsmax-archviz/scripts/archviz_plan.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/hooks/guard-commit.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/dcc/after-effects/scenario-after-effects-expert/scripts/ae.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/scenario/references/setup.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/commands/skills/pr-handle.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/dcc/maya/scenario-maya-lighting-rendering/scripts/mx_light.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/game-engines/roblox/scenario-roblox-expert/scripts/rbx_mcp.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/dcc/maya/scenario-maya-expert/scripts/mx_bridge.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/skill-creator/eval-viewer/generate_review.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/scenario-playable-ads/references/existing-assets.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/game-engines/unity/scenario-unity-2d/scripts/ut_2d.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-blender/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/skill-files-reviewer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/skills/skill-creator/scripts/improve_description.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/dcc/maya/scenario-maya-pipeline-scripting/scripts/mx_pipeline.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1689,
+   2482
+  ],
+  "fora": {
+   "testes": [
+    427,
+    [
+     "tests/scenario-roblox-expert/test_lune_kit.py",
+     "tests/scenario-inspiration/test_wildcard_entry_point.py",
+     "tests/scenario-orbit-views/test_compose_layout.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "skills/scenario-kinetic-film/assets/examples/tour/logo.svg",
+     "skills/game-engines/unity/scenario-unity-web/scripts/WebRuntime/WebGLTemplates/AgentWeb/thumbnail.png",
+     "skills/scenario-playable-ads/assets/fonts/orbitron/Orbitron-ExtraBold.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "skills/scenario-kinetic-film/assets/npm/package-lock.json",
+     "skills-lock.json",
+     "skills/scenario-kinetic-music-video/assets/npm/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "docs/agent-commands.md",
+     "docs/listing-and-install.md",
+     "docs/skills-manifest.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    340,
+    [
+     "skills/game-engines/godot/scenario-godot-expert/scripts/agentkit/agent_capture.gd",
+     "skills/dcc/maya/scenario-maya-fx/references/critique.md",
+     "skills/dcc/maya/scenario-maya-lookdev/references/critique.md"
+    ]
+   ]
+  }
+ }
+]

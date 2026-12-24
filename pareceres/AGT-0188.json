@@ -1,0 +1,257 @@
+[
+ {
+  "commit": "ba7666e6216ea939fe09d73a245f8e00463fbaeb",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/sbm_app_runtime/src/probes.rs",
+    1387,
+    "\"/proc/1/root/etc/shadow\","
+   ],
+   [
+    "Envio de dado para fora",
+    "monitor/src/api/push.rs",
+    992,
+    "let existing = vec![stored(\"dc\", \"discord\", \"webhook_url = \\\"https://discord.com/api/webhooks/1/secret\\\"\")];"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "scripts/capture-screenshots.py",
+    1118,
+    "s.connect((\"192.0.2.1\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "scripts/capture-screenshots.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "monitor/src/api/push.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "lib/view/agent/host.dart"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/sbm_app_runtime/src/probes.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "monitor/src/api/push.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "monitor/src/stacks/manifest.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "monitor/src/agent_mode/skills.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/build-hook-cache/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/sbm_ffi/src/api/app_mcp.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "monitor/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".claude/skills/serverbox-help/references/monitor.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/monitor-release.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "android/app/src/main/res/values-fa/strings.xml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "android/app/src/main/res/values-fa/strings.xml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "monitor/src/api/server.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/sbm_app_runtime/src/image.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "lib/core/plugin/plugin_dev_server.dart"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "monitor/frontend/src/desk/webapps/uiNode.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/sbm_redfish/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/serverbox-plugin/references/manifest-and-wit.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "monitor/src/agent_mode/config.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/sbm_parser/src/proxy.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/sbm_parser/src/inference.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "android/app/src/main/kotlin/tech/lolli/toolbox/linux/LinuxDocumentsProvider.kt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "lib/view/page/private_key/list.dart"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "lib/core/ssh/identities.dart"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "monitor/src/monitor_backup/webdav.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/sbm_virt/src/pve/mod.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/serverbox-help/references/app.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/plugin-dev.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/routes-e2e.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/geo/land_110m.bin"
+   ]
+  ],
+  "cobertura": [
+   2383,
+   4397
+  ],
+  "fora": {
+   "testes": [
+    1219,
+    [
+     "ios/LinuxFiles/Tests/run.sh",
+     "monitor/frontend/src/tests/fixtures/reactive.svelte.ts",
+     "monitor/frontend/src/tests/setupNode.ts"
+    ]
+   ],
+   "documentação": [
+    117,
+    [
+     "docs/package.json",
+     "docs/src/content.config.ts",
+     "docs/scripts/check-locale-parity.mjs"
+    ]
+   ],
+   "traduções": [
+    140,
+    [
+     "website/src/i18n/formatters.ts",
+     "monitor/frontend/src/i18n/formatters.ts",
+     "monitor/frontend/src/i18n/i18n-svelte.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    271,
+    [
+     "android/app/src/main/res/drawable-night/background.png",
+     "android/app/src/main/res/drawable/background.png",
+     "ios/Runner/Assets.xcassets/LaunchBackground.imageset/background.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "monitor/sdk/serverbox-desk/package-lock.json",
+     "monitor/examples/desk-app-uptime/Cargo.lock",
+     "monitor/examples/plugin-native-demo/Cargo.lock"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "third_party/proto/README.md",
+     "third_party/proto/tombstone.proto"
+    ]
+   ],
+   "passou do limite de leitura": [
+    254,
+    [
+     "lib/core/service/diagnostics_upload.dart",
+     "monitor/frontend/src/desk/apps/terminal/TerminalApp.svelte",
+     "lib/view/page/setting/layout.dart"
+    ]
+   ]
+  }
+ }
+]

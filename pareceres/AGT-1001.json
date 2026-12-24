@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "0807956d52a0da2664259973ceb5d1e9122dd00f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "controllers/service_child_env.py",
+    25,
+    "values = dict(os.environ if environ is None else environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "controllers/service_child_env.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/src/noca_agent/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/osworld_report/osworld_report.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "controllers/install-noca-chromium.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/demos/dashboard-gif/start-site-on-vm.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".github/scripts/osworld_report/test_osworld_report.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "hosted_docs/apis/browser.openapi.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent/scripts/release-image.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/osworld_report/test_openrouter.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/src/noca_agent/executor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "3p_agents/codex/app/task_channel.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/osworld_report/failure_analysis.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/managedgateway/gateway.go"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "controllers/computer_controller/requirements-build.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "controllers/index.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "controllers/computer_controller/legacy/services/clipboard_service.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-agent.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "3p_agents/codex/app/audit.py"
+   ]
+  ],
+  "cobertura": [
+   1031,
+   3952
+  ],
+  "fora": {
+   "código de terceiros": [
+    1949,
+    [
+     "third_party/licenses/python/pymsgbox@1.0.9/PyMsgBox-1.0.9.tar.gz/PyMsgBox-1.0.9/pyproject.toml",
+     "third_party/licenses/python/browser-use-sdk@3.12.1/browser_use_sdk-3.12.1.tar.gz/browser_use_sdk-3.12.1/pyproject.toml",
+     "internal/vmdashboard/assets/vendor/novnc/lib/util/int.js"
+    ]
+   ],
+   "testes": [
+    817,
+    [
+     "agent/tests/fixtures/skills/doc-editing/SKILL.md",
+     "agent/tests/fixtures/skills/desktop-basics/SKILL.md",
+     "agent/tests/fixtures/skills/web-browsing/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    134,
+    [
+     "agent/docs/README.md.license",
+     "agent/docs/architecture.md.license",
+     "agent/docs/configuration.md.license"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "hosted_docs/assets/videos/noca.mp4",
+     "hosted_docs/assets/img/arch_simple.svg",
+     "hosted_docs/assets/img/workflow.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "THIRD_PARTY_NPM_DEPENDENCIES.csv",
+     ".devcontainer/devcontainer-lock.json",
+     "hosted_docs/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

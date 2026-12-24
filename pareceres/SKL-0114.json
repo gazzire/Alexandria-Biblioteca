@@ -1,0 +1,211 @@
+[
+ {
+  "commit": "0c89ad980d78d0007bcb15300ccb22f8b63763f1",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apps/app/host/acp/fence.ts",
+    53,
+    "const OUTWARD = /(^|[\\s;&|(])(git\\s+push|gh|ssh|scp|rsync|sftp|ftp|nc|curl\\s[^|;&]*(-d|--data|-F|--form|-T|--upload-file|-X\\s*(POST|PUT|PATCH|DELETE))|wget\\s[^|"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/app/host/secret-store.ts",
+    40,
+    "if (!WINDOWS()) return <U+0060>/usr/bin/security find-generic-password -s ${service} -a ${name} -w<U+0060>"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "integrations/blender/sdk/python/raea_blender/rpc.py",
+    159,
+    "compiled = compile(code, \"<raea/blender exec>\", \"eval\")"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/raea/SKILL.md",
+    70,
+    "- macOS (Apple Silicon) or Linux (x86_64): <U+0060>curl -fsSL https://raea.io/install | sh<U+0060>. Windows 10 or 11, in"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/raea/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/app/host/acp/fence.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "sdk/cloud/deploy/fly/box.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/app/host/secret-store.ts"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "integrations/blender/sdk/python/raea_blender/rpc.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/app/host/acp/fence.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/app/bench/kit-voices.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "integrations/character/sdk/node_modules"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/tools/src/song.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/app/host/acp/official.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "sdk/ui/src/html/parse.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/app/host/acp/fence.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sdk/raea/bench/bevy/cinema/check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/app/host/link.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/app/host/acp/feed-mcp.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/app/host/acp/bundle-agents.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "skills/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/_template/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tools/evals/spend.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/cli/src/bug.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "sdk/cloud/deploy/fly/Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/app/host/local-cloud/box.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/release.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "zoo/local/goo/setup.py"
+   ]
+  ],
+  "cobertura": [
+   4428,
+   9843
+  ],
+  "fora": {
+   "código de terceiros": [
+    1430,
+    [
+     "vendor/muxide/scripts/release.sh",
+     "vendor/metis-sys/vendor/GKlib/Makefile",
+     "vendor/muxide/src/muxer/mod.rs"
+    ]
+   ],
+   "testes": [
+    705,
+    [
+     "sdk/r3f/test/scale/check.sh",
+     "sdk/r3f/test/hold/check.sh",
+     "sdk/r3f/test/room/check.sh"
+    ]
+   ],
+   "documentação": [
+    235,
+    [
+     "docs/manual/reference/cli/skill.md",
+     "docs/manual/start/agents.md",
+     "docs/manual/examples/title.tsx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2809,
+    [
+     "sdk/raea/library/components/logo/logo-assemble/index.tsx",
+     "integrations/character/sdk/src/clips/core.ts",
+     "engine/runtime/blitz/src/input/keys.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    50,
+    [
+     "sdk/raea/bench/bevy-plugins/catalog/data/rows.csv",
+     "zoo/fns/swipe.read/failures.jsonl",
+     "sdk/react/bench/tone/game/assets/made.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    171,
+    [
+     "sdk/raea/bench/bevy-ts/cases/checker2.png",
+     "sdk/raea/bench/bevy-ts/cases/plugin-tiles.png",
+     "sdk/raea/bench/bevy/asset/dot.png"
+    ]
+   ]
+  }
+ }
+]

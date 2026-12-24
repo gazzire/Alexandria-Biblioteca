@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "e49b71c5b986a7278bbc651c00c1768868301a21",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/http/devtools/terminal.ts",
+    40,
+    "const child = pty.spawn(shell, [], {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/http/devtools/terminal.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/main/ai/instructions.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/api-generate.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-mcp-registry.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/renderer/components/http/HttpImportDialog.vue"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/main/ai/semantic/text.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "integrations/clipper/src/api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "integrations/clipper/scripts/package.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/security/preview.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/renderer/components/space-rail/Unsponsored.vue"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1394,
+   3007
+  ],
+  "fora": {
+   "documentação": [
+    192,
+    [
+     "docs/website/package.json",
+     "docs/website/postcss.config.js",
+     "docs/website/.vitepress/composables/analytics.ts"
+    ]
+   ],
+   "testes": [
+    461,
+    [
+     "src/renderer/components/devtools/compare/__tests__/fontVariables.test.ts",
+     "src/main/storage/providers/markdown/__tests__/notesAssetEvents.test.ts",
+     "src/renderer/components/editor/grammars/__tests__/languages.test.ts"
+    ]
+   ],
+   "traduções": [
+    100,
+    [
+     "src/main/i18n/language.ts",
+     "scripts/i18n/copy-locales.js",
+     "src/main/i18n/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    858,
+    [
+     "src/renderer/assets/svg/icons/vite.svg",
+     "src/renderer/assets/svg/icons/vercel_light.svg",
+     "src/renderer/assets/svg/icons/processing.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "integrations/clipper/pnpm-lock.yaml",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

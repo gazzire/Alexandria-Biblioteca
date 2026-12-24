@@ -1,0 +1,93 @@
+[
+ {
+  "commit": "98a105e7c7fc27e7cb2f205cdfe39634da008350",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "financetoolkit/cache/cache_controller.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "financetoolkit/mcp_server/setup/setup_model.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "financetoolkit/cache/serialization_model.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "financetoolkit/fixedincome/sources/treasurydirect_model.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "financetoolkit/utilities/validation_model.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "financetoolkit/cache/sqlite_model.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "financetoolkit/utilities/requests_model.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "financetoolkit/portfolio/example_datasets/example_portfolio.xlsx"
+   ]
+  ],
+  "cobertura": [
+   471,
+   3749
+  ],
+  "fora": {
+   "testes": [
+    3230,
+    [
+     "tests/discovery/__init__.py",
+     "tests/economics/__init__.py",
+     "tests/etf/__init__.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "financetoolkit/ratios/ratios_controller.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "financetoolkit/normalization/statistics_yf.csv",
+     "financetoolkit/normalization/statistics.csv",
+     "financetoolkit/normalization/income.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "financetoolkit/mcp_server/auth/static/logos/grok.svg",
+     "financetoolkit/mcp_server/auth/static/favicon-32.png",
+     "financetoolkit/mcp_server/auth/static/logos/openai.svg"
+    ]
+   ]
+  }
+ }
+]
