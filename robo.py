@@ -8,6 +8,7 @@ import re
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -19,6 +20,14 @@ RAIZ = porteiro.RAIZ
 EXAMES_POR_DIA = 200  # teto; na prática quem manda é o tempo
 REEXAMES_NA_FRENTE = 20  # o resto do lote fica para quem nunca foi examinado
 NOVOS_POR_LISTA = 10
+# Listas "awesome" mantidas pela comunidade: (repositório, categoria quando a descrição não deixa claro)
+AWESOME = (("punkpeye/awesome-mcp-servers", "MCP"), ("ComposioHQ/awesome-claude-skills", "Skill"),
+           ("hesreallyhim/awesome-claude-code", "Plugin"), ("e2b-dev/awesome-ai-agents", "Agente"))
+CONSULTAS_DE_ESTRELAS = 300   # por execução; o resto fica para a próxima (limite da API)
+MINIMO_AWESOME = 100
+ESTRELAS = porteiro.RAIZ / "pareceres" / "_estrelas.json"  # o que já foi visto nas listas
+CATEGORIAS = {"MCP": ("mcp", "MCP", "MCP"), "Skill": ("skill", "SKL", "Skill"),
+              "Plugin": ("plugin", "PLG", "Plugin"), "Agente": ("agente", "AGT", "Agente")}
 LIMITE_POR_EXAME = 120  # segundos
 DIAS_SEM_REPETIR = 30   # quem estourou o limite não trava a fila de todo dia
 FALHAS = porteiro.RAIZ / "pareceres" / "_falhas.json"
@@ -47,6 +56,97 @@ def buscar_github(q):
 def procurar(tema, estrelas):
     ontem = datetime.date.today() - datetime.timedelta(days=2)
     return buscar_github("topic:%s stars:>=%d pushed:>=%s fork:false archived:false" % (tema, estrelas, ontem))
+
+
+def baixar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "robo-biblioteca"})
+    if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
+        req.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def repositorio(nome):
+    return json.loads(baixar("https://api.github.com/repos/" + nome))
+
+
+def categoria_pelo_texto(r):
+    """MCP, Skill, Plugin, Agente ou None, pelo nome, temas e descrição."""
+    t = " ".join([r["full_name"], r.get("description") or ""] + (r.get("topics") or [])).lower()
+    ia = re.search(r"claude|codex|\bai\b|\bllm|\bagent", t)
+    if re.search(r"\bmcp\b|model context protocol", t):
+        return "MCP"
+    if re.search(r"skills?\b", t) and ia:
+        return "Skill"
+    if re.search(r"plugins?\b", t) and ia:
+        return "Plugin"
+    if re.search(r"\bagents?\b|\bagentic\b", t):
+        return "Agente"
+    return None
+
+
+def serve(r):
+    return not (r.get("fork") or r.get("archived") or "awesome" in r["full_name"].lower())
+
+
+def nomes_em_alta(html):
+    return re.findall(r'<h2 class="h3 lh-condensed">\s*<a[^>]*?href="/([\w.-]+/[\w.-]+)"', html)
+
+
+def em_alta(conhecidos):
+    """Repositórios em alta no GitHub (hoje e na semana) que sejam MCP, skill, plugin ou agente."""
+    nomes = []
+    for periodo in ("daily", "weekly"):
+        nomes += nomes_em_alta(baixar("https://github.com/trending?since=" + periodo))
+    print("Em alta: %d repositórios lidos" % len(set(nomes)))
+    total = 0
+    for nome in dict.fromkeys(nomes):
+        if "https://github.com/" + nome.lower() in conhecidos:
+            continue
+        r = repositorio(nome)
+        tipo = categoria_pelo_texto(r)
+        if tipo and serve(r):
+            total += gravar_ficha(r, CATEGORIAS[tipo], "em alta no GitHub", conhecidos)
+    return total
+
+
+def das_listas(conhecidos):
+    """Das listas awesome, os projetos com mais estrelas que ainda não estão na biblioteca."""
+    vistos = json.loads(ESTRELAS.read_text(encoding="utf-8")) if ESTRELAS.exists() else {}
+    padrao = {}
+    for lista, tipo in AWESOME:
+        texto = baixar("https://raw.githubusercontent.com/%s/HEAD/README.md" % lista)
+        for nome in re.findall(r"https://github\.com/([\w.-]+/[\w.-]+)", texto):
+            nome = re.sub(r"\.git$", "", nome.rstrip(".")).lower()
+            if "awesome" not in nome and not nome.startswith(("sponsors/", "topics/", "apps/")):
+                padrao.setdefault(nome, tipo)
+    fora = [n for n in padrao if n not in vistos and "https://github.com/" + n not in conhecidos]
+    for nome in fora[:CONSULTAS_DE_ESTRELAS]:
+        try:
+            vistos[nome] = repositorio(nome)["stargazers_count"]
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):  # limite da API: continua na próxima execução
+                break
+            vistos[nome] = 0
+    ESTRELAS.parent.mkdir(exist_ok=True)
+    ESTRELAS.write_text(json.dumps(vistos, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    print("Listas: %d links, %d ainda sem contar estrelas" % (len(padrao), len([n for n in fora if n not in vistos])))
+    total = 0
+    melhores = sorted((n for n in padrao if vistos.get(n, 0) >= MINIMO_AWESOME
+                       and "https://github.com/" + n not in conhecidos), key=lambda n: -vistos[n])
+    for nome in melhores:
+        if total >= NOVOS_POR_LISTA:
+            break
+        try:
+            r = repositorio(nome)
+        except urllib.error.HTTPError:
+            continue
+        if serve(r) and gravar_ficha(r, CATEGORIAS[categoria_pelo_texto(r) or padrao[nome]], "lista awesome", conhecidos):
+            total += 1
+        else:
+            vistos[nome] = 0  # não entra: não consultar de novo
+    ESTRELAS.write_text(json.dumps(vistos, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    return total
 
 
 def categoria_oficial(nome):
@@ -139,10 +239,16 @@ def falhas_recentes():
 
 
 def principal():
-    try:
-        print("%d fichas novas" % (oficiais() + novidades()))
-    except OSError as e:
-        print("Busca no GitHub falhou: %s" % e)
+    def conhecidos():
+        return {campo(t, "Link").lower() for t in porteiro.fichas()}
+
+    # cada fonte por si: se uma falhar, as outras continuam
+    for fonte, buscar in (("empresas", oficiais), ("em alta", lambda: em_alta(conhecidos())),
+                          ("listas", lambda: das_listas(conhecidos())), ("mais estrelas", novidades)):
+        try:
+            print("%s: %d fichas novas" % (fonte, buscar()))
+        except OSError as e:
+            print("Busca (%s) falhou: %s" % (fonte, e))
     feitos, fim = 0, time.monotonic() + MINUTOS_DE_EXAME * 60
     falhas = falhas_recentes()
     pendentes = iter([i for i in fila() if i[1] not in falhas])

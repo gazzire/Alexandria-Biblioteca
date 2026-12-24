@@ -76,6 +76,17 @@ Nenhuma cor garante que o projeto é isento de risco.
 - Código: Claude Code
 - Análises externas (pasta `analises/`): Muse
 
+## De onde vêm as novidades
+
+O robô traz projetos de quatro fontes, duas vezes por dia:
+
+1. Repositórios das empresas destacadas (Anthropic e OpenAI).
+2. [Em alta no GitHub](https://github.com/trending), no dia e na semana.
+3. Listas *awesome* da comunidade, começando pelos de mais estrelas.
+4. Temas do GitHub, por número de estrelas.
+
+Entrar no catálogo não é recomendação: cada item ainda passa pelo exame de risco.
+
 ## Tradução
 
 O robô traduz sozinho as fichas novas (`traduzir.py`, modelos do Argos Translate). É tradução de máquina e pode ter erros.
