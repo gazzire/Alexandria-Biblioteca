@@ -1,0 +1,186 @@
+[
+ {
+  "commit": "76b910e024bdcee96ce987e195bda162161314db",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/crates/omniget-devtools/src/guard/rules.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src-tauri/omniget-phonechat/src/rules.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src-tauri/crates/omniget-devtools/src/guard/rules.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude-plugin/omniget/scripts/resolve-tools.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "claude-plugin/omniget/scripts/openai_transcribe.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src-tauri/crates/omniget-washmybelly/src/elevate.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src-tauri/crates/omniget-devtools/src/guard/rules.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/agentkit-catalog/yaml.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/crates/omniget-devtools/src/devtools/pack.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mobile/crates/omniget-remote/src/server/tests.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src-tauri/crates/omniget-devtools/src/devtools/http.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "flatpak/check-sources.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "browser-extension/chrome/src/bridge-client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bench-engine.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src-tauri/crates/omniget-devtools/src/guard/rules.rs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "claude-plugin/omniget/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src-tauri/crates/omniget-washmybelly/src/apps/macos/actions.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/crates/omniget-canvas-core/src/canvas/media/schema.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src-tauri/crates/omniget-devtools/src/guard/semantic.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src-tauri/crates/omniget-devtools/src/guard/semantic.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "claude-plugin/omniget/scripts/doctor.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "claude-plugin/omniget/commands/connect.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/git-hooks/install.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/lib/gfx/text.ts"
+   ]
+  ],
+  "cobertura": [
+   2230,
+   4920
+  ],
+  "fora": {
+   "testes": [
+    382,
+    [
+     "src-tauri/omniget-core/tests/skills_fixtures/good-skill/scripts/rename.sh",
+     "src/lib/native-agent/catalog.test.ts",
+     "src/routes/(windows)/_kitchen-sink/page.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    235,
+    [
+     "src-tauri/vendor/grammers-session-patched/src/generated/mod.rs",
+     "src-tauri/vendor/grammers-mtsender-patched/tests/deps.rs",
+     "src-tauri/vendor/grammers-session-patched/tests/deps.rs"
+    ]
+   ],
+   "traduções": [
+    34,
+    [
+     "src/lib/i18n/index.ts",
+     "mobile/crates/omniget-mobile-core/locales/zh-TW/app.json",
+     "mobile/crates/omniget-mobile-core/locales/en/app.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1323,
+    [
+     "src-tauri/omniget-core/src/core/global_dl/tools.rs",
+     "src-tauri/omniget-core/src/core/llm/drivers/acp/translate.rs",
+     "src-tauri/src/portal/mod.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    712,
+    [
+     "mobile/crates/omniget-mobile-core/assets/llm-test-red.png",
+     "mobile/ios/OmniGet/Resources/Assets.xcassets/site-x.imageset/x.svg",
+     "static/icons/record.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "mobile/Cargo.lock",
+     "pnpm-lock.yaml",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

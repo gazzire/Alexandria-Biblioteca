@@ -197,5 +197,252 @@
    1677,
    3088
   ]
+ },
+ {
+  "commit": "65067659da4db7a7f354379b7aa118b3cf2b749a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".gemini/skills/agent-tui/SKILL.md",
+    68,
+    "curl -fsSL https://raw.githubusercontent.com/pproenca/agent-tui/master/install.sh | sh"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    1,
+    "@google:registry=https://wombat-dressing-room.appspot.com"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/test-utils/src/test-rig.ts",
+    1657,
+    "const ptyProcess = pty.spawn(executable, commandArgs, ptyOptions);"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/lint.js",
+    108,
+    "<U+0060>\"${pythonVenvPythonPath}\" -m pip install \"yamllint==${YAMLLINT_VERSION}\" --index-url https://pypi.org/simple<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/test-utils/src/test-rig.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".gemini/skills/agent-tui/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/lint.js"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tools/caretaker-agent/cloudrun/triage-worker/.gemini/skills/quality/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "packages/core/src/services/shellExecutionService.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "eslint.config.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/publish-release/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/gemini-automated-issue-dedup.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/cli/src/ui/utils/antigravityUtils.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".gemini/skills/behavioral-evals/references/running.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/utils/sandbox.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/docs-rebuild.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/ui/contexts/KeypressContext.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/commands/gemma/platform.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".gemini/commands/strict-development-rules.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/devtools/src/index.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/cli/src/commands/extensions/examples/hooks/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/core/src/prompts/snippets.legacy.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/core/src/prompts/snippets.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/services/subagentBugReportService.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-npmrc/action.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/a2a-server/src/http/auth.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/core/src/prompts/snippets.legacy.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "evals/prompt_injection_mcp.eval.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/run-tests/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/caretaker-agent/cloudrun/pr-generator/workflow/command_executor.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".husky/pre-commit"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-npmrc/action.yml"
+   ]
+  ],
+  "cobertura": [
+   1677,
+   3089
+  ],
+  "fora": {
+   "testes": [
+    1174,
+    [
+     "packages/core/src/commands/extensions.test.ts",
+     "packages/core/src/commands/init.test.ts",
+     "packages/cli/src/ui/commands/editorCommand.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "third_party/get-ripgrep/package.json",
+     "third_party/get-ripgrep/src/index.js",
+     "third_party/get-ripgrep/src/downloadRipGrep.js"
+    ]
+   ],
+   "documentação": [
+    123,
+    [
+     "docs/hooks/index.md",
+     "docs/hooks/writing-hooks.md",
+     "docs/hooks/reference.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    101,
+    [
+     "packages/cli/src/ui/components/shared/__snapshots__/ExpandableText-ExpandableText-renders-plain-label-when-no-match-short-label-.snap.svg",
+     "packages/cli/src/ui/components/__snapshots__/HookStatusDisplay--HookStatusDisplay-matches-SVG-snapshot-for-single-hook.snap.svg",
+     "packages/cli/src/ui/components/shared/__snapshots__/ExpandableText-ExpandableText-respects-custom-maxWidth.snap.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "tools/caretaker-agent/cloudrun/egress-service/package-lock.json",
+     "tools/caretaker-agent/cloudrun/ingestion-service/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "memory-tests/large-chat-session.json"
+    ]
+   ]
+  }
  }
 ]

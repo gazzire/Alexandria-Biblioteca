@@ -1,0 +1,166 @@
+[
+ {
+  "commit": "b633d400451723bcf6a14b2e95122b60fd51c522",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "data/skills/n8n-workflow-patterns/webhook_processing.md",
+    402,
+    "- Use webhook.site for testing"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "data/skills/n8n-workflow-patterns/webhook_processing.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/test-n8n-integration.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "fetch_log.txt"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "data/skills/n8n-self-hosting/CREDENTIAL_OVERWRITES.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "data/skills/n8n-code-javascript/BUILTIN_FUNCTIONS.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "data/skills/n8n-code-javascript/BUILTIN_FUNCTIONS.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/dependency-check.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "data/skills/n8n-code-javascript/ERROR_PATTERNS.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/test-n8n-integration.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/issue-triage.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/utils/cache-utils.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/telemetry/workflow-sanitizer.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "data/skills/n8n-self-hosting/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/n8n-mcp-tester.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".husky/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/secret-scan.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/nodes.db-shm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   561,
+   1017
+  ],
+  "fora": {
+   "testes": [
+    396,
+    [
+     "ui-apps/tests/setup.ts",
+     "tests/unit/package-root-exports.test.ts",
+     "tests/mocks/n8n-api/index.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     ".github/aw/actions-lock.json",
+     "ui-apps/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "documentação": [
+    55,
+    [
+     "docs/CODEX_SETUP.md",
+     "docs/DATABASE_CONFIGURATION.md",
+     "docs/ACKNOWLEDGMENTS.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "thumbnail.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "data/nodes.db"
+    ]
+   ]
+  }
+ }
+]

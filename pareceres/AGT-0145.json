@@ -1,0 +1,208 @@
+[
+ {
+  "commit": "1d0b63baa427aaead56ec1e57f763b8e992e0c99",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/build/bos_build/steps/setup/windows_sdk.py",
+    197,
+    "dict(os.environ, BROWSEROS_SDK_FILE=str(dll)),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/build/bos_build/steps/setup/windows_sdk.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agent/tools/remote-builds/prepare-runner.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agent/crates/neo-sdk/neo-telemetry/src/config.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent/apps/server/src/agent/prompt.ts"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "agent/apps/claw-app/components/ai-elements/voice-selector.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/apps/app-onboard/src/onboarding/browseros-onboarding-api.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/apps/app/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "agent/tools/neo-viewer/server/launch.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/write-docs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "agent/crates/neo-sdk/neo-slimviewer/src/rfb/cdp/tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "agent/apps/claw-app/components/ai-elements/voice-selector.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agent/crates/neo-sdk/neo-takeover/src/owner_address.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agent/crates/neo-sdk/neo-server/docker/supervisor/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent/tools/remote-builds/dependency_cache.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/cla.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/apps/app/lib/llm-providers/client-oauth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/apps/server/src/api/routes/diagnostics.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agent/tools/remote-builds/prepare-runner.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent/tools/dogfood/profile/import.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "agent/tools/neo-viewer/server/hostApi.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "agent/crates/neo-sdk/neo-server/src/host/fill_request.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent/tools/remote-builds/prepare-cache.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/write-docs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent/ci/claw-server-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agent/apps/app/screens/ai-settings/CustomCodingAgentDialog.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "agent/apps/app/lib/conversations/active-conversation-buffer.helpers.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "agent/package.json"
+   ]
+  ],
+  "cobertura": [
+   3247,
+   6023
+  ],
+  "fora": {
+   "testes": [
+    1724,
+    [
+     "agent/apps/server/tests/__helpers__/cleanup.sh",
+     "agent/apps/app/modules/agents/agents.hooks.test.ts",
+     "agent/crates/neo-sdk/neo-playwright/tests/support/neo-with-takeover.sh"
+    ]
+   ],
+   "código de terceiros": [
+    124,
+    [
+     "agent/crates/neo-sdk/neo-playwright/third_party/mime/sync.sh",
+     "agent/crates/neo-sdk/neo-playwright/third_party/playwright/sync.sh",
+     "agent/crates/neo-sdk/neo-playwright/third_party/yaml/sync.sh"
+    ]
+   ],
+   "documentação": [
+    168,
+    [
+     "docs/product-logo-link.js",
+     "docs/browseros/changelog.mdx",
+     "docs/changelog.mdx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    534,
+    [
+     "tools/bpatch/src/engine/apply.rs",
+     "agent/crates/neo-sdk/neo-playwright/src/page/frame_tree.rs",
+     "agent/crates/neo-sdk/neo-server/src/mcp/run_description.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    207,
+    [
+     "agent/apps/app/assets/mcp-icons/vercel.svg",
+     "browser/products/browseros/icons/product_logo_22_mono.png",
+     "browser/products/browserclaw/icons/product_logo_22_mono.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "agent/skills-lock.json",
+     "agent/crates/neo-sdk/neo-server/docker/browser.lock",
+     "agent/crates/neo-sdk/neo-playwright-tests/node/snapshot-on-top/pages/e07-scroll-lock.html"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "commit": "44ba96d6c4eb6d15a79889995be752dda9499f2a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/drive-mimo/SKILL.md",
+    67,
+    "- Headless: <U+0060>bun dev run --format json --dangerously-skip-permissions ...<U+0060>"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/cli/src/pty/pty.node.ts",
+    8,
+    "const proc = pty.spawn(file, args, opts)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "packages/cli/src/skill/builtin/.bundle/modern-python-toolchain/SKILL.md",
+    16,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/cli/src/pty/pty.node.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "packages/cli/src/skill/builtin/.bundle/modern-python-toolchain/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/cli/src/skill/builtin/.bundle/sales/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/cli/src/skill/builtin/.bundle/claude-code/references/print-mode.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/drive-mimo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/cli/cmd/providers.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/drive-mimo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "packages/cli/src/session/prompt/gpt.txt"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install-utf8.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/server/routes/instance/workflows.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "install"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/cli/src/skill/builtin/.bundle/xlsx-official/scripts/runtime/libreoffice.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/acp/agent.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/cli/cmd/github.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/launcher.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/cli/src/util/credential-env.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/cli/src/tool/merge-conflict-notice.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cli/src/skill/builtin/.bundle/html-to-video-pipeline/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cli/src/util/mimo-process.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cli/src/cli/cmd/run.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cli/src/cli/cmd/tui/thread.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/cli/src/cli/cmd/tui/asset/charge.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/cli/package.json"
+   ]
+  ],
+  "cobertura": [
+   1345,
+   2126
+  ],
+  "fora": {
+   "testes": [
+    677,
+    [
+     "packages/cli/test/fixture/skills/llm-endpoint-demo/SKILL.md",
+     "packages/cli/test/AGENTS.md",
+     "packages/cli/test/fixture/skills/agents-sdk/SKILL.md"
+    ]
+   ],
+   "traduções": [
+    10,
+    [
+     "packages/cli/src/cli/cmd/tui/i18n/slash-command.ts",
+     "packages/cli/src/cli/cmd/tui/i18n/skill.ts",
+     "packages/cli/src/cli/cmd/tui/i18n/locales.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/cli/src/cron/cron-lock.ts",
+     "packages/cli/src/skill/builtin/.bundle/data-analytics/assets/demo-product-growth.csv",
+     "packages/cli/src/skill/builtin/.bundle/super-research/evals/toy_dataset/dataset.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "packages/cli/src/skill/builtin/.bundle/playwright/assets/playwright-small.svg",
+     "packages/cli/src/skill/builtin/.bundle/playwright/assets/playwright.png",
+     "assets/readme/community-qrcode-1.jpg"
+    ]
+   ],
+   "documentação": [
+    83,
+    [
+     "docs/compose/spec/tool-name-case-hint.md",
+     "docs/compose/spec/move-drive-mimo-to-repository-skill.md",
+     "docs/compose/spec/tips-login-credential-gate.md"
+    ]
+   ]
+  }
+ }
+]

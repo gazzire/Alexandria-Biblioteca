@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "aaf3a2c23175339af1b6b612bbed35e7a5ead199",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "tutorials/runpod-gpu-deploy/crew-ai-ollama-runpod-tutorial/Dockerfile",
+    46,
+    "pip install git+https://github.com/justinwlin/litellm.git@main --no-deps"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "tutorials/runpod-gpu-deploy/crew-ai-ollama-runpod-tutorial/Dockerfile"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tutorials/agent-security-apex/agent-security-evaluation-tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "tutorials/agent-with-mcp/mcp-tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tutorials/agent-with-brightdata/web_scraping_agent.ipynb"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tutorials/aws_agentcore/agentcore_tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tutorials/agent-RAG-with-Contextual/contextual_tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tutorials/agent-file-conversion-with-hushvert/agent-file-conversion-tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tutorials/agent-evaluation-intellagent/intellagent-evaluation-tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tutorials/agent-memory-with-redis/agent_memory_tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tutorials/agent-with-tavily-web-access/supplemental/db/21729269-38fb-4dfd-8869-770aca3a55f2/header.bin"
+   ]
+  ],
+  "cobertura": [
+   114,
+   243
+  ],
+  "fora": {
+   "testes": [
+    1,
+    [
+     "tutorials/fastapi-agent/tests/test_fastapi_agent.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    120,
+    [
+     "assets/repos_images/visit-site-badge.svg",
+     "assets/repos_images/subscribe-button.svg",
+     "images/free-module-button.svg"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "tutorials/agent-with-tavily-web-access/supplemental/docs/apple.pdf",
+     "tutorials/agent-with-tavily-web-access/supplemental/docs/meta.pdf",
+     "tutorials/agent-with-tavily-web-access/supplemental/docs/tesla.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "tutorials/agent-security-apex/example_prompts.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "tutorials/agent-with-tavily-web-access/supplemental/db/21729269-38fb-4dfd-8869-770aca3a55f2/data_level0.bin"
+    ]
+   ]
+  }
+ }
+]

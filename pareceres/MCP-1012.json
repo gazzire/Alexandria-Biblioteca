@@ -1,0 +1,142 @@
+[
+ {
+  "commit": "d2d74840ad3f5937f4c7b0a16492a1438b5d6a49",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "tools/verify_papers.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/shared-references/injection-hygiene.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "aris-monitor/scanner.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp-servers/manual-review/server.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/install_aris.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/mermaid-diagram/SKILL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "tools/threat_scan.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_threat_scan.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/feishu-notify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mcp-servers/model-worker/client.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_codex_exec_bridge.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp-servers/codex-image2/server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp-servers/llm-chat/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aris-monitor/focus.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/shared-references/injection-hygiene.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/paper-poster-html/templates/landscape_4col.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/overleaf_audit.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_threat_scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "tools/threat_scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/tutorials/agent_foundations_tutorial.html"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/paper-compile/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/ablation-planner/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp-servers/model-worker/server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "tools/overleaf_setup.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_antigravity_exec_bridge.py"
+   ]
+  ]
+ }
+]

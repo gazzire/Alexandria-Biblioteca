@@ -1,0 +1,135 @@
+[
+ {
+  "commit": "13b59da887d3daf8900ff876690c94399ea3cd0b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/ai/src/ai/modules/mcp/apps.py",
+    321,
+    "\"Send the file itself as the request body, not a form: curl -T <file> '<upload_url>'.\", httpStatus=415"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/ai/src/ai/modules/mcp/apps.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "nodes/src/nodes/tool_microsoft_365/graph_client.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/vscode/src/engine/config/config-migration.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/vscode/src/engine/config/config-migration.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/vscode/src/engine/service/service-windows.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "nodes/src/nodes/tool_skills/skill_catalog.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/lib/toolchain.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/vscode/src/ops/previewOps.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "nodes/src/nodes/cloud_tts/elevenlabs_tts.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/shared/src/modules/agent/wave/memory.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/profiler-ui/src/views/visualizations/StatsTable.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/shared/src/ops/settingsOps.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/client-common/python/src/rocketride_common/env.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2973,
+   7445
+  ],
+  "fora": {
+   "testes": [
+    2097,
+    [
+     "packages/ai/tests/ai/modules/task/commands/__init__.py",
+     "apps/shared/src/tools/pipelines/panels/design/canvas/hooks/useCopyPaste.test.ts",
+     "packages/ai/tests/ai/modules/task/commands/test_cmd_credentials_may_write.py"
+    ]
+   ],
+   "documentação": [
+    255,
+    [
+     "docs/agents/.mcp.json",
+     "docs/agents/.claude-plugin/plugin.json",
+     "docs/agents/.codex-plugin/plugin.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1769,
+    [
+     "packages/client-python/src/rocketride/account.py",
+     "apps/sql-ui/src/sql/split.ts",
+     "packages/client-typescript/src/client/types/client.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    348,
+    [
+     "nodes/src/nodes/tool_v0/vercel.svg",
+     "nodes/src/nodes/tool_redis/redis.svg",
+     "nodes/src/nodes/db_hotdata/hotdata.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     ".github/aw/actions-lock.json",
+     "packages/n8n-nodes/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

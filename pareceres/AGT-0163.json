@@ -1,0 +1,254 @@
+[
+ {
+  "commit": "c529ece8af710cdabb5d18e8fba80b7dfb8cb0f7",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md",
+    62,
+    "#   curl -fsSL https://antigravity.google/cli/install.sh | bash   # then restart shell"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md",
+    275,
+    "<U+0060>--dangerously-skip-permissions<U+0060> (no firing pre-tool hook), so a headless launch"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/docker/Dockerfile",
+    119,
+    "RUN pip install --index-url ${PYPI_INDEX_URL} --no-cache-dir uv"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "dev/loadtest/run.py",
+    354,
+    "return dict(os.environ)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "omnigent/inner/_posix_shell_bootstrap.py",
+    73,
+    "os.dup2(sink.fileno(), stdout.fileno())"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "omnigent/inner/_posix_shell_bootstrap.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "dev/loadtest/run.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "omnigent/entities/agent.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/security-scan/exfil-scan.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/cli-setup-verify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "omnigent/inner/hermes_policy_hook.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/dogfood-from-source"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "omnigent/acp_cli_harnesses.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/changelog/release_to_mdx.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web/src/markdownEditor/textareaCaret.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "web/electron/e2e/desktop_terminal_local_paths.e2e.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/antigravity-native-e2e-dev/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dev/repro_env/__main__.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/dependency_floor_approval.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dev/benchmarks/omnigent/project_order.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/setup-harness-cli/install.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/scripts/security-scan/exfil-scan.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "omnigent/host/service.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "dev/omnidev/src/shellhook.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "omnigent/onboarding/agent/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/security-scan/sensitive-paths.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "deploy/cloudflare/sitecustomize.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "omnigent/policies/builtins/prompt.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "omnigent/session_import/errors.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dev/repro.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "omnigent/db/migrations/versions/a7f3c2d18e94_add_terminal_launch_args_to_conversations.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "integrations/slack/src/omnigent_slack/setup.py"
+   ]
+  ],
+  "cobertura": [
+   3833,
+   11941
+  ],
+  "fora": {
+   "testes": [
+    6480,
+    [
+     "tests/e2e_ui/agents/__init__.py",
+     "tests/resources/examples/archer/skills/deep-research/SKILL.md",
+     "web/electron/test/fixtures/traps-sigterm.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1476,
+    [
+     "omnigent/server/routes/_host_launch.py",
+     "web/src/pages/ApprovePage.tsx",
+     "omnigent/onboarding/sandboxes/registry.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    20,
+    [
+     "web/src/assets/claude-code-logo.svg",
+     "web/src/assets/omnigent-center-glow.svg",
+     "web/src/assets/genie-code-logo.svg"
+    ]
+   ],
+   "documentação": [
+    111,
+    [
+     "docs/images/github-app/README.md",
+     "docs/CODEX_STATUS_DIAGNOSTICS.md",
+     "docs/superpowers/specs/2026-09-07-fork-discoverability-design.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     ".github/actions/setup-harness-cli/locks/codex/package-lock.json",
+     ".github/actions/e2e-run/claude-billing-notice/package-lock.json",
+     ".github/actions/setup-harness-cli/locks/claude/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

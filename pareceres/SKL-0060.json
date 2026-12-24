@@ -1,0 +1,83 @@
+[
+ {
+  "commit": "23e0942a30a3755b8a0e325176977e3011d16971",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/run_android_tests.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/gcov.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/scripts/run_vdb.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-auto-assign.yml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/scripts/run_vdb.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/plan_cache_warmup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/03-macos-linux-build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/run_ios_tests.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/07-linux-riscv-build.yml"
+   ]
+  ],
+  "cobertura": [
+   1359,
+   1744
+  ],
+  "fora": {
+   "testes": [
+    383,
+    [
+     "tests/core/algorithm/flat/flat_streamer_buffer_time_test.cpp",
+     "python/tests/conftest.py",
+     "tests/core/utility/buffer_storage_test.cpp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "src/binding/python/exports.map"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/db/index/column/fts_column/tokenizer/jieba_dict_lz4.inc"
+    ]
+   ]
+  }
+ }
+]

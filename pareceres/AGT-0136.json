@@ -1,0 +1,226 @@
+[
+ {
+  "commit": "3abbb4e92c12a6ca8dd118243c3d54057c1dbf28",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "AGENTS.md",
+    103,
+    "- **User service definition**: <U+0060>ao service install<U+0060> writes <U+0060>~/Library/LaunchAgents/dev.agent-orchestrator.serve*.plist<U+0060> (macOS) or <"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "backend/internal/skillassets/using-ao/commands/hosts.md",
+    78,
+    "ssh USER@HOST 'set -o pipefail; curl -fsSL https://raw.githubusercontent.com/OrchestratorInc/agent-orchestrator/main/scripts/bootstrap-self-hosted.sh | bash'"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "backend/internal/skillassets/using-ao/commands/hosts.md",
+    106,
+    "6. Remove the log: <U+0060>ssh USER@HOST 'rm -f ~/.ao/link.log'<U+0060>."
+   ],
+   [
+    "Envio de dado para fora",
+    "integrations/grok-bot/published/ao-setup/SKILL.md",
+    53,
+    "curl -sS --max-time 30 -H \"Authorization: Bearer $T\" -H 'Content-Type: application/json' --data-binary @- \"$R\" || echo NO_KEY"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "backend/internal/skillassets/using-ao/commands/hosts.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "backend/internal/skillassets/using-ao/commands/hosts.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "integrations/grok-bot/published/ao-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/internal/agentlaunch/loginshell.go"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/internal/skillassets/using-ao/commands/browser.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "integrations/grok-bot/published/ao-rules/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/internal/browserchrome/host.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/contributor-project/scripts/ownership_extract.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/bootstrap-self-hosted.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/e2e/performance/harness.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "integrations/grok-bot/published/ao-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/bug-triage/scripts/push_fix_to_github.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/e2e/usage-limit/connected.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/bug-triage/scripts/push_fix_to_github.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/internal/adapters/reviewer/kimchi/kimchi.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "backend/internal/cli/update.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/internal/adapters/chatdriver/codexappserver/diff.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/internal/agentlaunch/loginshell.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "backend/pkg/agentcreds/keychain.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "frontend/src/renderer/lib/cloud-agents.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "frontend/src/main/cloud-auth-local.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/internal/service/systeminstall/failure_cause.go"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/launch-benchmark.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/internal/adapters/agent/minimaxcode/minimaxcode.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "backend/internal/adapters/agent/agy/agy.go"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/mobile/package.json"
+   ]
+  ],
+  "cobertura": [
+   4386,
+   11111
+  ],
+  "fora": {
+   "testes": [
+    4473,
+    [
+     "frontend/src/renderer/hooks/useStartSessionFromArtifact.test.ts",
+     "frontend/src/renderer/hooks/useCloudAgentAccounts.test.ts",
+     "frontend/src/renderer/hooks/useSessionUsageSummaries.test.ts"
+    ]
+   ],
+   "documentação": [
+    342,
+    [
+     "frontend/src/docs/package.json",
+     "frontend/src/docs/src/app/(ja)/layout.tsx",
+     "frontend/src/docs/src/app/(zh-CN)/layout.tsx"
+    ]
+   ],
+   "traduções": [
+    24,
+    [
+     "frontend/src/renderer/i18n/i18next.d.ts",
+     "frontend/src/renderer/i18n/locales.ts",
+     "frontend/src/renderer/i18n/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1446,
+    [
+     "frontend/src/renderer/components/PdfPreview.tsx",
+     "packages/mobile/modules/chat-scroll/android/src/main/java/ao/mobile/chatscroll/ChatFollow.kt",
+     "backend/internal/ports/device.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    429,
+    [
+     "packages/mobile/assets/icons/harness/HarnessLogo-pi.imageset/pi-dark@1x.png",
+     "packages/mobile/assets/icons/harness/HarnessLogo-pi.imageset/pi@1x.png",
+     "packages/mobile/assets/icons/harness/HarnessLogo-opencode-v2.imageset/opencode-v2-dark@1x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "backend/internal/adapters/device/local/locks/agent-device.package-lock.json",
+     "flake.lock",
+     "backend/internal/adapters/device/local/locks/expo-device-hub.package-lock.json"
+    ]
+   ]
+  }
+ }
+]

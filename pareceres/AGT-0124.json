@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "351ca8422f7b5b54e80a9c1ce03a222e02415b6b",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "artemis/agents/video_analyzer/native_coordinator.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "playground/nginx_container/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/unit/agents/test_checker.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install_deps.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/core/test_adb_keys.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/admin_console/test_security_boundary.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/admin_console/services/media_service.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "artemis/data_engine/engine.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/admin_console/core/state.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/showcase_ui/src/app/components/agent-stream/agent-stream.component.html"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "artemis/data_engine/storage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/showcase_ui/src/app/pages/home/home.component.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/admin_console/services/task_queue_service.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/artemis-accessibility-helper/ArtemisAccessibilityHelper.apk"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

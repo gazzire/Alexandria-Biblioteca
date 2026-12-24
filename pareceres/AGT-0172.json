@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "746663cbc0a35ac7a9ed27b2e5f26f1ad5fe38bc",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "docs/design/standalone-terminal.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/vscode/PixelAgentsViewProvider.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "e2e/fixtures/mock-claude-runner.cjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "server/__tests__/claudeHookInstaller.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/__tests__/terminalFileUploads.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/update-badges.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "adapters/vscode/PixelAgentsViewProvider.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/fixtures/mock-claude-runner.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-extension.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "webview-ui/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "core/src/provider.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "server/__tests__/claudeSessionMessaging.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "server/src/providers/hook/claude/claudeSignIn.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "adapters/vscode/agentManager.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/src/configPersistence.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "server/__tests__/clientMessageHandler.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "2b04e59f3095811e2da55912f4e0f6b5bceb1695",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/everos/component/parser/input.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/claude-code/hooks/scripts/lib/config.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/cascade_runbook.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/codex/scripts/probe-hooks.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/windows.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "plugins/claude-code/tests/render.test.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/fixtures/agent_trajectories/session_django_14311.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "plugins/mcp/tests/test_everos_mcp.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/claude-code/tests/state.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/claude-code/scripts/e2e-claude-code.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugins/hermes/tests/test_transport.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/everos/component/parser/input.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/run.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_service/test_original_file_storage.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/mcp/src/everos_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/everos/component/parser/input.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/acceptance/memory_delete/observe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "plugins/claude-code/tests/render.test.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/codex/scripts/hooks-contract.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/skills/commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_named_embedding_provider.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "plugins/dsh/package.json"
+   ]
+  ]
+ }
+]

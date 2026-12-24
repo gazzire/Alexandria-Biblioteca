@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "a59172fae6eb2bc2dc114ff4e2e2c8a76c949cee",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/bug-triage/SKILL.md",
+    90,
+    "4. **npx cache corruption**: Stale cache prevents stdio server from starting. Fix: <U+0060>rm -rf ~/.npm/_npx<U+0060> (macOS/Linux) or <U+0060>rmdir /s /q %LOCA"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/bug-triage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/bug-triage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/unit/fixtures/server.schema.2025-12-11.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/unit/tools.get_actor_version.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/versions/source_files.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/utils/usage_notice.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/before-beta-release.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals/cases/merge/tasks.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/unit/utils.access_key_token_mask.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/manual_release_stable.yaml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/mcpc-tester.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/agent/claude_agent.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/agent/claude_agent.ts"
+   ]
+  ]
+ }
+]

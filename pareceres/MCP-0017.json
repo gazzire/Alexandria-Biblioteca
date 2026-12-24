@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "f48e71751e00bc09725c7e173423cff4f2ccd12a",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/chrome-extension/wxt.config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/native-server/package.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "packages/wasm-simd/BUILD.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/chrome-extension/entrypoints/background/tools/browser/gif-recorder.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/chrome-extension/entrypoints/background/quick-panel/agent-handler.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "app/chrome-extension/entrypoints/web-editor-v2/ui/property-panel/controls/color-field.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/chrome-extension/entrypoints/background/record-replay/actions/handlers/extract.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/chrome-extension/entrypoints/sidepanel/components/agent-chat/AgentComposer.vue"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "app/chrome-extension/eslint.config.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/native-server/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "app/chrome-extension/entrypoints/sidepanel/components/agent-chat/AgentSessionSettingsPanel.vue"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "app/native-server/src/agent/db/schema.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/chrome-extension/workers/ort-wasm-simd-threaded.wasm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "app/chrome-extension/package.json"
+   ]
+  ],
+  "cobertura": [
+   593,
+   663
+  ],
+  "fora": {
+   "testes": [
+    46,
+    [
+     "app/chrome-extension/entrypoints/popup/components/builder/model/node-spec.ts",
+     "app/chrome-extension/tests/__mocks__/hnswlib-wasm-static.ts",
+     "app/native-server/src/server/server.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "app/chrome-extension/assets/vue.svg",
+     "app/chrome-extension/public/icon/128.png",
+     "app/chrome-extension/public/icon/16.png"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "docs/VisualEditor_zh.md",
+     "docs/VisualEditor.md",
+     "docs/WINDOWS_INSTALL_zh.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "releases/chrome-extension/latest/chrome-mcp-server-lastest.zip",
+     "app/chrome-extension/workers/ort-wasm-simd-threaded.jsep.wasm"
+    ]
+   ]
+  }
+ }
+]

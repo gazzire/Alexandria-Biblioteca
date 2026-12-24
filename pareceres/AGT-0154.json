@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "5339d7bf8094e1bd874272f1f11ab57226137980",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/skills/doc-author/SKILL.md",
+    445,
+    "use a tool like ngrok to expose your local server."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/skills/doc-author/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "openapi/auth.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/python-ml-experiment-tracker/tracker/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/deployment/deployment-security-guide.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/setup.sh"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "backend/tests/unit/stripe-provider.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/tests/unit/auth-config.service.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/scripts/test-deno-subhosting.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/src/infra/security/encryption.manager.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/src/infra/realtime/webhook-sender.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/src/providers/functions/deno-subhosting.provider.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/dashboard/src/features/analytics/components/posthog/__tests__/PosthogKeyForm.test.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/src/api/routes/auth/index.routes.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/integration-tests.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/shared-schemas/package.json"
+   ]
+  ]
+ }
+]

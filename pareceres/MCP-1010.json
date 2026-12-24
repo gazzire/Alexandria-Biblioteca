@@ -1,0 +1,123 @@
+[
+ {
+  "commit": "52686cd987b39329385ded0a7f65d757fcad819d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/common/mcp/sandbox_worker.py",
+    56,
+    "os.dup2(sink.fileno(), 2)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/common/mcp/sandbox_worker.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/models_provider/impl/aws_bedrock_model_provider/model/llm.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-and-push.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "installer/Dockerfile-base"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/knowledge/serializers/external_retrieval.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/application/serializers/application.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/models_provider/impl/aliyun_bai_lian_model_provider/model/stt/asr_stt.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "ui/src/conversation-panel/right-sidebar/file-preview/items/excel/xlsx-color.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/application/workflow/nodes/ai_chat_node/tools/skill.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-and-push.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/application/workflow/backend/sandbox_shell.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/knowledge/template/excel_template_en-us.xlsx"
+   ]
+  ],
+  "cobertura": [
+   2680,
+   3253
+  ],
+  "fora": {
+   "traduções": [
+    158,
+    [
+     "ui/src/locales/zh-CN/knowledge/settings.json",
+     "ui/src/locales/zh-Hant/knowledge/settings.json",
+     "ui/src/locales/en-US/knowledge/settings.json"
+    ]
+   ],
+   "testes": [
+    275,
+    [
+     "apps/chat/tests/__init__.py",
+     "apps/folders/tests/__init__.py",
+     "apps/oss/tests/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    133,
+    [
+     "ui/src/assets/workflow/icon_llm.svg",
+     "ui/src/assets/knowledge/icon_web.svg",
+     "ui/src/assets/application/icon_simple_application.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "apps/knowledge/template/table_template_zh-hant.csv",
+     "apps/knowledge/template/table_template_zh-cn.csv",
+     "apps/knowledge/template/csv_template_zh-cn.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "ui/src/styles/font/AlibabaPuHuiTi-3-55-Regular.eot"
+    ]
+   ]
+  }
+ }
+]

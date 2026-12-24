@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "f7a1a6cd3bbddf093821092699c15772d7d02609",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".ci/promote.cloudbuild.yaml",
+    34,
+    "registry=https://us-npm.pkg.dev/${_AIRLOCK_AR_PROJECT}/npm-3p-trusted/"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "Dockerfile",
+    54,
+    "echo \"machine us-go.pkg.dev login oauth2accesstoken password $(cat /run/secrets/airlock_token)\" > ~/.netrc; \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".ci/promote.cloudbuild.yaml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".ci/publish_pypi_to_ar.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".ci/setup_apt.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/util/cloudsqlconnect/inputvalidate_test.go"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".gemini/styleguide.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/tools/cloudstorage/cloudstoragecommon/paths.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".ci/promote_artifacts.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".ci/label_issue_test.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/server/static/js/loadTools.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cmd/internal/skills/generator.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/maintainer/review-prs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".ci/label_issue_test.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "internal/sources/util_test.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "cmd/internal/secrets.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/en/documentation/configuration/_index.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docs/en/documentation/getting-started/colab_quickstart.ipynb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pypi/setup.py"
+   ]
+  ]
+ }
+]

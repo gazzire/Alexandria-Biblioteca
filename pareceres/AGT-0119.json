@@ -1,0 +1,258 @@
+[
+ {
+  "commit": "6f7f1562ea4fdae6d7b37ad8fa6a6ce30f51006c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/claude-cli/SKILL.md",
+    28,
+    "--permission-mode <default|acceptEdits|plan|bypassPermissions> \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".agents/skills/kortix-chrome/SKILL.md",
+    108,
+    "<U+0060>dotenvx get BROWSER_EXTENSION_KEY_PEM_B64 -f apps/api/.env | base64 -d > key.pem<U+0060>."
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/api/src/channels/slack/util.ts",
+    83,
+    "const SLACK_RESPONSE_URL_HOSTS = new Set(['hooks.slack.com', 'hooks.slack-gov.com']);"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".agents/skills/kortix-chrome/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/api/src/channels/slack/util.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/claude-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/capture/scripts/dev_signin_e2e.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/qualiloop/scripts/reset.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/capture/installer/macos/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/ui/src/customize/agents/agent-approval-rules.tsx"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "packages/ui/src/customize/shared/tool-rules.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/agent-browser"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/src/commands/update.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/kortix-sandbox-agent-server/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/api/src/projects/lib/project-icon.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/cli/src/terminal-text.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/kortix-sandbox-agent-server/src/lib/claude-gateway.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/sdk/src/core/turns/tools/skill-helpers.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/contributing/scripts/preview-auth-email.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/capture/scripts/dev_signin_e2e.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/contributing/scripts/preview-subscribe.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/scripts/connector-call-bench.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/evals/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/api/src/connectors/channel-materialize.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/capture/installer/macos/build-pkg.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/cli/src/commands/chrome.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/starter/templates/managed/skills/kortix-computer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/kortix-sandbox-agent-server/src/services/computer-link/shims.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "apps/capture/scripts/ci_sync_restore_compare.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/api/src/channels/telegram/menu.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "apps/api/src/channels/telegram/api.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/worktree/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/white-label/lumen/agent-kit/lumen-kit/lumen_kit/core.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/cli/src/commands/ship.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/mobile/package.json"
+   ]
+  ],
+  "cobertura": [
+   6248,
+   21718
+  ],
+  "fora": {
+   "testes": [
+    7448,
+    [
+     "evals/my-kortix/model-compare-agent/environment/workspace/evals/support-replies/cancel-order/tests/test.sh",
+     "evals/my-kortix/model-compare-agent/environment/workspace/evals/support-replies/refund-window/tests/test.sh",
+     "evals/my-kortix/model-compare-agent/environment/workspace/evals/support-replies/late-delivery/tests/test.sh"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "evals/my-kortix/company-onboarding-kit/steps/doc/solution/solve.sh",
+     "evals/my-kortix/company-onboarding-kit/steps/doc/instruction.md",
+     "apps/web/content/docs/index.mdx"
+    ]
+   ],
+   "traduções": [
+    53,
+    [
+     "apps/web/src/i18n/config.ts",
+     "apps/web/src/i18n/test-translator.ts",
+     "apps/web/src/i18n/translator.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "apps/api/src/projects/lib/git-migration-lock.ts",
+     "apps/kortix-sandbox-agent-server/src/lib/release-store-lock.ts",
+     "apps/api/src/projects/lib/session-agent-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    11,
+    [
+     "packages/starter/templates/managed/skills/kortix-slides/scripts/vendor/deck/deck-ids.ts",
+     "packages/starter/templates/managed/skills/kortix-slides/scripts/vendor/deck/deck-sanitize.ts",
+     "packages/starter/templates/managed/skills/kortix-slides/scripts/vendor/deck/deck-urls.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6985,
+    [
+     "apps/mobile/lib/session/tools/files-search.ts",
+     "apps/api/src/lib/metrics.ts",
+     "apps/web/src/features/marketing/pricing/compare-table.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    899,
+    [
+     "apps/web/public/media/landing/logos/vercel.svg",
+     "apps/web/public/media/landing/logos/framer.svg",
+     "apps/web/public/provider-icons/vercel.svg"
+    ]
+   ]
+  }
+ }
+]

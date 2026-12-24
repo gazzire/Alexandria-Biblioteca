@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "cb65b98ba907cf3dab6d9f4f4133f2ec4cd1d0d4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/astrid-capabilities/src/pattern.rs",
+    453,
+    "assert!(!pattern.matches(\"file:///home/user/subdir/../../etc/shadow\"));"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/astrid-capabilities/src/pattern.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/ci/with_macos_profiles.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "container/amd64/test.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/astrid-cli/src/commands/capsule/new.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/astrid-cli/src/commands/mcp/http/oauth.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/bench_daemon_boot.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_certify_musl_release_archive_contract.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/import_macos_signing.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/astrid-approval/src/action.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bench_daemon_boot.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/astrid-cli/src/commands/capsule/model_discovery.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/astrid-capsule-install/src/copy.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/astrid-cli/src/commands/capsule/model_discovery.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/astrid-capsule-types/src/manifest/capabilities.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/astrid-approval/src/allowance/pattern_tests.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/certify_fskit_local.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/publish_crates_io.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/astrid-capsule/src/engine/wasm/host/http/compression_fixtures/payload.br"
+   ]
+  ],
+  "cobertura": [
+   2077,
+   2496
+  ],
+  "fora": {
+   "testes": [
+    111,
+    [
+     "crates/astrid-storage/tests/legacy_surrealkv_safety.rs",
+     "crates/astrid-storage/src/content/tests/projection_cache.rs",
+     "crates/astrid-storage/src/content/tests/rename.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    230,
+    [
+     "crates/astrid-mcp/src/server.rs",
+     "crates/astrid-kernel/src/kernel_router/admin/pair_device_tests.rs",
+     "crates/astrid-cli/src/commands/daemon.rs"
+    ]
+   ],
+   "documentação": [
+    77,
+    [
+     "docs/astrid-storage-provider-winfsp.md",
+     "docs/astrid-sync-reconciliation.md",
+     "docs/astrid-audit-store-anchoring.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

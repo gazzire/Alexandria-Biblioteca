@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "504ac098d1e97062a31e7a8c30707e83c7e7722c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "MCPForUnity/Editor/Clients/Configurators/KimiCodeConfigurator.cs",
+    31,
+    "\"Ensure Kimi Code CLI is installed (pip install kimi-cli or see https://github.com/MoonshotAI/kimi-cli)\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/ci_unity_license.py",
+    152,
+    "prepare(directory, dict(os.environ))"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "tools/hooks/pre-commit",
+    5,
+    "# To bypass for a single commit: git commit --no-verify"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/ci_unity_license.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/ci_unity_license.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "MCPForUnity/Editor/Clients/Configurators/KimiCodeConfigurator.cs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "MCPForUnity/Editor/Services/AssetGen/Providers/ProviderHttp.cs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "tools/hooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/claude-nl-suite.yml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Server/src/core/telemetry.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/local_harness.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "website/docs/guides/claude-code-cli.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "MCPForUnity/Editor/Dependencies/PlatformDetectors/LinuxPlatformDetector.cs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/local_harness.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Server/tests/integration/test_manage_ui.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "Server/tests/test_core_infrastructure_characterization.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Server/src/cli/commands/code.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/claude-nl-suite.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Server/src/main.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "MCPForUnity/Editor/Services/AssetGen/Providers/FalAdapter.cs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tools/tests/test_build_release_characterization.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "MCPForUnity/Editor/Dependencies/PlatformDetectors/LinuxPlatformDetector.cs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/check-unity-versions.ps1"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "website/static/img/building_scene.webm"
+   ]
+  ]
+ }
+]

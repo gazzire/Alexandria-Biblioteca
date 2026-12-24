@@ -1,0 +1,214 @@
+[
+ {
+  "commit": "17d458319440e92be89ae175f95a1c21c3bf735a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "backend/app/workspace_git/backend.py",
+    1999,
+    "environment: dict[str, str] = dict(os.environ)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "electron/main/terminal.ts",
+    134,
+    "const terminal = pty.spawn(file, args, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "electron/main/terminal.ts"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "backend/app/workspace_git/backend.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "scripts/fix-node-pty-permissions.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/app/agent/factory/toolkit_assembler.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-view.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-view.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/app/workspace_config/models.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/app/component/environment.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/workspace_config/models.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/app/agent/toolkit/search_toolkit.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "package/@stackframe/stack-shared/dist/esm/interface/clientInterface.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".vscode/.debug.script.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/lib/htmlSanitization.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "backend/eigent_cli/install.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/app/permission_policy/protected.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "electron/main/localFileSecurity.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "electron/main/terminal.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "resources/example-skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-view.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/agent/toolkit/terminal_toolkit.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/app/workspace_git/advanced.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "resources/example-skills/skill-security-auditor/scripts/scan_project.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    ".npmrc"
+   ]
+  ],
+  "cobertura": [
+   2308,
+   3767
+  ],
+  "fora": {
+   "testes": [
+    838,
+    [
+     "backend/benchmark/harbor/template/tests/test.sh",
+     "test/unit/hooks/useSessionAutomation.test.ts",
+     "test/unit/hooks/useSpaceAttention.test.ts"
+    ]
+   ],
+   "traduções": [
+    153,
+    [
+     "src/i18n/locales/ar/index.ts",
+     "src/i18n/locales/de/index.ts",
+     "src/i18n/locales/en-us/index.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    364,
+    [
+     "package/@stackframe/react/dist/esm/global.d.js.map",
+     "package/@stackframe/react/dist/esm/lib/stack-app/connected-accounts/index.js.map",
+     "package/@stackframe/react/dist/esm/lib/stack-app/email/index.js.map"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    80,
+    [
+     "src/assets/mcp/Ellipse-25.svg",
+     "src/assets/model/modelark.svg",
+     "src/assets/model/vllm.svg"
+    ]
+   ],
+   "documentação": [
+    11,
+    [
+     "server/doc/server-refactor-v1_CN.md",
+     "server/doc/server-refactor-v1.md",
+     "docs/product-terminology.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    13,
+    [
+     "resources/example-skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+     "resources/example-skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+     "resources/example-skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd"
+    ]
+   ]
+  }
+ }
+]

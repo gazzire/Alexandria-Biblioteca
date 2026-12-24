@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "f985275294323796f0d34c0213f91e2d24b3710f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "core/wren-core-py/scripts/publish.sh",
+    115,
+    "echo \"    pip install --index-url https://test.pypi.org/simple/ wren-core-py\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "core/wren-core-py/scripts/publish.sh",
+    115,
+    "echo \"    pip install --index-url https://test.pypi.org/simple/ wren-core-py\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "core/wren-core-py/scripts/publish.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "core/wren-core-py/scripts/publish.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "core/wren/src/wren/agent_project.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/wren-core-py/justfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/core/get_started/installation.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "core/wren/src/wren/context_cli.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "skills/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "core/wren/src/wren/declared_defaults.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "core/wren/tests/unit/test_genbi_verify.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "core/wren/src/wren/policy.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/wren-core-py/tests/test_modeling_core.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/wren/src/wren/cloud.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/wren-core-base/src/mdl/cls.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/wren/src/wren/genbi/providers/vercel.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "core/wren/src/wren/connector/athena.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/wren-ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/wren/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/wren-core-wasm/examples/data/orders.parquet"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/serve-agent/setup.py"
+   ]
+  ]
+ }
+]

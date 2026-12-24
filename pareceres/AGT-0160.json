@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "257af7b0b9279df57ecaf8a7b8b0a47415836208",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "agent-os/hooks/app-store-compliance-guard-test.sh",
+    9928,
+    "js_case \"js-256 a single-quoted ngrok host fires\" src/api.js:1 api.js \"export const host = 'abc.ngrok.io';\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/fleet-sweep.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/pull-metadata.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ]
+  ]
+ }
+]

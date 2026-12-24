@@ -106,5 +106,113 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "93060102f482ff4c757344187fe51b0192bdc3ad",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "graphify/__main__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "graphify/cache.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "graphify/install.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "graphify/extractors/bash.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-management.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "graphify/llm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "graphify/__main__.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "graphify/extractors/fortran.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "worked/httpx/raw/auth.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "graphify/detect.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "graphify/exporters/graphdb.py"
+   ]
+  ],
+  "cobertura": [
+   483,
+   1487
+  ],
+  "fora": {
+   "testes": [
+    959,
+    [
+     "tests/fixtures/sample_import.ps1",
+     "tests/fixtures/sample.sh",
+     "tests/fixtures/sample.ps1"
+    ]
+   ],
+   "documentação": [
+    44,
+    [
+     "docs/logo-icon.svg",
+     "docs/logo-text.svg",
+     "docs/docker-mcp-sqlite.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "ba645474d8d272076596e61bfa81f49c05f38307",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/telemetry-quota.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/utils.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/webdriver-agent.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/server.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/verify-streamable-http.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

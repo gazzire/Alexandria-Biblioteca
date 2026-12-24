@@ -1,0 +1,197 @@
+[
+ {
+  "commit": "54160af1a8fb69ec963eb968c6f65f7c909646fd",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/harness_py.rs",
+    1196,
+    "code = compile(source, path, \"exec\", dont_inherit=True)"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/http.rs",
+    4936,
+    "\"curl --data-binary @photo.png -H 'Content-Type: image/png' http://localhost:8080/upload\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/obligations/python/tests.rs",
+    235,
+    "\"dict(os.environ)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/obligations/python/tests.rs"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/http.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/obligations/python/tests.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "website/agent/src/auth.rs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/harness_py.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/assess/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/contributor-cards/make.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/doctor.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "demo/real-world/eslint-rs/scripts/espree-dump.cjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "demo/real-world/prettier-rs/scripts/synthetic-docs.mjs"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "src/personal_data.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/delivery.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/http.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "src/obligations/python/env.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/replay-proof.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/assess/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/ts/scan.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "demo/real-world/json-server-rs/bench/bench.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/personal_data.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/contributor-cards/discover.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/mcp.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/doctor.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/obligations/python/env.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/check-secrets.sh"
+   ]
+  ],
+  "cobertura": [
+   1912,
+   4151
+  ],
+  "fora": {
+   "testes": [
+    495,
+    [
+     "tests/fixtures/mini/package.json",
+     "tests/fixtures/broken-source/package.json",
+     "tests/fixtures/monorepo/package.json"
+    ]
+   ],
+   "documentação": [
+    974,
+    [
+     "website/pages/tr/docs/introduction/agents.md",
+     "website/pages/zh-tw/docs/introduction/agents.md",
+     "website/pages/de/docs/introduction/agents.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    122,
+    [
+     "demo/real-world/c-libc-rs/Cargo.lock",
+     "demo/real-world/ffmpeg-rs/base64-rs/Cargo.lock",
+     "demo/real-world/ffmpeg-rs/adler32-rs/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    75,
+    [
+     "website/public/flags/id.svg",
+     "website/public/flags/tatarstan.svg",
+     "website/public/flags/de.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    573,
+    [
+     "demo/real-world/json-server-rs/app-cases/http/a069-where-json-empty-or.toml",
+     "demo/real-world/json-server-rs/app-cases/http/a126-post-bad-json.toml",
+     "demo/real-world/json-server-rs/app-cases/http/b085-post-json.toml"
+    ]
+   ]
+  }
+ }
+]

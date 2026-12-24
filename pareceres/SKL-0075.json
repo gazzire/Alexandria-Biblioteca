@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "29bc5c9205fb4dfae6eec971613d802be0ee6307",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/components/gga/config.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".goreleaser.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "e2e/lib.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "internal/components/permissions/opencode_overlay.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/signpath/verify-signpath-test.tests.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "PRD.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "deploy/telemetry/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "internal/installcmd/resolver.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "e2e/shell-strict-tdd-stage-session.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/components/agentguidance/testdata/orchestrator-module-baseline.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/telemetry/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/components/permissions/inject.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/backup/restore.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/comment_guard.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "internal/assets/claude/agents/jd-fix-agent.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/reviewtransaction/risk_dangerous_sink.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "internal/components/permissions/inject.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "internal/components/permissions/opencode_overlay.go"
+   ]
+  ],
+  "cobertura": [
+   1404,
+   2985
+  ],
+  "fora": {
+   "testes": [
+    1471,
+    [
+     "e2e/docker-test.sh",
+     ".github/signpath/verify-signpath-test.ps1",
+     "deploy/telemetry/sigpipe-restart.test.sh"
+    ]
+   ],
+   "documentação": [
+    102,
+    [
+     "docs/agents.md",
+     "docs/architecture/rdd-shadow-evaluation.md",
+     "docs/audits/data/organic-rdd-recovery/schemas/contribution-ledger.schema.json"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "node_modules/.package-map.json",
+     "node_modules/.pnpm-workspace-state-v1.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     ".claude/scheduled_tasks.lock",
+     "pnpm-lock.yaml",
+     "odd/tasks/ga-4882-telemetry-lock.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "scripts/native-installer-source-8983.zip"
+    ]
+   ]
+  }
+ }
+]

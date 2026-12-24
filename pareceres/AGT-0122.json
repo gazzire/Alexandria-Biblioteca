@@ -1,0 +1,180 @@
+[
+ {
+  "commit": "ee3a224c15663bcbee4552796776a46aa76961d7",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "api/dashboard_probe.py",
+    247,
+    "raw_host = str(os.environ.get(\"HERMES_WEBUI_HOST\") or \"127.0.0.1\").strip().lower()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "api/dashboard_probe.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "api/dashboard_probe.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "api/extensions.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker-smoke.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/native-windows-startup.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bootstrap.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "api/terminal.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "api/runner_client.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "api/providers.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/helpers.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/agent_runtime.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "api/config.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "api/streaming.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "api/routes.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "api/delegation_status.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker-smoke.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "api/gateway_chat.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bootstrap.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "scripts/docker_venv_python.py"
+   ]
+  ],
+  "cobertura": [
+   170,
+   2700
+  ],
+  "fora": {
+   "testes": [
+    2112,
+    [
+     "tests/__init__.py",
+     "tests/test_issue744.py",
+     "tests/helpers.py"
+    ]
+   ],
+   "documentação": [
+    344,
+    [
+     "docs/pr-media/2518/bench.py",
+     "docs/pr-media/6767/save_review.py",
+     "docs/pr-media/6767/review_fixes.py"
+    ]
+   ],
+   "código de terceiros": [
+    64,
+    [
+     "static/vendor/smd.min.js",
+     "static/vendor/js-yaml/4.1.0/js-yaml.min.js",
+     "static/vendor/katex/0.16.22/katex.min.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "uv.lock",
+     "flake.lock",
+     "scripts/redaction_assignment_benchmark_samples.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "static/favicon-32.png",
+     "static/favicon.svg",
+     "static/favicon-512.svg"
+    ]
+   ]
+  }
+ }
+]

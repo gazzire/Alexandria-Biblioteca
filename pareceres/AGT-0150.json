@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "dcb7e372a5aa6c71eace7fe0f39e3b93b7b45fef",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/base/Dockerfile",
+    30,
+    "if [ -z ${GPU} ]; then pip install --no-cache-dir torch==2.16.0+cpu torchvision==0.29.2+cpu -f https://download.pytorch.org/whl/torch -f https://download.pytorc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/base/Dockerfile"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "examples/58_Advanced_RAG_with_graph_path_traversal.ipynb"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/81_OpenCode_as_a_txtai_LLM.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "examples/58_Advanced_RAG_with_graph_path_traversal.ipynb"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/28_Push_notifications_with_workflows.ipynb"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/22_Transform_tabular_data_with_composable_workflows.ipynb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/24_Whats_new_in_txtai_4_0.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/47_Building_an_efficient_sparse_keyword_index_in_Python.ipynb"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "examples/01_Introducing_txtai.ipynb"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/benchmarks.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "examples/62_RAG_with_llama_cpp_and_external_API_services.ipynb"
+   ]
+  ],
+  "cobertura": [
+   418,
+   698
+  ],
+  "fora": {
+   "testes": [
+    131,
+    [
+     "test/python/testagent/__init__.py",
+     "test/python/testann/__init__.py",
+     "test/python/testann/testdense/__init__.py"
+    ]
+   ],
+   "documentação": [
+    144,
+    [
+     "docs/agent/methods.md",
+     "docs/api/methods.md",
+     "docs/workflow/task/workflow.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "logo.png",
+     "demo.gif",
+     "apps.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "examples/13_Similarity_search_with_images.ipynb",
+     "examples/25_Generate_image_captions_and_detect_objects.ipynb"
+    ]
+   ]
+  }
+ }
+]

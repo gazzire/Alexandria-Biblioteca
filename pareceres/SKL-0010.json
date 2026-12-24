@@ -176,5 +176,241 @@
    3018,
    14319
   ]
+ },
+ {
+  "commit": "9b62052db1238c0566b7087552e494636193cb7a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/daemon/src/terminals.ts",
+    186,
+    "const child = pty.spawn(shell, [], {"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "design-templates/last30days/scripts/lib/chrome_cookies.py",
+    35,
+    "Calls <U+0060>security find-generic-password<U+0060> which may trigger a system dialog"
+   ],
+   [
+    "Envio de dado para fora",
+    "design-templates/last30days/scripts/watchlist.py",
+    37,
+    "if \"hooks.slack.com\" in channel:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/daemon/src/terminals.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "design-templates/last30days/scripts/watchlist.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "design-templates/last30days/scripts/lib/chrome_cookies.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "design-templates/ib-pitch-book/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/daemon/src/browser-sessions.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/od-contribute/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "shells/terminal/ps1/distribution.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/release/publish-beta-common.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    ".claude/skills/od-contribute/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/daemon/src/design-systems/frontmatter.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/daemon/src/design-systems/github-import.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/daemon/src/plugins/share-helpers.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/pack.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/agent-pr-explore-sandbox.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/agent-pr-explore-sandbox.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/daemon/src/design-systems/github-import.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/provision-agent-pr-explore-runner.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/daemon/src/strategies/od-next/initial-prompt-bundle-service.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "design-templates/last30days/scripts/lib/cookie_extract.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/daemon/src/artifact-focus-marker.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/provision-agent-pr-explore-runner.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "design-templates/last30days/scripts/store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/od-contribute/scripts/check-prereqs.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/od-contribute/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/postinstall.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/daemon/src/runtimes/defs/antigravity.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/daemon/src/media/task-batches.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3018,
+   14321
+  ],
+  "fora": {
+   "testes": [
+    3214,
+    [
+     "tools/release/tests/fixtures/catalog/design-templates/deck-one/SKILL.md",
+     "tools/release/tests/fixtures/catalog/skills/beta/SKILL.md",
+     "tools/release/tests/fixtures/catalog/skills/alpha/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    18,
+    [
+     "design-templates/last30days/scripts/lib/vendor/bird-search/package.json",
+     "design-templates/last30days/scripts/lib/vendor/bird-search/lib/twitter-client-types.js",
+     "design-templates/last30days/scripts/lib/vendor/bird-search/lib/paginate-cursor.js"
+    ]
+   ],
+   "documentação": [
+    354,
+    [
+     "skills/doc/SKILL.md",
+     "docs/examples/saas-landing-skill/SKILL.md",
+     "docs/design/chat-mirror/measure.mjs"
+    ]
+   ],
+   "traduções": [
+    40,
+    [
+     "apps/web/src/i18n/runErrors.ts",
+     "apps/web/src/i18n/index.tsx",
+     "apps/web/src/i18n/plugin-content.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "packages/sidecar/src/lifecycle-lock.ts",
+     "apps/web/src/components/modal-scroll-lock.ts",
+     "data/events.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6954,
+    [
+     "tools/pack/src/win/lifecycle.ts",
+     "apps/web/src/components/RoutinesSection.tsx",
+     "apps/desktop/src/main/updater/payload.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    718,
+    [
+     "apps/web/public/agent-icons/opencode.svg",
+     "apps/web/public/model-icons/elevenlabs.svg",
+     "apps/web/public/model-icons/suno.svg"
+    ]
+   ]
+  }
  }
 ]

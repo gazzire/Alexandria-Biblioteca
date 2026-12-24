@@ -1,0 +1,144 @@
+[
+ {
+  "commit": "23306cfee02cbf7257f8118cd2d39285dedf4b3c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "moli-cookie-import/src/creation_time.rs",
+    29,
+    "Connection::open(profile.join(if chrome { \"Cookies\" } else { \"cookies.sqlite\" }))?;"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/moli-cdp-server/SKILL.md",
+    26,
+    "powershell -ExecutionPolicy ByPass -c \"irm https://github.com/lexmount/moli/releases/latest/download/moli-installer.ps1 | iex\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/moli-cdp-server/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "moli-cookie-import/src/creation_time.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "moli-cookie-import/src/creation_time.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "moli-benchmark/scripts/probe-cache-storage.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "moli-web-bot-auth/src/key.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "moli-web-bot-auth/src/test_support.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check-three-webgl.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "moli-benchmark/moli_benchmark/multipage_cdp_frontend.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "moli-benchmark/scripts/probe-body-storage.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "moli-benchmark/browser-spider-local/lib/observability/linux-procfs.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "moli-benchmark/scripts/storage-queues/faults.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "moli-benchmark/moli_benchmark/webmainbench.py"
+   ]
+  ],
+  "cobertura": [
+   3753,
+   9510
+  ],
+  "fora": {
+   "testes": [
+    4369,
+    [
+     "moli-wpt-compat/fixtures/wpt/upstream/workers/constructors/SharedWorker/dummy-shared-worker.js",
+     "moli-wpt-compat/fixtures/wpt/upstream/workers/constructors/SharedWorker/empty.js",
+     "moli-wpt-compat/fixtures/wpt/upstream/workers/modules/resources/syntax-error.js"
+    ]
+   ],
+   "código de terceiros": [
+    12,
+    [
+     "examples/e2e-sign-in/vendor/moli/index.ts",
+     "examples/e2e-sign-in/vendor/moli/binary.ts",
+     "examples/e2e-sign-in/vendor/moli/provider.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1339,
+    [
+     "moli-module-syntax/src/dynamic_import.rs",
+     "moli-renderer-v8/src/context_bootstrap/viewport_edit/clipboard.rs",
+     "moli-renderer-v8/src/native_bridge/element/query.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "moli-layout/src/builder/broken-image.png",
+     "assets/moli-feedback-wechat-group.png",
+     "assets/moli_ondemand_rendering_flow.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "moli-benchmark/browser-spider-local/package-lock.json",
+     "scripts/check-native-pdf.py.lock",
+     "moli-inspector-json/benchmarks/retained-2026-11-08.csv"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/RELEASING.md",
+     "docs/README.zh-CN.md",
+     "docs/README.de.md"
+    ]
+   ]
+  }
+ }
+]

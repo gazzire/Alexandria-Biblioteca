@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "183678518482954990a46b77a0dd175163e06ab1",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/dashboard-starter/vite.config.ts",
+    33,
+    "allowedHosts: ['.localhost', '.trycloudflare.com', '.ngrok-free.app'],"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/dashboard-starter/vite.config.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "spree/api/app/controllers/spree/api/v3/discovery_controller.rb"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/find-animation-opportunities/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/base/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/animate"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/create-spree-app/src/utils.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/improve-animations/PLAN-TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "spree/core/config/i18n-tasks.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/mcp/src/store/handler.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "spree/core/app/models/spree/gateway/bogus.rb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/dashboard-server.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/cli/src/config.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/preview-packages.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "spree/api/app/controllers/spree/api/v3/admin/concerns/external_references.rb"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "spree/providers/adyen/app/models/spree_adyen/gateway.rb"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/dashboard-ui/src/spree/secret-input.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/cloud/provision.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/shadcn/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cli/src/commands/sdk.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/commands/autofix-pr.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   6934,
+   10802
+  ],
+  "fora": {
+   "testes": [
+    2051,
+    [
+     "packages/dashboard/src/hooks/use-reporting.test.ts",
+     "packages/dashboard/src/hooks/use-auth-providers.test.ts",
+     "packages/dashboard/src/hooks/use-order.test.ts"
+    ]
+   ],
+   "documentação": [
+    1525,
+    [
+     "docs/server.json",
+     "packages/docs/package.json",
+     "docs/AGENTS.md"
+    ]
+   ],
+   "traduções": [
+    182,
+    [
+     "packages/sdk/examples/locales/list.ts",
+     "packages/admin-sdk/examples/locales/list.ts",
+     "packages/admin-sdk/examples/translations/coverage.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "packages/dashboard-starter/public/favicon-16x16.png",
+     "packages/dashboard/public/favicon-16x16.png",
+     ".agents/skills/shadcn/assets/shadcn-small.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "spree/core/db/sample_data/price_list_prices.csv",
+     "skills-lock.json",
+     "spree/core/db/sample_data/customers.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    74,
+    [
+     "spree/providers/paypal/spec/vcr/refund_capture.yml",
+     "spree/providers/paypal/spec/vcr/register_webhook_new.yml",
+     "spree/providers/paypal/spec/vcr/capture_authorization.yml"
+    ]
+   ]
+  }
+ }
+]

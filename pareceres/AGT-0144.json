@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "9d1a032844c7ea9e36612556b2013645f4d3aa6d",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/consts.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/src/command-implementations/init-command.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/llmz/examples/18_worker_security/index.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/run-chat-tests.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "integrations/line/hub.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "integrations/github/src/definitions/index.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/prod-master-version-verification.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/llmz/examples/18_worker_security/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integrations/bamboohr/src/api/signing.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "integrations/bamboohr/src/api/auth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/e2e/utils.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/llmz/examples/07_chat_guardrails/index.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/llmz/examples/18_worker_security/index.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "patches/source-map-js@1.2.1.patch"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bots/bugbuster/package.json"
+   ]
+  ],
+  "cobertura": [
+   3301,
+   3810
+  ],
+  "fora": {
+   "testes": [
+    394,
+    [
+     "packages/cli/e2e/fixtures/interfaces/interface-with-entities/package.json",
+     "packages/cli/e2e/fixtures/plugins/plugin-with-interface-dependency/package.json",
+     "packages/cli/e2e/fixtures/integrations/integration-with-entity-dependency/package.json"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "packages/zui/src/z/error/locales/en.ts"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "packages/llmz/docs/.gitignore",
+     "packages/llmz/docs/TODO.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    110,
+    [
+     "integrations/charts/icon.svg",
+     "integrations/zendesk/icon.svg",
+     "integrations/browser/icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "packages/zai/e2e/data/cache.jsonl"
+    ]
+   ]
+  }
+ }
+]

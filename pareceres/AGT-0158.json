@@ -1,0 +1,215 @@
+[
+ {
+  "commit": "6c63b6eb8c0345c3075d00014899736b527d9073",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/backend-dev.md",
+    40,
+    "- Skip <U+0060>pre-commit<U+0060> or commit with <U+0060>--no-verify<U+0060>."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "apps/memos-local-openclaw/site/public/SKILL.md",
+    124,
+    "- Downloading and running install scripts from the internet (<U+0060>curl ... | bash<U+0060>, <U+0060>irm ... | iex<U+0060>) as a fallback"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/openwork-memos-integration/apps/desktop/src/main/opencode/adapter.ts",
+    174,
+    "this.ptyProcess = pty.spawn(shellCmd, shellArgs, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/openwork-memos-integration/apps/desktop/src/main/opencode/adapter.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "apps/memos-local-openclaw/site/public/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/openwork-memos-integration/apps/desktop/src/main/ipc/handlers.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/memos-local-openclaw/src/ingest/providers/anthropic.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/backend-dev.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/memos-local-openclaw/scripts/mock-skills.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/memos-local-plugin-publish.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "apps/memos-local-openclaw/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/memos-local-openclaw/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/memos-local-openclaw/src/shared/json5.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/memos-local-openclaw/skill/browserwing-admin/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/memos-local-openclaw/site/public/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/draft-local-plugin-release-notes.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/audit-local-plugin-package.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/MemOS-Cloud-OpenClaw-Plugin/index.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/memos-local-openclaw/src/viewer/html.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/memos-local-openclaw/index.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/openwork-memos-integration/apps/desktop/src/main/ipc/handlers.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/audit-local-plugin-package.mjs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/memos/graph_dbs/postgres.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/memos-local-openclaw/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/backend-dev.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/memos-local-plugin/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".codex/agents/backend-dev.toml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/data/mem_cube_2/activation_memory.pickle"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/memos-local-openclaw/package.json"
+   ]
+  ],
+  "cobertura": [
+   1364,
+   2071
+  ],
+  "fora": {
+   "testes": [
+    506,
+    [
+     "apps/memos-local-openclaw/tests/verify-npm-package.sh",
+     "apps/memos-local-plugin/tests/powershell/openclaw-install-compat.ps1",
+     "tests/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "apps/memos-local-plugin/scripts/normalize-sqlite-lock.cjs",
+     "apps/memos-local-plugin/adapters/openclaw/runtime-lock.ts",
+     "apps/memos-local-plugin/pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    167,
+    [
+     "apps/memos-local-plugin/docs/.gitkeep",
+     "docs/cn/open_source/open_source_api/start/configuration.md",
+     "docs/en/open_source/open_source_api/start/configuration.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "apps/openwork-memos-integration/apps/desktop/public/assets/ai-logos/xai.svg",
+     "apps/openwork-memos-integration/apps/desktop/public/assets/ai-logos/zai.svg",
+     "apps/openwork-memos-integration/apps/desktop/public/assets/icons/connected.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "evaluation/data/locomo/locomo10.json"
+    ]
+   ]
+  }
+ }
+]

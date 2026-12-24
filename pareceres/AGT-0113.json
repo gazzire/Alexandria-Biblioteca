@@ -1,0 +1,185 @@
+[
+ {
+  "commit": "229e79b64a74cfabbec5672c37380e4289f97979",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/adk-setup/SKILL.md",
+    42,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/update_constraints.sh",
+    88,
+    "GENERATION_CMD=\"$GENERATION_CMD --index-url https://pypi.org/simple -o $TARGET_FILE\""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/google/adk/cli/_dev_deploy.py",
+    141,
+    "_STARTUP_ENVIRON: dict[str, str] = dict(os.environ)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/google/adk/code_executors/container_code_executor.py",
+    84,
+    "exec(compile(_source, '<adk_code>', 'exec'), {'__name__': '__main__'})"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/adk-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/google/adk/cli/_dev_deploy.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/google/adk/code_executors/container_code_executor.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/update_constraints.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/google/adk/cli/_telemetry/_constants.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/adk-verify-snippets/scripts/verify_md.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/google/adk/auth/auth_credential.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "contributing/samples/adk_team/adk_documentation/test_tools.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "contributing/samples/integrations/oauth2_client_credentials/oauth2_test_server.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/google/adk/cli/agent_test_runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "contributing/samples/integrations/authn-adk-all-in-one/idp/app.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "contributing/samples/adk_team/adk_answering_agent/utils.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/adk-verify-snippets/scripts/verify_md.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/google/adk/code_executors/container_code_executor.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "contributing/samples/hitl/classifier_tool_gate/tool_gate.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/google/adk/code_executors/gke_code_executor.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "contributing/samples/integrations/spanner/agent.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "contributing/samples/plugins/plugin_model_armor/main.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/skills/adk-verify-snippets/scripts/verify_md.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/google/adk/tools/openapi_tool/auth/credential_exchangers/service_account_exchanger.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/google/adk/telemetry/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1701,
+   3139
+  ],
+  "fora": {
+   "testes": [
+    1092,
+    [
+     "tests/unittests/agents/__init__.py",
+     "tests/remote/triggers/test_agent/Dockerfile",
+     "tests/unittests/agents/test_llm_agent_single_turn_subagents.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "src/google/adk/cli/browser/assets/ADK-512-color.svg",
+     "src/google/adk/cli/browser/adk_favicon.svg",
+     "contributing/samples/integrations/authn-adk-all-in-one/doc_images/adk-auth-all-in-one.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    219,
+    [
+     "contributing/samples/workflows/dynamic_nodes/README.md",
+     "contributing/samples/core/quickstart/README.md",
+     "src/google/adk/integrations/eleven_labs/README.md"
+    ]
+   ],
+   "documentação": [
+    114,
+    [
+     "docs/guides/integrations/google_maps/index.md",
+     "docs/guides/auth/kms_encryptor/index.md",
+     "docs/guides/a2a/converters/file_uri_policy/index.md"
+    ]
+   ]
+  }
+ }
+]

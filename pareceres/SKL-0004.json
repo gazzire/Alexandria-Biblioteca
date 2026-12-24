@@ -470,5 +470,268 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "149f57294bc0e7f7f0efbcbb49c72b40f3a10afe",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "browse/scripts/build-node-server.sh",
+    37,
+    "--external \"@ngrok/ngrok\" \\"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "careful/SKILL.md",
+    53,
+    "(<U+0060>grep 'rm -rf ~' notes.md<U+0060>) is fine unless piped past plain reads."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "careful/SKILL.md",
+    78,
+    "| <U+0060>-EncodedCommand<U+0060>, <U+0060>iex<U+0060>, <U+0060>Start-Process<U+0060> of a shell, <U+0060>& $cmd<U+0060> (can't be inspected) | <U+0060>irm $url"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "codex/SKILL.md",
+    127,
+    "\"Codex CLI not found. Install it: <U+0060>npm install -g @openai/codex<U+0060> or see https://github.com/openai/codex\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "careful/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "careful/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "document-generate/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "browse/scripts/build-node-server.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "careful/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "codex/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "lib/short-review.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "design-shotgun/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/gstack-design-detect.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/gstack-install-registry.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crew/lib/crew-local-policy.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "careful/bin/check-careful.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "connect-chrome"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "careful/bin/check-careful.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "lib/redact-engine.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "browse/src/routes/core.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "design-shotgun/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "browse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "browse/src/browse-client.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "browse/src/config.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "browse/src/routes/pairing.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/gate-secret-scan.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "bin/gstack-egress-lib.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/gstack/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/sandbox-doctor.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "lib/eval-plan-checks.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "careful/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "browse/src/socks-bridge.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "design/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "browse/src/content-security.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "browse/src/chromium-sandbox.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "browse/src/browser-skill-commands.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crew/lib/crew-local-policy.ts"
+   ]
+  ],
+  "cobertura": [
+   1328,
+   5982
+  ],
+  "fora": {
+   "testes": [
+    3761,
+    [
+     "test/fixtures/model-panel/changelog/package.json",
+     "test/fixtures/model-panel/investigate/package.json",
+     "test/fixtures/model-panel/review-seeded-bug/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "bin/gstack-lock.sh",
+     "bin/gstack-brain-lock.sh",
+     "scripts/ci-apt-lock.sh"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "design-html/vendor/pretext.js",
+     "design-html/vendor/pretext-embed.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    689,
+    [
+     "lib/review-precision.ts",
+     "lib/review-task-continuity.ts",
+     "lib/skill-route.ts"
+    ]
+   ],
+   "documentação": [
+    189,
+    [
+     "docs/captain.md",
+     "docs/recommended-harness.md",
+     "docs/archive/fork-port-residual-2026-09/summary.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "extension/icons/icon-16.png",
+     "extension/icons/icon-48.png",
+     "extension/icons/icon-128.png"
+    ]
+   ]
+  }
  }
 ]

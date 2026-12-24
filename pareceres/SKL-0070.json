@@ -1,0 +1,241 @@
+[
+ {
+  "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "core/framework/agent_loop/internals/sentinel_tool.py",
+    207,
+    "resp = await client.get(f\"https://api.telegram.org/bot{token}/getMe\")"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "core/framework/credentials/setup.py",
+    168,
+    "result = validate_agent_credentials(nodes, verify=False, raise_on_error=False)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "core/framework/host/playbook/runner.py",
+    426,
+    "code = compile(script, \"<playbook>\", \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "core/framework/loader/mcp_cli.py",
+    116,
+    "saved_environ, saved_argv, saved_cwd = dict(os.environ), sys.argv, os.getcwd()"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "quickstart.sh",
+    1155,
+    "if command -v security &>/dev/null && security find-generic-password -s \"Claude Code-credentials\" &>/dev/null 2>&1; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "core/framework/loader/mcp_cli.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "core/framework/agent_loop/internals/sentinel_tool.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "quickstart.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "quickstart.sh"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "core/frontend/src/pages/queen-dm.tsx"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "core/framework/host/playbook/runner.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "core/framework/credentials/setup.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "core/antigravity_auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/framework/agents/queen/queen_profiles.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "quickstart.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "core/frontend/src/components/SkillTextEditor.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tools/src/aden_tools/tools/slack_tool/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tools/src/aden_tools/file_ops.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/queen-colony-debug/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/browser-edge-cases/scripts/test_15_screenshot.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/framework/agent_loop/internals/sentinel_tool.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/codex_oauth.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/framework/skills/installer.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "quickstart.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tools/browser-extension/mockups/sidepanel-v2.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/queen-colony-debug/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "tools/src/aden_tools/file_ops.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "core/framework/global_db/grid_query.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "core/framework/skills/_preset_skills/terminal-tools-pty-sessions/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "core/framework/server/claude_code_queens.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "core/framework/credentials/validation.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "tools/src/terminal_tools/common/destructive_warning.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/frontend/src/components/data-grid/DataGrid.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "core/framework/credentials/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1133,
+   2578
+  ],
+  "fora": {
+   "testes": [
+    470,
+    [
+     "core/framework/agent_loop/tests/__init__.py",
+     "core/framework/agents/queen/tests/__init__.py",
+     "core/framework/global_db/tests/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    876,
+    [
+     "core/frontend/public/logos/zendesk.svg",
+     "core/frontend/public/logos/proda.svg",
+     "core/frontend/public/logos/microsoft_business_central.svg"
+    ]
+   ],
+   "documentação": [
+    91,
+    [
+     "docs/bounty-program/README.md",
+     "docs/releases/v1.0.3.md",
+     "docs/releases/v1.0.9.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "tools/system_summary.csv",
+     ".hive/browser-logs/browser-2026-04-04.jsonl",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

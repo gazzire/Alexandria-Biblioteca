@@ -1,0 +1,220 @@
+[
+ {
+  "commit": "0aa46daa39f05ed19c7172160fc40f45aa0ba323",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/usePaneRegistry/components/ChatPane/components/AcpChatPane/components/AgentMissingCard/AgentMissingCard.stories.tsx",
+    6,
+    "\"claude was not found, so this chat cannot start. Install claude 2.1.226 or newer and make sure it is on your PATH. Install with: curl -fsSL https://claude.ai/i"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/host-service/src/trpc/router/mobile/eas-simulator.ts",
+    104,
+    "return <U+0060>https://web-preview-${previewId}.eas-simulator.ngrok.dev<U+0060>;"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/paradev/skills/doctor/SKILL.md",
+    34,
+    "| <U+0060>hosts add<U+0060> stops on an empty or invalid <U+0060>/etc/machine-id<U+0060> (cloned VM or container image) | on that machine, as root, <U+0060>rm -"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/paradev/skills/doctor/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/usePaneRegistry/components/ChatPane/components/AcpChatPane/components/AgentMissingCard/AgentMissingCard.stories.tsx"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo (dentro de texto codificado)",
+    "apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/usePaneRegistry/components/ChatSession/components/Transcript/components/ApprovalRow/components/QuestionForm/fixtures.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/host-service/src/trpc/router/mobile/eas-simulator.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/marketing/src/app/auth.md/route.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/lib/trpc/routers/terminal/utils/resolve-cwd.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verify-sandbox-asleep/run.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/cli/scripts/build-dist-linux-docker.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/commands"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/marketing/src/app/[lang]/components/WebMcpTools/WebMcpTools.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/marketing/public/cli/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/desktop/src/renderer/routes/_authenticated/_dashboard/workspace/$workspaceId/hooks/usePaneRegistry/components/ChatSession/components/Transcript/components/TruncateStart/TruncateStart.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".paradev/setup.local.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/app/api/automations/run-failed/route.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/agent-worker/scripts/send.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/mobile-demo-film/scripts/test_film.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/trpc/src/router/plugins/manifest.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/review-host/setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/cli/src/lib/plugins/bundled-skills.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/shared/src/voice/instructions.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/trpc/src/router/agent-credential/utils/validate/validate.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/cloud-e2e-dev/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/commands/canaryrelease.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/chats-runner/src/main.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/desktop/src/renderer/routes/_authenticated/components/AgentComposer/utils/modeCopy/modeCopy.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/mobile/screens/(authenticated)/hooks/useAgentIconUris/useAgentIconUris.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   13283,
+   19364
+  ],
+  "fora": {
+   "documentação": [
+    271,
+    [
+     "apps/docs/CLAUDE.md",
+     "apps/docs/package.json",
+     "apps/docs/AGENTS.md"
+    ]
+   ],
+   "testes": [
+    2787,
+    [
+     "packages/tools/src/operations/agents/agents.test.ts",
+     "packages/tools/src/operations/agents/explain-agent.test.ts",
+     "packages/chat-runtime/src/commands/commands/discoverSessions.test.ts"
+    ]
+   ],
+   "traduções": [
+    56,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/hooks/useFormat/index.ts",
+     "packages/i18n/test-setup.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "packages/auth/src/lib/organization-members-lock/organization-members-lock.ts",
+     "apps/desktop/src/renderer/lib/v1-migration/run-lock.ts",
+     "packages/shared/src/install-update-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2302,
+    [
+     "apps/desktop/src/renderer/routes/_authenticated/_dashboard/components/CreateTaskDialog/CreateTaskDialog.tsx",
+     "apps/desktop/src/renderer/routes/_authenticated/_dashboard/pull-requests/components/PullRequestCodeTab/components/PullRequestCommentThread/PullRequestCommentThread.tsx",
+     "apps/desktop/src/renderer/routes/_authenticated/_dashboard/chats/$chatId/components/ChatDetailsPanel/components/ChatTriggersPage/ChatTriggersPage.stories.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    653,
+    [
+     "packages/chats-core/src/plugin-marks/marks/vercel.svg",
+     "packages/ui/src/assets/icons/preset-icons/ufo-white.svg",
+     "packages/ui/src/assets/icons/preset-icons/ufo.svg"
+    ]
+   ]
+  }
+ }
+]

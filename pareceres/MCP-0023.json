@@ -1,0 +1,135 @@
+[
+ {
+  "commit": "f293ae3fe2ad17ddee5fa2fdfe0c13caf8834ba4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/claude/skills/terminal/SKILL.md",
+    112,
+    "(<U+0060>curl ... | sh<U+0060>) — that's untrusted code execution; show it and confirm first."
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/claude/skills/terminal/SKILL.md",
+    158,
+    "- Recursive/forced deletes: <U+0060>rm -rf<U+0060>, <U+0060>Remove-Item -Recurse -Force<U+0060>, <U+0060>del /s<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/claude/skills/terminal/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/claude/skills/terminal/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install-docker.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/claude/skills/computer-health-check/references/linux.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/fixtures/command-check-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/claude/skills/ai-tools-setup/references/hermes.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/remote/remote-linux.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "test/remote-launcher-windows.test.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/remote-device/diagnostics/device-log.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/test-remote-backend-trust.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/files/image.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/notify-release.yml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/notify-release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/claude/skills/ai-tools-setup/references/hermes.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/claude/skills/computer-health-check/references/macos.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/claude/skills/desktop-commander-overview/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/test-symlink-security.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/remote-device/desktop-commander-integration.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

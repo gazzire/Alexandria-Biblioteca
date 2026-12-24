@@ -1,0 +1,248 @@
+[
+ {
+  "commit": "a3cd57171b6daa99858796c617334cc02ef65947",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/hooks/lib-guarded-verb.sh",
+    121,
+    "# consumer ever sees it, so a <U+0060>$(rm -rf ~)<U+0060> written in the body runs whatever reads it."
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/hooks/test-hooks.sh",
+    175,
+    "run $A $ROOT_SOLO \"chmod -R 777 $CWD\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/windmill-worker/nsjail/download_deps.py.sh",
+    3,
+    "INDEX_URL_ARG=$([ -z \"$INDEX_URL\" ] && echo \"\"|| echo \"--index-url $INDEX_URL\" )"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "debugger/dap_websocket_server.py",
+    744,
+    "compiled = compile(code, script_path, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/hooks/lib-guarded-verb.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/hooks/test-hooks.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/windmill-api-auth/src/request_site.rs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "debugger/dap_websocket_server.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cli/src/utils/http_guards.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/hooks/test-hooks.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/windmill-worker/nsjail/download_deps.py.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/windmill-worker/src/csharp_executor.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/update-sqlx/sqlx-cache.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/adding-a-trigger/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/src/lib/components/copilot/chat/skills/skillMd.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/windmill-common/src/agent_workload_identity.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/hooks/allow-fileops-in-tmp.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/windmill-runtime-nativets/src/smoke_tests.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ai_evals/adapters/frontend/mockBackend.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/demo-video/cut-waits.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/hooks/allow-fileops-in-tmp.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "benchmarks/pulumi/index.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cli/src/guidance/core.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/hooks/test-hooks.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "backend/windmill-ai/src/ai_providers.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/windmill-api/src/mcp_tools.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "backend/windmill-ai/src/proxy.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "frontend/src/lib/utils_draft_deploy.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "backend/windmill-api/src/approvals.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/hooks/lib-guarded-verb.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/branch-diff-reviewer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "ai_evals/adapters/cli/runtime.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "cli/package.json"
+   ]
+  ],
+  "cobertura": [
+   2866,
+   12184
+  ],
+  "fora": {
+   "testes": [
+    1167,
+    [
+     "backend/tests/fixtures/start_nats.sh",
+     "backend/tests/fixtures/start_mqtt.sh",
+     "backend/tests/fixtures/start_websocket.sh"
+    ]
+   ],
+   "documentação": [
+    872,
+    [
+     "cli/src/commands/docs/docs.ts",
+     "backend/windmill-api/src/docs/corpus.rs",
+     "backend/windmill-api/src/docs/mod.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7154,
+    [
+     "backend/windmill-worker/src/r_executor.rs",
+     "frontend/src/lib/components/workspaceSettings/deployToHubSession.svelte.ts",
+     "backend/windmill-types/src/flows.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "backend/parsers/windmill-sql-datatype-parser-wasm/package-lock.json",
+     ".github/workflows/actions-lock.yml",
+     ".agents/skills/demo-video/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    87,
+    [
+     "integration_tests/ai_agent_tests/test_document.pdf",
+     "frontend/static/icons/hub-script.svg",
+     "frontend/static/icons/inline-script.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "dd8d48a04c374d4451415cd4607b3e632e237e9e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    24,
+    "pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    24,
+    "pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \\"
+   ],
+   [
+    "Envio de dado para fora",
+    "app.py",
+    6704,
+    "\"hint\": \"PUT the raw video bytes to upload_url (e.g. curl -T video.mp4 <upload_url>), \""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "app.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "app.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "free_tools.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "cloud/agent_feedback.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_api_under_load.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "dashboard/seo/pages.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "app.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_mcp_stdio.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dashboard/src/App.jsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "active_speaker.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "app.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dashboard/index.html"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "editor.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "dfec20e32298ed675050329e4a41477024148399",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/lib/crypto-utils.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/edition/self-hosted-runtime-smoke.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/architecture-impact.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/architecture/modules/assistant-run-lifecycle.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

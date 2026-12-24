@@ -1,0 +1,217 @@
+[
+ {
+  "commit": "fcafa0a0e0738c3448e4f3119327cc4fa664c9d9",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/ship/SKILL.md",
+    51,
+    "<U+0060>--no-verify<U+0060>. When the hook fails, fix the cause and commit again."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "marketplace/production-catalog/bundles/pstack/skills/make-bot-ui/SKILL.md",
+    89,
+    "curl -fsSL https://tailscale.com/install.sh | sudo sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "marketplace/production-catalog/bundles/pstack/skills/make-bot-ui/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/auth-api/src/server/contabo-pool-user-data.ts"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "marketplace/production-catalog/bundles/pstack/skills/make-bot-ui/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/ship/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/release-extension-safely/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/merge-as/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/auth-api/src/server/contabo-pool-user-data.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install-server.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/mobile/src/features/servers/components/task-list-row.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/dev-apns-key.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/ipc-input-e2e.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/ci-runners/github-token.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/auth-api/src/lib/near-sign-request.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/signal-deploy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/auth-api/render-content-images.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "apps/slack-app/development/.slack/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/auth-api/src/server/contabo-pool-user-data.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/feedback-github-e2e.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/record-demo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/skills/openpanel/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "marketplace/production-catalog/bundles/pstack/skills/make-bot-ui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/pi-custom-endpoints-subagent-e2e.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/release-mobile-ota/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   6820,
+   14550
+  ],
+  "fora": {
+   "código de terceiros": [
+    183,
+    [
+     "packages/whatsapp/vendor/baileys/WAProto/GenerateStatics.sh",
+     "packages/whatsapp/vendor/baileys/src/Socket/Client/index.ts",
+     "packages/whatsapp/vendor/baileys/types/Socket/Client/index.d.ts"
+    ]
+   ],
+   "traduções": [
+    2230,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/messages/en/team.ts",
+     "packages/i18n/src/messages/en/status/update.ts"
+    ]
+   ],
+   "documentação": [
+    110,
+    [
+     "docs/architecture/agents.md",
+     "docs/store-assets/google-play/README.md",
+     "docs/store-assets/chrome-web-store/README.md"
+    ]
+   ],
+   "testes": [
+    358,
+    [
+     "tools/ui-foundation/fixtures/renderer/components/ui/OptionalPreload.ts",
+     "tools/ui-foundation/fixtures/renderer/components/ui/IndexedPreload.ts",
+     "tools/ui-foundation/fixtures/renderer-clean/components/ui/features/Good.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "apps/mobile/src/app/(app)/settings/app-lock.tsx",
+     "src/renderer/src/features/web-client/web-host-lock.ts",
+     "scripts/cua-driver-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3818,
+    [
+     "apps/auth-api/src/server/host-d1-tables.ts",
+     "src/main/link-auth.ts",
+     "src/backend/agent/agent-folders-tool.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1009,
+    [
+     "packages/ui/src/assets/maker-logos/tencent.svg",
+     "packages/ui/src/assets/crypto-logos/tokens/zec.svg",
+     "packages/ui/src/assets/crypto-logos/chains/ltc.svg"
+    ]
+   ]
+  }
+ }
+]

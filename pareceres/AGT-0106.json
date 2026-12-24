@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "51faf98863adbcdfce8058bd8cf01cc772f4f53f",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/packageMacPkg.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/nodes/trumanMap/src/agentHost.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/saveFile.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/linuxLauncher.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/scripts/macXcrun.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/installer/installLinuxRuntime.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/server/src/utils/ai/cli/index.ts"
+   ]
+  ],
+  "cobertura": [
+   2426,
+   3663
+  ],
+  "fora": {
+   "traduções": [
+    587,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/messageText.ts",
+     "packages/i18n/src/vite.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    545,
+    [
+     "packages/nodes/trumanMap/src/masterObjects/electronicExpansionBatchSeven.ts",
+     "packages/tools/browser/src/host.ts",
+     "packages/nodes/trumanMap/src/masterObjects/furnitureExpansionBatchNine.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    39,
+    [
+     "packages/assets/logo.iconset/icon_16x16.png",
+     "packages/assets/logo.iconset/icon_16x16@2x.png",
+     "packages/assets/logo.iconset/icon_32x32.png"
+    ]
+   ],
+   "documentação": [
+    65,
+    [
+     "docs/images/sponsors/metaso.svg",
+     "docs/readme.md",
+     "docs/images/atomgitLogo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
+ }
+]

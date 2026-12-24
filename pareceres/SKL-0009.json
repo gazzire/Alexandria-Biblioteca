@@ -1,10 +1,10 @@
 [
  {
   "commit": "bca5338f3ebe355b2c99fa9d6012dd661fe83450",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [],
   "riscos": [
    [
@@ -81,6 +81,64 @@
   "cobertura": [
    1191,
    2534
-  ]
+  ],
+  "fora": {
+   "testes": [
+    766,
+    [
+     "archify/modules/code-analysis/test/fixtures/jsx-project/package.json",
+     "archify/modules/code-analysis/test/fixtures/py-basic/app/util/__init__.py",
+     "archify/modules/code-analysis/test/fixtures/py-tasks/app/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    36,
+    [
+     "archify/explainer/vendor/pele/diagrams/venn.js",
+     "archify/explainer/vendor/pele/chunks/RVARI57O.js",
+     "archify/explainer/vendor/pele/diagrams/radar.js"
+    ]
+   ],
+   "documentação": [
+    319,
+    [
+     "docs/assets/site-language.js",
+     "docs/specs/explainer/prototypes/build.mjs",
+     "docs/research/2026-10-23-artifact-reader-baseline/capture-baseline.mjs"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "archify/locales/manifest.json",
+     "archify/examples/locales/fr.partial.json",
+     "archify/locales/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    169,
+    [
+     "archify/story/brand.svg",
+     "experiments/v3-mermaid-validation/output-A-stock/1.png",
+     "experiments/v3-mermaid-validation/screenshots/img-08-weo4.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "archify/modules/code-analysis/extract/rust/Cargo.lock",
+     "archify/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    32,
+    [
+     "benchmarks/ordinary-model-floor/results/2026-07-26-pi-three-models-postfix.json",
+     "benchmarks/code-analysis-go-rust/evidence/go/source.json",
+     "benchmarks/code-analysis-go-rust/evidence/go/zip.json"
+    ]
+   ]
+  }
  }
 ]

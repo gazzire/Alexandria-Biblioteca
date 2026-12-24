@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "ea113097bd14956975129f0008ecccd221d02218",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    5,
+    "RUN npm config set registry https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "uploader/bilibili_uploader/runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "db/createTable.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/upload_to_douyin.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_xiaohongshu_uploader.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_instagram_uploader.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_dayu_article.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/get_bilibili_cookie.py"
+   ]
+  ]
+ }
+]

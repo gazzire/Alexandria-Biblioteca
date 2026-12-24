@@ -80,5 +80,87 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "865ea118445ac0455f96ad2b2af037663e428c1b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "CLAUDE.md",
+    98,
+    "rm -rf ~/.claude/plugins/cache/understand-anything/understand-anything/<VERSION>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/superpowers/plans/2026-03-27-token-reduction-impl.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "understand-anything-plugin/scripts/lib/analysis-runtime.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "understand-anything-plugin/packages/dashboard/src/components/TeamNotes.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/benchmark-efficiency.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "understand-anything-plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "understand-anything-plugin/packages/dashboard/src/utils/edgeAggregation.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "7afc7c1cc96e23992c8f105f960132c657883bb1",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "clink/constants.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "communication_simulator_test.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "run-server.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/getting-started.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "run-server.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_auto_mode.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_docker_security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_alias_target_restrictions.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/http_transport_recorder.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "simulator_tests/test_ollama_custom_url.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "clink/agents/base.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_docker_security.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "simulator_tests/test_precommitworkflow_validation.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "run-server.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "clink/agents/base.py"
+   ]
+  ]
+ }
+]

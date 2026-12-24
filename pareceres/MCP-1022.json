@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "f0ccbbbaef86f7855b8d291baaa82dfb430c6418",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".devcontainer/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "resources/logo.ai"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".devcontainer/pebble-test/certs/localhost/key.pem"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/demo/tables_traffic.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/src/lib/auth/tokenExpiry.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/src/components/LLM/chatService.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "app/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/acme/lib/docker.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "internal/config/write_allowlist.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/src/views/system/plugins/Marketplace.vue"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".devcontainer/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/config/worker_privileges.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "app/src/lib/http/interceptors.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/license/licenses.xz"
+   ]
+  ],
+  "cobertura": [
+   2259,
+   3657
+  ],
+  "fora": {
+   "documentação": [
+    288,
+    [
+     "docs/package.json",
+     "docs/.vitepress/theme/index.ts",
+     "docs/.vitepress/config/index.ts"
+    ]
+   ],
+   "testes": [
+    1064,
+    [
+     "tests/purge_spaces_test.sh",
+     "packaging/unraid/repository/tests/validate.sh",
+     "tests/install_openwrt_test.sh"
+    ]
+   ],
+   "traduções": [
+    20,
+    [
+     "internal/translation/container.go",
+     "internal/translation/plugin.go",
+     "internal/translation/translation.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    21,
+    [
+     "app/public/favicon-32x32.png",
+     "packaging/unraid/repository/icon.svg",
+     "app/src/assets/svg/pulse.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "e2e/bun.lock",
+     "cloudflare/bun.lock",
+     "bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "resources/nginx-ui-logo-design.sketch"
+    ]
+   ]
+  }
+ }
+]

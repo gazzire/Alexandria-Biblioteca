@@ -1,0 +1,165 @@
+[
+ {
+  "commit": "d6807ae6e8942af79716192a095e1c6ed12ded07",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "release/superplane-single-host-tarball/templates/install.sh",
+    88,
+    "(echo >/dev/tcp/127.0.0.1/\"${port}\") >/dev/null 2>&1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "release/superplane-single-host-tarball/templates/install.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pkg/integrations/daytona/sandbox_secrets.go"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    ".agents/skills/ui-copy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "pkg/integrations/honeycomb/honeycomb.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "web_src/src/pages/factories/pages/settings/account-profile-redesign/AccountProfileRedesignState.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "release/superplane-helm-chart/helm/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pkg/integrations/semaphore/integration_secrets.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "web_src/src/lib/webhookRequestExample.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "web_src/src/pages/factories/pages/ReviewRequestSettingsPopup.testHelpers.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "forge/bitbucket/src/frontend/setup.jsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "pkg/integrations/github/common/metadata.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "pkg/integrations/digitalocean/alert_configuration.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pkg/components/runner/fetch_task_attachments.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "release/fleet-manager/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/refine-task-scoring/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pkg/integrations/daytona/sandbox_secrets.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "pkg/integrations/slack/client.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "release/fleet-manager/install.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "release/superplane-cli-npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   5791,
+   11419
+  ],
+  "fora": {
+   "testes": [
+    3370,
+    [
+     "web_src/src/hooks/useRevealAfterPending.spec.ts",
+     "web_src/src/hooks/useCanvasFactoryScope.spec.ts",
+     "release/superplane/verify_prepared_archive_test.sh"
+    ]
+   ],
+   "documentação": [
+    130,
+    [
+     "pkg/docs/generator.go",
+     "docs/components/Customprovider.mdx",
+     "docs/contributing/cursor-cloud.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1999,
+    [
+     "web_src/src/pages/factories/pages/LinearIntakeScopeFields.tsx",
+     "pkg/integrations/grafana/on_alert_firing.go",
+     "web_src/src/pages/factories/pages/work-order-split-run/agentActivitySummary.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    123,
+    [
+     "pkg/components/runner/testdata/media/misleading.mp4",
+     "pkg/components/runner/testdata/media/malformed.mp4",
+     "web_src/src/assets/icons/integrations/vercel.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "package-lock.json",
+     "rbac/rbac_org_policy.csv",
+     "release/cursor-login/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

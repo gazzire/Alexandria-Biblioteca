@@ -444,5 +444,257 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8761c77bcceff50cbb0de88d13b570a4f17c4b2e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".agents/skills/contract-probe/SKILL.md",
+    69,
+    "or ngrok), set <U+0060>N8N_WEBHOOK_URL<U+0060> to the tunnel URL before starting n8n so"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/testmax-n8n-ai/SKILL.md",
+    668,
+    "<U+0060>--permission-mode bypassPermissions<U+0060>. Claude then uses every tool without"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/@n8n/instance-ai/skills/app-builder/SKILL.md",
+    81,
+    "<U+0060>npm install --save-exact --ignore-scripts --no-audit --no-fund --prefer-offline --registry=https://registry.npmjs.org <package><U+0060>"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "packages/quality/environments/containers/package.json",
+    23,
+    "\"stack:helm:clean\": \"docker ps -aq --filter 'label=n8n.helm=true' | xargs -r docker rm -f 2>/dev/null; rm -f ~/.kube/n8n-helm-*.yaml; kubectl config get-context"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "packages/quality/environments/containers/package.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".agents/skills/contract-probe/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/quality/environments/containers/package.json"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/@n8n/instance-ai/skills/app-builder/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/@n8n/node-cli/src/template/templates/declarative/custom/prompts.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/testmax-n8n-ai/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/testmax-n8n-ai/scripts/n8n_api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/docker/base-smoke-check.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/images/n8n/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/plugins/n8n/skills/backend-docs-refresh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".githooks/check-pnpm.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/get-n8n.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/nodes-base/nodes/Venafi/Datacenter/VenafiTlsProtectDatacenterTrigger.node.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/@n8n/utils/src/client-assertion.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/@n8n/instance-ai/scripts/run-eval-lanes.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/@n8n/agents/vitest.integration.setup.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/plugins/n8n/scripts/track-skill-usage.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    ".github/scripts/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/create-instance-ai-eval/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/codespaces/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/@n8n/ai-workflow-builder.ee/src/prompts/agents/responder.prompt.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/quality/environments/containers/package.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/cli/src/modules/log-streaming.ee/destinations/destination-credentials-access.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/@n8n/mcp-browser/src/redaction/token-span.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "packages/@n8n/agents/src/runtime/tools/planner-todos-tool.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/community-pr-readiness-check/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/skills/testmax-n8n-ai/scripts/n8n_api.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cli/src/modules/engine-v2/engine-mtls.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   11399,
+   40360
+  ],
+  "fora": {
+   "documentação": [
+    624,
+    [
+     "packages/@n8n/cli/docs/commands/user.md",
+     "packages/@n8n/cli/docs/commands/tag.md",
+     "packages/@n8n/cli/docs/commands/source-control.md"
+    ]
+   ],
+   "testes": [
+    15596,
+    [
+     "packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-legacy-1.0.0/package.json",
+     "packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-v1-1.0.0/package.json",
+     "packages/quality/testing/playwright/fixtures/community-packages/packages/n8n-nodes-compat-v3-1.0.0/package.json"
+    ]
+   ],
+   "traduções": [
+    46,
+    [
+     "packages/frontend/@n8n/i18n/package.json",
+     "packages/frontend/@n8n/i18n/src/shims.d.ts",
+     "packages/frontend/@n8n/i18n/tsdown.config.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    37,
+    [
+     "packages/modules/apps/backend/src/storage/app-storage-lock.ts",
+     "scripts/experimental/rig/src/env/key-lock.ts",
+     "packages/modules/durable-leases/backend/src/lease-sync-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "packages/nodes-base/nodes/QuickBooks/descriptions/Vendor/VendorAdditionalFieldsOptions.ts",
+     "packages/nodes-base/nodes/QuickBooks/descriptions/Vendor/VendorDescription.ts",
+     "packages/nodes-base/nodes/QuickBooks/__schema__/v1.0.0/vendor/getAll.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11204,
+    [
+     "packages/cli/src/modules/mcp/tools/workflow-builder/data-table-validation.ts",
+     "packages/frontend/editor-ui/src/features/agents/utils/hitlConfiguration.ts",
+     "packages/@n8n/instance-ai/src/tools/orchestration/verification/claim.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1420,
+    [
+     "packages/frontend/@n8n/design-system/src/components/N8nIcon/custom/brand/square--solid-16.svg",
+     "packages/frontend/@n8n/design-system/src/components/N8nIcon/custom/brand/minus--solid-12.svg",
+     "packages/frontend/@n8n/design-system/src/components/N8nIcon/custom/brand/square--solid-12.svg"
+    ]
+   ]
+  }
  }
 ]

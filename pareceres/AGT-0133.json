@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "33ff850594f22d5bb0303c45cc9a5be500c6e039",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/skills/errors-api-e2e/SKILL.md",
+    83,
+    "printf '%s' \"$ROWS\" | curl -s \"$CHURL/?query=$Q\" --data-binary @-"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/skills/errors-api-e2e/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/webapp/app/v3/webhookSetupPromptLegacy.server.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/webapp/app/v3/webhookSetupPromptLegacy.server.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/webapp/upload-sourcemaps.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "hosting/docker/webapp/.env"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/webapp/app/v3/accountsWebhookWorker.server.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/runner/setup.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/errors-api-e2e/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/supervisor/src/workloadManager/ecrAuth.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/webapp/app/components/TimezoneSetter.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/webapp/server.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/webapp/app/components/dashboard-agent/model-markdown.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal-packages/dashboard-agent/src/tool-feedback.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal-packages/webhook-sources/src/registry/supabase.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/build/src/extensions/playwright.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/docs-dashboard-figures/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/webapp/app/v3/services/worker/runNetworkPolicy.server.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal-packages/llm-model-catalog/scripts/research-model.sh"
+   ]
+  ],
+  "cobertura": [
+   4334,
+   9821
+  ],
+  "fora": {
+   "testes": [
+    2877,
+    [
+     "internal-packages/sdk-compat-tests/src/fixtures/cjs-require/package.json",
+     "internal-packages/sdk-compat-tests/src/fixtures/bun/package.json",
+     "packages/cli-v3/e2e/fixtures/build-extensions/fake-prisma/package.json"
+    ]
+   ],
+   "documentação": [
+    916,
+    [
+     "apps/docs/AGENTS.md",
+     "apps/docs/package.json",
+     "apps/docs/content/skill.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1650,
+    [
+     "apps/webapp/app/services/session.server.ts",
+     "packages/trigger-sdk/src/v3/chat-turn-reader.ts",
+     "internal-packages/clickhouse/src/taskRuns.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "docker/scripts/migration-lock.mjs",
+     "hosting/k8s/helm/Chart.lock",
+     "packages/convex/example/pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "apps/webapp/app/assets/images/error-banner-tile@2x.png",
+     "apps/webapp/app/assets/images/tile-in-progress@2x.png",
+     "apps/webapp/public/favicon-admin-prod.svg"
+    ]
+   ]
+  }
+ }
+]

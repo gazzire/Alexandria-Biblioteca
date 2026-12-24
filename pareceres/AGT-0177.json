@@ -1,0 +1,224 @@
+[
+ {
+  "commit": "1fa77e75c0d3c3ff9409efd6cca54e066a0fb975",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "client/e2e/kimi-stream-formatting.cjs",
+    63,
+    "exec(compile(payload[\"bridgeSource\"], \"acp_bridge_baseline.py\", \"exec\"), acp_bridge.__dict__)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "hub-backend/app/services/agent_python_packages.py",
+    216,
+    "execute([*pip, \"install\", \"--no-user\", \"--prefix\", str(venv), \"--index-url\", \"https://pypi.org/simple\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hub-backend/app/services/codex_login_flow.py",
+    71,
+    "source = login_source_home(dict(os.environ))"
+   ],
+   [
+    "Envio de dado para fora",
+    "hub-backend/app/services/im_transport.py",
+    149,
+    "base = \"https://api.telegram.org/bot\" + credentials[\"bot_token\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hub-backend/app/services/codex_login_flow.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "hub-backend/app/services/im_transport.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hub-backend/app/services/managed_agent_network.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "hub-backend/app/services/managed_delivery_context.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "client/e2e/kimi-stream-formatting.cjs"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "hub-backend/app/services/agent_python_packages.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "client/components/panels/panels-skills.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/build/prune-versions.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "hub-backend/build-runner.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "hub-backend/installers/runner-install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "hub-backend/smoke/smoke_gitcreds.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_im_international.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "hub-backend/smoke/smoke_script_tool.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "client/e2e/account-five-http.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_acp_home_isolation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/components/panels/chat-work-intent.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/core/api-work-plugins.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_im_primitives.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "client/build/prune-versions.cjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hub-backend/installers/runner-install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "client/main/access-control/safe-query.js"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "hub-backend/app/services/connector_document_change.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "client/main/cloud-runner-recovery.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "client/e2e/account-history-lifecycle-http.cjs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_agent_python_packages.py"
+   ]
+  ],
+  "cobertura": [
+   2815,
+   5974
+  ],
+  "fora": {
+   "testes": [
+    1574,
+    [
+     "client/e2e/fixtures/launcher-swap-audit.ps1",
+     "client/tests/runner-upgrade-history.test.cjs",
+     "client/tests/runner-upgrade-oversized-history.test.cjs"
+    ]
+   ],
+   "traduções": [
+    77,
+    [
+     "client/core/locales/locale-registry.js",
+     "hub-frontend/src/locales/plugin-locales.js",
+     "hub-frontend/src/locales/org-memory.js"
+    ]
+   ],
+   "código de terceiros": [
+    27,
+    [
+     "client/vendor/markdown/hljs-theme.js",
+     "client/vendor/codemirror/mode/yaml/yaml.js",
+     "client/vendor/codemirror/mode/xml/xml.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1176,
+    [
+     "client/e2e/companion-3d.cjs",
+     "hub-backend/app/api/account_conversations.py",
+     "hub-backend/smoke/smoke_golden_delivery.py"
+    ]
+   ],
+   "documentação": [
+    75,
+    [
+     "docs/README.en.md",
+     "docs/index.en.md",
+     "docs/third-party-notices.en.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    223,
+    [
+     "client/assets/agent-brands/opencode.svg",
+     "client/assets/agent-brands/mcode.svg",
+     "client/assets/connector-brands/elevenlabs.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "client/main/platform-connections/providers/dingtalk/upstream-lock.json",
+     "client/main/platform-connections/providers/wecom/upstream-lock.json",
+     "hub-backend/.smoke-codex-data/local-runs/codex-smoke-ref/events.jsonl"
+    ]
+   ]
+  }
+ }
+]

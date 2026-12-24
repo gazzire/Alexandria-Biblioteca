@@ -1,0 +1,146 @@
+[
+ {
+  "commit": "eb899a7dd0e1c56b51ce31e9440d9bbdf973270f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "integrations/claude-managed-agents/python/ag_ui_claude_managed_agents/agent.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/check-lfs-pointers.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "apps/dojo/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/dojo/src/app/[integrationId]/feature/(v2)/crew_chat/README.mdx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/dojo/scripts/run-dojo-everything.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "integrations/adk-middleware/python/examples/other/complete_setup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integrations/adk-middleware/python/src/ag_ui_adk/adk_agent.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/fork-pr-alert.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/required-checks-areas.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-python-preview.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "integrations/community/spring-ai/java/examples/pom.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "integrations/antigravity/python/src/ag_ui_antigravity/ui_bridge.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "integrations/claude-managed-agents/typescript/src/default-client.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "integrations/agno/python/examples/migrate_v3.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/lint-release-workflows.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "sdks/community/go/example/server/internal/audio/testdata/savior.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/dojo/e2e/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-python-preview.yml"
+   ]
+  ],
+  "cobertura": [
+   3127,
+   6339
+  ],
+  "fora": {
+   "testes": [
+    2873,
+    [
+     "integrations/adk-middleware/python/tests/llmock/package.json",
+     "sdks/dotnet/tests/CrossLanguage.Vitest/package.json",
+     "integrations/adk-middleware/python/tests/run_all_tests.sh"
+    ]
+   ],
+   "documentação": [
+    220,
+    [
+     "docs/package.json",
+     "docs/icons/index.tsx",
+     "docs/logo-alt.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "sdks/community/dart/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+     "sdks/community/dart/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+     "sdks/community/dart/example/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    41,
+    [
+     "sdks/community/rust/crates/ag-ui-core/Cargo.lock",
+     "sdks/community/rust/crates/ag-ui-client/Cargo.lock",
+     "sdks/community/dart/example/macos/Podfile.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "apps/dojo/src/files.json"
+    ]
+   ]
+  }
+ }
+]

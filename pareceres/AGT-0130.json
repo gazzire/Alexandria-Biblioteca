@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "0d4b8715164ab23aed749f29e12d3c7a2db82de9",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/openfang-api/src/routes.rs",
+    2988,
+    "let url = format!(\"https://api.telegram.org/bot{token}/sendMessage\");"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/openfang-kernel/src/config.rs",
+    535,
+    "writeln!(f, \"include = [\\\"/etc/shadow\\\"]\").unwrap();"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "crates/openfang-skills/bundled/sysadmin/SKILL.md",
+    44,
+    "- Avoid running untrusted scripts from the internet without reading them first (<U+0060>curl | bash<U+0060> is risky)."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "crates/openfang-skills/bundled/sysadmin/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/openfang-api/src/routes.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/openfang-runtime/src/host_functions.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/openfang-kernel/src/config.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/openfang-runtime/src/session_repair.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/openfang-api/src/routes.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/openfang-runtime/src/agent_loop.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/openfang-runtime/src/agent_loop.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/openfang-runtime/src/tool_runner.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/openfang-kernel/src/config.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/openfang-api/static/js/api.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "crates/openfang-hands/bundled/clip/HAND.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/openfang-api/static/vendor/alpine.min.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/openfang-api/static/js/pages/settings.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/openfang-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/openfang-api/static/index_body.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/openfang-runtime/src/llm_errors.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/openfang-runtime/src/shell_bleed.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/channel-adapters.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/openfang-runtime/src/drivers/claude_code.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "crates/openfang-skills/bundled/sysadmin/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "sdk/python/setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,216 @@
+[
+ {
+  "commit": "e11adfe4102857b695f41f9b5b876197d81a8422",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "infra/compose/harden-host.sh",
+    166,
+    "\"/etc/shadow identity\""
+   ],
+   [
+    "Envio de dado para fora",
+    "infra/compose/host-alert.py",
+    50,
+    "if not webhook.startswith(\"https://hooks.slack.com/services/\"):"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "infra/sandboxes/supervisor/src/egress-probe.ts",
+    64,
+    "<U+0060>timeout ${PROBE_SECONDS_PER_PORT} bash -c 'exec 3<>/dev/tcp/${gateway}/${port}' 2>/dev/null; [ $? -eq 124 ] || exit ${HOST_REACHABLE}<U+0060>,"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/core/src/node/terminal-server.ts",
+    53,
+    "env, temporary = identity(dict(os.environ, TERM=\"xterm-256color\"))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "infra/sandboxes/supervisor/src/egress-probe.ts"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/core/src/node/terminal-server.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "infra/compose/host-alert.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/adapters/src/tools/curated-skills.prompt.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/main/page-apps/desktop-entry.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/publish-image/mirror.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "infra/sandboxes/computer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "infra/compose/install-images.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/integrations/mcp-app.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/adapters/src/payments/purchase-gate.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "infra/compose/check-image.smoke.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/testkit/src/flows/price-watch/price-watch.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/bots/bot-avatar-file.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/integrations/mcp-device-flow.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr-review-media.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/testkit/src/evals/history-fixtures.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/adapters/src/billing/spending-gate.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "infra/cloud-init/setup-server.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/exact/exact.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/adapters/src/network/proxy-dispatcher.ts"
+   ]
+  ],
+  "cobertura": [
+   4287,
+   9316
+  ],
+  "fora": {
+   "testes": [
+    3087,
+    [
+     "packages/ui-web/src/hooks/use-avatar-gaze.test.ts",
+     "infra/compose/upgrade-postgres.docker-test.sh",
+     "packages/testkit/src/page-browser-bench/fixtures/bench.js"
+    ]
+   ],
+   "traduções": [
+    170,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/catalogs.d.ts",
+     "apps/mobile/lib/i18n/po.d.ts"
+    ]
+   ],
+   "documentação": [
+    147,
+    [
+     "apps/www/src/pages/docs/[...slug].md.ts",
+     "docs/examples/kubernetes/.gitignore",
+     "docs/examples/kubernetes/base/migrate/kustomization.yaml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "packages/adapters/src/locks/advisory-lock.ts",
+     "packages/adapters/src/locks/refresh-lock.ts",
+     "packages/adapters/src/storage/home-cache-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1410,
+    [
+     "packages/adapters/src/providers/computer/instabox/instabox-sandbox.ts",
+     "packages/db/src/messaging/messaging.ts",
+     "apps/mobile/app/mail/index.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    206,
+    [
+     "apps/www/src/components/brand-logos/wayb.svg",
+     "apps/www/src/components/brand-logos/gmail.svg",
+     "apps/www/src/components/provider-logos/openrouter.svg"
+    ]
+   ]
+  }
+ }
+]

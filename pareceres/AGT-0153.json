@@ -1,0 +1,96 @@
+[
+ {
+  "commit": "09a844b6577ec967a1ade1eaa4b23957a06adeec",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/nightly_ollama.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mvnw.cmd"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/nightly_ollama.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "langchain4j-gpu-llama3/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "langchain4j-ollama/src/main/java/dev/langchain4j/model/ollama/EmbeddingRequest.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "langchain4j-ollama/src/main/java/dev/langchain4j/model/ollama/Function.java"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "langchain4j-guardrails/src/main/java/dev/langchain4j/guardrails/PatternBasedPromptInjectionGuardrail.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "langchain4j-guardrails/src/main/java/dev/langchain4j/guardrails/PatternBasedPromptInjectionGuardrail.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/nightly_ollama.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".mvn/wrapper/maven-wrapper.jar"
+   ]
+  ],
+  "cobertura": [
+   2551,
+   5238
+  ],
+  "fora": {
+   "documentação": [
+    259,
+    [
+     "docs/build.sh",
+     "docs/start.bat",
+     "docs/start.sh"
+    ]
+   ],
+   "testes": [
+    2426,
+    [
+     "langchain4j-skills/src/test/resources/skills/test-skill/SKILL.md",
+     "langchain4j-skills/src/test/resources/skills/greeting-user/SKILL.md",
+     "experimental/langchain4j-experimental-skills-shell/src/test/resources/skills/greeting-user/SKILL.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "embeddings/langchain4j-embeddings-all-minilm-l6-v2/src/main/resources/all-minilm-l6-v2-tokenizer.json",
+     "embeddings/langchain4j-embeddings/src/main/resources/bert-tokenizer.json"
+    ]
+   ]
+  }
+ }
+]

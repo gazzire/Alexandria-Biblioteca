@@ -1,0 +1,106 @@
+[
+ {
+  "commit": "263bf621682c51dadcf6efe9a5be1435ee6b9ae3",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "all_agents_tutorials/blog_writer_swarm.ipynb",
+    119,
+    "\"%pip install git+https://github.com/openai/swarm.git\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "all_agents_tutorials/blog_writer_swarm.ipynb"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "all_agents_tutorials/music_compositor_agent_langgraph.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "all_agents_tutorials/Gutenbergs_Sage.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "all_agents_tutorials/Academic_Task_Learning_Agent_LangGraph.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "all_agents_tutorials/gif_animation_generator_langgraph.ipynb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "all_agents_tutorials/EU_Green_Compliance_FAQ_Bot.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "all_agents_tutorials/Gutenbergs_Sage.ipynb"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/notebook-smoke.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "all_agents_tutorials/read_vs_write_cost.ipynb"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "all_agents_tutorials/.DS_Store"
+   ]
+  ],
+  "cobertura": [
+   132,
+   198
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "tests/test_trace_based_agent_evaluation.py",
+     "tests/test_hitl_approval_agent.py",
+     "tests/test_validate_notebook.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "data/project_manager_assistant/team.csv",
+     "data/cat_codes_descriptions.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    58,
+    [
+     "images/subscribe-button.svg",
+     "images/free-module-button.svg",
+     "images/human-in-the-loop-approval-agent.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "all_agents_tutorials/business_meme_generator.ipynb",
+     "all_agents_tutorials/data/vdb_relationships.json",
+     "all_agents_tutorials/data/vdb_entities.json"
+    ]
+   ]
+  }
+ }
+]

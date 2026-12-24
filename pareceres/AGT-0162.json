@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "0f6ac0627d155add661c7adfadac7ecd35f2092e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/sync-untrusted-input.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/before-after-demo.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/github-triage.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "scripts/github-triage.test.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/append-run-log.test.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/loop-context/test/budget-runtime.test.mjs"
+   ]
+  ]
+ }
+]

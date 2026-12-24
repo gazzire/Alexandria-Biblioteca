@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "e2d772072efadbe41d2946d97d79be55532dbab5",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/scripts/wait-for-it.sh",
+    39,
+    "(echo -n > /dev/tcp/$WAITFORIT_HOST/$WAITFORIT_PORT) >/dev/null 2>&1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/scripts/wait-for-it.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/cli/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/server/model/prompts/build_whole_file.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "app/server/model/prompts/apply_exec.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/cli/lib/model_credentials.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "app/server/model/client.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/cli/install.sh"
+   ]
+  ]
+ }
+]

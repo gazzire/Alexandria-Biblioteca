@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "2a4afa9e98501e91ea8c26fa34fbe4933f1cc6dd",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/core/src/node/shell-environment.ts",
+    283,
+    "return ['-Login', '-Command', <U+0060>& '${executable.replace(/'/g, \"''\")}' -p '''${mark}'' + JSON.stringify(process.env) + ''${mark}'''<U+0060>];"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/core/src/node/shell-environment.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/core/src/node/shell-environment.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "packages/task/src/node/process/process-task-runner.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/ai-ide/src/browser/app-tester-prompt-template.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dev-packages/application-manager/src/rebuild.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/ai-ide/src/browser/app-tester-prompt-template.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dev-packages/request/src/common-request-service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/ai-chatgpt/src/node/chatgpt-auth-service-impl.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dev-packages/application-manager/src/application-package-manager.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/ai-chat-ui/src/browser/chat-response-renderer/mermaid-rendering.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/remote/src/electron-node/ssh/ssh-identity-file-collector.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/dev-container/src/electron-node/devcontainer-contributions/main-container-creation-contributions.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/monaco/src/browser/textmate/monaco-theme-registry.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/ai-terminal/src/common/shell-command-preferences.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/ai-mcp/src/node/mcp-server.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/ai-claude-code/src/browser/claude-code-chat-agent.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3185,
+   4687
+  ],
+  "fora": {
+   "testes": [
+    873,
+    [
+     "examples/playwright/src/tests/resources/notebook-files/.theia/settings.json",
+     "packages/test/package.json",
+     "packages/process/src/common/tests/$weird(),file=name.js"
+    ]
+   ],
+   "traduções": [
+    26,
+    [
+     "packages/core/src/common/i18n/localization-server.ts",
+     "packages/core/src/browser/i18n/i18n-frontend-module.ts",
+     "packages/core/src/browser-only/i18n/i18n-frontend-only-module.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    498,
+    [
+     "packages/debug/src/browser/debug-frontend-application-contribution.ts",
+     "packages/core/src/browser/shell/tab-bars.ts",
+     "packages/plugin-ext/src/plugin/plugin-context.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    72,
+    [
+     "packages/core/src/browser/icons/expand.svg",
+     "packages/core/src/browser/icons/collapse.svg",
+     "packages/core/src/browser/icons/circle-bright.svg"
+    ]
+   ],
+   "documentação": [
+    32,
+    [
+     "doc/code-organization.md",
+     "doc/Testing.md",
+     "doc/lockfile-maintenance.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

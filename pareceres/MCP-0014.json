@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "127f4da7aaad8a5eceee98b28a82f7387d22cb4f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/ida_pro_mcp/ida_mcp/api_python.py",
+    177,
+    "compile(exec_tree, \"<string>\", \"exec\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/ida_pro_mcp/ida_mcp/api_python.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/ida_pro_mcp/ida_mcp/discovery.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/ida_pro_mcp/ida_mcp/discovery.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_mcp_spec_truncation.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_mcp_spec_http_e2e.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/stress_search_cancellation.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/crackme03.elf"
+   ]
+  ]
+ }
+]

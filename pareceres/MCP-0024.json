@@ -1,0 +1,187 @@
+[
+ {
+  "commit": "5ec2f2da85e57fd1c1a59f7cdff63028bd965caa",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/aws-serverless-mcp-server/awslabs/aws_serverless_mcp_server/tools/guidance/get_iac_guidance.py",
+    402,
+    "\"Install the AWS CDK CLI: 'npm install -g aws-cdk'. https://docs.aws.amazon.com/cdk/v2/guide/getting-started.html\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/aws-transform-mcp-server/awslabs/aws_transform_mcp_server/consts.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/aws-serverless-mcp-server/awslabs/aws_serverless_mcp_server/tools/guidance/get_iac_guidance.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/amazon-bedrock-agentcore-mcp-server/awslabs/amazon_bedrock_agentcore_mcp_server/tools/identity/oauth2_providers.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/amazon-keyspaces-mcp-server/awslabs/amazon_keyspaces_mcp_server/client.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/aws-api-mcp-upgrade-version.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "src/aws-healthomics-mcp-server/MCP_INSPECTOR_SETUP.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/trivy.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/dynamodb-mcp-server/awslabs/dynamodb_mcp_server/model_validation_utils.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/aws-healthomics-mcp-server/awslabs/aws_healthomics_mcp_server/utils/local_file_access.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/aws-healthomics-mcp-server/integration/deploy/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/verify_package_name.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "samples/mcp-integration-with-kb/user_interfaces/chat_bedrock_st.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/aurora-dsql-mcp-server/awslabs/aurora_dsql_mcp_server/server.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/aurora-dsql-mcp-server/awslabs/aurora_dsql_mcp_server/mutable_sql_detector.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/amazon-qbusiness-anonymous-mcp-server/awslabs/amazon_qbusiness_anonymous_mcp_server/server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/aws-healthomics-mcp-server/awslabs/aws_healthomics_mcp_server/utils/path_utils.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/aws-healthomics-mcp-server/awslabs/aws_healthomics_mcp_server/utils/aws_utils.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/aws-healthomics-mcp-server/awslabs/aws_healthomics_mcp_server/middleware.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/billing-cost-management-mcp-server/awslabs/billing_cost_management_mcp_server/utilities/sql_utils.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/aws-iot-sitewise-mcp-server/awslabs/aws_iot_sitewise_mcp_server/validation.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/aws-healthomics-mcp-server/integration/harness_tests/test_default_selection_smoke.py"
+   ]
+  ],
+  "cobertura": [
+   2129,
+   3953
+  ],
+  "fora": {
+   "testes": [
+    1555,
+    [
+     "src/ecs-mcp-server/tests/integ/mcp-inspector/scenarios/02_test_knowledge_proxy_tools/01_create.sh",
+     "src/ecs-mcp-server/tests/llm_testing/scenarios/01_cloudformation_failure/05_cleanup.sh",
+     "src/ecs-mcp-server/tests/llm_testing/scenarios/01_cloudformation_failure/01_create.sh"
+    ]
+   ],
+   "documentação": [
+    117,
+    [
+     "docusaurus/docs/servers/finch-mcp-server.md",
+     "docusaurus/docs/servers/iam-mcp-server.md",
+     "docusaurus/docs/servers/ecs-mcp-server.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "docusaurus/static/assets/icons/activity.svg",
+     "docusaurus/static/assets/icons/zap.svg",
+     "docusaurus/static/assets/icons/dollar-sign.svg"
+    ]
+   ],
+   "traduções": [
+    71,
+    [
+     "docusaurus/i18n/ja/docusaurus-theme-classic/navbar.json",
+     "docusaurus/i18n/ja/docusaurus-theme-classic/footer.json",
+     "docusaurus/i18n/ja/docusaurus-plugin-content-docs/current/samples/index.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    63,
+    [
+     "src/mcp-lambda-handler/uv.lock",
+     "src/well-architected-security-mcp-server/uv.lock",
+     "src/amazon-keyspaces-mcp-server/uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "src/cloudwatch-mcp-server/awslabs/cloudwatch_mcp_server/cloudwatch_metrics/data/metric_metadata.json",
+     "src/aws-api-mcp-server/awslabs/aws_api_mcp_server/core/data/api_metadata.json"
+    ]
+   ]
+  }
+ }
+]

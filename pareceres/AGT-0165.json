@@ -1,0 +1,184 @@
+[
+ {
+  "commit": "00e7c47bb608d8c17da31db890967ae604c9d201",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "server/src/coding/args/risk.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/src/seed_mirror.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/measure-cli/on_windows.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agents/common/run_js_tests.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "hitl/src/rules.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "server/src/coding/mcp_render_tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/src/coding/args/risk.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "server/src/coding/args/mask/text.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agents/coding/src/sandbox/local.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/a2a-discovery-e2e/run.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agents/crewai/src/agent.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/assistant-agent/main.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/harness-video/video_kit.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/src/admin/routes.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/measure-cli/on_windows.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "server/src/coding/args/risk.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "server/src/coding/modes/scope.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "server/src/coding/diff_surfaces_tests.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "ui/scripts/record-live.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "server/examples/common/mod.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/measure-cli.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/measure-cli/on_windows.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cli/src/commands/session.rs"
+   ]
+  ],
+  "cobertura": [
+   2085,
+   3307
+  ],
+  "fora": {
+   "testes": [
+    699,
+    [
+     "server/tests/fixtures/mcp-echo-server/pyproject.toml",
+     "server/tests/fixtures/mcp-echo-server/Dockerfile",
+     "ui/shared/features/src/agents/logic.test.ts"
+    ]
+   ],
+   "documentação": [
+    30,
+    [
+     "agents/docs/Dockerfile",
+     "agents/docs/src/telemetry.rs",
+     "agents/docs/src/mcp.rs"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "agents/coding/vendor/coding-policy/src/lib.rs",
+     "agents/coding/vendor/coding-policy/Cargo.toml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    484,
+    [
+     "server/src/coding/args/tests.rs",
+     "server/src/observability/savings.rs",
+     "github/src/service.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "ui/shared/ui/public/mark-nasiko.svg",
+     "ui/shared/features/src/chat/components/__screenshots__/parallel-running.png",
+     "ui/shared/features/src/chat/components/__screenshots__/parallel-done.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Cargo.lock",
+     "ui/pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,285 @@
+[
+ {
+  "commit": "5f4f620c9ea055bedce7d7681337fe4992e4fb82",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    239,
+    "**Git hooks (required for local commits):** after cloning, run **<U+0060>make install-hooks<U+0060>** once. That sets <U+0060>core.hooksPath=.githooks<U+0060> s"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "fnos/native/cmd/main",
+    37,
+    "(exec 3<>/dev/tcp/127.0.0.1/\"$PORT\") 2>/dev/null && return 0"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/install-octop.sh",
+    224,
+    "die \"Failed to install uv. Run manually: pip3 install uv -i https://mirrors.cloud.tencent.com/pypi/simple\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/install-octop.sh",
+    305,
+    "--index-url https://pypi.org/simple"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "src/octop/infra/agents/experts/supplements/octop-assistant/SKILL.md",
+    131,
+    "curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/octop/infra/agents/subagents/library/zh/engineering/engineering-feishu-integration-developer.md",
+    147,
+    "- 部署到公开可访问环境(或用于本地开发使用 ngrok 等隧道工具)"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/octop/infra/control/desktop/setup.py",
+    860,
+    "rm -f /etc/systemd/system/octop-desktop-xvnc.service \\\\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "fnos/native/cmd/main"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/octop/infra/control/desktop/setup.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "src/octop/infra/agents/experts/supplements/octop-assistant/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/octop/infra/agents/subagents/library/zh/engineering/engineering-feishu-integration-developer.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/octop/infra/agents/plugins/bundled/tailscale/skills/tailscale-reachability/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/install-octop.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/octop/infra/db/repos/sessions.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/octop/infra/agents/subagents/library/en/engineering/engineering-prompt-engineer.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/install-octop.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/upload-release-cos.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/src/build/linux-after-install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "scripts/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dashboard/src/pages/Agent/ACP/constants.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-octop.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/octop/infra/agents/subagents/library/zh/game-development/roblox-avatar-creator.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/helm-publish.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/octop/infra/git/target.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/restrict-pr-authors.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dashboard/src/api/modules/acp.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/portable/bundle_open_computer_use.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/octop/api/routers/decision.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/octop/infra/agents/experts/library/tencent-cvm-ops/skills/cvm-ai-doctor/references/cvm-self-diagnosis-repair.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/octop/infra/agents/plugins/bundled/tailscale/skills/tailscale-reachability/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/octop/infra/auth/ldap/client.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/octop/infra/agents/memory/sqlite_storage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/docker/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "src/octop/infra/agents/subagents/library/en/paid-media/paid-media-auditor.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/octop/api/routers/terminal.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/octop/api/routers/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2646,
+   4364
+  ],
+  "fora": {
+   "testes": [
+    1193,
+    [
+     "tests/support/fixtures/general-assistant/skills/stock-info/SKILL.md",
+     "dashboard/src/pages/Chat/hooks/turnStatusGate.test.ts",
+     "dashboard/src/pages/Chat/hooks/frameThread.test.ts"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "src/octop/i18n/domains/tls.py",
+     "src/octop/i18n/domains/errors.py",
+     "src/octop/i18n/domains/slash.py"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "scripts/fnos/vendor/storage_errors.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    227,
+    [
+     "dashboard/src/assets/window-controls/minimize.svg",
+     "dashboard/src/assets/window-controls/maximize.svg",
+     "dashboard/src/assets/connectors/weknora.svg"
+    ]
+   ],
+   "documentação": [
+    74,
+    [
+     "docs/plugin-channels.md",
+     "docs/agent-call-agent.md",
+     "docs/agent-delegation.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    203,
+    [
+     "src/octop/infra/agents/subagents/library/zh/marketing/marketing-aeo-foundations.md",
+     "src/octop/infra/agents/subagents/library/zh/specialized/specialized-civil-engineer.md",
+     "src/octop/infra/agents/subagents/library/en/engineering/engineering-data-engineer.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "desktop/src/pnpm-lock.yaml",
+     "dashboard/package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

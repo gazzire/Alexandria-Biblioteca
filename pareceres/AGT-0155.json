@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "8b913f57952cf759a00b0fae7899c87d0ab223d4",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent_s4/builder_sandbox.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent_s4/driver.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/windows/AgentS.Core.Tests/HarnessTests.cs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "agent_s4/eval/osworld.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "app/windows/scripts/guest-tools/install-harnesses.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "osworld_setup/s4/tests/unit/test_prime_agent_source.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "osworld_setup/s4/tests/unit/test_network_guard.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent_s4/harness/opencode/evaluator.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "osworld_setup/s4/tests/unit/test_builder_landlock.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent_s4/scienceboard_synthetic_runtime.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent_s4/synthetic_tasks.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent_s4/builder_sandbox.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "app/macos/Sources/AgentSCore/GuestDiskSpace.swift"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "app/macos/Tests/AgentSCoreTests/GuestDiskSpaceTests.swift"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/macos/Resources/AgentS.entitlements"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agent_s4/harness/prime/builder.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/macos/Sources/AgentS/VM/GuestFiles.swift"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "osworld_setup/s4/scripts/eval/run_osworld_v2_qwen_synthetic_30_15.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agent_s4/db.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent_s4/eval/osworld.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent_s4/harness/builder_common.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "app/macos/Sources/AgentSCore/Box.swift"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "app/macos/Tests/AgentSCoreTests/ClaudeAccountTests.swift"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/macos/Resources/AppIcon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,214 @@
+[
+ {
+  "commit": "5d9e1294f59d58e8f037072fff5501885380101c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "surfsense_local/backend/modules/agent/tool_endpoint/script_check.py",
+    87,
+    "compile(script, \"script.py\", \"exec\", dont_inherit=True)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py",
+    56,
+    "return cls(Path.home(), dict(os.environ), sys.platform)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "surfsense_local/backend/modules/agent/tool_endpoint/script_check.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "surfsense_local/backend/scripts/chat_eval/cases.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/release-local.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-opencv.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "surfsense_local/packaging/channels/scoop.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-local.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/fastapi"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.ar.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "surfsense_local/frontend/src/features/models/remote/connections/claude/container-command.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/license/job_packs/verify.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/plugins/proprietary/youtube/innertube.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "surfsense_local/backend/modules/llm/hardware/probe_subprocess.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/license/job_packs/signature.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/tdd/mocking.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/plugins/bundles/core/cli/surfsense_plugin_cli/dependencies/rewrite_and_pin.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "backend/plugins/bundles/example/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "surfsense_local/frontend/docx-snapshot.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "surfsense_local/backend/modules/agent/skills/surfsense-revisions/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/mailer/smtp.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "surfsense_local/backend/alembic/versions/0016_local_audio_provider.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-audiocpp.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/shadcn/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plans/community-local/seo/data/b2b-oct/clickstream-08-1.json.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "surfsense_local/electron/package.json"
+   ]
+  ],
+  "cobertura": [
+   3793,
+   5863
+  ],
+  "fora": {
+   "testes": [
+    1437,
+    [
+     "surfsense_local/frontend/src/hooks/use-stable-callback.test.ts",
+     "surfsense_local/frontend/src/hooks/use-debounced-value.test.ts",
+     "backend/license/tests/__init__.py"
+    ]
+   ],
+   "traduções": [
+    22,
+    [
+     "surfsense_local/frontend/src/i18n/message-ids.d.ts",
+     "surfsense_local/frontend/src/i18n/locale.ts",
+     "surfsense_local/frontend/src/i18n/locale-source.ts"
+    ]
+   ],
+   "documentação": [
+    386,
+    [
+     "www/app/docs/layout.tsx",
+     "www/app/llms.mdx/docs/[[...slug]]/route.ts",
+     "www/features/docs/docs-llms.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "surfsense_local/frontend/src/features/jobs/license-lock.ts",
+     "surfsense_local/headless/pnpm-lock.yaml",
+     "skills-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    196,
+    [
+     "backend/plugins/registry/icons/notion.svg",
+     "www/static-hosts/public/icons/notion.svg",
+     "www/public/logos/vng.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "plans/community-local/seo/data/keyword-ideas-questions.json",
+     "www/scripts/guides/demo-documents/files/Spoken question.wav",
+     "plans/community-local/seo/data/ranked-openwebui.json"
+    ]
+   ]
+  }
+ }
+]

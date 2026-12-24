@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "09a097deb995baa66467bf044d21b62c1f9a0eef",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/mcp-typescript-sdk-upgrade-to-v2/references/packaging-runtime.md",
+    94,
+    "(<U+0060>npm install --registry=https://registry.npmjs.org/<U+0060> or the equivalent <U+0060>.npmrc<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/mcp-typescript-sdk-upgrade-to-v2/references/packaging-runtime.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/client/src/client/authErrors.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "test/conformance/scripts/run-server-conformance.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/codemod/src/utils/detectFormatter.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/codemod/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/client/test/ext/skills/read.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/client/test/client/authExtensions.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/cli-client/test/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/core-internal/src/ext/events/webhookSignature.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/bearer-auth-web/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/guides/serving/stdio.examples.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "examples/cli-client/host/host.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/client/src/client/auth.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/client/test/client/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/client/src/client/stdio.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

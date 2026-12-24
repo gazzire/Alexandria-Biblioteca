@@ -1,0 +1,205 @@
+[
+ {
+  "commit": "26b3103997da136486f0ccf9d92923daab350e1f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/x/apps/main/src/main.ts",
+    174,
+    "['-l', '-c', <U+0060>node -p \"JSON.stringify(process.env)\"<U+0060>],"
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/x/packages/core/src/channels/transports/telegram.ts",
+    78,
+    "const res = await fetch(<U+0060>https://api.telegram.org/bot${this.opts.botToken}/${method}<U+0060>, {"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/x/packages/core/src/code-mode/status.ts",
+    92,
+    "<U+0060>security find-generic-password -s \"Claude Code-credentials\" -w<U+0060>,"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/x/packages/core/src/terminal/terminal.ts",
+    88,
+    "proc = pty.spawn(file, args, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/x/packages/core/src/terminal/terminal.ts"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/x/apps/main/src/main.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/x/packages/core/src/channels/transports/telegram.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/x/apps/main/src/main.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/x/packages/core/src/code-mode/status.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/x/packages/core/src/knowledge/note_creation.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/x/apps/main/src/ipc.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/harbor/images/hermes-maritime/shim.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "apps/x/packages/core/src/application/lib/command-executor.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "apps/x/CODE_MODE_ENGINES_PLAN.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/x/apps/renderer/src/lib/emoji-data.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/harbor/images/hermes-maritime/shim.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "apps/harbor/images/hermes-maritime/test_shim.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/harbor/packages/server/src/core/agents.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/harbor/packages/protocol/src/api.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "apps/x/apps/renderer/src/components/spaces/link-gate.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/harbor/images/hermes-maritime/shim.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/x/packages/core/src/security/auto-permission-classifier.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "apps/x/apps/main/src/login_item.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/x/packages/core/src/todo/planner-memory.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/x/packages/core/src/runtime/assembly/copilot/instructions.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/x/apps/renderer/src/hooks/use-profile-image.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/electron-build.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/harbor/packages/server/src/connectors/maritime/runtimes.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "apps/x/packages/shared/src/code-mode.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/x/.pnpm-store/v11/index.db"
+   ]
+  ],
+  "cobertura": [
+   1947,
+   2855
+  ],
+  "fora": {
+   "testes": [
+    720,
+    [
+     "apps/x/apps/renderer/src/hooks/use-space-invocations.test.ts",
+     "apps/x/apps/renderer/src/hooks/use-spaces-feed.test.ts",
+     "apps/x/apps/renderer/src/hooks/use-space-boards.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "apps/x/packages/core/src/knowledge/file-lock.ts",
+     "apps/x/packages/core/src/migrations/runs/__fixtures__/knowledge-single-turn.jsonl",
+     "apps/harbor/packages/protocol/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    164,
+    [
+     "apps/x/apps/mobile/assets/images/tabIcons/explore.png",
+     "apps/x/apps/mobile/assets/images/tabIcons/home.png",
+     "apps/x/apps/mobile/assets/images/tabIcons/home@2x.png"
+    ]
+   ],
+   "documentação": [
+    16,
+    [
+     "apps/x/docs/apps-registry/schema/registry-record.schema.json",
+     "docs/assistant-bottom-tabs.md",
+     "apps/x/docs/publishing-apps.md"
+    ]
+   ]
+  }
+ }
+]

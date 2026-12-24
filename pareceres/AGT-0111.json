@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "a6e59ea93a6e7fda0641fa7e83abe106f5721b19",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".agents/skills/verify-yaml-deployment/features/openclaw-dashboard.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/release/windows-installer/e2e.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verify-fabric-boundary/features/native-interfaces.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/get-started/install.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/get-started/first-deployment.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tools/release/curl-installer/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/bundle-platform.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/nemoclaw-provider/src/gateway/runtime.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/nemoclaw-sdk/tests/config.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-limit.yaml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/resources/limits.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/verify-fabric-boundary/references/hermes-bundled-plugin.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/e2e/brev-v1-startup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/nemoclaw-v0-migration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/nemoclaw-sdk/src/kubernetes/mod.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "crates/nemoclaw-e2e/tests/e2e/hcl_live.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/verify-yaml-deployment/features/deploy-and-answer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/nemoclaw-onboarding/src/tui/text.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tools/release/windows-installer/artwork/banner.bmp"
+   ]
+  ]
+ }
+]

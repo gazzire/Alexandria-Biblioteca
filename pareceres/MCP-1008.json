@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "528341bdd3b0a60b68823050865b18243e6c49ac",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/mcp/client/client.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/actions/conformance/run-server.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/mcpserver/desktop.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs_site/__main__.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mcp/shared/path_security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/mcp/cli/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docs_src/resources/tutorial003.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/clients/simple-chatbot/mcp_simple_chatbot/main.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs_site/__main__.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/docs/test_translations.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/whats-new.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/client/oauth/test_user_auth.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "docs_src/oauth_many_users/tutorial003.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp/cli/cli.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/clients/simple-chatbot/mcp_simple_chatbot/test.db"
+   ]
+  ]
+ }
+]

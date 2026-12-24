@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "d514bd712f78d0d6d06e433943a708991141a1ce",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "libraries/python/mcp_use/client/code_executor.py",
+    128,
+    "compiled_wrapped = compile(wrapped_code, \"<agent_code>\", \"exec\")"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "libraries/python/mcp_use/server/utils/utils.py",
+    19,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "libraries/python/mcp_use/server/utils/utils.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/openapi-to-mcp/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "libraries/python/mcp_use/client/code_executor.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "libraries/python/mcp_use/client/auth/oauth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/bump-mcp-use-reusable.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/v1/typescript/server/deployment/google.mdx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "libraries/typescript/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libraries/python/tests/unit/test_code_executor.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "libraries/typescript/packages/client/examples/run-with-demo-servers.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "libraries/python/tests/unit/test_sandbox_connector.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/typescript/excalidraw/views/excalidraw/pencil-audio.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/typescript/excalidraw/src/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release-notes.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "libraries/typescript/packages/server/src/openapi/types.ts"
+   ]
+  ]
+ }
+]

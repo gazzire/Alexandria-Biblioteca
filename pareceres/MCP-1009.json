@@ -1,0 +1,178 @@
+[
+ {
+  "commit": "7da0955241dcafac3312f1b8df1ea330a3481b9e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/services/packaging_runtime.py",
+    508,
+    "command += [\"--index-url\", index_url]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/services/packaging_runtime.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/core/asr_catalog.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/desktop-build.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install_tauri_cli.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/desktop-build.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/Dockerfile.dev"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/assets/templates/_shared/ac-template-sdk.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/services/studio/chromium_sandbox.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/promote-release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/services/ytdlp_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/core/asr_catalog.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/core/image_providers_parts/ocr.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/api/v1/studio_routes/editor_export.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/services/studio/chromium_sandbox.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/winqa/run_winqa.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/core/project_enum_migration.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/api/v1/youtube.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "frontend/src/assets/editing-style/cinema.preview.webm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   1971,
+   3740
+  ],
+  "fora": {
+   "testes": [
+    813,
+    [
+     "scripts/tests/test_prepare_windows_python_crt.ps1",
+     "backend/tests/__init__.py",
+     "backend/tests/test_desktop_skips_celery.py"
+    ]
+   ],
+   "traduções": [
+    23,
+    [
+     "frontend/src/i18n/language.ts",
+     "frontend/src/i18n/index.ts",
+     "frontend/src/i18n/locales/zh.json"
+    ]
+   ],
+   "documentação": [
+    270,
+    [
+     "docs/design/outro-v5/render.py",
+     "docs/research/2026-10-what-drives-views/README.md",
+     "docs/analytics/ux_notify.sql"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    628,
+    [
+     "frontend/src/assets/providers/vercel.svg",
+     "frontend/src/assets/replay-sources/kick.svg",
+     "src-tauri/icons/icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packaging/services/diagnostics-api/package-lock.json",
+     "src-tauri/Cargo.lock",
+     "frontend/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    32,
+    [
+     "templates-catalog/court_vision/preview/preview.webm",
+     "templates-catalog/modular_score/preview/preview.webm",
+     "backend/assets/fonts/preview/faces.css"
+    ]
+   ]
+  }
+ }
+]

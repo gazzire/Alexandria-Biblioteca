@@ -1,0 +1,166 @@
+[
+ {
+  "commit": "6fc5431f59e40b7f9b44b6cfac2749a4bff32348",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "packages/benchclub/cloud/probe.py",
+    224,
+    "\" 'outside': try_(lambda: socket.create_connection(('1.1.1.1', 443), timeout=3).close()),\\n\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "runtime/api-server/src/terminal-session-manager.ts",
+    292,
+    "ptyProcess = (this.options.spawnImpl ?? pty.spawn)(invocation.command, invocation.args, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "runtime/api-server/src/terminal-session-manager.ts"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "packages/benchclub/cloud/probe.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/benchclub/cloud/runpod_spike.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/electron/bench-window.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/benchclub/src/benchclub/engine/holaeval.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/benchclub/src/benchclub/bench.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/electron/bench-links.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/electron-builder.config.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "runtime/api-server/src/ssrf-guard.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "runtime/harnesses/src/embedded-skills/skill-installer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/benchclub/cloud/runpod_spike.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/desktop/electron/browser-pane/import-chrome-profile.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "apps/desktop/src/lib/useIntegrationBinding.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "runtime/harness-host/src/claude-code.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/electron/blank-templates/blank.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "runtime/harness-host/package.json"
+   ]
+  ],
+  "cobertura": [
+   1492,
+   2224
+  ],
+  "fora": {
+   "documentação": [
+    194,
+    [
+     "apps/docs/package.json",
+     "apps/docs/app/lib/cn.ts",
+     "apps/docs/app/lib/og.ts"
+    ]
+   ],
+   "testes": [
+    499,
+    [
+     "packages/benchclub/src/benchclub/engine/packs/suite-coding-1.0/calc-power/repo/tests/__init__.py",
+     "packages/benchclub/src/benchclub/engine/packs/suite-coding-1.0/checkout-bug/repo/tests/__init__.py",
+     "packages/benchclub/src/benchclub/engine/packs/suite-coding-1.0/csv-export/repo/tests/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "apps/desktop/electron/blank-templates/blank.png",
+     "apps/desktop/src/assets/providers/glm.svg",
+     "apps/desktop/src/assets/providers/mistral.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
+ }
+]

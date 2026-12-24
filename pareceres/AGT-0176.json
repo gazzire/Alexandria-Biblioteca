@@ -1,0 +1,323 @@
+[
+ {
+  "commit": "b40552c8261fb07c12d73d359ea64d85b977cd84",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/praisonai-agents/praisonaiagents/sandbox/config.py",
+    35,
+    "\"/etc/passwd\", \"/etc/shadow\", \"~/.ssh\", \"~/.aws\", \"~/.config\""
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/praisonai-agents/scratch/legacy-root/check_syntax.py",
+    11,
+    "compile(content, filename, 'exec')"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/praisonai-bot/praisonai_bot/scheduler/_standalone_sender.py",
+    241,
+    "url = f\"https://api.telegram.org/bot{token}/sendMessage\""
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "src/praisonai-code/praisonai_code/cli/commands/setup.py",
+    69,
+    "no_verify: bool = typer.Option(False, \"--no-verify\", help=\"Skip the post-setup smoke test (offline/CI)\"),"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/praisonai-train/praisonai_train/preflight.py",
+    431,
+    "f\"--force-reinstall torch --index-url https://download.pytorch.org/whl/cu128. \""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/praisonai/praisonai/integrations/base.py",
+    409,
+    "return dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/praisonai/praisonai/integrations/base.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/praisonai-bot/praisonai_bot/scheduler/_standalone_sender.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/praisonai-train/praisonai_train/cli/commands/remote.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/praisonai-agents/praisonaiagents/sandbox/config.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/praisonai-agents/praisonaiagents/bots/silence.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/praisonai-agents/scratch/legacy-root/check_syntax.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "src/praisonai-code/praisonai_code/cli/commands/setup.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/praisonai-train/praisonai_train/preflight.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/python/managed-agents/provider/runtime_modal.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/claude-owner.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/praisonai-code/praisonai_code/cli/features/interactive_test_harness.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/praisonai/praisonai/code/tools/execute_command.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/python/cli/sandbox_execution_example.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/praisonai-code/praisonai_code/cli/features/interactive_test_harness.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/praisonai-desktop/src-tauri/crates/praisonai-computer-core/src/macos/keyboard.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/praisonai/benchmarks/suite/rust/praisonai_harness/src/main.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/praisonai-desktop/engine/test_settings_redaction.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/python/sandlock_security_demo.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/async_runs/cancel.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/praisonai-code/praisonai_code/cli/utils/detached.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/cookbooks/rea_mcp/rea_analyst.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/praisonai-agents/praisonaiagents/agent/_image_result.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/async_runs/sdk_submit_poll_result.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release-gate.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/praisonai-bot/praisonai_bot/bots/media.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/praisonai-bot/praisonai_bot/daemon/launchd.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/praisonai-train/praisonai_train/cli/commands/remote.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/praisonai-agents/praisonaiagents/agent/execution_location.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/python/sandbox_remote.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/praisonai-ts/src/observability/adapters/external/langsmith.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/praisonai-bot/praisonai_bot/bots/_http_approval.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/python/security_example.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/managed-agents/persistence/clickhouse_managed.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/python/managed-agents/provider/local_advanced.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/praisonai-agents/praisonaiagents/session/provenance.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/praisonai/praisonai/scheduler/run_policy.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/python/security_example.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/python/cli/sandbox_execution_example.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/performance/run_all_examples.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/praisonai-browser/praisonai_browser/cli/commands/browser.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/praisonai-code/praisonai_code/cli/commands/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "src/praisonai-train/praisonai_train/setup/setup_conda_env.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "examples/package_manager/package_manager_example.py"
+   ]
+  ],
+  "cobertura": [
+   3553,
+   8407
+  ],
+  "fora": {
+   "testes": [
+    3477,
+    [
+     "src/praisonai-agents/tests/unit/agents/__init__.py",
+     "src/praisonai-agents/tests/unit/hooks/__init__.py",
+     "src/praisonai/tests/fixtures/ai_code_editor_fixture/pyproject.toml"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "src/praisonai-mobile/ui/src/i18n/plural.ts",
+     "src/praisonai-mobile/ui/src/i18n/segment.ts",
+     "src/praisonai-mobile/ui/src/i18n/bundle.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1105,
+    [
+     "src/praisonai-ts/src/mcp/index.ts",
+     "src/praisonai-agents/praisonaiagents/streaming/events.py",
+     "src/praisonai-train/praisonai_train/train/_export_preflight.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    213,
+    [
+     "src/praisonai-mobile/src-tauri/gen/android/app/src/main/res/mipmap-mdpi/ic_launcher_background.png",
+     "src/praisonai-mobile/src-tauri/gen/android/app/src/main/res/mipmap-hdpi/ic_launcher_background.png",
+     "src/praisonai/praisonai/public/providers/anthropic.svg"
+    ]
+   ],
+   "documentação": [
+    25,
+    [
+     "src/praisonai-train/docs/diagrams/b300-result.yaml",
+     "src/praisonai/docs/channels-gateway.md",
+     "src/praisonai-train/docs/diagrams/tasks.yaml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "src/praisonai-desktop/package-lock.json",
+     "src/praisonai-mobile/package-lock.json",
+     "src/praisonai/benchmarks/suite/rust/praisonai_harness/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

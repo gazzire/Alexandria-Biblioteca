@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "de49495dbf404ad694dfc68725fcec2f437039f4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/src-tauri/src/downloads.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/break-ui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/src/components/browser/browser-page.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/cached-tool/tool.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/scripts/reset-test-machine.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/components/channels/file-viewer.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src-tauri/src/onepassword/site.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent-langgraph-agui/src/chatgpt_images.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/openbot-data-access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/asyncapi-diff.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/scripts/test-windows-installer-update.ps1"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/contributor-ci.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agent-pydantic-ai/src/main.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/src-tauri/src/downloads.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "desktop/scripts/install-linux-build-deps.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/record-model-fixtures.ts"
+   ]
+  ],
+  "cobertura": [
+   6991,
+   11247
+  ],
+  "fora": {
+   "testes": [
+    3071,
+    [
+     "scripts/fixtures/zizmor/fake-zizmor.sh",
+     "app/tests/chunk-recovery-route-b.fixture.tsx",
+     "app/tests/home-fallback-routing.fixture.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "shared/model-lock.ts",
+     "scripts/aimock-install/bun.lock",
+     "skills-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1010,
+    [
+     "shared/reasoning_carry.py",
+     "app/src/lib/api/generated/api-keys/api-keys.ts",
+     "mobile/src/api/generated/components/components.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    104,
+    [
+     "desktop/src-tauri/icons/Square30x30Logo.png",
+     "desktop/src-tauri/icons/Square44x44Logo.png",
+     "desktop/src-tauri/icons/StoreLogo.png"
+    ]
+   ],
+   "documentação": [
+    54,
+    [
+     "docs/cosign.pub",
+     "docs/assets/readme/platform-mac-dark.svg",
+     "docs/assets/readme/platform-mac-light.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,173 @@
+[
+ {
+  "commit": "43778e75a94de51c59f99ebd25e207da65b2db2f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "aiagent/skill/embedded/builtin/categraf-deploy-guide/SKILL.md",
+    49,
+    "curl -sSfL 'http://N9E_HOST:17000/api/n9e/agents/categraf/install.sh' | sudo bash -s -- --server 'http://N9E_HOST:17000'"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "aiagent/skill/embedded/builtin/modify-task-tpl/SKILL.md",
+    256,
+    "| <U+0060>rm -rf /<U+0060> / <U+0060>rm -rf /*<U+0060> / <U+0060>rm -rf $UNSET_VAR/<U+0060> | Wipes the entire disk |"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "aiagent/skill/embedded/builtin/modify-task-tpl/SKILL.md",
+    260,
+    "| <U+0060>chmod -R 777 /<U+0060>, <U+0060>chown -R nobody:nobody /<U+0060> | Permission destruction |"
+   ],
+   [
+    "Envio de dado para fora",
+    "alert/sender/provider/discord_provider.go",
+    95,
+    "return nil, withHint(errors.New(\"invalid discord webhook_url\"), \"The Discord webhook URL looks like https://discord.com/api/webhooks/<id>/<token>\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "aiagent/skill/embedded/builtin/modify-task-tpl/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "aiagent/skill/embedded/builtin/categraf-deploy-guide/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "alert/sender/provider/discord_provider.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "aiagent/prompts/native_system.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "aiagent/skill/embedded/builtin/modify-task-tpl/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "aiagent/skill/embedded/builtin/modify-task-tpl/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-sandbox-assets.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "center/router/agentassets/collect-config.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "center/router/agentassets/install-categraf.sh.tmpl"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "aiagent/tools/http.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "integrations/NSQ/alerts/nsq_by_categraf.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docker/compose-bridge/etc-nightingale/script/notify.bak.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "alert/sender/provider/slack_webhook_provider.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aiagent/skill_runtime/control.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "aiagent/skill/embedded/builtin/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "aiagent/skill/embedded/builtin/categraf-deploy-guide/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   1416,
+   2306
+  ],
+  "fora": {
+   "testes": [
+    632,
+    [
+     "models/notify_channel_test.go",
+     "pkg/secu/rsa_key_regression_test.go",
+     "center/router/router_notify_channel_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11,
+    [
+     "front/statik/statik.go",
+     "integrations/HUATUO/metrics/Huatuo_metrics.json",
+     "integrations/VictoriaMetrics/dashboards/victoriametrics-cluster.json"
+    ]
+   ],
+   "documentação": [
+    75,
+    [
+     "doc/pmc.md",
+     "doc/committers.md",
+     "doc/contributors.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    99,
+    [
+     "integrations/Zabbix/icon/zabbix.svg",
+     "integrations/ClickHouse/icon/clickhouse.png",
+     "integrations/Logstash/icon/logstash.png"
+    ]
+   ],
+   "traduções": [
+    72,
+    [
+     "integrations/LLM/i18n/en_US.json",
+     "integrations/Net_Response/i18n/en_US.json",
+     "integrations/N9E/i18n/en_US.json"
+    ]
+   ]
+  }
+ }
+]

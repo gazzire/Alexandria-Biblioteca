@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "13669c74c08c2e0c959461724aab14eb33c5a364",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/windows_mcp/desktop/screenshot_file.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/windows_mcp/filesystem/service.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/windows_mcp/registry/service.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.ar.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_app_launch_localized.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_scrape_content_type.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_origin_guard.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/windows_mcp/__main__.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_scrape_tool.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/windows_mcp/powershell/service.py"
+   ]
+  ]
+ }
+]

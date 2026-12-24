@@ -1,0 +1,177 @@
+[
+ {
+  "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugin/skills/python-pro/references/packaging.md",
+    300,
+    "pip install --index-url https://test.pypi.org/simple/ myproject"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/python-pro/references/packaging.md",
+    300,
+    "pip install --index-url https://test.pypi.org/simple/ myproject"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugin/skills/security-reviewer/references/penetration-testing.md",
+    133,
+    "cat ~/.bash_history | grep -i \"pass\\|pwd\\|secret\""
+   ],
+   [
+    "Envio de dado para fora",
+    "plugin/skills/shopify-expert/SKILL.md",
+    124,
+    "shopify app dev                                       # Local dev with ngrok tunnel"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugin/skills/shopify-expert/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugin/skills/kubernetes-specialist/references/multi-cluster.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/python-pro/references/packaging.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugin/skills/security-reviewer/references/penetration-testing.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugin/skills/prompt-engineer/references/evaluation-frameworks.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugin/skills/python-pro/references/packaging.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin/skills/cli-developer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugin/skills/debugging-wizard/references/quick-fixes.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/SUPPORTED_AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugin/skills/kubernetes-specialist/references/multi-cluster.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugin/skills/security-reviewer/references/penetration-testing.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugin/skills/atlassian-mcp/references/confluence-operations.md"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "runtime/tests/test_intake_smoke.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "runtime/tests/test_rubric_launcher_coverage.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugin/skills/graphql-architect/references/migration-from-rest.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugin/skills/atlassian-mcp/references/authentication-patterns.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugin/skills/chaos-engineer/references/infrastructure-chaos.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugin/skills/cloud-architect/references/gcp.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/skills/feature-forge/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugin/skills/kubernetes-specialist/references/multi-cluster.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugin/skills/code-reviewer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/agents/adjudicator.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "runtime/rubric/gitutil.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "runtime/tests/test_rubric_next.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugin/runtime/rubric.pyz"
+   ]
+  ]
+ }
+]

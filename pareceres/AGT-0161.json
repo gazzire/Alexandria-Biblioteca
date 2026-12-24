@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "8c7f0c172f8103df1179af6c8f7f56d7aec352e3",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/oci_object_storage_embedding/main.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/setup-ci/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-ci/action.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/backport"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/sec_edgar_analytics/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "rust/sdk/cocoindex/src/connectors/gdrive.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/cocoindex_agents/cocoindex_agents/tools/web.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/cocoindex_agents/cocoindex_agents/tools/web.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/file_summarization/python/runner.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "rust/sdk/cocoindex/src/connectors/doris.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "python/cocoindex/connectors/bigquery/_target.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-ci/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/file_summarization/python/runner.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/rust/audio_to_text/audio_files/greeting.wav"
+   ]
+  ],
+  "cobertura": [
+   952,
+   1673
+  ],
+  "fora": {
+   "documentação": [
+    292,
+    [
+     "docs/package.json",
+     "docs/src/pages/rust/llms.txt.ts",
+     "docs/src/pages/rust/llms-full.txt.ts"
+    ]
+   ],
+   "testes": [
+    316,
+    [
+     "dev/run_cargo_test.sh",
+     "python/tests/__init__.py",
+     "python/tests/connectorkits/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    52,
+    [
+     "examples/rust/image_search/img/blue.png",
+     "examples/rust/image_search/img/green.png",
+     "examples/rust/image_search/img/red.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    47,
+    [
+     "examples/csv_to_kafka/data/products.csv",
+     "examples/rust/csv_to_iggy/data/products.csv",
+     "examples/rust/csv_to_kafka/data/products.csv"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "docs/scripts/vendor/README.md",
+     "docs/scripts/vendor/BAML-LICENSE",
+     "docs/scripts/vendor/baml.tmLanguage.json"
+    ]
+   ]
+  }
+ }
+]

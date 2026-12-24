@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "04a29b5c601470fa6bc2f2e92358dcb802a0d414",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/kubesphere-devops-tenant/SKILL.md",
+    689,
+    "\"privateKey\": \"'$(cat ~/.ssh/id_rsa | sed 's/$/\\\\n/g' | tr -d '\\n')'\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "skills/kubesphere-devops-credentials/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/kubesphere-core/scripts/ks_api.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/kubesphere-devops-tenant/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/kubesphere-core/scripts/ks_api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/sync-helm-chart.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "hack/make-rules/clean.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "staging/src/kubesphere.io/utils/s3/s3.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "config/ks-core/charts/redis-ha/values.yaml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "config/ks-core/charts/redis-ha/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/frontend-forge-fe-operations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/issue_comment_webhook.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/kubesphere-devops-tenant/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/kubesphere-core/scripts/ks_api.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/openpitrix/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "staging/src/kubesphere.io/client-go/rest/config.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/frontend-forge-fe-operations/references/api.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "hack/lib/util.sh"
+   ]
+  ],
+  "cobertura": [
+   773,
+   12402
+  ],
+  "fora": {
+   "código de terceiros": [
+    11508,
+    [
+     "vendor/github.com/gosuri/uitable/Makefile",
+     "vendor/github.com/klauspost/compress/gen.sh",
+     "vendor/github.com/emicklei/go-restful/v3/coverage.sh"
+    ]
+   ],
+   "testes": [
+    96,
+    [
+     "test/network/Dockerfile",
+     "test/network/test.sh",
+     "kube/pkg/openapi/v3/services_test.go"
+    ]
+   ],
+   "documentação": [
+    24,
+    [
+     "docs/powered-by-kubesphere.md",
+     "docs/build-multiarch-images.md",
+     "docs/images/logo.png"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "skills/kubesphere-multi-tenant-management/references/multi-tenancy-architecture.jpeg"
+    ]
+   ]
+  }
+ }
+]

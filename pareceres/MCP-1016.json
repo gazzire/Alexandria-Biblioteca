@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "0cffb85266f2ddc86fcdeb9bf7c5d98c1c4dedad",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "mcp/src/tests/test_adb.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-on-demand.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cli/src/device/emulator.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "example/appium_mcp_and_ai_agent/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "cli/src/device/emulator.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/src/device/__init__.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/src/app.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cli/src/device/geny_aws.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mixins/configs/devices/skins/samsung_galaxy_s10/Thumbs.db"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "cli/setup.py"
+   ]
+  ]
+ }
+]

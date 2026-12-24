@@ -1,0 +1,130 @@
+[
+ {
+  "commit": "cf4a98cc2ad2b00f139062a23ae53d34ebe82ccd",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "demo/sdk/gmail/watch-renew-sheets.js",
+    1,
+    "var WEBHOOK_URL = \"https://1385-2401-4900-1c7b-f365-4d40-2b11-d1c9-3c68.ngrok-free.app/api/webhook?tenant_id=default\";"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "demo/sdk/gmail/watch-renew-sheets.js"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/baseten/auth.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/pkce-nonce.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "packages/kalshi/signing.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/airparser/webhooks/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/ably/endpoints/application.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/ngrok/error-handlers.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "packages/mural/client.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/cli/src/lib/cloud/client.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "demo/mcp/scripts/test-claude-sdk.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   17874,
+   77029
+  ],
+  "fora": {
+   "testes": [
+    9685,
+    [
+     "packages/cli/src/commands/studio.command.test.ts",
+     "packages/corsair/tests/index.ts",
+     "packages/snowflake/schema.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    19973,
+    [
+     "packages/ror/endpoints/index.ts",
+     "packages/crisp/error-handlers.ts",
+     "packages/docugenerate/endpoints/manifest.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "packages/corsair/hub/tunnel/tunnel-lock.ts",
+     "scripts/llms-full/pnpm-lock.yaml",
+     "explorer/pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    26095,
+    [
+     "docs/.nvmrc",
+     "docs/snippets/workflows-beta-callout.mdx",
+     "docs/icons/vercel.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3390,
+    [
+     "explorer/icons/congressgov.png",
+     "explorer/icons/getleadsio.svg",
+     "scripts/plugin-icon-sources/getleadsio.svg"
+    ]
+   ]
+  }
+ }
+]

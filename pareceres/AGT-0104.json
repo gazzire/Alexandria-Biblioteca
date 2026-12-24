@@ -1,0 +1,168 @@
+[
+ {
+  "commit": "2ed0f350835d77d1091a6da1a8e03649576549d4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/docker-entrypoint.sh",
+    329,
+    "timeout 1 bash -c \"cat < /dev/null > /dev/tcp/$host/$port\" &>/dev/null"
+   ],
+   [
+    "Envio de dado para fora",
+    "integration-tests/bats/sql-server-mcp-config.bats",
+    101,
+    "run bash -c \"curl -sS -D $BATS_TMPDIR/mcp_headers_cfgdb_$$.txt -H 'Content-Type: application/json' --data-binary @'$INIT_FILE' http://127.0.0.1:${MCP_PORT}/ > '"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/docker-entrypoint.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "integration-tests/bats/sql-server-mcp-config.bats"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/ses-email-action/dist/869.index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/merge-perf/data.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "integration-tests/bats/tzdataDockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci-bats-unix.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "go/utils/publishrelease/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/sysbench-perf.yaml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "go/libraries/doltcore/servercfg/testdata/chain_key.pem"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "integration-tests/bats/sql-server-mcp-config.bats"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/actions/ses-email-action/dist/index.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/actions/ses-email-action/dist/566.index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/ses-email-action/dist/360.index.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/ci-check-performance.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "integration-tests/bats/signed.bats"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".github/scripts/merge-perf/data.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cd-create-release-notes.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/actions/ses-email-action/dist/index.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "go/cmd/dolt/commands/testdata/signed_commits/db/.dolt/noms/journal.idx"
+   ]
+  ],
+  "cobertura": [
+   2005,
+   2655
+  ],
+  "fora": {
+   "testes": [
+    600,
+    [
+     "integration-tests/mysql-client-tests/python/custom-version-string-test.py",
+     "go/libraries/doltcore/table/editor/creation/index_test.go",
+     "go/libraries/utils/test/doc.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    28,
+    [
+     "integration-tests/bats/helper/bad.csv",
+     "integration-tests/bats/helper/bad-characters.csv",
+     "integration-tests/bats/helper/states.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "images/Dolt-Logo@3x.svg",
+     "go/utils/escape-analysis/goland-file-watcher-config-windows.png",
+     "images/getting-started-tp-connect.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "integration-tests/bats/archive-test-repos/v2/noms/oldgen/sc0dq3agumuop5ngirrn7nqtgbk7lbrv",
+     "integration-tests/bats/archive-test-repos/small_clone/noms/oldgen/c5j9u4ced6eg6cnegk0mgdglc3t04air",
+     "integration-tests/bats/helper/big_spatial.sql"
+    ]
+   ]
+  }
+ }
+]

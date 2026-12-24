@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "2dd43678310720997460c618e1d1c0b20167911f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/src/nest/help/help.controller.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin-sdk/src/cli/sign.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/scripts/build-country-detail.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "client/ios/App/CapApp-SPM/symlinks/capacitor-ios"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "client/src/components/Assistant/useTypewriterPlaceholder.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/native/iap.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/e2e/help/fixtures-journey.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "client/src/mobile/screens/admin/MAdminNotificationsSection.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugin-sdk/src/egress-policy.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "client/scripts/generate-android-strings.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "client/src/components/Assistant/AssistantPrivacyBanner.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "client/android/app/src/main/java/com/liketrek/trek/SignInRedirect.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "client/ios/scripts/watch-screens.sh"
+   ]
+  ],
+  "cobertura": [
+   5288,
+   15822
+  ],
+  "fora": {
+   "testes": [
+    4142,
+    [
+     "client/src/hooks/usePlaceLanguage.test.ts",
+     "client/src/hooks/usePlanMapViewport.test.ts",
+     "client/src/hooks/useCopied.test.ts"
+    ]
+   ],
+   "traduções": [
+    2561,
+    [
+     "shared/src/i18n/index.ts",
+     "shared/src/i18n/types.ts",
+     "shared/src/i18n/ar/mobileAtlas.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "server/src/nest/ai-connections/ai-refresh-lock.ts",
+     "plugin-sdk/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1723,
+    [
+     "shared/src/book/auto/auto-book-spreads.ts",
+     "server/src/nest/ski-routing/engine/segments.ts",
+     "server/src/db/repositories/BudgetSettlements.repository.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2087,
+    [
+     "client/public/brands/airtrail.svg",
+     "client/android/app/src/main/res/mipmap-ldpi/ic_launcher.png",
+     "client/public/icons/icon.svg"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/logo-trek-dark.svg",
+     "docs/logo-trek-light.svg",
+     "docs/sponsors/dataforest-light.svg"
+    ]
+   ]
+  }
+ }
+]
