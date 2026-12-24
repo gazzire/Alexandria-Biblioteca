@@ -3,7 +3,7 @@
 - CODEX: SKL-1028
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-24
 - Origem: robô (em alta no GitHub)
 - Link: https://github.com/google-gemini/gemini-skills
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-18
 
 ## O que faz
+
+Habilidades para a API Gemini, SDK e interações modelo/agente
+
+## Descrição original
 
 Skills for the Gemini API, SDK and model/agent interactions
