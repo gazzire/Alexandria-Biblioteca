@@ -1,0 +1,236 @@
+[
+ {
+  "commit": "a7246a1b7916b213f7343b98dcb8d1b4727c7f42",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/tinybird-deploy/SKILL.md",
+    105,
+    "TB_TOKEN=\"$(security find-generic-password -a \"$USER\" -s tinybird-staging-deploy -w)\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/agents/polli/agent.json",
+    12,
+    "est <U+0060>image.pollinations.ai<U+0060> or <U+0060>text.pollinations.ai<U+0060>.\\n- Keys at https://enter.pollinations.ai/keys. <U+0060>sk_<U+0060> keys authe"
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/mama-barbara/mama.ts",
+    88,
+    "<U+0060>https://api.telegram.org/bot${token}/${method}<U+0060>,"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "operations/infrastructure/gpu/dreamshaper/setup-vast.sh",
+    58,
+    "--index-url https://download.pytorch.org/whl/cu128"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/polli-cli/src/commands/sandbox/bootstrap.sh",
+    63,
+    "(exec 3<>/dev/tcp/127.0.0.1/22 4<>/dev/tcp/127.0.0.1/\"$POLLI_SSH_PORT\") 2>/dev/null && exit 0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/polli-cli/src/commands/sandbox/bootstrap.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/mama-barbara/mama.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/skills/tinybird-deploy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/agents/polli/agent.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/tinybird-deploy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/agents/cerberus/agent.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "operations/infrastructure/gpu/dreamshaper/setup-vast.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/economics-provider-collection/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/economics-provider-collection/references/providers/google.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/mama-barbara/mama.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/abuse-detection"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CODING_HARNESSES.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/mama-barbara/barbara/setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/agents/barnaby-the-crow/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/mama-barbara/barbara/telegram/ACCESS.md"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "enter.pollinations.ai/frontend/src/worker-bindings.d.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/bring-your-own-pollen/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_production_d1_schema.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mama-barbara/envd.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/bring-your-own-pollen/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "apps/mcp/calculators/tools/checkdigit.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/production-d1-schema.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "operations/infrastructure/azure-sandboxes/e2b-base.Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/sdk/examples/realtime-voice.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/manage-vast-gpu-fleet/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    ".claude/skills/r2-glacier-migration/scripts/r2-to-glacier-streaming.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/polli-cli/src/commands/usage.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-pull-request-checks.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/candidate-evaluation/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/mama-barbara/barbara/loop.sh"
+   ]
+  ],
+  "cobertura": [
+   2300,
+   3331
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    30,
+    [
+     "packages/ui/src/hooks/use-scroll-lock.ts",
+     "skills-lock.json",
+     ".github/workflows/actions.lock"
+    ]
+   ],
+   "testes": [
+    656,
+    [
+     "packages/polli-cli/src/commands/update.test.ts",
+     "packages/polli-cli/src/commands/sites-workflow.test.ts",
+     "packages/polli-cli/src/commands/agents.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    259,
+    [
+     "packages/ui/src/brand/organizations/liquid-ai.svg",
+     "packages/ui/src/brand/organizations/heygen.svg",
+     "packages/ui/src/brand/organizations/nex-agi.svg"
+    ]
+   ],
+   "documentação": [
+    22,
+    [
+     "gen.pollinations.ai/src/docs/video-generation.md",
+     "gen.pollinations.ai/src/docs/audio-generation.md",
+     "gen.pollinations.ai/src/docs/introduction.md"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "bfe3aaea49751c34f42351bce6cd83e2a0c150cf",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "extensions/google-secops/skills/setup-gemini-cli/SKILL.md",
+    18,
+    "*   If not, guide: <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "extensions/google-secops/skills/setup-gemini-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agent"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/secops/secops_mcp/tools/parser_management.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/secops-soar/tests/unit/test_http_errors.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/conf.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/secops/secops_mcp/tools/data_table_management.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "server/gti/setup.py"
+   ]
+  ]
+ }
+]

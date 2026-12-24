@@ -1,0 +1,235 @@
+[
+ {
+  "commit": "336b7f350acc61550cbad85779355df455d55fa8",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Makefile",
+    6814,
+    "$(UV_BIN) pip install --index-url $(LOCAL_PYPI_URL)/simple/ \\"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml",
+    766,
+    "\"exec 3<>/dev/tcp/127.0.0.1/9000; printf 'GET /health/ready HTTP/1.1\\\\r\\\\nHost: localhost\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n' >&3; grep -Eq '\\\"status\\\"[[:space:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "charts/mcp-stack/Makefile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "mcpgateway/services/a2a_service.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "mcpgateway/services/oauth_manager.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "playwright.config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Containerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".bob/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "DEVELOPING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "mcpgateway/llm_provider_configs.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mcpgateway/toolops/utils/llm_util.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcpgateway/alembic/versions/a706a3320c56_use_argon2id_for_encryption_key.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "charts/mcp-stack/files/ocp/locustfile_mcp_protocol.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "plugins/webhook_notification/test_config.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/pytest.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "charts/mcp-stack/profiles/ocp/values-pgo.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "mcpgateway/utils/display_name.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/asd-ste100/scripts/ste-lint.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "mcpgateway/admin_ui/events.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "charts/mcp-stack/Makefile"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "mcpgateway/services/leader_election.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "mcpgateway/services/gateway_service.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mcpgateway/scripts/migrate_enc_secret.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "plugins/external/llmguard/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/lint-web.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcpgateway/services/support_bundle_service.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mcpgateway/utils/internal_http.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".pre-commit-config.yaml"
+   ]
+  ],
+  "cobertura": [
+   1136,
+   3048
+  ],
+  "fora": {
+   "documentação": [
+    349,
+    [
+     "docs/docs/using/agents/llamaindex.md",
+     "docs/docs/using/agents/openai-sdk.md",
+     "docs/docs/using/agents/semantic-kernel.md"
+    ]
+   ],
+   "testes": [
+    1401,
+    [
+     "tests/manual/concurrency/run_conc_01_gateways.sh",
+     "tests/manual/concurrency/run_conc_02_gateways.sh",
+     "tests/performance/utils/check-services.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    145,
+    [
+     "mcpgateway/static/catalog-icons/microsoft-foundry.png",
+     "mcpgateway/static/catalog-icons/microsoft-learn-docs.png",
+     "mcpgateway/static/catalog-icons/power-bi.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    12,
+    [
+     "mcpgateway/templates/admin.html",
+     "reports/perf_benchmark_tools_8ec0fab67.html",
+     "reports/perf_benchmark_tools_cb1774b49_modern.html"
+    ]
+   ]
+  }
+ }
+]

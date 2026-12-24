@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "b85f10fafecd52d90a1bc34e4658b6c220a68c0b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".cursor/rules/backend-architecture.mdc",
+    84,
+    "- ngrok so model can access"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    1,
+    "@jsr:registry=https://npm.jsr.io"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".cursor/rules/backend-architecture.mdc"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/render.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/server/falSignature.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/components/TextAreaChat.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/load-prod-snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/city.hdr"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

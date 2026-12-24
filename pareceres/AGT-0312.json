@@ -1,0 +1,227 @@
+[
+ {
+  "commit": "6172662a4b612ded3b093f167c62f3f09bb99972",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/thunder-push/SKILL.md",
+    32,
+    "- Every commit is new: no amend, no force push, no <U+0060>--no-verify<U+0060>. If a pre-commit hook fails, fix the cause and commit again."
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/docker-compose.yml",
+    165,
+    "test: [\"CMD-SHELL\", \"exec 3<>/dev/tcp/localhost/8080\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".agents/skills/thunder-validate/references/ios.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/ai/prompt.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/thunder-push/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/qa/scripts/stack.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/thunder-validate/scripts/preflight.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/thunder-cleanup/scripts/inventory.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/android-release.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/thunder-check"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/src/update/self-update.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/lib/title-generator.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "shared/agent-core/browser-env/workspace-jail.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/security.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".agents/skills/thunder-demo-videos/scripts/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/qa/scripts/maestro-gate.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/qa/scripts/file-findings.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/thunder-demo-videos/scripts/cli.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/src/proxy/observability.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/qa/known-issues.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "shared/agent-core/environment-prompt.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/ai/fetch.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "deploy/k8s/values.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "deploy/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/qa/scripts/fix.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cli/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/thunder-push/references/commit-conventions.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/qa/scripts/fix.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/gen/android/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2995,
+   4945
+  ],
+  "fora": {
+   "testes": [
+    1627,
+    [
+     "e2e/native-smoke/services.test.sh",
+     "src/components/settings/agents/agent-permissions.test.ts",
+     "src/hooks/use-is-admin.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "src/hooks/use-viewport-lock.ts",
+     "src/crypto/key-store-lock.ts",
+     "src/components/ui/gradient-lock.tsx"
+    ]
+   ],
+   "traduções": [
+    38,
+    [
+     "src/i18n/use-unit-labels.ts",
+     "src/i18n/use-formatters.ts",
+     "src/i18n/use-active-locale.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    142,
+    [
+     "src/assets/tinfoil.svg",
+     "src/assets/tinfoil-green.svg",
+     "web/public/enterprise/icon-zap-pixel.svg"
+    ]
+   ],
+   "documentação": [
+    107,
+    [
+     "docs/internals/tauri-signing-keys.md",
+     "docs/internals/dev-tooling/vite-bundle-analyzer.md",
+     "docs/internals/dev-tooling/local-cdn-for-app-update-testing.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/acp/iroh/pkg/thunderbolt_acp_client_bg.wasm"
+    ]
+   ]
+  }
+ }
+]

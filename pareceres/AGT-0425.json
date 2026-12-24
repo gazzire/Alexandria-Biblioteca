@@ -1,0 +1,182 @@
+[
+ {
+  "commit": "3ee6f0812e9c174ef55778f7bd663d4bc1665609",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".pre-commit-config.yaml",
+    25,
+    "entry: bash -c 'grep -E \"airlock-proxy|uplink\\.goog|--index-url|--trusted-host\" reference/requirements*.txt reference/sandbox/requirements*.txt; [ $? -eq 1 ]'"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "reference/core/config.py",
+    2033,
+    "raw = str(os.environ.get(_TOOL_RESPONSE_CAP_ENV, \"\") or \"\").strip()"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "reference/core/environments/gce_env.py",
+    60,
+    "s = socket.create_connection(('1.1.1.1', 80), timeout=1.5)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "reference/third_party/harness2/harness2/core/tree.py",
+    257,
+    "compile(src, rel, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "reference/core/environments/gce_env.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "reference/core/config.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "reference/core/config.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "reference/third_party/harness2/harness2/core/tree.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "reference/core/llm_gateway.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".pre-commit-config.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "reference/core/database.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "reference/core/environments/patch_fallback.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_adk_invariants.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_adk_invariants.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_adk_invariants.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "reference/scripts/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "reference/evals/evolve/_vendor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "reference/core/environments/gce_env.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "reference/core/config.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "reference/core/checklist.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "reference/core/environments/gce_env.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_poc_scaffold.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "reference/requirements.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "reference/core/custom_tools.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_budget_planner.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_security_regression.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "reference/core/database.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "reference/test_suite.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_cognitive_complexity.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "reference/core/environments/gce_env.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "reference/core/llm_gateway.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "reference/third_party/harness2/harness2/core/proposer.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "reference/tests/test_vendored_harness2.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,227 @@
+[
+ {
+  "commit": "89444b4e34e312cc1871aa5dc9dabc2e07094500",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "gateway/harness_tag/telegram_bot_api.py",
+    19,
+    "The token is in the request path (https://api.telegram.org/bot<token>/method). Nothing here puts a URL,"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "runner/patches/hermes_mcp_breaker.py",
+    86,
+    "compile(out, path, \"exec\")"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/test-check-install-pins.py",
+    36,
+    "\"pip, a git tag\": 'pip install \"pkg @ git+https://github.com/o/r@v0.4.0\"',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "gateway/harness_tag/telegram_bot_api.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/test-check-install-pins.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "runner/patches/hermes_mcp_breaker.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "ui/src/components/hrui/start/recorded.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "runner/cheetahclaws_driver.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "gateway/call_skills.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "protocol/conformance/uhp_conformance/checks.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/hub-cleanup.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "runner/branching.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "gateway/backing.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gateway/setup_builder.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docker/locks/agentzero.lock.txt"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "docker/locks/npm/minimax/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gateway/media_plane.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ui/src/components/hrui/start/recorded.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/conformance-remeasure.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "runner/server.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "gateway/harness_tag/store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "runner/mcp_tool_names.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "runner/dcode_driver.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "runner/acp_turn.py"
+   ]
+  ],
+  "cobertura": [
+   654,
+   1656
+  ],
+  "fora": {
+   "testes": [
+    843,
+    [
+     "scripts/support-matrix/plugins/fixture/mcp.json",
+     "scripts/support-matrix/plugins/fixture/plugin.json",
+     "scripts/support-matrix/plugins/fixture/skills/plugin-probe/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "ui/vendor/no-sharp/package.json",
+     "ui/vendor/no-sharp/index.js",
+     "ui/public/vendor/three.module.min.js"
+    ]
+   ],
+   "documentação": [
+    51,
+    [
+     "ui/src/app/docs/page.tsx",
+     "docs/images/github-readme-star-cta-mobile.svg",
+     "docs/images/2026-09-10-readme-category-banner-desktop.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    94,
+    [
+     "ui/public/plugs/vercel.svg",
+     "ui/public/providers/vercel.svg",
+     "ui/public/plugs/browser.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "docker/locks/npm/codex/package-lock.json",
+     "docker/locks/npm/claude/package-lock.json",
+     "docker/locks/npm/gemini/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "de7d4f8ab4a1762e186c32ac1f34b8c936815078",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integrations/github/iac_design_review/auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/cloud-operator/com.google.codex-config/setup"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "plugins/cloud-operator/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "integrations/github/iac_design_review/parser_test.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/cloud-operator/skills/admin-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "integrations/github/iac_design_review/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "integrations/github/iac_design_review/cli_init.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "integrations/github/iac_design_review/parser.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/cloud-operator/skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/cloud-operator/src/google-auth.ts"
+   ]
+  ]
+ }
+]

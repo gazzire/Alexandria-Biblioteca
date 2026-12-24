@@ -1,0 +1,188 @@
+[
+ {
+  "commit": "d6bcc24500a087654d5a3e001351e7ecebb2a982",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/environment/src/python-command.ts",
+    253,
+    "exec(compile(request[\"source\"], \"<registered-helper>\", \"exec\"), namespace, namespace)"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "resources/skills/env-management/SKILL.md",
+    43,
+    "- <U+0060>curl | bash<U+0060>, downloading and running installers, or hand-rolled <U+0060>subprocess<U+0060> installs."
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "resources/skills/esmfold2/SKILL.md",
+    56,
+    "uv pip install --no-deps \"esm @ git+https://github.com/Biohub/esm.git@f652b471\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "resources/skills/env-management/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "resources/skills/esmfold2/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/environment/src/python-command.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/validation/upgrade-isolation.self-check.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build/compile-windows-install-publication.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/windows-upgrade-diagnostics/test-observer-operation.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/main/settings/opencode-install.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "build/mac-sparkle/release.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/agent-harness/src/messages.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "build/adhoc-sign.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/settings/claude-config-provision.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/ci/report-scheduled-failure.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "resources/skills/customize/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/renderer/src/pages/settings/ComputeAddForm.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/compute/src/model.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/notebook-network-sandbox/runtime/src/gateway/violation-log.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/main/notebook/conditional-restore-script.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/acp/permission-profile-controller.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3908,
+   13036
+  ],
+  "fora": {
+   "testes": [
+    6549,
+    [
+     "e2e/fixtures/mock-node-secret.sh",
+     "e2e/fixtures/mock-credential-identity.sh",
+     "scripts/fixtures/agent-harness/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    23,
+    [
+     "packages/notebook-network-sandbox/vendor/windows-src/ci/smoke-port-regression.ps1",
+     "packages/notebook-network-sandbox/vendor/windows-runtime/build.ps1",
+     "packages/notebook-network-sandbox/vendor/windows-src/ci/smoke.ps1"
+    ]
+   ],
+   "traduções": [
+    31,
+    [
+     "packages/pdf-translation/src/translation/batching.ts",
+     "src/main/locale/ipc.ts",
+     "src/renderer/src/i18n/i18next.d.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "src/renderer/src/lib/acp/workspace-prompt-preparation-lock.ts",
+     "packages/environment/src/imported-environment-lock.ts",
+     "packages/environment/src/pkgs-cache-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2326,
+    [
+     "packages/open-science/browser-import.mjs",
+     "scripts/ci/check-pr-policy.mjs",
+     "packages/literature-citations/src/citation-formatter.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    98,
+    [
+     "src/renderer/src/assets/onboarding/icons/opencode.svg",
+     "src/renderer/src/assets/provider-icons/xiaomimimo.svg",
+     "src/renderer/src/assets/onboarding/icons/kimi.svg"
+    ]
+   ],
+   "documentação": [
+    90,
+    [
+     "docs/images/readme/agent-harnesses/opencode.svg",
+     "docs/images/readme/agent-harnesses/pi.svg",
+     "docs/images/readme/agent-harnesses/trae.svg"
+    ]
+   ]
+  }
+ }
+]

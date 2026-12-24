@@ -1,0 +1,249 @@
+[
+ {
+  "commit": "6082b69f5fc93f713e7a5a59f6a54708e34bb82d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/nvidia-skills/scripts/lib/compass/detect.py",
+    85,
+    "\"-r\", \"--requirement\", \"-c\", \"--constraint\", \"-e\", \"--editable\", \"-i\", \"--index-url\","
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/isaac-mission-control-showcase/scripts/run.sh",
+    706,
+    "if (echo >\"/dev/tcp/$host/$port\") >/dev/null 2>&1; then"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/jetson-package/SKILL.md",
+    62,
+    "pip install --extra-index-url https://pypi.jetson-ai-lab.io/jp6/cu126/+simple/ onnxruntime-gpu"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/nemo-gym-run-and-babysit-eval/SKILL.md",
+    80,
+    "Without <U+0060>uv<U+0060>, install it with <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060> and"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/isaac-mission-control-showcase/scripts/run.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/nemo-gym-run-and-babysit-eval/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/launch-nemo-rl/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/jetson-package/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/dynamo-agent-harness/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/nvidia-skills/scripts/lib/compass/detect.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/nvidia-skills/cursor/commands/compass-config.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/prune-orphan-plugins.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/deepstream-import-vision-model/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "skills/nsight-port-cpu-to-gpu/evals/files/advection/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/jetson-llm-benchmark/scripts/bench_ollama.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "plugins/nvidia-nvflare/skills/nvflare-fed-stats/evals/files/generate_csv.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/jetson-flash-image/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/cdf-orchestration-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/nvidia-tao-toolkit/skills/tao-run-deft-pas/scripts/virtualenv_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/generate_versions.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/nvidia-bionemo/skills/boltz2-nim/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/generate_versions.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/nvidia-skills/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/nvidia-tao-toolkit/skills/tao-setup-nvidia-gpu-host/scripts/setup-nvidia-gpu-host.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/omniverse-cad-to-simready/references/convert-to-usd/references/mujoco-usd-converter/scripts/run.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/ethos-explore/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/nvidia-tao-toolkit/skills/tao-run-on-kubernetes/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "plugins/nvidia-tao-toolkit/skills/tao-data-io/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/nvidia-doca/skills/doca-comch/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/nvidia-bionemo/skills/rfd4-proteina-nim/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/nvidia-tao-toolkit/skills/tao-prepare-anomalygennext-inputs/scripts/run_anomalygennext_amp.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/dynamo-agent-harness/scripts/drive_harness.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/nvidia-tao-toolkit/skills/tao-run-on-docker/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "plugins/nvidia-bionemo/skills/cuequivariance-torch/evals/setup_cpu.sh"
+   ]
+  ],
+  "cobertura": [
+   2320,
+   10946
+  ],
+  "fora": {
+   "testes": [
+    579,
+    [
+     "skills/bionemo-proteinmpnn-nim/evals/harbor/proteinmpnn-local-design/tests/test.sh",
+     "plugins/nvidia-bionemo/skills/proteinmpnn-nim/evals/harbor/proteinmpnn-local-design/tests/test.sh",
+     "skills/nim-deploy/tests/golden/nim-run-basic.sh"
+    ]
+   ],
+   "código de terceiros": [
+    17,
+    [
+     "plugins/nvidia-bionemo/skills/complexa-binder-design/vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/analyze_plddt.py",
+     "plugins/nvidia-bionemo/skills/complexa-binder-design/vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/analyze_pae.py",
+     "plugins/nvidia-bionemo/skills/complexa-binder-design/vendor/science-skills/alphafold_database_fetch_and_analyze/scripts/fetch_structure.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7933,
+    [
+     "plugins/nvidia-tao-toolkit/skills/tao-run-deft-od-aoi/scripts/prepare_deft_od_aoi_retrieval.py",
+     "skills/tao-run-deft-od-aoi/scripts/prepare_deft_od_aoi_retrieval.py",
+     "skills/medtech-model-evidence-export/scripts/export_evidence_pack.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    51,
+    [
+     "skills/nemo-gym-analyzing-results/evals/files/managed/rollouts_failures.jsonl",
+     "skills/bionemo-complexa-sweep/evals/files/pareto_results.csv",
+     "plugins/nvidia-bionemo/skills/codonfm-embed/evals/files/sequences.csv"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "skills/pva-doctor/evals/files/overlap/sdk/share/doc/VERSION",
+     "skills/trtllm-serve-config-guide/evals/files/trtllm-mini/docs/source/legacy/performance/perf-best-practices.md",
+     "skills/trtllm-serve-config-guide/evals/files/trtllm-mini/docs/source/deployment-guide/deployment-guide-for-deepseek-r1-on-trtllm.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    21,
+    [
+     "plugins/nvidia-skills/assets/skill-finder-flow.svg",
+     "skills/ai4m-vfx-sdk-dev/evals/files/photo.png",
+     "skills/isaac-humanoid-cloud-control/assets/carter_warehouse_navigation.png"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "skills/tilegym-converting-cutile-to-triton/translations/file-structure.md",
+     "skills/tilegym-converting-cutile-to-triton/translations/advanced-patterns.md",
+     "skills/tilegym-converting-cutile-to-julia/translations/workflow.md"
+    ]
+   ]
+  }
+ }
+]

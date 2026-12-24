@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "5b9f21dec1a8cb730e6cca0646cedec93f1d082f",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/vscode-extension/src/agent_changes.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/porter/adapters/shared.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/core/i18n/multilingual_embeddings.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "apps/vscode-extension/test/pure_logic.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "dashboard/lib/proxy_path.test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/src/ai/model.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/vscode-extension/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/vscode-extension/src/agent_changes.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "apps/vscode-extension/test/pure_logic.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/mcp.md"
+   ]
+  ]
+ }
+]

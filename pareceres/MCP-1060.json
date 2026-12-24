@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "c650a3d954c1270ec4a091f57e66edf4bcf30848",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/__tests__/load-connectors.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/__tests__/spawn-http-server.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/docs/installation.mdx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/connectors/__tests__/dsn-parser.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/utils/__tests__/allowed-keywords.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/__tests__/ssh-host-key.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/api/tools.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/branding/svg/dbhub-wordmark-for-dark-background.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-mcpb.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/config/env.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/utils/ssh-tunnel.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/config/__tests__/env.test.ts"
+   ]
+  ]
+ }
+]

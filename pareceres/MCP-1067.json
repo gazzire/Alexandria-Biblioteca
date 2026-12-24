@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "35daa00a10ef9207dfe39f24135881a088b31757",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".kokoro/trampoline_v2.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/toolbox-adk/integration.cloudbuild.yaml"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "packages/toolbox-adk/requirements.txt"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/toolbox-core/src/toolbox_core/auth_methods.py"
+   ]
+  ]
+ }
+]

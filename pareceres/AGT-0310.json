@@ -1,0 +1,194 @@
+[
+ {
+  "commit": "6529b9e813039409068f945675c845c77ad3a546",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/dimos-core/python/dimos/core/process_output.py",
+    178,
+    "os.dup2(sink.fileno(), fd)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/dimos-manipulation/python/dimos/manipulation/grasping/docker_context/Dockerfile",
+    35,
+    "torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cu128"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/dimos-core/python/dimos/core/process_output.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "docker/dev/bash.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/dimos-manipulation/python/dimos/manipulation/grasping/docker_context/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/app/python/experimental/gateway/discovery.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/ros/install-nix.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "web/relay/testdata/fake_cockpit/alias.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/dev/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "docker/evals/Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/dimos-hardware/python/dimos/hardware/test_hardware_files.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/dimos-core/python/dimos/experimental/isolated_python/module.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/dimos-core/python/dimos/core/coordination/test_process_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/app/python/dimos/cloud/test_preview.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/app/python/dimos/cloud/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "misc/DimSim/cli/cli.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "docker/dev/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "docker/dev/bash.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/dimos-perception/python/dimos/perception/experimental/temporal_memory/entity_graph_db.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "conftest.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/app/python/dimos/e2e_tests/dimos_cli_call.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "misc/auto-fixes/auto-fix.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/dimos-unitree/python/dimos/navigation/bench/test_runner.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/dimos-astar/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   3148,
+   4261
+  ],
+  "fora": {
+   "testes": [
+    248,
+    [
+     "packages/dimos-agents/python/dimos/agents/vlm_agent_spec.py",
+     "packages/dimos-contracts/python/dimos/agents/agent_spec.py",
+     "native/cpp/tests/test_main.cpp"
+    ]
+   ],
+   "documentação": [
+    231,
+    [
+     "packages/dimos-agents/docs/capabilities/agents/vision.md",
+     "packages/dimos-agents/docs/capabilities/agents/index.md",
+     "packages/dimos-core/docs/capabilities/memory/demo_rerun.py"
+    ]
+   ],
+   "código de terceiros": [
+    27,
+    [
+     "packages/dimos-unitree/crates/dimos-go2-dds/vendor/cyclonedds-rs/src/alloc.rs",
+     "packages/dimos-unitree/crates/dimos-go2-dds/vendor/cyclonedds-sys/inline_functions.c",
+     "packages/dimos-unitree/crates/dimos-go2-dds/vendor/cyclonedds-rs/src/error.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    557,
+    [
+     "packages/dimos-core/python/dimos/core/native_module.py",
+     "packages/dimos-robots/crates/dimos-m20-controller/src/runner.rs",
+     "packages/dimos-core/python/dimos/core/test_domain_id.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    30,
+    [
+     "assets/readme/spacer.png",
+     "assets/readme/agents.png",
+     "assets/readme/lidar.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "native/python/example/uv.lock",
+     "misc/DimSim/scenes/deno.lock",
+     "native/cpp/flake.lock"
+    ]
+   ]
+  }
+ }
+]

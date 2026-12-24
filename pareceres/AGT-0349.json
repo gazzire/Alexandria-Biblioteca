@@ -1,0 +1,280 @@
+[
+ {
+  "commit": "67106cafb52a511f58c753432a28e50133e39a09",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "backend/python/harness_core/sandbox/mcp_runner/bridge_program.py",
+    71,
+    "exec(compile(trust, \"pxh-egress-trust\", \"exec\"), {\"__name__\": \"pxh_egress_trust\"})"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/python/requirements/install.sh",
+    48,
+    "indexes=\"--index-url https://pypi.org/simple --extra-index-url https://download.pytorch.org/whl/cpu\""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deployment/docker-compose/bootstrap-first-run.sh",
+    265,
+    "PIPESHUB_JSON_VALUE=\"$1\" python3 -c 'import json,os; print(json.dumps(os.environ[\"PIPESHUB_JSON_VALUE\"]))'"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deployment/docker-compose/install.sh",
+    3418,
+    "( : <>/dev/tcp/127.0.0.1/\"$port\" ) 2>/dev/null && return 0"
+   ],
+   [
+    "Envio de dado para fora",
+    "deployment/docker-compose/install.sh",
+    7457,
+    "'command -v wget >/dev/null 2>&1 && wget -q -T 8 -O /dev/null https://1.1.1.1/ 2>/dev/null'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deployment/docker-compose/install.sh"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deployment/docker-compose/bootstrap-first-run.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "deployment/docker-compose/install.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deployment/docker-compose/bootstrap-first-run.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "backend/python/harness_core/sandbox/mcp_runner/bridge_program.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/python/requirements/install.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "backend/python/app/agent_loop_lib/hooks/middleware/builtin/coding_sandbox_safety.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/python/app/connectors/core/base/content_cache/tombstone.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "backend/python/app/agent_loop_lib/hooks/middleware/builtin/coding_sandbox_safety.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "integration-tests/unit/test_fault_switches.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "deployment/sandbox-images/acp-dsh/tools"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/python/harness_core/supply_chain/skill_scan.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deployment/docker-compose/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/python/harness_core/engines/literal.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "backend/python/app/modules/entity_resolution/normalizer.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/python/app/sources/client/snowflake/keypair.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/python/app/agent_loop_lib/modules/providers/workspace/local.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontend/app/(main)/workspace/schedules/components/webhook-secret-dialog.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/python/app/services/parsing/pod_memory_wiring.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/nodejs/apps/src/libs/encryptor/encryptor.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/nodejs/apps/src/integrations/slack-bot/src/botRegistry.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "backend/nodejs/apps/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/changelog-context.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/python/harness_core/supply_chain/skill_scan.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deployment/docker-compose/scripts/pipeshub-updater.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/python/harness_core/effects/edits.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/nodejs/apps/src/modules/storage/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "integrations/omnigent/agent/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/db/versions/harness/0003_execution.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "frontend/app/(main)/chat/utils/link-label.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deployment/docker-compose/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "integration-tests/unit/test_xdist_loadgroup.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "backend/python/app/agents/chat_modes/setup.py"
+   ]
+  ],
+  "cobertura": [
+   6756,
+   26061
+  ],
+  "fora": {
+   "testes": [
+    13626,
+    [
+     "backend/python/tests/unit/agents/__init__.py",
+     "backend/python/tests/unit/agents/agent_loop/hooks/__init__.py",
+     "backend/python/tests/unit/modules/agents/__init__.py"
+    ]
+   ],
+   "traduções": [
+    19,
+    [
+     "backend/python/harness_core/engines/outcome/locales/__init__.py",
+     "frontend/lib/i18n/index.ts",
+     "frontend/lib/i18n/formatters.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    26,
+    [
+     "frontend/app/(main)/workspace/connectors/utils/sync-custom-field-lock.ts",
+     "backend/python/package-lock.json",
+     "deployment/helm/pipeshub-ai/Chart.lock"
+    ]
+   ],
+   "documentação": [
+    299,
+    [
+     "backend/python/app/sources/external/google/docs/example.py",
+     "backend/python/app/sources/external/google/docs/docs.py",
+     "backend/python/app/agents/actions/google/docs/docs.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4881,
+    [
+     "frontend/app/(main)/components/surveys/user-background/user-background-survey.tsx",
+     "frontend/app/(main)/workspace/authentication/api.ts",
+     "backend/python/harness_core/kernel/durable/capability.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    306,
+    [
+     "frontend/public/icons/common/ellipse-1.svg",
+     "frontend/public/icons/connectors/vercel.svg",
+     "frontend/public/icons/connectors/lucid.svg"
+    ]
+   ],
+   "código de terceiros": [
+    142,
+    [
+     "deployment/helm/vendor/mongodb/charts/common/values.yaml",
+     "deployment/helm/vendor/redis/charts/common/values.yaml",
+     "deployment/helm/vendor/mongodb/templates/extra-list.yaml"
+    ]
+   ]
+  }
+ }
+]

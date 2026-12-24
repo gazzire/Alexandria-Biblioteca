@@ -1,10 +1,10 @@
 [
  {
   "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [],
   "riscos": [
    [
@@ -116,6 +116,40 @@
   "cobertura": [
    1068,
    1843
-  ]
+  ],
+  "fora": {
+   "testes": [
+    329,
+    [
+     "tests/AGENTS.md",
+     "cli/python/tests/__init__.py",
+     "integrations/claude-code-plugin/tests/integration/__init__.py"
+    ]
+   ],
+   "documentação": [
+    363,
+    [
+     "docs/AGENTS.md",
+     "docs/_snippets/blank-notif.mdx",
+     "docs/images/provider-icons/vercel.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    60,
+    [
+     "examples/mem0-demo/public/vercel.svg",
+     "examples/mem0-demo/images/assistant-ui-dark.svg",
+     "examples/mem0-demo/images/assistant-ui.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "integrations/agent-plugin-core/typescript/pnpm-lock.yaml",
+     "cli/node/pnpm-lock.yaml",
+     "integrations/deepseek-plugin/pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

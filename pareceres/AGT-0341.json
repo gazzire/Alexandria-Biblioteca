@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "a01383aaca4d297a508cbeafee56eb4a3a5a2409",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/SettingsScreen.kt"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/boss.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/build.gradle"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/design/desktop-shell-tool.zh-CN.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifier.kt"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "desktop/src/test/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifierTest.kt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/design/desktop-shell-tool.zh-CN.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "desktop/src/test/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifierTest.kt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "core/src/test/kotlin/net/kuafuai/andee/peer/PeerRemoteTest.kt"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "desktop/src/test/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifierTest.kt"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/ball_shot.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/dmg/dmgbuild-settings.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/shell/SandboxProfile.kt"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/NotebookTools.kt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "app/src/main/java/net/kuafuai/andee/net/CommandDispatcher.kt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/SettingsScreen.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "desktop/build.gradle"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/src/main/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifier.kt"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "desktop/src/test/kotlin/net/kuafuai/andee/desktop/shell/RiskClassifierTest.kt"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/icon/Andee.icns"
+   ]
+  ]
+ }
+]

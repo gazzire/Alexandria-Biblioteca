@@ -1,0 +1,149 @@
+[
+ {
+  "commit": "39e7e60910c2e9413b5e7447d72e63e257cb66ee",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/seal.ts",
+    128,
+    "if (r.status !== 0) throw new Error(<U+0060>security find-generic-password: ${r.stderr.trim() || <U+0060>exit ${r.status}<U+0060>}<U+0060>);"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/seal.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/demos/first-call.tape"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/registry.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/research/prior-art.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/research/discovery/shopping-travel.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "bench/results/popular-2026-10-31/preflight-alternatives.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/registry.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/edge/cli-surface.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/cli-main.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "python/tests/support.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "registry/src/auth.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/deep-optimize.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "test/edge/round2-login.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".factory/review_gate.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "examples/integrations/langgraph/agent.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/api-anything/references/writes.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/import.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/execute.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "test/registry.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "test/extract.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/browser.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/cli-help.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/setup.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "test/setup.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

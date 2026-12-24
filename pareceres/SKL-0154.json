@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "545e9d9aaf00df6a5ac8ff6c7bb3f977a6621bbf",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md",
+    598,
+    "Triggered when asset files or instruction bodies reference external URLs that are fetched and executed at runtime (e.g., <U+0060>go install pkg@latest<U+0060>, "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/golang-project-layout/assets/Makefile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "skills/golang-security/references/secrets.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/golang-security/references/filesystem.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/golang-troubleshooting/references/methodology.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/golang-samber-slog/references/backend-handlers.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/golang-documentation/assets/templates/README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/golang-dependency-management/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/golang-security/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/golang-benchmark/references/ci-regression.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/golang-benchmark/SKILL.md"
+   ]
+  ]
+ }
+]

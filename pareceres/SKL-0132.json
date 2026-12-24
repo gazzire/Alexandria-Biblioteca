@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "a7bf24ab246ae01e197228e8ec68f6f29bc75ffe",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/commands/install-skills.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/services/workflow-prompt-generator.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "packages/vscode/docs/ai-coding-tools-config-reference.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/__tests__/utils/validate-workflow.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/vscode/specs/001-slack-workflow-sharing/contracts/slack-api-contracts.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "packages/vscode/src/extension/utils/sensitive-data-detector.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/vscode/src/webview/src/components/dialogs/ClaudeApiUploadDialog.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/vscode/src/extension/extension.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/vscode/src/extension/services/claude-api-upload-service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/commands/canvas.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "packages/vscode/docs/ai-coding-tools-config-reference.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "packages/cli/skills/ccwf-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/vscode/src/extension/services/mcp-sdk-client.ts"
+   ]
+  ]
+ }
+]

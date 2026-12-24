@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "3b7e6dd877c7627cf13eb356e378dc5fd120282a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "seleniumbase/fixtures/base_case.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "integrations/linux/Linuxfile.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "integrations/linux/Linuxfile.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "help_docs/virtualenv_instructions.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp_servers/server.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "seleniumbase/common/encryption.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "seleniumbase/undetected/cdp.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/desktop_apps/recorder.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "mcp_servers/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "seleniumbase/behave/behave_sb.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/python-package.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "seleniumbase/extensions/ad_block.zip!__MACOSX/._manifest.json"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "42a4509c66962334e8c733ccae0d75bd51f1992c",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/data/public_suffix_list.zig",
+    9499,
+    ".{ \"ngrok.app\", {} },"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/data/public_suffix_list.zig"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/browser/tools/login.zig"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/help.zon"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/lightpanda.zig"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/network/WebBotAuth.zig"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/browser/tools.zig"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/browser/clutter.zig"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/browser/webapi/Navigator.zig"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/datetime.zig"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr-triage.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/network/HttpClient.zig"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install/action.yml"
+   ]
+  ],
+  "cobertura": [
+   805,
+   1774
+  ],
+  "fora": {
+   "testes": [
+    962,
+    [
+     "tests/completion-bash.sh",
+     "src/browser/tests/element/html/script/empty.js",
+     "src/browser/tests/page/empty.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     ".github/workflows/cla-lock.yml",
+     "flake.lock",
+     "src/rust/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "src/rust/render/fonts/DejaVuSansMono-Bold.ttf",
+     "src/rust/render/fonts/DejaVuSansMono.ttf",
+     "src/rust/render/fonts/DejaVuSans-Bold.ttf"
+    ]
+   ]
+  }
+ }
+]

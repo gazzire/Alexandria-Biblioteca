@@ -1,0 +1,78 @@
+[
+ {
+  "commit": "2bb84a407dbe7786ad60a839d05f4fae7e08519c",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/audio/mix_master.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/runtime/repo-payload.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/audio/openspeaker-tts.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "styles/border-microcartography/demo/index.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/audio/mix_master.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   450,
+   1234
+  ],
+  "fora": {
+   "código de terceiros": [
+    6,
+    [
+     "docs/vendor/jsm/math/ImprovedNoise.js",
+     "docs/vendor/jsm/environments/RoomEnvironment.js",
+     "docs/vendor/jsm/geometries/RoundedBoxGeometry.js"
+    ]
+   ],
+   "testes": [
+    3,
+    [
+     "core/tests/repo-ingest.test.mjs",
+     "skills/explainer-video/scripts/thumbnail.test.mjs",
+     "core/tests/run-all-tests.mjs"
+    ]
+   ],
+   "documentação": [
+    774,
+    [
+     "docs/runtime/player.js",
+     "docs/runtime/repo-payload.js",
+     "docs/runtime/shaders.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

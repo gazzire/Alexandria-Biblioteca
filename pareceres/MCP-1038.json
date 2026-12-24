@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "efd37cc8b7585c866be6186dd9a63e39d2bbfe4e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "app/announcements.py",
+    70,
+    "raw = str(os.environ.get(\"CREATORHUB_ANNOUNCEMENTS_REMOTE\", \"1\") or \"1\").strip().lower()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "app/announcements.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "app/announcements.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/browser/cdp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/account_merge.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "app/browser/cdp.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/platforms/instagram/client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/browser/channels_fetcher.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/browser/cdp.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "desktop/requirements-macos.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/web/index.html"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "app/engine/action_jobs.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "app/platforms/douyin/open_cli.py"
+   ]
+  ]
+ }
+]

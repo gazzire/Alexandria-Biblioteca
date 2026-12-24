@@ -1,0 +1,247 @@
+[
+ {
+  "commit": "fa09054c038056fd784e345f2a2170d871da6ec7",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "python/mirage/environments/openenv/convert.py",
+    24,
+    "\"pip install 'openenv @ git+https://github.com/openenv/OpenEnv'\""
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "python/mirage/runtime/python/execution.py",
+    129,
+    "f\"exec(compile({program.code!r}, {name!r}, 'exec'), globals())\\n\""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "python/mirage/secrets/env.py",
+    43,
+    "return ResolvedSecret(fields=dict(os.environ))"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "python/mirage/server/ssh/constants.py",
+    66,
+    "\"then exec bash -c 'exec 3<>/dev/tcp/127.0.0.1/$1 4<&0 || exit 1; \""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "python/mirage/server/ssh/constants.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "python/mirage/secrets/env.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "python/mirage/environments/openenv/convert.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "python/mirage/runtime/python/execution.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "python/mirage/agents/antigravity/options.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "python/mirage/server/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/sandbox/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "integ/fixtures/github/cli/repo-v1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/sandbox/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/check_mirage_rs_wheel.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "typescript/packages/core/src/core/github/app.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "typescript/packages/core/src/commands/builtin/utils/identity.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "python/mirage/server/daemon.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/python/cli/mcp/mcp_to_cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/python/environments/agentenv/daemon.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/browser/scripts/configure-gcs-cors.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "world/typescript/src/sims/hubspot/search.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/browser/scripts/mongodb_smoke.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "python/mirage/commands/builtin/generic/crossmount/du.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "typescript/packages/node/src/machine/ssh/config.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/python/configuration/stores.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/python/environments/agentenv/mocks/roster.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "python/mirage/runtime/python/monty/constants.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/python/machine/daytona/create_sandbox.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/typescript/cli/mcp/mcp_to_cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/python/agents/claude_agent_sdk/all_tools.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "typescript/packages/core/package.json"
+   ]
+  ],
+  "cobertura": [
+   5681,
+   14677
+  ],
+  "fora": {
+   "testes": [
+    4641,
+    [
+     "integ/fixtures/github/repo-v1/pyproject.toml",
+     "integ/fixtures/statvfs/v1/settings.json",
+     "integ/fixtures/disk/git-links.sh"
+    ]
+   ],
+   "código de terceiros": [
+    67,
+    [
+     "rust/vendor/grep-regex/src/lib.rs",
+     "rust/vendor/imara-diff/src/myers/slice.rs",
+     "rust/vendor/grep-regex/src/ban.rs"
+    ]
+   ],
+   "documentação": [
+    784,
+    [
+     "python/mirage/commands/cli/builtin/gws/docs/__init__.py",
+     "python/mirage/commands/cli/builtin/gws/docs/write.py",
+     "typescript/packages/core/src/commands/cli/builtin/gws/docs/write.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3456,
+    [
+     "examples/typescript/vfs/oci/oci.ts",
+     "rust/fuse/src/sync/tree.rs",
+     "python/mirage/core/dropbox/api.py"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "typescript/packages/dsh/locale/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    34,
+    [
+     "assets/icons/terminal.svg",
+     "typescript/packages/dsh/icon.svg",
+     "assets/trendshift-daily-all-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "examples/rl/data/tasks/incident_triage/environment/files/logs/events.jsonl",
+     "examples/data/example.jsonl",
+     "rust/ast-grep/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

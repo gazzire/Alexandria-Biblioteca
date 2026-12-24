@@ -1,0 +1,195 @@
+[
+ {
+  "commit": "a81c96d20a40de356db923603066acdf56641338",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "codebase_rag/constants/security.py",
+    1292,
+    "(r\"/dev/tcp/\", \"bash tcp device\"),"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "codebase_rag/editing/signature.py",
+    128,
+    "compile(content, path, \"exec\")"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "fuzz/build_corpus.py",
+    313,
+    "\"refused_shadow\": (\"echo x > /etc/shadow\", 33, 15),"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/reference_graphs.py",
+    73,
+    "_CALLER_ENV = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "codebase_rag/constants/security.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/reference_graphs.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "fuzz/build_corpus.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "fuzz/build_corpus.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "codebase_rag/editing/signature.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "codebase_rag/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".clusterfuzzlite/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "codebase_rag/constants/security.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "fuzz/fuzz_shell_command.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "fuzz/build_corpus.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "fuzz/build_corpus.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "codebase_rag/constants/security.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "codebase_rag/checkout_state.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "codebase_rag/embedder.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/bench_indexing.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    ".clusterfuzzlite/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "codebase_rag/parsers/csharp_frontend/roslyn/Frontend.csproj"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "codebase_rag/prompts.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "codebase_rag/constants/security.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "codebase_rag/embedded_graph/sql.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cflite_batch.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "codebase_rag/graph_query.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/fuzz_cypher_guard/plan_reads_neo4j_only_operator.bin"
+   ]
+  ],
+  "cobertura": [
+   1081,
+   3010
+  ],
+  "fora": {
+   "testes": [
+    1744,
+    [
+     "codebase_rag/tests/test_session_log.py",
+     "codebase_rag/tests/integration/orchestrator_gate.py",
+     "fixtures/well_known_symbols/box.js"
+    ]
+   ],
+   "documentação": [
+    172,
+    [
+     "rust/cgr_graph_rs/src/engine/go/docs/tests.rs",
+     "docs/overrides/main.html",
+     "docs/sdk/overview.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "codebase_rag/trace/dart_collector/pubspec.lock",
+     "evals/oracles/ruby_oracle/package-lock.json",
+     "evals/oracles/php_oracle/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "assets/logo-light-any.png",
+     "assets/logo-dark-any.png",
+     "assets/demo.gif"
+    ]
+   ]
+  }
+ }
+]

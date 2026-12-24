@@ -1,0 +1,141 @@
+[
+ {
+  "commit": "af8a63c4751b2dd3de0e26485229140f2ff75aa7",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/entrypoint/email/probe.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/tool/testdata/tool_result_wire/regenerate_fixtures.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "webui/src/forms/testing/generatedKey.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "python/sam-tool-sdk/sam_tool_sdk/tool_result.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "python/sam-tool-sdk/sam_tool_sdk/ipc.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "python/sam-tool-sdk/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/aiassist/skills/sam-deploy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/platform/eval/seed_evaluators.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/aiassist/skills/sam-concierge/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/go/sam_coder/coder/diff.go"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "webui/package.json"
+   ]
+  ],
+  "cobertura": [
+   5023,
+   12255
+  ],
+  "fora": {
+   "testes": [
+    5642,
+    [
+     "webui/src/hooks/useIsDesktop.test.ts",
+     "webui/src/features/chat/hooks/ttsStream.test.ts",
+     "webui/src/features/builder/hooks/deployOneComponent.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    16,
+    [
+     "third_party/jmespath/toktype_string.go",
+     "third_party/jmespath/astnodetype_string.go",
+     "third_party/jmespath/api.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1389,
+    [
+     "webui/src/features/agents/hierarchicalLayout/layoutEngine.ts",
+     "internal/entrypoint/httpsse/handle_activation.go",
+     "internal/testing/harness/mock_googlechat_server.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    140,
+    [
+     "internal/decision/testdata/media/image.gif",
+     "webui/src/features/connectors/assets/microsoft_graph.svg",
+     "internal/decision/testdata/media/tone_no_id3.mp3"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "internal/samcli/render/testdata/streams/file_only_answer.jsonl",
+     "internal/samcli/render/testdata/streams/timeout.jsonl",
+     "internal/samcli/render/testdata/streams/leaks.jsonl"
+    ]
+   ],
+   "documentação": [
+    25,
+    [
+     "python/sam-link-sdk/docs/README.md",
+     "python/sam-link-sdk/docs/contributing/layout.md",
+     "python/sam-link-sdk/docs/serverless.md"
+    ]
+   ]
+  }
+ }
+]

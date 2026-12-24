@@ -1,0 +1,201 @@
+[
+ {
+  "commit": "83e1b1bfd2f7d8ad422c2607fa7513a9aadb203e",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "mobile/android/app/src/androidTest/java/io/github/kuddev/pebrel/mobile/SshIntegrationTest.kt",
+    44,
+    "val authorize = if (accepted) \"cat '$directory/key.pub' >> .ssh/authorized_keys; chmod 600 .ssh/authorized_keys;\" else \"\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "mobile/android/app/src/androidTest/java/io/github/kuddev/pebrel/mobile/SshIntegrationTest.kt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mobile/android/app/src/main/res/raw/ssh_agent_chat.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mobile/android/app/src/main/java/io/github/kuddev/pebrel/mobile/connection/RelayDeployment.kt"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "pebrel_app/src/ai_assistant.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "pebrel_app/src/gpui_shell/terminal/view/shell_pointer/tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "pebrel_terminal/src/term/tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "pebrel_terminal/src/term/emoji_input_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "pebrel_app/src/ai_assistant.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pebrel_app/res/shell/wsl-guest-probe.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "pebrel_app/res/hooks/remote_files.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "mobile/tools/test_ssh_agent_chat.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mobile/android/app/src/main/java/io/github/kuddev/pebrel/mobile/connection/SshConversation.kt"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mobile/relay/qr-page.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mobile/android/app/src/main/assets/reader/highlight.min.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "pebrel_app/src/platform/startup/login.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pebrel-completions/src/semantic/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "pebrel_app/src/display/chrome.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "pebrel_app/src/nebula_history/deletion_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mobile/android/app/src/main/res/raw/ssh_agent_chat.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mobile/tools/build_ghostty.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "pebrel-completions/src/semantic/git.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "pebrel_app/src/ai_hook/event.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "pebrel_app/src/gpui_shell/terminal/view/startup_tests.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "extra/logo/ai_claude.svgz"
+   ]
+  ],
+  "cobertura": [
+   1776,
+   3339
+  ],
+  "fora": {
+   "testes": [
+    361,
+    [
+     "scripts/tests/fixtures/prohibited_names/github-cli.sh",
+     "scripts/tests/fixtures/prohibited_names/github-cli-docs.sh",
+     "pebrel_terminal/src/tty/windows/test/powerline_colors.ps1"
+    ]
+   ],
+   "código de terceiros": [
+    240,
+    [
+     "mobile/android/third_party/reader-build/package.json",
+     "third_party/winit-0.30.13/src/platform_impl/linux/common/mod.rs",
+     "third_party/winit-0.30.13/src/platform_impl/web/web_sys/worker.min.js"
+    ]
+   ],
+   "documentação": [
+    89,
+    [
+     "docs/AGENTS.md",
+     "docs/release-notes/AGENTS.md",
+     "docs/skills/pebrel-runtime/SKILL.md"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "pebrel_app/src/i18n/locale.rs",
+     "pebrel_app/src/i18n/format.rs",
+     "pebrel_app/src/i18n/mod.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    687,
+    [
+     "pebrel_app/src/display/settings.rs",
+     "pebrel_app/src/display/mod.rs",
+     "mobile/android/app/src/main/assets/reader/mermaid/mermaid.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    163,
+    [
+     "pebrel_app/assets/icons/nebula-spinner-track.svg",
+     "extra/logo/ai_pi.png",
+     "pebrel_app/assets/icons/nebula-spinner-arc.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "pebrel_app/assets/icons/nebula-backup-lock.svgz",
+     "flake.lock",
+     "tools/i18n-contract/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

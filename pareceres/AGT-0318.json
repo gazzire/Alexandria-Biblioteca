@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "6926605e6950d56c20ac67bc59d8b01682f0291f",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/lua/testdata/memerr.lua"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/uiconform/reference.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/engine/systems/animation/curve.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-linux-vulkan/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/editor/editor_embedded_content/editor_content/editor/meshes/cone.glb"
+   ]
+  ],
+  "cobertura": [
+   3626,
+   5528
+  ],
+  "fora": {
+   "documentação": [
+    235,
+    [
+     "docs/examples/extensions/markers/plugin.json",
+     "docs/examples/extensions/stairs/plugin.json",
+     "docs/examples/velvet/src/main.go"
+    ]
+   ],
+   "testes": [
+    1233,
+    [
+     "src/engine/visibility/internal/packet/packet_amd64_test.go",
+     "src/engine/ui/markup/document/export_motion_test.go",
+     "src/tinybvh/internal/simd/query_amd64_test.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    90,
+    [
+     "src/integration_testing/html/nes/checker.png",
+     "src/editor/editor_embedded_content/editor_content/textures/pbr_default_metallic_roughness.png",
+     "src/editor/editor_embedded_content/editor_content/textures/pbr_default_normal.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    344,
+    [
+     "src/soloud/testdata/drwav/pcm_s16_2ch.wav.s32ref",
+     "src/soloud/testdata/drwav/pcm_s32_2ch.wav.f32ref",
+     "src/soloud/testdata/drwav/pcm_s32_2ch.wav.rawref"
+    ]
+   ]
+  }
+ }
+]

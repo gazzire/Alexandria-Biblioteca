@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "1ab26d78cedd048e32c4d0d527763a57fbb4b771",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/_cell_catalog.py",
+    400,
+    "pending = [compile(text, path, \"exec\", dont_inherit=True)]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/datamodel_code_generator/http.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/_cell_catalog.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/compare_release.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docs-deploy.yaml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/datamodel_code_generator/_runtime/model_codecs/stdlib.py.jinja2"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/_behaviour_signature.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-pip.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/related_tests.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/_change_units.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/_change_units.py"
+   ]
+  ],
+  "cobertura": [
+   683,
+   34859
+  ],
+  "fora": {
+   "testes": [
+    34003,
+    [
+     "tests/data/expected/main/agent_skill/install_skill_preserves_recovery_copy_when_rollback_fails.recovery/SKILL.md",
+     "tests/data/generation_platform/client/line-length/pyproject.toml",
+     "tests/data/generation_platform/client/type-checking/pyproject.toml"
+    ]
+   ],
+   "documentação": [
+    172,
+    [
+     "docs/assets/playground/pyproject.toml",
+     "docs/assets/migration/migration.js",
+     "docs/assets/playground/editor.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

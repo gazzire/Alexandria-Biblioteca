@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "b85b256dbc07332c7f00f9e23589517df60e0fae",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/engage/interviewscheduling/worker.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/verify-extension/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verify-extension/extension.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "web/src/lib/cliLinks.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "web/static/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/scrapling-fetch/app.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "extension/lib/analytics.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/verify-freehire/stack.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "web/scripts/gen-api-docs.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal/application/autoapplyorchestrate/orchestrate.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "web/static/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test_verify_freehire.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/check-file-size.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "extension/package.json"
+   ]
+  ],
+  "cobertura": [
+   3533,
+   14694
+  ],
+  "fora": {
+   "documentação": [
+    247,
+    [
+     "docs/agents/context-budget.md",
+     "docs/agents/auth-infrastructure.md",
+     "docs/agents/source-search.md"
+    ]
+   ],
+   "testes": [
+    3476,
+    [
+     "extension/lib/protocol.test.ts",
+     "web/src/lib/htmlToMarkdown.spec.ts",
+     "web/src/lib/techmarksLoad.spec.ts"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "web/src/lib/i18n/currentLocale.svelte.ts",
+     "web/src/lib/i18n/locale.ts",
+     "web/src/lib/i18n/shell.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "design-system/src/scroll-lock.ts",
+     "pnpm-lock.yaml",
+     "extension/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7344,
+    [
+     "internal/engage/nudge/transports.go",
+     "internal/dict/classify/french_categories.go",
+     "internal/dict/skilltag/skilltag.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    85,
+    [
+     "web/static/brands/techstars.png",
+     "web/static/brands/claude-code.svg",
+     "extension/public/icon/dark/16.png"
+    ]
+   ]
+  }
+ }
+]

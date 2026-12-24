@@ -1,0 +1,112 @@
+[
+ {
+  "commit": "87a090f3332cb6e9ad9fa445e6f19ff8bea1f331",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/classic/libreoffice.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/src/classic/ai-account.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/mcp/src/formats.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mcp/src/http.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/classic/ai-account.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/src/classic/document-thumbnail.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/src/classic/prelaunch.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/playground/public/pdfjs-cmaps/78-EUC-V.bcmap"
+   ]
+  ],
+  "cobertura": [
+   3168,
+   5459
+  ],
+  "fora": {
+   "documentação": [
+    411,
+    [
+     "packages/docs/package.json",
+     "packages/docs/src/web/lib/document-export/html-export-error.ts",
+     "packages/docs/src/web/lib/document-import/page-hydrated.ts"
+    ]
+   ],
+   "testes": [
+    17,
+    [
+     "apps/desktop/test/document-target.test.mjs",
+     "apps/desktop/test/navigation.test.mjs",
+     "apps/desktop/test/service-log.test.mjs"
+    ]
+   ],
+   "traduções": [
+    23,
+    [
+     "packages/core/src/web/lib/i18n/memoizedTranslator.ts",
+     "packages/core/src/web/lib/i18n/content-locale.ts",
+     "packages/core/src/web/i18n/locale-tags.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1399,
+    [
+     "packages/core/src/web/components/ui/dropdown-menu.tsx",
+     "packages/sheets/src/web/components/notebook/contents/spreadsheet/useSpreadsheetPictureFileInsert.ts",
+     "packages/core/src/web/components/console/editor/native-document/wordRowspanHeights.ts"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "packages/code/src/web/lib/code-runner/vendor/bashkit-0.16/bashkit_wasm.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    437,
+    [
+     "apps/playground/public/fonts/site/notosanssc-9ade387bff9e5f81.woff2",
+     "apps/playground/public/fonts/site/notosanssc-4fe9bc52d57a299d.woff2",
+     "apps/playground/public/fonts/site/notosanssc-ab47d7b4cb0075c8.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "apps/mcp/package-lock.json",
+     "apps/desktop/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

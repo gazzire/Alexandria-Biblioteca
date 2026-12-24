@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "1dd6f718e217c65c47e5795dda29a0421369b08d",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/skills/review-pr.md",
+    32,
+    "- **Data exfiltration** — <U+0060>webhook<U+0060>, <U+0060>ngrok<U+0060>, <U+0060>requestbin<U+0060>, <U+0060>pipedream<U+0060>, <U+0060>discord.com/api/webhook"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/skills/review-pr.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "integrations/consolidation-workers/bio/index.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integrations/chrome-capture-extension/lib/config.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "recipes/brain-backup/backup-brain.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/01-getting-started.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "recipes/life-engine/README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "integrations/agent-memory-api/smoke/live-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "integrations/slack-capture/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "recipes/lint-sweep/lint-sweep.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/ob1-local-http/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "recipes/email-history-import/pull-gmail.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dashboards/open-brain-dashboard-next/app/api/ingest/[id]/execute/route.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/review-pr.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/review-pr.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "integrations/chrome-capture-extension/popup/popup.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/auto-capture/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "recipes/gmail-smart-pull/scripts/lib/atomize-text.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/open-brain-credential-tracker.xlsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "dashboards/open-brain-dashboard/package.json"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "6f93d01581ac97d46ef1ac8ebc078e36c50bd4cf",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/design-system/package.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/agent/tests/test_skill_backend.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/agent/src/credentials.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/agent/tests/test_credentials.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/agent/skills/master-playbook/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/agent/tests/test_credentials.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "9d795c4aa9eb05796b392ae4af8fbdc12b072788",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/flint-py/tools/benchmark_preliminary_types.py",
+    37,
+    "exec(compile(source, f\"{BASELINE}:{path}\", \"exec\"), module.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/flint-py/tools/benchmark_preliminary_types.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/flint-js/package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test-harness/excel/evaluations/export-workbook.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/extensions/flint-chart/extension.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/flint-py/tools/benchmark_preliminary_types.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3096,
+   4457
+  ],
+  "fora": {
+   "testes": [
+    231,
+    [
+     "packages/flint-py/tests/__init__.py",
+     "packages/flint-py/tests/unit/__init__.py",
+     "packages/flint-js/tests/label-sequence.test.ts"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "site/src/i18n/LocaleLink.tsx",
+     "site/src/i18n/index.ts",
+     "site/src/i18n/locales.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    202,
+    [
+     "packages/flint-mcp/ui/src/assets/chart-icons/chart-icon-custom-bar.svg",
+     "site/src/assets/chart-icons/chart-icon-custom-bar.svg",
+     "packages/flint-mcp/ui/src/assets/chart-icons/chart-icon-funnel.svg"
+    ]
+   ],
+   "documentação": [
+    74,
+    [
+     "docs/community-backends.md",
+     "docs/zh-CN/reference-excel.md",
+     "docs/reference-excel.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    844,
+    [
+     "site/src/playground/theme-lab-assets/temp-heatmap.nature.json",
+     "shared/test-data/density_plot__00__single_distribution_200_pts/expected.json",
+     "shared/test-data/overflow__01__bar_100_x_categories/expected.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/flint-py/uv.lock",
+     "site/src/assets/gapminder-five-year.csv",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

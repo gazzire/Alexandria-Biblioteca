@@ -1,0 +1,289 @@
+[
+ {
+  "commit": "487db9d742d675dc1f461f86dc861a6e0c7783f4",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "gptme/guards/_shell_heredoc.py",
+    659,
+    "delimiter (<U+0060><U+0060>cat <<- /etc/shadow<U+0060><U+0060>) out of the sensitive-path scan."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "gptme/hooks/guardrails.py",
+    18,
+    "1. **Blocks destructive shell commands** — <U+0060><U+0060>rm -rf /<U+0060><U+0060>, <U+0060><U+0060>curl | bash<U+0060><U+0060>, etc."
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "gptme/hooks/guardrails.py",
+    43,
+    "GPTME_GUARDRAILS=enforce gptme --no-confirm \"rm -rf /\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "gptme/hooks/guardrails.py",
+    478,
+    "\"pty.spawn\": (0, False),"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "gptme/mcp/install.py",
+    506,
+    "path = _claude_code_config_path(dict(os.environ))"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "gptme/mcp/pinning.py",
+    97,
+    "\"--index-url\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "gptme/hooks/guardrails.py"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "gptme/hooks/guardrails.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "gptme/hooks/guardrails.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "gptme/mcp/install.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "gptme/guards/secret_path.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "gptme/guards/_shell_heredoc.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "gptme/mcp/description_lint.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "gptme/mcp/pinning.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "gptme/plugins/security.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/eval-ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/benchmark.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-tauri-apt/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "gptme/guards/denylist.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/self-heal.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "gptme/eval/suites/behavioral/fix_security_path_traversal.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "gptme/mcp/imports.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/tauri.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gptme/cli/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/eval-ci.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/self-heal.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "gptme/agent/service.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/gptme-server.service"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "gptme/eval/tbench/setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/webui-visual-diff.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "gptme/cli/wut.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "gptme/guards/secret_path.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "gptme/server/api_v2.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "gptme/tools/patch_many.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "gptme/mcp/description_lint.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "gptme/util/capabilities_export.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "gptme/eval/dspy/tasks.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "gptme/hooks/injection_screening.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/apt-install/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "gptme/agent/workspace.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "gptme/workspace_snapshot.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "media/archive/voice-cues/cancel-84ab75b5c.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "gptme/cli/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1160,
+   2702
+  ],
+  "fora": {
+   "documentação": [
+    229,
+    [
+     "docs/Makefile",
+     "docs/make.bat",
+     "docs/conf.py"
+    ]
+   ],
+   "testes": [
+    1234,
+    [
+     "tests/test-integration.sh",
+     "gptme/hooks/tests/__init__.py",
+     "webui/src/components/__tests__/navItems.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "scripts/changelog_contributors_twitter.csv",
+     "scripts/changelog_contributors.csv",
+     "tauri/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    68,
+    [
+     "webui/public/icon-openrouter.svg",
+     "site/badge.svg",
+     "media/icon-mono.svg"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "docs/_static/vendor/fontawesome/webfonts/fa-brands-400.woff2",
+     "docs/_static/vendor/fontawesome/webfonts/fa-solid-900.woff2"
+    ]
+   ]
+  }
+ }
+]

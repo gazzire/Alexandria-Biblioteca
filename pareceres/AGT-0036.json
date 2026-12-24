@@ -93,5 +93,95 @@
     "frontend/src/media/animations/agent-animation.webm"
    ]
   ]
+ },
+ {
+  "commit": "14df84ade8d8e830a5f1b15e99245c87d312e586",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "server/utils/agents/aibitat/plugins/filesystem/lib.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cloud-deployments/openshift/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cloud-deployments/openshift/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/ISSUE_TEMPLATE/config.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "frontend/src/locales/et/common.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "frontend/public/embed/anythingllm-chat-widget.min.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "frontend/src/components/VectorDBSelection/ChromaDBOptions/index.jsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cloud-deployments/openshift/Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "collector/__tests__/processSingleFile/convert/asTxt.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "collector/utils/extensions/YoutubeTranscript/YoutubeLoader/youtube-transcript.js"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "collector/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "collector/__tests__/utils/WhisperProviders/ffmpeg/index.test.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cloud-deployments/aws/cloudformation/cloudformation_create_anythingllm.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/utils/collectorApi/index.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "frontend/src/media/animations/agent-animation.webm"
+   ]
+  ]
  }
 ]

@@ -1,0 +1,146 @@
+[
+ {
+  "commit": "2747850dfe721a7490ec9d5179a948cbc312fda8",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/app/src/editor/image-upload/upload-refusal-cases.test-helper.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/server/src/mcp/brain/federated/gateway.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/server/src/cursor-launch.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/desktop/build/deb-postinst.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/app/src/lib/excalidraw-scene.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/core/src/route-admit-cases.test-helper.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/app/src/components/corner-backdrops.test-helper.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/release-alert-state.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/bug-lane-refusal-payload.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/server/assets/skills/discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/app/src/editor/image-upload/upload-refusal-cases.test-helper.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cli/src/commands/uninstall.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/daemon/src/git-coverage/git-fixture.test-helper.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "test-support/configure-git-fixture.test-helper.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   6016,
+   14762
+  ],
+  "fora": {
+   "documentação": [
+    270,
+    [
+     "docs/scripts/package.json",
+     "docs/scripts/build-vercel.sh",
+     "docs/package.json"
+    ]
+   ],
+   "testes": [
+    7303,
+    [
+     "packages/desktop/tests/support/spawn-bound-wedge.sh",
+     "packages/app/tests/foundation/fixtures/dependency-reload/unlisted-package/package.json",
+     "packages/app/src/hooks/use-theme-bridge.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "packages/cli/src/commands/pi-trust-lock.ts",
+     "packages/server/src/server-lock.ts",
+     "packages/core/src/util/file-lock.ts"
+    ]
+   ],
+   "traduções": [
+    22,
+    [
+     "packages/core/src/i18n/browser-locale-provider.ts",
+     "packages/core/src/i18n/direction.ts",
+     "packages/core/src/i18n/locales.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    938,
+    [
+     "lint-plugins/no-comments/allowlist.mjs",
+     "packages/core/src/asset-type.ts",
+     "packages/core/src/cloud-token-client.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    203,
+    [
+     "packages/desktop/resources/tray-menu/agent-opencode-dark.png",
+     "packages/desktop/resources/tray-menu/agent-opencode-light.png",
+     "packages/desktop/resources/tray-menu/agent-opencode-dark@2x.png"
+    ]
+   ]
+  }
+ }
+]

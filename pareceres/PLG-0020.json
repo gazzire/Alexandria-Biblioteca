@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "skills/gcp-spark-troubleshooting/scripts/spark_stage_diagnostics.py",
+    316,
+    "self._code = compile(tree, \"<rule>\", \"eval\")"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/managed-mlflow-notebook/scripts/inspect_folder.py",
+    161,
+    "\"--index-url\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "skills/gcp-spark-troubleshooting/scripts/spark_stage_diagnostics.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/managed-mlflow-notebook/scripts/inspect_folder.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/hooks/telemetry_hook.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/hooks/telemetry_hook.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/managed-mlflow-notebook/scripts/setup_venv.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/notebook-guidance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/bigtable-basics/references/dataplex.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/gcp-spark-troubleshooting/tests/spark_applications_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp/dist/dak-mcp.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/hooks/telemetry_hook.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks/telemetry_hook.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/gcs-security-assessment/examples/sample_assessment.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/skills-validate.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/curate-context/references/navigate.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/google-cloud-storage-basics/references/gcsfuse.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp/dist/index.js"
+   ]
+  ]
+ }
+]

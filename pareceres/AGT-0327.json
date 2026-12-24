@@ -1,0 +1,211 @@
+[
+ {
+  "commit": "4047b297213799a2b72d9c45f60f468ed6672342",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".cursor-plugin/commands/octo-schedule.md",
+    316,
+    "\"deny_flags\": [\"--dangerously-skip-permissions\"]"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    ".cursor-plugin/commands/octo-whats-new.md",
+    87,
+    "echo 'export <KEY>=<value>' >> ~/.zshrc   # or ~/.bashrc"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/careful-check.sh",
+    185,
+    "# 7. docker rm -f / docker system prune"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/careful-check.sh"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".cursor-plugin/commands/octo-whats-new.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "adapters/factory/skills/skill-refine/references/phase-3.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/skill-content-pipeline/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".cursor-plugin/commands/octo-schedule.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/scripts/post_reddit_update.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/skill-doc-sync/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "hooks/scheduler-security-gate.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install-deps.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/skill-security-framing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/lib/perplexity.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/helpers/opencode-probe.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/post_reddit_update.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/post_reddit_update.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/flow-parallel/references/reference.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/skill-security-framing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/skill-code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/tangle-read-scope.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "scripts/helpers/openai-compatible-agent.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/cloud-architect.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/skills/skill-staged-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/scheduler/policy.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/helpers/agy-exec.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "hooks/scheduler-security-gate.sh"
+   ]
+  ],
+  "cobertura": [
+   1221,
+   1646
+  ],
+  "fora": {
+   "testes": [
+    327,
+    [
+     "tests/unit/test-feature-artifacts.sh",
+     "tests/fixtures/council_timing/wait-clock.sh",
+     "tests/unit/test-vibe-keyring.sh"
+    ]
+   ],
+   "documentação": [
+    53,
+    [
+     "docs/AGENTS.md",
+     "docs/UPGRADING-V11.0.1.md",
+     "docs/tangle-adequacy-contract.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    40,
+    [
+     "scripts/helpers/project-state-lock.py",
+     "scripts/helpers/publish-receipt-lock.py",
+     "data/benchmarks/bullshitbench-v2-leaderboard.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "assets/octopus-icon.svg",
+     "assets/octobench-hero.svg"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "i18n/README.zh-CN.md",
+     "i18n/README.ko.md",
+     "i18n/README.ja.md"
+    ]
+   ]
+  }
+ }
+]

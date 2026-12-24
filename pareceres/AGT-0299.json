@@ -1,0 +1,142 @@
+[
+ {
+  "commit": "0991a7a9f8cb39ad43939aa6fa8a039226a04ef1",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bash_policy.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apodex/attachments.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apodex/attachments.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/tools/_sandbox.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "plugins/tools/_bash_policy.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "apodex/tests/test_features.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/install/macos.zh-CN.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "apodex/tests/test_features.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/frontier_search_bench/eval/verifiable/run_all.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apodex/tests/test_clipboard.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/public/runner/score_frontier_search.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_apex_mount_pinning.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apodex/tests/test_smoke.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/public/judges/widesearch.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apodex/agent_tools.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "plugins/tools/_path_auth.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_bash_policy.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apodex/local_tools.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deploy/huggingface/security.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "plugins/tools/_bash_policy.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_bash_policy.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apodex/tests/test_native.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apodex/prompts.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "apodex/agent_tools.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_team_workflow.py"
+   ]
+  ]
+ }
+]

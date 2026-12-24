@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "0cbaddfc5ead4b6704769cab24adc7ba9b54395e",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/excel_mcp/operations/files.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/excel_mcp/calc/engine.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/excel_mcp/server/__init__.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/excel_chartex.xlsx"
+   ]
+  ]
+ }
+]

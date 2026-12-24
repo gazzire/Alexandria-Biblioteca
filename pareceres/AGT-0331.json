@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "6dc4c3be5b23d41a66332d5472cf7f7250760b8b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "lib/ruby_llm/evaluation/reviewer.rb"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/contributing"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "spec/support/file_store_contract.rb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/ruby_llm/protocols/openai/batches.rb"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "lib/ruby_llm/file_store/converters/office/markup.rb"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lib/ruby_llm/protocols/gemini/videos.rb"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/_gitleaks.yml"
+   ]
+  ],
+  "cobertura": [
+   1001,
+   3278
+  ],
+  "fora": {
+   "testes": [
+    1947,
+    [
+     "spec/fixtures/skills/ticket-codes/SKILL.md",
+     "spec/fixtures/skills/csv-report/SKILL.md",
+     "spec/fixtures/templates/default_models_template.rb"
+    ]
+   ],
+   "documentação": [
+    326,
+    [
+     "docs/getting-started/agents.md",
+     "docs/bin/guide_index.rb",
+     "docs/bin/render_models_page.rb"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "spec/dummy/vendor/.keep"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "spec/dummy/config/locales/en.yml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     ".github/workflows/actions.lock"
+    ]
+   ]
+  }
+ }
+]

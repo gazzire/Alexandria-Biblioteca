@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "c3de315af2c178826f8b1682b52638d18131252d",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "example/nodejs/src/browser.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "example/extension/package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/eko-core/src/agent/browser/utils.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/eko-core/src/mcp/http.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/eko-nodejs/src/mcp/stdio.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/eko-core/src/prompt/plan.ts"
+   ]
+  ]
+ }
+]

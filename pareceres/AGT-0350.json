@@ -1,0 +1,108 @@
+[
+ {
+  "commit": "608e46cfd8706754b518f9452ab912c60b88abae",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/verify-interface-language.mjs",
+    213,
+    "const response = await fetch(<U+0060>https://api.telegram.org/bot${botToken}/${method}<U+0060>, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/verify-interface-language.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.en.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugin-src/host/delivery-service.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugin-src/host/ds-bot-client.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/verify-interface-language.mjs"
+   ]
+  ],
+  "cobertura": [
+   537,
+   1029
+  ],
+  "fora": {
+   "testes": [
+    360,
+    [
+     "test/fixtures/client-shell/package.json",
+     "test/channels/feishu/fixtures/ffmpeg-stub.sh",
+     "test/fixtures/client-shell/host.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/channels/shared/session-binding-lock.mjs",
+     "package-lock.json"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "documentação": [
+    118,
+    [
+     "docs/telegram-access-defaults.md",
+     "docs/AI-Office-Connector.md",
+     "docs/checked-proactive-receipts.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "assets/logo-icon.png",
+     "assets/screenshot-menu-card.png",
+     "assets/logo-plugin-phone.png"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "00fc6507f029d209be279d9aba81a69a03058bc1",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/browse-comp-plus/zg_bench/process.py",
+    158,
+    "return dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/browse-comp-plus/zg_bench/process.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/rust-ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/browse-comp-plus/zg_bench/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "rust/scripts/cuda/build.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "rust/standalone/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "rust/crates/zg-app/src/render/context.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/crates/zg-engine/src/models/backends/http/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/browse-comp-plus/zg_bench/codex.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/rust-ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/retrieval-pr-comment.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/daemon/server-controller.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/retrieval-pr-comment.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/scripts/bench-comment.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/cuda-cli-e2e/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/swe-qa-bench/zg_bench/engines/registry.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "benchmarks/swe-qa-bench/tests/test_opencode.py"
+   ]
+  ]
+ }
+]

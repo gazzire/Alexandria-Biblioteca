@@ -1,0 +1,224 @@
+[
+ {
+  "commit": "e843f17fd7bfb109813fb4581899e9eac9b600be",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".agents/skills/release-acceptance/scripts/capture.py",
+    258,
+    "env = scrub_env(dict(os.environ), world)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "install.ps1",
+    159,
+    "return @(\"--index-url\", $pypiIndexUrl)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/architecture_linter/process_audit.py",
+    16,
+    "\"pty.spawn\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/architecture_linter/process_audit.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".agents/skills/release-acceptance/scripts/capture.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/apm_cli/core/script_executors.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/architecture_linter/checks/transport_egress_route.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/cli-logging-ux/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/apm_cli/commands/self_update.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/apm_cli/security/content_scanner.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/test-auth-acceptance.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/apm_cli/deps/plugin_parser.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/windows_native_symlink_probe_entry.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/governance/eligibility.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/apm-contributor-dashboard/.apm/extensions/issue-monitor/dist/assets/index-DslZgS10.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/autopilot-issue-triage-scheduler/scripts/fetch_queue.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".apm/agents/supply-chain-security-expert.agent.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/autopilot-pr-review-worker/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".apm/agents/devx-ux-expert.agent.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/apm_cli/bundle/credential_files.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/apm_cli/deps/github_downloader_validation.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "src/apm_cli/registry/client.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "scripts/architecture_linter/checks/marketplace_pack_credential_files.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/apm_cli/commands/auth.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/apm_cli/core/plugin_manifest.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/apm_cli/integration/copilot_app_db.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/run_mutation_pilot.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/real_harness/probe.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/apm_cli/commands/marketplace/plugin/__init__.py"
+   ]
+  ],
+  "cobertura": [
+   1581,
+   7644
+  ],
+  "fora": {
+   "testes": [
+    5376,
+    [
+     "tests/unit/commands/__init__.py",
+     "tests/integration/fixtures/target_resolution/s01_claude_md_only/CLAUDE.md",
+     "tests/integration/fixtures/target_resolution/s06_dry_run/CLAUDE.md"
+    ]
+   ],
+   "documentação": [
+    139,
+    [
+     "docs/package.json",
+     "docs/src/content.config.ts",
+     "docs/scripts/check-links.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    538,
+    [
+     "src/apm_cli/integration/cleanup.py",
+     "src/apm_cli/integration/hook_integrator.py",
+     "src/apm_cli/integration/mcp_integrator_install.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     ".github/aw/actions-lock.json",
+     "scripts/real_harness/npm/copilot-1.0.114-0/package-lock.json",
+     "scripts/real_harness/npm/copilot-1.0.113/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

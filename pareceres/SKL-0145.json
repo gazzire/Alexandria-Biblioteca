@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "de6df819d98680d83335366e097535a4c58c3f67",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/upload-article-images.sh",
+    49,
+    "RESPONSE=$(curl -s -F \"file=@$IMAGE_PATH\" \"$UPLOAD_API\" 2>&1)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    ".claude/.skills/bananapro-image-gen/release/bananapro-image-gen.tar.gz!bananapro-image-gen/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/upload-article-images.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/.skills/bananapro-image-gen/prepare-upload.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "appendix/E-common-problems.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "appendix/E-common-problems.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".claude/.skills/bananapro-image-gen/UPLOAD_GUIDE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/automation/daily-report.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/.skills/bananapro-image-gen/release/bananapro-image-gen.tar.gz!bananapro-image-gen/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/.skills/bananapro-image-gen/release/bananapro-image-gen.tar.gz!bananapro-image-gen/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/process_project.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".claude/.skills/bananapro-image-gen/release/bananapro-image-gen.tar.gz!._bananapro-image-gen"
+   ]
+  ]
+ }
+]

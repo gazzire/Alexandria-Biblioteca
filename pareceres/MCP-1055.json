@@ -1,0 +1,200 @@
+[
+ {
+  "commit": "0823edb45f53ae189de8ce602d16895e333a25fa",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dev/docker-compose.yml",
+    739,
+    "test: [\"CMD\", \"bash\", \"-c\", \"echo > /dev/tcp/localhost/11211\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dev/docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cli/pkg/mcp/setup.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cli/cmd/platform_resources.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "core/src/common/datadir/datadir.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/_build-apple.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "frontend/e2e/Dockerfile.a11y-report"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/_deploy-apple.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/rules"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli/install/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "dev/certs/ca/clickhouse/ca-key.pem"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/appstore-connect.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release-docs.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/pages/auth/login.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/e2e/support/helpers/test-utils.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks/repo-hooks.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/src/envconfig/envconfig.go"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "desktop-ce/build/darwin/entitlements.plist"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cli/internal/tui/editor_view.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "cli/internal/ssh/tunnel.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "frontend/src/utils/auth-headers.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/_build-cli.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/apollo-client/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dev/sample-import-data/clickhouse/data_types.xlsx"
+   ]
+  ],
+  "cobertura": [
+   1396,
+   2327
+  ],
+  "fora": {
+   "documentação": [
+    364,
+    [
+     "docs/package.json",
+     "docs/Dockerfile",
+     "docs/scripts/check-build.mjs"
+    ]
+   ],
+   "testes": [
+    448,
+    [
+     "sdk/packages/python/scripts/pack_test.sh",
+     "core/graph/source_bootstrap_test.go",
+     "cli/cmd/platform_package_customizations_test.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    35,
+    [
+     "dev/sample-import-data/common/header-only.csv",
+     "dev/sample-import-data/common/empty-header.csv",
+     "dev/sample-import-data/common/wrong-table-columns.csv"
+    ]
+   ],
+   "traduções": [
+    37,
+    [
+     "frontend/src/locales/components/breadcrumbs.yaml",
+     "frontend/src/locales/components/tip.yaml",
+     "frontend/src/locales/components/card.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    33,
+    [
+     "frontend/public/fonts/brand/HankenGrotesk-normal-cyrillic-ext.woff2",
+     "frontend/public/fonts/brand/HankenGrotesk-italic-cyrillic-ext.woff2",
+     "frontend/public/fonts/brand/JetBrainsMono-normal-cyrillic-ext.woff2"
+    ]
+   ]
+  }
+ }
+]

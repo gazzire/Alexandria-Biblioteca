@@ -1,0 +1,226 @@
+[
+ {
+  "commit": "e7618e15ecf5f575cd70d2eb1e719066d18802a5",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "console/packages/plugins/src/switch-skill/SKILL.md",
+    966,
+    "<U+0060>permissionMode: \"bypassPermissions\"<U+0060> or <U+0060>\"auto\"<U+0060> in <U+0060>advanced_config<U+0060>, a new"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "deploy/hosted/migration-e2e/seed_fake_v1_disk.py",
+    394,
+    "(hostile / \"to-etc-shadow\").symlink_to(\"/etc/shadow\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deploy/hosted/migration-e2e/seed_fake_v1_disk.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "deploy/hosted/migration-e2e/seed_fake_v1_disk.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "core/switch_core/bridges/collaboration/telegram/app_client.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "console/packages/plugins/src/switch-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "console/apps/switch-console-desktop/src/main/core/agent-migration/session-handoff.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "console/apps/switch-console-desktop/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "console/apps/switch-console-desktop/src/main/core/agent-runtime/impl/remote-home-plugin-fs.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "console/apps/switch-console-desktop/src/shared/core/managed-agents/machine-enrollment.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "console/packages/agent-controller/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "console/packages/agent-providers/src/pi/extension.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "console/packages/agent-controller/scripts/gateway-plan-cases.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "deploy/hosted/box/image/Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deploy/hosted/controller/src/switch_hosted_controller/reaper_main.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "console/apps/switch-console-desktop/src/main/core/chats/controller.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "console/apps/switch-console-desktop/src/main/core/agent-migration/controller-protocol-probe.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "console/apps/switch-console-desktop/src/main/core/switch-servers/server-address.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "console/apps/switch-console-desktop/electron-builder.config.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "console/packages/agent-controller/src/service.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "core/switch_core/connections/catalog/pendo/skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "console/apps/switch-console-desktop/src/renderer/features/remote-hosts/add-host-modal.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "console/apps/switch-console-desktop/src/main/core/remote-hosts/list-ssh-config-hosts.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "console/apps/switch-console-desktop/src/main/core/agents/add-agent.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "core/switch_core/migrations/versions/b3c7e1d9f2a5_chat_operation_control_kind.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "console/apps/switch-console-desktop/src/main/core/dependencies/core-dependencies.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "console/packages/agent-providers/src/host/shared-daemon.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "console/packages/agent-providers/src/adapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "console/apps/switch-console-desktop/src/main/core/agent-hooks/claude-trust-service.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "console/packages/core/src/agents/plugins/helpers/standard-command.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "console/apps/switch-console-desktop/src/renderer/lib/hooks/use-toast.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "console/apps/switch-console-desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   3778,
+   8510
+  ],
+  "fora": {
+   "testes": [
+    3279,
+    [
+     "console/apps/switch-console-desktop/src/renderer/lib/hooks/feature-flags-settled.test.ts",
+     "console/apps/switch-console-desktop/src/renderer/lib/hooks/use-state-bound-failure.test.ts",
+     "console/apps/switch-console-desktop/src/main/core/agents/known-agent-type.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "console/packages/agent-providers/src/host/ownership-lock.ts",
+     "console/apps/switch-console-desktop/src/main/core/managed-switch-server/stack-lock.ts",
+     "console/apps/switch-console-desktop/flake.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1118,
+    [
+     "console/packages/switch-client/src/contracts/connectors.ts",
+     "core/switch_core/bridges/collaboration/matrix/client.py",
+     "loadtest/controllers.py"
+    ]
+   ],
+   "documentação": [
+    67,
+    [
+     "docs/messaging-platforms/google_chat.md",
+     "docs/old/bridges/teams-app/outline.png",
+     "docs/messaging-platforms/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    258,
+    [
+     "console/apps/switch-console-desktop/src/assets/images/connections/vercel.svg",
+     "gateway/src/assets/connections/vercel.svg",
+     "console/apps/switch-console-desktop/src/assets/images/mcp/vercel.svg"
+    ]
+   ]
+  }
+ }
+]

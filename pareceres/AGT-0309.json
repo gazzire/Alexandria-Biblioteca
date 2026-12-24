@@ -1,0 +1,178 @@
+[
+ {
+  "commit": "6b04af6a5a71806c9719a0d936e425f020417205",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "internal/service/notification/backfill_summary.go",
+    236,
+    "endpoint := \"https://api.telegram.org/bot\" + target.Telegram.BotToken + \"/sendMessage\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "internal/service/notification/backfill_summary.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/packaging/macos/check-service.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/connection/static.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/src-tauri/src/service/installer.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "schemas/config.schema.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src-tauri/src/window/policy.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/installer.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/e2e/generate-dev-license.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/packaging/linux/check-service.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/dagu/index.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/packaging/linux/check-package.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "desktop/src-tauri/src/tray/login.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/runtime/builtin/computer/pin_recording.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/packaging/macos/check-service.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/persis/file/baseconfig/default_base_config.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/connection/identity/exchange/exchange.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal/service/coordinator/enroll_client.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/dagu/package.json"
+   ]
+  ],
+  "cobertura": [
+   3476,
+   9139
+  ],
+  "fora": {
+   "testes": [
+    3228,
+    [
+     "internal/intg/race_enabled_test.go",
+     "internal/intg/distr/race_enabled_test.go",
+     "internal/intg/queue/race_enabled_test.go"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "ui/src/i18n/I18nText.tsx",
+     "ui/src/i18n/I18nTemplate.tsx",
+     "ui/src/i18n/I18nProps.tsx"
+    ]
+   ],
+   "documentação": [
+    23,
+    [
+     "ui/src/features/visual-editor/doc/history.ts",
+     "ui/src/features/visual-editor/doc/issueMessages.ts",
+     "ui/src/features/visual-editor/doc/ops/restart.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2336,
+    [
+     "internal/service/frontend/namespace_apis.go",
+     "internal/llm/providers/anthropic/anthropic.go",
+     "internal/sandbox/gvisor/sandbox_linux.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "conformance/spec077_xlsx/testdata/input_bom.csv",
+     "conformance/spec047_sqlite/testdata/import_basic.csv",
+     "conformance/spec077_xlsx/testdata/input_rows.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    46,
+    [
+     "desktop/splash/folder.svg",
+     "desktop/splash/copy.svg",
+     "desktop/splash/mark.svg"
+    ]
+   ]
+  }
+ }
+]

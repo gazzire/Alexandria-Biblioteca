@@ -1,0 +1,263 @@
+[
+ {
+  "commit": "b93959d20a890e5ebfae89a0ba8c71cac5b9ca4b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/picooraclaw/pkg/tools/shell.go",
+    72,
+    "regexp.MustCompile(<U+0060>/etc/shadow<U+0060>),"
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/second-brain/oracle/agent/telegram_api.py",
+    68,
+    "f\"https://api.telegram.org/bot{tok}/sendMessage\", data=data)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "notebooks/agent_memory/oracle_ai_agent_memory_26_11_scaling.ipynb",
+    268,
+    "\"%pip install -q --disable-pip-version-check --index-url https://pypi.org/simple \\\\\\n\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "notebooks/agent_memory/oracle_ai_agent_memory_26_11_scaling.ipynb",
+    268,
+    "\"%pip install -q --disable-pip-version-check --index-url https://pypi.org/simple \\\\\\n\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/second-brain/oracle/agent/telegram_api.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/picooraclaw/pkg/tools/shell.go"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "notebooks/agent_memory/oracle_ai_agent_memory_26_11_scaling.ipynb"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/picooraclaw/pkg/tools/shell.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "workshops/building-langchain-applications/scripts/run_capstone_eval.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "notebooks/agent_memory/oracle_ai_agent_memory_26_11_scaling.ipynb"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/agent-reasoning/agent_cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/agentic_rag_integration.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/oci-generative-ai-jet-ui/app/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentic_rag_integration.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/picooraclaw/remotion/public/logo.png"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "apps/agent-reasoning/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/agentic_rag/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/agent-reasoning/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentic_rag_integration.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/oci-generative-ai-jet-ui/app/src/components/oj-sample/min/calendar-bundle.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/appbooks/continual_learning/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/second-brain/scripts/sync.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/team-brain/team_brain/connectors/github.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/agent-reasoning/benchmarks/benchmark_embeddings_ollama.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "partners/copilotkit/demo/agent/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/FitTracker/src/fittrack/api/routes/devtools.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "workshops/enterprise-data-agent-harness-workshop/workshop/notebook_complete.ipynb"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "apps/oci-generative-ai-jet-ui/app/scripts/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/picooraclaw/deploy/oci/scripts/setup.sh"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "apps/appbooks/cityops_copilot/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/second-brain/oracle/agent/backlog_core.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "workshops/enterprise-data-agent-harness-workshop/workshop/notebook_complete.ipynb"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "apps/FitTracker/src/fittrack/core/database.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "apps/second-brain/SECURITY.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "workshops/building-langchain-applications/scripts/run_capstone_eval.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/agentic_rag_integration.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/agent-reasoning/benchmarks/run_benchmark.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/picooraclaw/pkg/providers/claude_cli_provider.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/oci-generative-ai-jet-ui/backend/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/finance-ai-agent-demo/backend/database/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2785,
+   3812
+  ],
+  "fora": {
+   "testes": [
+    307,
+    [
+     "apps/FitTracker/tests/__init__.py",
+     "apps/FitTracker/tests/integration/__init__.py",
+     "apps/FitTracker/tests/unit/__init__.py"
+    ]
+   ],
+   "documentação": [
+    243,
+    [
+     "apps/oraviz-mcp/docs/app.js",
+     "apps/team-brain/data/seed/docs/oncall-rotation.md",
+     "apps/team-brain/data/seed/docs/deploy-runbook.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    362,
+    [
+     "apps/agent-reasoning/interactive/public/vercel.svg",
+     "apps/appbooks/agent_memory_checklist/static/favicon.svg",
+     "apps/agent-reasoning/interactive/public/window.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    38,
+    [
+     "apps/picooraclaw/remotion/skills-lock.json",
+     "workshops/soccer-analytics-agent/data/former_names.csv",
+     "notebooks/vecdb/bulk_loading/data/bulktable_integrated_embedding.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    76,
+    [
+     "notebooks/memory_context_engineering_agents.ipynb",
+     "notebooks/rag_application_to_agent_memory_system.ipynb",
+     "notebooks/how_do_i_compress_context_for_an_ai_agent_without_duplicate_or_conflicting_memories.ipynb"
+    ]
+   ]
+  }
+ }
+]

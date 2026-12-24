@@ -1,0 +1,163 @@
+[
+ {
+  "commit": "d2ec95008ea6000d95d6af52524b190985881c47",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    33,
+    "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/ci/monitoring/up.sh",
+    265,
+    "if timeout 5 bash -c \">/dev/tcp/${host}/${port}\" 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/ci/monitoring/up.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/manage_distributed_card_fraud"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "release/debian/postrm"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "tools/mage-dev/container_setup.bash"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "release/debian/copyright"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "tools/ci/fips/build-wheels.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/actions/cancel-on-failure-in-merge-queue/action.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/auth/reference_modules/kerberos.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/bench-graph-client/main.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build_demo.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "conan_config/profiles/add_ubsan"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/build_demo.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "release/package/mage/make-dev-container.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "release/memgraph.service"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "src/mage/python/requirements-gpu.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/manage_distributed_card_fraud"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/mage/python/cross_database.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/planner/fuzz/corpus_seeds/rewrite_incremental/all_rules_idempotence"
+   ]
+  ],
+  "cobertura": [
+   2068,
+   6962
+  ],
+  "fora": {
+   "testes": [
+    4886,
+    [
+     "tests/drivers/node/v4_1/package.json",
+     "tests/drivers/node/v5_8/package.json",
+     "tests/e2e/x.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "src/auth/reference_modules/requirements.lock",
+     "conan.lock",
+     "src/mage/python/requirements.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "licenses/MEL.pdf"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "2227f3cf7150972baac695b8233abc2186408538",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp-server/src/filesystem.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "GEMINI.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "GEMINI.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp-server/src/security.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp-server/src/filesystem.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp-server/package.json"
+   ]
+  ]
+ }
+]

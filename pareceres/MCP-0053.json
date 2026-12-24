@@ -1,0 +1,154 @@
+[
+ {
+  "commit": "3e5910fb612d260f899450994c57c40a4287a97b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/server.py",
+    39486,
+    "compile(source, \"<script>\", \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/utils/resolve_bridge_client.py",
+    136,
+    "return str(os.environ.get(ENV_ENABLE, \"\")).strip().lower() in {\"1\", \"true\", \"yes\", \"on\"}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/utils/resolve_bridge_client.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/utils/resolve_bridge_client.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/server.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/hooks/hook_runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/hooks/source_media_guard.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/utils/media_analysis.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/utils/fusion_input_policy.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/utils/layout_presets.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/live_ledger.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "resolve-advanced/server/drp-node-graph-relayout.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/analysis_dashboard.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks/agent_rules_drift_check.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/utils/analysis_store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/cut-reviewer.md"
+   ]
+  ],
+  "cobertura": [
+   524,
+   1749
+  ],
+  "fora": {
+   "testes": [
+    803,
+    [
+     ".codex/hooks/run_matching_test.py",
+     ".claude/hooks/run_matching_test.py",
+     "tests/test-after-restart.bat"
+    ]
+   ],
+   "código de terceiros": [
+    296,
+    [
+     "resolve-advanced/vendor/drt-format/package.json",
+     "resolve-advanced/vendor/conform-qc/package.json",
+     "resolve-advanced/vendor/drp-format/package.json"
+    ]
+   ],
+   "documentação": [
+    122,
+    [
+     "docs/SKILL.md",
+     "docs/reference/pixel-equality.md",
+     "docs/reference/roundtrip-fidelity.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "plugins/davinci-resolve-mcp/.claude-plugin/icon.svg",
+     "plugins/davinci-resolve-mcp/.claude-plugin/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "resolve-advanced/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

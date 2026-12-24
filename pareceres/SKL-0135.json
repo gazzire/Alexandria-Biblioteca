@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "3073ee6215b0e766182455125ae1a1ec05e4e4ee",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/hook.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/install.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "rust/app-cases/install-dir.out/skills-out/unslop-anything/scripts/detect.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rust/compat/bridge.js"
+   ]
+  ],
+  "cobertura": [
+   1452,
+   2100
+  ],
+  "fora": {
+   "testes": [
+    87,
+    [
+     "rust/app-cases/files/test/fixtures/package.json",
+     "test/fixtures/package.json",
+     "rust/app-cases/files/test/fixtures/clean-web/package.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    478,
+    [
+     "skills/unslop-anything/scripts/detect.js",
+     "rust/app-cases/trap-049-dir.out/héllo wörld/unslop-anything/reference/chart.md",
+     "rust/app-cases/trap-050-dir.out/héllo wörld/unslop-anything/reference/chart.md"
+    ]
+   ],
+   "documentação": [
+    81,
+    [
+     "docs/examples/opus-5.5/bakery/brief.txt",
+     "docs/examples/opus-5.5/dockline/brief.txt",
+     "docs/examples/opus-5.5/plant/brief.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "rust/compat/app-inputs.jsonl",
+     "rust/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

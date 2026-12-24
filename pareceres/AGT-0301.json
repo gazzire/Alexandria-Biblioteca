@@ -1,0 +1,208 @@
+[
+ {
+  "commit": "4470489b8387cafbb98ec2e12aa19be5f3e0b7c9",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".agents/skills/agent-release-gate/SKILL.md",
+    481,
+    "durable <U+0060>agent-files/<U+0060> folder the playground file drawer writes into), which needs the ngrok"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".agents/skills/agent-release-gate/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "api/oss/src/core/access/api_keys.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/agent-release-gate/resources/qa_probe.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api/oss/src/utils/heartbeat.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "services/runner/images/sandbox/install-agent-tools.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/add-announcement"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web/packages/agenta-chat/src/components/changeParts.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "hosting/docker-compose/store-keys.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "web/packages/agenta-settings-ui/src/publish/snippets/curl.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "hosting/railway/oss/scripts/test_preview_api.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/ee/src/core/licenses/keys.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/agent-release-gate/resources/matrix_t8_saved_files.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "web/packages/agenta-entity-ui/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/python/custom_workflows/rag-docs-qa/generate_testset.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "web/packages/agenta-entities/src/drive/htmlApp/frame.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "services/runner/src/engines/sandbox_agent/agent-mount-guidance.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "web/mobile/src/features/wallet/CreditAlertStrip.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "web/packages/agenta-chat/src/model/approvalDescribers/approvalText.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "web/packages/agenta-auth-ui/src/useTurnstileSecurity.tsx"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "api/ee/databases/postgres/migrations/core/versions/395af3695bca_cleanup_project_relationships.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "sdks/python/agenta/sdk/litellm/refusals.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/write-docs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/agent-release-gate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "hosting/docker-compose/check-secret-inputs.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sdks/python/agenta/sdk/agents/permission_rules.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "sdks/python/agenta/sdk/agents/platform_instructions.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "web/packages/agenta-api-client/package.json"
+   ]
+  ],
+  "cobertura": [
+   9236,
+   24207
+  ],
+  "fora": {
+   "testes": [
+    4239,
+    [
+     "sdks/python/oss/tests/pytest/acceptance/agents/__init__.py",
+     "sdks/python/oss/tests/pytest/unit/agents/__init__.py",
+     "api/oss/tests/pytest/unit/agent_templates/fixtures/minimal/ai.agenta/agents/assistant/AGENTS.md"
+    ]
+   ],
+   "documentação": [
+    5051,
+    [
+     "docs/design/agent-workflows/projects/agent-plugin-templates/minimal-example/ai.agenta/agents/assistant/AGENTS.md",
+     "docs/design/agent-workflows/projects/agent-plugin-templates/example/mcp.json",
+     "docs/design/agent-workflows/projects/agent-plugin-templates/future-example/mcp.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2683,
+    [
+     "api/oss/src/core/ai_services/service.py",
+     "api/oss/src/dbs/postgres/evaluations/dbes.py",
+     "web/mobile/src/features/automations/AutomationViewBody.tsx"
+    ]
+   ],
+   "traduções": [
+    2603,
+    [
+     "web/packages/agenta-i18n/locales/de-DE/chat.phoneDetail.json",
+     "web/packages/agenta-i18n/locales/en/chat.phoneDetail.json",
+     "web/packages/agenta-i18n/locales/es-ES/chat.phoneDetail.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    343,
+    [
+     "web/website/public/logos/tools/opencode.svg",
+     "web/website/public/logos/tools/vercel.svg",
+     "web/website/public/logos/tools/e2b.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "hosting/kubernetes/helm/Chart.lock",
+     "examples/python/custom_workflows/rag-docs-qa/testset_small.csv",
+     "examples/python/custom_workflows/rag-docs-qa/testset.csv"
+    ]
+   ]
+  }
+ }
+]

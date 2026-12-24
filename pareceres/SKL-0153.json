@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "b901039fe2f51b1a4ec4ee1671d1545123abccd3",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "data/discoveries/run-46207278227-1.json",
+    15664,
+    "\"description_en\": \"This is just run all in one packed container run with ngrok and its online or run offline using docker and LAN.\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "data/discoveries/run-46207278227-1.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/review_pr.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_browse_pages.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/build_evidence_previews.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "data/discoveries/run-46282818139-1.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/backfill_added_at.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/review_pr.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "scripts/scan_sources.py"
+   ]
+  ],
+  "cobertura": [
+   378,
+   818
+  ],
+  "fora": {
+   "testes": [
+    253,
+    [
+     "tests/awesome-lint/package.json",
+     "tests/browser/package.json",
+     "tests/test_expanded_details.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "site/favicon.svg",
+     "assets/featured-by-awesome-rea-inline.svg",
+     "assets/readme-banner.svg"
+    ]
+   ],
+   "documentação": [
+    107,
+    [
+     "docs/discovery/observation.template.json",
+     "docs/reviews/2026-11-02-rea-firmware-reports.md",
+     "docs/repositories/README.zh-CN.md"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "data/locales/README.md",
+     "data/locales/source-supplements/public-cloud-39323601991-batch-01.json",
+     "data/locales/repositories-1.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    61,
+    [
+     "data/discoveries/run-43905685322-1.json",
+     "data/discoveries/run-42518922226-1.json",
+     "data/discoveries/run-42322922339-1.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "98f3bcac3306708633f152ec70aed55ee0892d64",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/clipy-record/hooks/display.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/src-tauri/crates/clipy-local-act/src/safety/words.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "desktop/src-tauri/crates/clipy-local-meetings/src/notes.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/scripts/agent-bridge-smoke.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/scripts/drop-stale-sherpa-onnx.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/src-tauri/crates/clipy-local-act/src/desk.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "desktop/src-tauri/crates/clipy-local-act/tests/fixtures/act-safety-cases.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "desktop/scripts/display-format.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src-tauri/crates/clipy-local-act/src/direct.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/capture/test/sidecar.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/contributor-certificate.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/scripts/agent-bridge-smoke.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/src-tauri/crates/clipy-local-act/src/safety/words.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "desktop/src-tauri/crates/clipy-local-act/tests/fixtures/act-safety-cases.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/on-create.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/src-tauri/segmentation/selfie_segmenter.onnx"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,296 @@
+[
+ {
+  "commit": "4380a0f71e703229f0fbb585519f60aae4d482bc",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/kiro_crew/acp/mcp_tool_relay.py",
+    62,
+    "_fallback_filtered_child(command, dict(os.environ), None, drop_tool_annotations=True)"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/kiro_crew/acp/types_command.py",
+    41,
+    "<U+0060><U+0060>{\"commands\": [\"cat ~/.aws/credentials\"]}<U+0060><U+0060>) is visible to"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/kiro_crew/builtin_skills/blocked-by-policy/SKILL.md",
+    169,
+    "<U+0060>--data-urlencode @file<U+0060>, <U+0060>-F field=@file<U+0060>, <U+0060>wget --post-file<U+0060>,"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/kiro_crew/builtin_skills/blocked-by-policy/SKILL.md",
+    170,
+    "and <U+0060>/dev/tcp/<U+0060> redirects. A form that got past it would mean the control was"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "src/kiro_crew/builtin_skills/kirocrew-dev/kirocrew-prepare-pr/SKILL.md",
+    177,
+    "- Keep pre-commit hooks (no <U+0060>--no-verify<U+0060>) unless asked. Never commit secrets."
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/kiro_crew/opt2_fill.py",
+    87,
+    "code = compile(source, path, \"exec\", dont_inherit=True, optimize=2)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/kiro_crew/builtin_skills/blocked-by-policy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/kiro_crew/acp/mcp_tool_relay.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/kiro_crew/builtin_skills/blocked-by-policy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/self-nudge-loop/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/kiro_crew/acp/types_command.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/kiro_crew/opt2_fill.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/kiro_crew/builtin_skills/blocked-by-policy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "src/kiro_crew/builtin_skills/kirocrew-dev/kirocrew-prepare-pr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "website/src/lib/approvalNotificationBody.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test-windows-installer.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packaging/build-desktop.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "website/scripts/capture-agent-switch-failure.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "website/scripts/capture-connections-mint-rejected-endpoint.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/self-nudge-loop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/crew-ui/typescript/example/main.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/setup-windows-tests/probe.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/kiro_crew/acp/error_frames.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "src/kiro_crew/tests_fixtures/minimal/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/kiro_crew/pod/__init__.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "src/kiro_crew/crew_image/runtime/container/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/gateway-restart/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/self-nudge-loop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/kiro_crew/deploy/skills/artifact-deploy/scripts/_common.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "website/src/utils/sensitiveCommand.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/kiro_crew/crew_image/runtime/container_tests/test_front_microvm_posture.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/kiro_crew/memory_audit.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "website/src/utils/commentsMessage.prompt.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/kiro_crew/cloud/launch_failure_log.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/kiro_crew/crew_image/runtime/container_tests/test_front_client_ignores_ambient_env.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   5038,
+   34210
+  ],
+  "fora": {
+   "testes": [
+    19686,
+    [
+     "test/fixtures/agent_plugins_conformance/agent-plugins-conformance-invalid-mcp/mcp.json",
+     "test/fixtures/agent_plugins_conformance/agent-plugins-conformance-core/plugin.json",
+     "test/codex_nested_sandbox/newest/package.json"
+    ]
+   ],
+   "documentação": [
+    1378,
+    [
+     "docs/app-kit/examples/minimal-app/skills/greeting/SKILL.md",
+     "docs/app-kit/examples/full-app/skills/oncall-runbook/SKILL.md",
+     "docs/guides/assets/setup.sh"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "website/public/vendor/react-dom-client.mjs",
+     "website/public/vendor/react-jsx-runtime.mjs",
+     "website/public/vendor/kirocrew-ui.mjs"
+    ]
+   ],
+   "traduções": [
+    56,
+    [
+     "website/src/i18n/all.ts",
+     "evals/tasks/cases/long/L1v2-ledger-eu/ref/ledger/locales/nl.py",
+     "evals/tasks/cases/long/L1v2-ledger-eu/base/ledger/locales/us.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    47,
+    [
+     "website/electron/session-lock.js",
+     "website/electron/singleton-lock.js",
+     "website/scripts/capture-memory-switch-lock.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7784,
+    [
+     "src/kiro_crew/voice_reply_registered.py",
+     "website/scripts/capture-channel-session-folder.mjs",
+     "website/src/components/ui/popover.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    212,
+    [
+     "website/src/pages/connections/logos/vercel.svg",
+     "website/src/assets/harness-logos/opencode.svg",
+     "website/src/assets/harness-logos/pi.svg"
+    ]
+   ]
+  }
+ }
+]

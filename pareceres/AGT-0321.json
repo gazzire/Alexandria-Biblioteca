@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "97c5c53d0741c601ea8c2401497cad3b5ee8dc98",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "google/antigravity/hooks/hook_runner_test.py",
+    180,
+    "tool_call = types.ToolCall(name=\"run_command\", args={\"cmd\": \"rm -rf /\"})"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "google/antigravity/workflows.py",
+    330,
+    "compile(tree, \"<workflow>\", \"exec\", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "google/antigravity/hooks/hook_runner_test.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "google/antigravity/workflows.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/deep_dives/multimodal_pipeline.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".kokoro/release.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "google/antigravity/connections/local/hook_router_test.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/resources/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "google/antigravity/connections/connection_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "google/antigravity/connections/local/litert_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "google/antigravity/connections/connection.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    ".kokoro/requirements-build.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "google/antigravity/types.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/getting_started/workflows.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/resources/sample_audio.wav"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "a3b9bd1a612be1375e94d332d497df844bdf770a",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/api/chrome_management_client.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "lib/util/credential/token_cache.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "GEMINI.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/local/auth.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/api/chrome_management_client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/node.js.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "test/evals/baseline.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

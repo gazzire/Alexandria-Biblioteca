@@ -1,0 +1,178 @@
+[
+ {
+  "commit": "aefa63391c5a084852740d243c3cfee0d0f2a296",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/skills/mirrord-ci/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "mirrord/cli/src/operator/install/uninstall.rs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "guides/guides/sandboxes/daytona.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mirrord/config/src/template.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/ci-duration.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mirrord/cli/src/operator/install/tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mirrord/cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-install-script.yaml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "mirrord/auth/src/key_pair.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mirrord/layer-lib/src/file/prefetched.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mirrord/str-win/src/tests.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mirrord/cli/src/ui.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_flaky_report.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "mirrord/cli/src/ui/server.rs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "mirrord/test-utils/requirements.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "mirrord-schema.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "mirrord/config/src/feature/magic.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "mirrord/cli/src/preview/sync/tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test-e2e.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mirrord/utils-win/src/diagnostics/logo.bmp"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/wizard/package.json"
+   ]
+  ],
+  "cobertura": [
+   1598,
+   2375
+  ],
+  "fora": {
+   "testes": [
+    228,
+    [
+     "tests/AGENTS.md",
+     "tests/apps/bash-e2e/env/main.sh",
+     "tests/apps/bash-e2e/file/main.sh"
+    ]
+   ],
+   "documentação": [
+    343,
+    [
+     "docs/AGENTS.md",
+     "docs/.github/scripts/check_plan_tags.py",
+     "docs/docs/reference/release-status-assets/alpha-status"
+    ]
+   ],
+   "código de terceiros": [
+    11,
+    [
+     "bazel/third_party/minhook-detours-sys/BUILD.bazel",
+     "bazel/third_party/rules_rust/BUILD.bazel",
+     "bazel/third_party/v8go/BUILD.bazel"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "flake.lock",
+     "mirrord/up/src/testdata/output/session-stdout.events.jsonl",
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    190,
+    [
+     "images/blacksmith.png",
+     "images/icon.png",
+     "skills/.claude-plugin/icon.png"
+    ]
+   ]
+  }
+ }
+]

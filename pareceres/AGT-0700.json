@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "b0f884a887ad674cd3d1f87afbce43e07f36b346",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "dev/src/cli/cli.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dev/src/cli/deploy/deploy_utils.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/package.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "core/src/auth/auth_credential.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/src/artifacts/file_artifact_service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/src/a2a/request_metadata.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "dev/src/server/origin_check.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/src/code_executors/unsafe_local_code_executor.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/src/code_executors/container_code_executor.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "dev/src/cli/deploy/cli_deploy_cloud_run.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   699,
+   1631
+  ],
+  "fora": {
+   "testes": [
+    895,
+    [
+     "tests/integration/build_setup/ts_commonjs_native_addon/fake-onnxruntime-node/package.json",
+     "tests/integration/build_setup/ts_esm_native_addon/fake-onnxruntime-node/package.json",
+     "tests/integration/app_loader/discovery/package.json"
+    ]
+   ],
+   "documentação": [
+    36,
+    [
+     "docs/guides/agents/index.md",
+     "docs/guides/examples/index.md",
+     "docs/guides/integrations/langchain/index.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

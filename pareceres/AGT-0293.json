@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "efb70d999154271f62226550be1e8f0ba274ea1a",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/ecr_replay.py",
+    184,
+    "result, steps, printed = replay(results, Path(args.ecr), dict(os.environ), args.timeout, run)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/ecr_replay.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/replay_set.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/codex_agent.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "demo-app/package-lock.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agent-testers.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "i18n/ar/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "i18n/ar/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_codex_agent.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/android/crawl.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bug_report.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dashboard/app.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "scripts/notify.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_ecr_replay.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/android/crawl.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "assets/how-it-works.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_codex_agent.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_demo_pack.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/agent-testers.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/codex_agent.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "commit": "460e1316ee3573c84d03a7c603431fd7f6937835",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mvnw"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mvnw.cmd"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dev/browser/chunk-FWGXQ42S.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "core/pom.xml"
+   ]
+  ],
+  "cobertura": [
+   765,
+   1143
+  ],
+  "fora": {
+   "testes": [
+    376,
+    [
+     "core/src/test/resources/root-skill/SKILL.md",
+     "core/src/test/resources/skills_conflict/a-b/SKILL.md",
+     "core/src/test/resources/skills_conflict/a_b/SKILL.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "dev/browser/assets/ADK-512-color.svg",
+     "dev/browser/adk_favicon.svg"
+    ]
+   ]
+  }
+ }
+]

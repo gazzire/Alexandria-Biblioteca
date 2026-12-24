@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "d51bd46bab3f1970b79caa21f3563ba2ec71da08",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/nono-cli/src/diagnostic/formatter.rs",
+    3333,
+    "\"error: cannot open \\\"/etc/shadow\\\" for reading: Permission denied\\n\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/nono-cli/src/diagnostic/formatter.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/nono-cli/src/diagnostic/formatter.rs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_child_tool_boundaries.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/integration/test_sensitive_paths.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/nono/src/keystore.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/cli/internals/application.mdx"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/nono-cli/data/policy.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_rollback_dest_edge_cases.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/nono-cli/src/diagnostic/formatter.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/nono-cli/src/audit_attestation.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/nono-cli/tests/deny_overlap_run.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/nono-cli/data/policy.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tool-sandbox-examples/docker-tool-sandbox/docker-tool-sandbox.yaml"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "crates/nono-cli/tests/namespace_isolation_run.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tool-sandbox-examples/kubernetes-with-approval/make-proxy-kubeconfig.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/nono-cli/src/approval_runtime.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/nono-proxy/src/filter.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/nono-cli/src/cli.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/nono-cli/src/completions.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/nono-cli/src/exec_strategy.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/nono-cli/data/policy.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/nono-cli/src/config/mod.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/aur-publish.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/protocols/remote-attach-v1.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/aur-publish.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tool-sandbox-examples/github-cli/ghcli-1password-demo.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_commands.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tool-sandbox-examples/kubernetes-with-approval/.kube/cache/http/5861a3b2b5eaf8695b319308226a4e6de0e9174b5505f74bbd63d98fe25336d0"
+   ]
+  ]
+ }
+]

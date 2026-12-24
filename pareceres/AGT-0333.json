@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "7072915fd38aa6daee5b9895fd9256d164500200",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/k8s-ui/src/components/resources/resource-utils-eso.ts",
+    58,
+    "ngrok: 'ngrok',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/k8s-ui/src/components/resources/resource-utils-eso.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/k8s/user_token_server.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/mcp-agent-test/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/version/version.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/k8s-ui/src/components/resources/renderers/SecretRenderer.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/k8s-ui/src/components/resources/renderers/CAPIClusterRenderer.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".design-sync/build-pkg.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/k8s/context_registry.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/images/registry_transport.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mcp-agent-test/run.py"
+   ]
+  ],
+  "cobertura": [
+   2879,
+   6885
+  ],
+  "fora": {
+   "testes": [
+    3186,
+    [
+     "packages/k8s-ui/src/hooks/useKeepInViewport.test.ts",
+     "web/src/hooks/useResolvedGitOpsOwner.test.ts",
+     "web/src/hooks/usePreviousIntegrationSettings.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    687,
+    [
+     "internal/server/capacity_activity.go",
+     "pkg/relations/families.go",
+     "internal/vulnerabilities/read.go"
+    ]
+   ],
+   "documentação": [
+    100,
+    [
+     "docs/screenshots/.gitkeep",
+     "docs/traffic-sources.md",
+     "docs/usage-stats.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "internal/server/testdata/velero/run.jsonl",
+     "internal/ai/testdata/opencode/provider-error.jsonl",
+     "internal/ai/testdata/opencode/followup.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "web/public/assets/skyhook/icon-white.svg",
+     "web/public/assets/skyhook/icon-color.svg",
+     "web/public/assets/skyhook/icon-dark.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "083e8c1e4f4acb4471727d313a5f92dc81e1198a",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "pixel/examples/shell/src/host.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "browser/src/import/desktop-entry.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "browser/src/daemon.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "pixel/packages/pixel/test/bracketed-paste.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/src/upgrade.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "browser/test/permissions.test.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "pixel/examples/tui-host/host.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "browser/test/chat-message.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "browser/src/session/session.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "browser/src/grab/target.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "browser/src/import/firefox.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "browser/test/import.test.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/src/main.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/app-icon/terminal-browser.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "browser/package.json"
+   ]
+  ]
+ }
+]

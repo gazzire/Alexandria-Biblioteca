@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "ba14b1916eff02b4cd9dcd5ce8ba879d209c7df7",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/apps/supabase/functions.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/Dockerfile.server"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/aci/common/db/custom_sql_types.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/aci/cli/commands/fuzzy_test_function_execution.py"
+   ]
+  ]
+ }
+]

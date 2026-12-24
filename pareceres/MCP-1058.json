@@ -1,0 +1,222 @@
+[
+ {
+  "commit": "0853e90010616fa9698cf2d5629f2dbba0bee52b",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/archestra-dev-resource-cleanup/SKILL.md",
+    41,
+    "<U+0060>echo 'rm -rf ~/code/<name> ~/git/<name>' | dev-vm ssh<U+0060>. Never delete in a"
+   ],
+   [
+    "Envio de dado para fora",
+    "platform/Dockerfile",
+    208,
+    "until wget -q -T 60 -O \"$name\" \"$url/$name\"; do"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "platform/desktop/AGENTS.md",
+    23,
+    "Only a program signed by an Apple-issued team certificate uses the Keychain (<U+0060>src/grant/secrets.rs<U+0060>). An unsigned macOS build is a dev build (<U+0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/archestra-dev-resource-cleanup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "platform/Dockerfile"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "platform/desktop/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "platform/backend/src/routes/blob-provider/blob-provider.routes.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "migration-kit/install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/archestra-dev-bench-analysis/bin/prepare.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "dev-vm/provision.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_alert_fix_agent.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "platform/archestra-rs/nocturne-core/src/policy.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "platform/backend/src/routes/mfiles-vaf-add-on/mfiles-vaf-add-on.routes.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "platform/frontend/src/app/settings/identity-providers/_parts/agent-identity-fields.ee.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".github/scripts/test_docs_refresh_apply.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/archestra-mcp-catalog-entry/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "platform/backend/src/agents/a2a/a2a-helper.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/archestra-dev-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "platform/backend/src/agents/chatops/generated-image-links.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_desktop_image_stage.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/agent-image-inputs.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "platform/backend/src/routes/chat/normalization/clone-attachments-for-fork.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "platform/desktop/src/tray/login.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "platform/backend/src/standalone-scripts/codegen-access-control-docs.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/archestra-merge-queue/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "platform/backend/src/agents/chatops/slack-app-match.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/apt-mirror-fallback.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/test_release_upgrade_guide.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "platform/backend/src/services/agent-bridge/protocol.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "platform/shared/citation-quotes.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "platform/package.json"
+   ]
+  ],
+  "cobertura": [
+   4993,
+   13851
+  ],
+  "fora": {
+   "documentação": [
+    436,
+    [
+     "docs/pages/agents/hooks-agentic.md",
+     "docs/pages/agents/migrate-from-openclaw-agentic.md",
+     "docs/pages/agents/plugins-agentic.md"
+    ]
+   ],
+   "testes": [
+    4013,
+    [
+     "migration-kit/tests/fixtures/sample-setup/.claude/commands/greet.md",
+     "migration-kit/tests/fixtures/sample-setup/hooks/session_start.py",
+     "migration-kit/tests/fixtures/sample-setup/CLAUDE.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    26,
+    [
+     "platform/frontend/src/lib/hooks/use-iac-managed-lock.ts",
+     "platform/backend/src/models/subscription-credential-lock.ts",
+     ".github/scripts/desktop-release-lock.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4172,
+    [
+     "platform/desktop/src/bridge/dispatcher.rs",
+     "platform/backend/src/services/archestra-cli/latest-release.ts",
+     "platform/frontend/src/components/chat/onboarding-wizard-dialog.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    209,
+    [
+     "platform/frontend/public/icons/simple-icons-microsoft/windows.svg",
+     "platform/frontend/public/icons/simple-icons-microsoft/microsoft.svg",
+     "platform/frontend/public/icons/simple-icons-microsoft/windows11.svg"
+    ]
+   ]
+  }
+ }
+]

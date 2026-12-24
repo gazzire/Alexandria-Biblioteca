@@ -1,0 +1,173 @@
+[
+ {
+  "commit": "75c60ce394d65f872367017ab4772e172390b635",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    4,
+    "\"Bash(git commit --no-verify:*)\","
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/printing-press-retro/references/artifact-packaging.md",
+    120,
+    "response=$(curl -sf -F \"reqtype=fileupload\" -F \"fileToUpload=@$1\" https://catbox.moe/user/api.php 2>/dev/null) || return 1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/printing-press-retro/references/artifact-packaging.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".greptile/config.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/generator/templates/auth_client_credentials.go.tmpl"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/scripts/install-internal-skills.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/cli/skill_compat.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/generator/templates/cobratree/shellout_test.go.tmpl"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/printing-press-amend/references/transcript-parsing.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/crowdsniff/patterns.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/verify-printing-press/scripts/mcp_call.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/CODEOWNERS"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/printing-press/references/setup-checks.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".greptile/config.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/generator/templates/auth_simple.go.tmpl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/generator/templates/config.go.tmpl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/CODEOWNERS"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/printing-press-amend/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "lefthook.yml"
+   ]
+  ],
+  "cobertura": [
+   1315,
+   2391
+  ],
+  "fora": {
+   "testes": [
+    861,
+    [
+     "testdata/golden/fixtures/dogfood-novel-doc-sync/cli/SKILL.md",
+     "testdata/golden/expected/dogfood-novel-doc-sync/fixture/cli/SKILL.md",
+     "testdata/golden/fixtures/dogfood-verdict-matrix/fail-path-auth-dead/internal/client/client.go"
+    ]
+   ],
+   "documentação": [
+    213,
+    [
+     "internal/pipeline/docs/plans/notion-pipeline/dogfood-evidence/tier1-version.txt",
+     "internal/pipeline/docs/plans/petstore-pipeline/dogfood-evidence/tier1-version.txt",
+     "internal/pipeline/docs/plans/plaid-pipeline/dogfood-evidence/tier1-version.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "testdata/openapi/stytch.yaml"
+    ]
+   ]
+  }
+ }
+]

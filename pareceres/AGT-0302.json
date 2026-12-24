@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "1ed1dd88d14ce0a4e32b458b6817cdda6f6b1590",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/framework/scripts/debug/inspect-session.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bun.lock"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".opencode/agent/core/openagent.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "evals/framework/src/evaluators/__tests__/behavior-evaluator.test.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".opencode/context/core/standards/code.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/WORKFLOW_AUDIT.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/test-compatibility.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".opencode/command/commit.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".opencode/tool/gemini/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".opencode/tool/gemini/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".opencode/skill/task-management/tests/enhanced-schema.test.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".opencode/agent/core/opencoder.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/claude-code/agents/code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/installer-checks.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/claude-code/agents/context-manager.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/compatibility-layer/src/adapters/ClaudeAdapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/compatibility-layer/tests/unit/adapters/ClaudeAdapter.test.ts"
+   ]
+  ]
+ }
+]

@@ -1,10 +1,10 @@
 [
  {
   "commit": "37d9d984683e014a17c01751baf391dbe2933eec",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -123,6 +123,64 @@
   "cobertura": [
    2664,
    6068
-  ]
+  ],
+  "fora": {
+   "testes": [
+    1842,
+    [
+     "tests/agents/__init__.py",
+     "tests/agents/test_base_agent_binding.py",
+     "tests/agents/test_shared_json_output.py"
+    ]
+   ],
+   "documentação": [
+    429,
+    [
+     "docs/pages/zh-cn/docs/customize/agents.md",
+     "docs/pages/en/docs/customize/agents.md",
+     "docs/scripts/generate_reference.py"
+    ]
+   ],
+   "traduções": [
+    31,
+    [
+     "web/i18n/index.ts",
+     "web/i18n/I18nClientBridge.tsx",
+     "deeptutor/i18n/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    20,
+    [
+     "web/vendor/thinking-orbs/engine/types.ts",
+     "web/vendor/thinking-orbs/engine/registry.ts",
+     "web/vendor/thinking-orbs/engine/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    870,
+    [
+     "web/features/chat/trace/TracePresentation.tsx",
+     "web/features/knowledge/components/engines/EngineDetail.tsx",
+     "deeptutor/services/llm/provider_core/openai_compat_provider.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    207,
+    [
+     "web/public/provider-icons/standardcompute.svg",
+     "web/public/provider-icons/novita-official.svg",
+     "web/public/provider-icons/vllm-color.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "eduhub/skills/registry.official.deeptutor/kdense-scientific-writing/assets/claim_evidence_template.csv",
+     "packages/chat-engine/package-lock.json",
+     "deeptutor/agents/video_lesson/remotion/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

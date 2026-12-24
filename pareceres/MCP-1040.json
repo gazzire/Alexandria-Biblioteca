@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "64781e0dc650fc6c754c11a8322d0199f3c34a75",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "adapters/ghidra/script_api.py",
+    460,
+    "compiled = compile(code, \"<ig5-approved-script>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "adapters/ghidra/script_api.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/ghidra/worker.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "index.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install_multihost.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "scripts/test_firmware.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test_firmware.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_ghidra_bootstrap.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/evals/oracle.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "scripts/test_apk_rules.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "adapters/ghidra/local-project-path/build_patch.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/test_apk_analysis.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "worker/capa_engine.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "scripts/test_behavior_inventory.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "source/mcp_host_bridge.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "scripts/test_research_v2.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "worker/trace_vendor/triton_library-1.0.0rc4.dist-info/METADATA"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "adapters/kernel/native-core/selftest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "adapters/ghidra/jpype-patch/upstream/org.jpype.jar"
+   ]
+  ],
+  "cobertura": [
+   985,
+   1308
+  ],
+  "fora": {
+   "código de terceiros": [
+    72,
+    [
+     "worker/vendor/unicorn/unicorn_py3/arch/__init__.py",
+     "worker/vendor/unicorn/unicorn_py3/__init__.py",
+     "worker/vendor/unicorn/__init__.py"
+    ]
+   ],
+   "testes": [
+    87,
+    [
+     "scripts/fixtures/modern_compiled.c",
+     "scripts/fixtures/cff_state_oracle.py",
+     "scripts/fixtures/uxr_large_arm64.mjs"
+    ]
+   ],
+   "documentação": [
+    153,
+    [
+     "docs/review/review-20261024/verify_sources.py",
+     "docs/review/review-20261024/reproduce_node.mjs",
+     "docs/review/review-20261024/reproduce_python.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "hosts/antigravity/assets/logo.svg",
+     "assets/community.jpg",
+     "assets/showcase-dual-asm.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "worker/trace_vendor/triton_library-1.0.0rc4.data/platlib/libbitwuzla-0-d7b2a5721cf6cd376e9fabd757448137.dll",
+     "worker/trace_vendor/triton_library-1.0.0rc4.data/platlib/capstone-be3f371276d98568eab2fa92e3c277b0.dll",
+     "worker/trace_vendor/triton_library-1.0.0rc4.data/platlib/libz3-a42052dd07ef1dd7599d3d6298ebfdaf.dll"
+    ]
+   ]
+  }
+ }
+]

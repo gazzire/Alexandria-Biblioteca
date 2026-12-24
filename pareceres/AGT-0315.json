@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "b5d656fbfcce0f2d3d3bb3bf4dec20189c5ea808",
+  "data": "2026-12-24",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/setup-vercel-example.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/liveblocks-core/src/protocol/NotificationSettings.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/setup-vercel-example.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/liveblocks-chat-sdk-adapter/src/adapter.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/next-feeds/app/kitchen-sink/page.tsx"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "examples/nextjs-spreadsheet-advanced/src/icons.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/nextjs-ai-dashboard-reports/next.config.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/nextjs-messaging-app/scripts/check-feature.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/nextjs-tiptap-ai/README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "examples/nextjs-ai-dashboard-reports/src/ai-popup/AiPopup.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish-cli-tools.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/nextjs-3d-builder/public/shoe.glb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/nuxtjs-live-avatars/package.json"
+   ]
+  ],
+  "cobertura": [
+   5048,
+   6105
+  ],
+  "fora": {
+   "testes": [
+    388,
+    [
+     "tools/liveblocks-codemod/src/transforms/__tests__/__fixtures__/remove-liveblocks-config-contexts/liveblocks-no-types.config.output.tsx",
+     "tools/liveblocks-codemod/src/transforms/__tests__/__fixtures__/remove-yjs-default-export/general.input.tsx",
+     "tools/liveblocks-codemod/src/transforms/__tests__/__fixtures__/remove-yjs-default-export/general.output.tsx"
+    ]
+   ],
+   "documentação": [
+    279,
+    [
+     "examples/nextjs-language-tutoring/components/docs/empty-room.tsx",
+     "examples/nextjs-language-tutoring/components/docs/pdf-upload.ts",
+     "examples/nextjs-language-tutoring/components/docs/doc-error-boundary.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    270,
+    [
+     "starter-kits/nextjs-starter-kit/app/icon.svg",
+     "assets/cursor.svg",
+     "examples/nextjs-live-cursors-chat/public/cursor.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    99,
+    [
+     "examples/nextjs-interior-design/skills-lock.json",
+     "examples/nextjs-social-media-calendar/skills-lock.json",
+     "examples/react-native-todo-list/Gemfile.lock"
+    ]
+   ]
+  }
+ }
+]

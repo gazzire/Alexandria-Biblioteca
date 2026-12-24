@@ -1,10 +1,10 @@
 [
  {
   "commit": "b0a3126c7ca92fad7a1fe1ee44acaab8292ed563",
-  "data": "2026-12-23",
+  "data": "2026-12-24",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -197,6 +197,46 @@
   "cobertura": [
    2142,
    3295
-  ]
+  ],
+  "fora": {
+   "documentação": [
+    117,
+    [
+     "Anthropic/claude-code/skills/docs/SKILL.md",
+     "Anthropic/artifact-types/docs/SKILL.md",
+     "Meta/muse-agent/docs/voice.md"
+    ]
+   ],
+   "testes": [
+    18,
+    [
+     "Anthropic/claude-code/skills/plugin-authoring/examples/menu.test.tsx",
+     "Anthropic/claude-code/skills/plugin-authoring/examples/pane.test.tsx",
+     "OpenAI/Codex/plugins/documents/skills/documents/examples/end_to_end_smoke_test.md"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "OpenAI/Codex/plugins/sites/skills/sites/templates/vinext-starter/vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+     "Meta/muse-agent/skills/generate_podcast/save-to-spotify/vendor/save-to-spotify/README.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1009,
+    [
+     "GLM/zcode-desktop/skills/pdf/configs/components.md",
+     "GLM/skills/pdf/configs/components.md",
+     "MiniMax/minimax-m2.5.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "Google/antigravity/skills/swarm/logo.svg",
+     "Anthropic/claude-code/skills/morning/assets/fonts/fraunces-latin-600-normal.woff2"
+    ]
+   ]
+  }
  }
 ]

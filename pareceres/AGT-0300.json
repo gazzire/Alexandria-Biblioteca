@@ -1,0 +1,158 @@
+[
+ {
+  "commit": "aa30b76f35937a59006c94c4a342e3406fd45136",
+  "data": "2026-12-24",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/reef/e2e/install/cluster.ts",
+    605,
+    "'echo > /dev/tcp/1.1.1.1/443',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/reef/e2e/install/cluster.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/reef/app/wax/components/inputs/secrets/secrets-input.tsx"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/coral-administration/src/sub_agent_model.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/to-benchmark/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check-chart.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/add-recipe"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/coral-catalog/src/builtin/add_provider/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/reef/app/lib/web-push.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/main/notification-stream.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/to-benchmark/run.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/coral-app/src/auth/authorization_server/approval_page.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/coral-aws/src/environment.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "ee/crates/coral-ee-secret-stores/src/kv_v2/tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/reef/app/views/providers/basic-credentials.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/dev/cli.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/reef/e2e/scripts/run.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".agents/skills/to-benchmark/run.py"
+   ]
+  ],
+  "cobertura": [
+   2085,
+   3514
+  ],
+  "fora": {
+   "documentação": [
+    93,
+    [
+     "docs/agents/triage-labels.md",
+     "docs/agents/domain.md",
+     "apps/docs/AGENTS.md"
+    ]
+   ],
+   "testes": [
+    620,
+    [
+     "scripts/check-protocol-level.test.sh",
+     "scripts/check-images-txt.test.sh",
+     "apps/reef/e2e/scenarios/main/agents/dashboard.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    373,
+    [
+     "crates/coral-grpc/src/generated/coral.management.v1.rs",
+     "crates/coral-db/migrations/postgres/0059_pending_invocations_index.sql",
+     "crates/coral-db/Cargo.toml"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "crates/coral-v8/vendor/typescript.js",
+     "crates/coral-v8/vendor/typescript-package.json",
+     "crates/coral-v8/vendor/TYPESCRIPT-LICENSE.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    305,
+    [
+     "apps/reef/recipes/vercel/logo-dark.svg",
+     "apps/reef/recipes/vercel/logo.svg",
+     "apps/reef/recipes/microsoft_graph/logo.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "skills-lock.json",
+     "crates/coral-v8/package-lock.json",
+     "Cargo.lock"
+    ]
+   ]
+  }
+ }
+]
