@@ -46,7 +46,8 @@ def motor():
     return m
 
 
-DESTAQUES = {"anthropics": "Anthropic", "openai": "OpenAI"}
+DESTAQUES = {"anthropics": "Anthropic", "openai": "OpenAI",
+             **dict.fromkeys(("google", "google-gemini", "gemini-cli-extensions", "googlecloudplatform", "googleapis"), "Google")}
 
 
 def destaque(link):

@@ -33,7 +33,7 @@ Para o porteiro usar o revisor no seu computador: `pip install anthropic` e defi
 
 ## Destaques
 
-Plugins, skills e MCPs publicados pela Anthropic e pela OpenAI entram todos, aparecem primeiro e são examinados antes. A estrela indica quem publicou, não ausência de risco.
+Plugins, skills e MCPs publicados pela Anthropic, pela OpenAI e pelo Google (incluindo Gemini) entram todos, aparecem primeiro e são examinados antes. A estrela indica quem publicou, não ausência de risco.
 
 ## Análises externas
 
@@ -80,7 +80,7 @@ Nenhuma cor garante que o projeto é isento de risco.
 
 O robô traz projetos de quatro fontes, duas vezes por dia:
 
-1. Repositórios das empresas destacadas (Anthropic e OpenAI).
+1. Repositórios das empresas destacadas (Anthropic, OpenAI e Google).
 2. [Em alta no GitHub](https://github.com/trending), no dia e na semana.
 3. Listas *awesome* da comunidade, começando pelos de mais estrelas.
 4. Temas do GitHub, por número de estrelas.

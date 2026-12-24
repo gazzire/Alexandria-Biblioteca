@@ -103,7 +103,7 @@ en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skil
  nota:"★ shows who published it, not that the item is free of risk. A report applies only to the version examined. Green is no guarantee of safety.",
  selo:{VERDE:"🟢 No risk found by the rules",AMARELO:"🟡 Check before installing",VERMELHO:"🔴 Red alert (to be confirmed)"},
  icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 to be confirmed"},nao:"🔵 not examined yet",semParecer:"Not examined yet. There is no risk report.",
- oficial:"★ Official ",tipos:{"Todos":"All","Agente":"Agent","★ Anthropic e OpenAI":"★ Anthropic and OpenAI"},veredito:{VERDE:"GREEN",AMARELO:"YELLOW",VERMELHO:"RED"},
+ oficial:"★ Official ",tipos:{"Todos":"All","Agente":"Agent","★ Oficiais":"★ Official"},veredito:{VERDE:"GREEN",AMARELO:"YELLOW",VERMELHO:"RED"},
  versao:(v,d)=>"Version "+v+", examined on "+d,parcial:(a,b)=>"Partial exam: "+a+" of "+b+" files read. Not read:",
  motivos:{"código de terceiros":"third-party code","testes":"tests","documentação":"documentation","traduções":"translations","imagens, vídeos e fontes":"images, videos and fonts","dados e arquivos gerados":"data and generated files","passou do limite de leitura":"over the reading limit"},
  ex:"E.g.: ",antes:(a,d,b)=>"Before: "+a+" on "+d+". Now: "+b+".",alto:"High risks",medio:"Points of attention",fazer:"What to do: ",maisN:n=>"And "+n+" more.",
@@ -201,7 +201,7 @@ function cartao(i){
 }
 function mostrar(){
   const termos=limpa($("q").value).split(/\\s+/).filter(Boolean);
-  const r=D.filter(i=>(tipo=="Todos"||(tipo=="★ Anthropic e OpenAI"?i.o:i.t==tipo))&&termos.every(t=>i.b.includes(t)));
+  const r=D.filter(i=>(tipo=="Todos"||(tipo=="★ Oficiais"?i.o:i.t==tipo))&&termos.every(t=>i.b.includes(t)));
   // rank da Alexandria: oficiais primeiro, depois ❤️ menos ❌ (empate segue a ordem alfabética)
   const nota=i=>{const n=conta[i.c];return n?n[0]-n[2]:0};
   r.sort((a,b)=>(!a.o-!b.o)||(nota(b)-nota(a)));
@@ -209,7 +209,7 @@ function mostrar(){
   $("total").textContent=r.length?r.length.toLocaleString(T.loc)+" "+T.itens[r.length==1?0:1]:T.nada;
   $("mais").hidden=r.length<=max;
 }
-["Todos","★ Anthropic e OpenAI","Plugin","MCP","Skill","Agente"].forEach(t=>{
+["Todos","★ Oficiais","Plugin","MCP","Skill","Agente"].forEach(t=>{
   const b=el("button",t);b.setAttribute("aria-pressed",t==tipo);
   b.onclick=()=>{tipo=t;max=40;[...$("tipos").children].forEach(c=>c.setAttribute("aria-pressed",c==b));mostrar()};
   b.dataset.tipo=t;$("tipos").append(b);

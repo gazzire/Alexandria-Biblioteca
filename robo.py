@@ -73,7 +73,7 @@ def repositorio(nome):
 def categoria_pelo_texto(r):
     """MCP, Skill, Plugin, Agente ou None, pelo nome, temas e descrição."""
     t = " ".join([r["full_name"], r.get("description") or ""] + (r.get("topics") or [])).lower()
-    ia = re.search(r"claude|codex|\bai\b|\bllm|\bagent", t)
+    ia = re.search(r"claude|codex|gemini|\bai\b|\bllm|\bagent", t)
     if re.search(r"\bmcp\b|model context protocol", t):
         return "MCP"
     if re.search(r"skills?\b", t) and ia:
@@ -162,12 +162,21 @@ def oficiais():
     """Todo repositório de plugin, skill ou MCP das empresas destacadas, sem mínimo de estrelas."""
     conhecidos = {campo(t, "Link").lower() for t in porteiro.fichas()}
     total = 0
-    for org in porteiro.DESTAQUES:
-        for termo in ("plugin", "skills", "mcp"):
-            for r in buscar_github("org:%s %s in:name fork:false archived:false" % (org, termo)):
-                lista = categoria_oficial(r["full_name"])
+    for org, empresa in porteiro.DESTAQUES.items():
+        extensoes = org == "gemini-cli-extensions"  # tudo ali é extensão (plugin) do Gemini
+        for termo in ("",) if extensoes else ("plugin", "skills", "mcp"):
+            filtro = " %s in:name" % termo if termo else ""
+            for r in buscar_github("org:%s%s fork:false archived:false" % (org, filtro)):
+                if extensoes:
+                    lista = CATEGORIAS["Plugin"]
+                elif empresa == "Google":  # o Google tem plugins de todo tipo: só os de IA
+                    tipo = categoria_pelo_texto(r)
+                    lista = tipo and serve(r) and (categoria_oficial(r["full_name"]) or CATEGORIAS[tipo])
+                else:
+                    lista = categoria_oficial(r["full_name"])
                 if lista and gravar_ficha(r, lista, "empresa " + org, conhecidos):
                     total += 1
+            time.sleep(3)  # a busca do GitHub aceita poucas consultas por minuto
     return total
 
 
