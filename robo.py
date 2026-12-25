@@ -17,7 +17,7 @@ import porteiro
 from conferir import SEGREDO, campo
 
 RAIZ = porteiro.RAIZ
-EXAMES_POR_DIA = 200  # teto; na prática quem manda é o tempo
+EXAMES_POR_DIA = 400  # teto; na prática quem manda é o tempo
 REEXAMES_NA_FRENTE = 20  # o resto do lote fica para quem nunca foi examinado
 NOVOS_POR_LISTA = 10
 # Listas "awesome" mantidas pela comunidade: (repositório, categoria quando a descrição não deixa claro)
@@ -32,7 +32,7 @@ LIMITE_POR_EXAME = 120  # segundos
 DIAS_SEM_REPETIR = 30   # quem estourou o limite não trava a fila de todo dia
 LICENCAS_POR_DIA = 300  # fichas antigas sem licença, preenchidas aos poucos por execução
 FALHAS = porteiro.RAIZ / "pareceres" / "_falhas.json"
-MINUTOS_DE_EXAME = 18  # o job morre em 30: parar antes para gravar o que já foi feito
+MINUTOS_DE_EXAME = 25  # o job morre em 30: parar antes para gravar o que já foi feito
 # (pasta, prefixo, categoria, tema no GitHub, mínimo de estrelas)
 LISTAS = (("mcp", "MCP", "MCP", "mcp-server", 100),
           ("skill", "SKL", "Skill", "claude-skills", 100),

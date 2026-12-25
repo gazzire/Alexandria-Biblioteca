@@ -1,7 +1,7 @@
 name: Robo de Alexandria
 on:
   schedule:
-    - cron: "17 6,18 * * *"
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
 permissions:
   contents: write
