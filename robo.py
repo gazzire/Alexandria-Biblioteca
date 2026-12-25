@@ -273,6 +273,24 @@ def preencher_licencas(limite=LICENCAS_POR_DIA):
     return feitas
 
 
+def termometro():
+    """Grava quantos itens já foram examinados pelo Atalaia, para o selo do README."""
+    total = examinados = 0
+    for arq in (RAIZ / "fichas").rglob("*.md"):
+        total += 1
+        codigo = campo(arq.read_text(encoding="utf-8"), "CODEX")
+        if (RAIZ / "pareceres" / (codigo + ".json")).exists():
+            examinados += 1
+    pct = round(100 * examinados / total) if total else 0
+    cor = "brightgreen" if pct >= 80 else "yellow" if pct >= 40 else "red"
+    selo = {"schemaVersion": 1, "label": "Atalaia examinou", "color": cor,
+            "message": "%d%% (%d/%d)" % (pct, examinados, total)}
+    destino = RAIZ / ".github" / "badges" / "progresso.json"
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    destino.write_text(json.dumps(selo, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    return pct, examinados, total
+
+
 def falhas_recentes():
     todas = json.loads(FALHAS.read_text(encoding="utf-8")) if FALHAS.exists() else {}
     corte = str(datetime.date.today() - datetime.timedelta(days=DIAS_SEM_REPETIR))
@@ -294,6 +312,8 @@ def principal():
         print("licenças: %d preenchidas" % preencher_licencas())
     except OSError as e:
         print("Preencher licenças falhou: %s" % e)
+    pct, exam, tot = termometro()
+    print("termometro: %d%% examinado (%d/%d)" % (pct, exam, tot))
     feitos, fim = 0, time.monotonic() + MINUTOS_DE_EXAME * 60
     falhas = falhas_recentes()
     pendentes = iter([i for i in fila() if i[1] not in falhas])

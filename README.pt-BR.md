@@ -1,6 +1,6 @@
 <p align="center"><img src="imagens/capa.gif" alt="Alexandria, a grande biblioteca do GitHub" width="960"></p>
 
-[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE) [![Testes](https://github.com/gazzire/Alexandria-Biblioteca/actions/workflows/testar.yml/badge.svg)](testes/README.md) · [Aviso legal](AVISO.md)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green)](LICENSE) [![Testes](https://github.com/gazzire/Alexandria-Biblioteca/actions/workflows/testar.yml/badge.svg)](testes/README.md) [![Progresso](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/gazzire/Alexandria-Biblioteca/main/.github/badges/progresso.json&query=$.message&label=Atalaia%20examinou)](.github/badges/progresso.json) · [Aviso legal](AVISO.md)
 
 <a href="README.md"><img src="https://img.shields.io/badge/Read%20in-English-012169?style=for-the-badge" alt="Read in English"></a>
 

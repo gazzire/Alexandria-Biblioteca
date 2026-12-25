@@ -29,7 +29,7 @@ jobs:
           python3 site.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fichas indice.csv alexandria.html
+          git add fichas indice.csv alexandria.html .github/badges
           [ -d pareceres ] && git add pareceres
           git diff --cached --quiet && exit 0
           git commit -m "Robo: novidades e pareceres"
