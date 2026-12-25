@@ -16,6 +16,7 @@ Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
 | Robô | `robo.py` | Duas vezes por dia traz novidades e reexamina o que mudou |
 | Revisor | `revisor.py` | Opcional e pago: IA comenta os alertas altos, sem mudar o veredito |
 | Conferidor | `conferir.py` | Barra ficha com campo faltando, código repetido ou senha |
+| Enxugar | `ferramentas/enxugar/enxugar.mjs` | Lê o que está instalado localmente e aponta o que parece sem uso; cruza com a cor de risco do catálogo |
 
 ## Como usar
 
