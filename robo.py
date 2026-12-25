@@ -30,6 +30,7 @@ CATEGORIAS = {"MCP": ("mcp", "MCP", "MCP"), "Skill": ("skill", "SKL", "Skill"),
               "Plugin": ("plugin", "PLG", "Plugin"), "Agente": ("agente", "AGT", "Agente")}
 LIMITE_POR_EXAME = 120  # segundos
 DIAS_SEM_REPETIR = 30   # quem estourou o limite não trava a fila de todo dia
+LICENCAS_POR_DIA = 300  # fichas antigas sem licença, preenchidas aos poucos por execução
 FALHAS = porteiro.RAIZ / "pareceres" / "_falhas.json"
 MINUTOS_DE_EXAME = 18  # o job morre em 30: parar antes para gravar o que já foi feito
 # (pasta, prefixo, categoria, tema no GitHub, mínimo de estrelas)
@@ -241,6 +242,37 @@ def fila():
     return mudaram[:REEXAMES_NA_FRENTE] + novos + mudaram[REEXAMES_NA_FRENTE:]
 
 
+def preencher_licencas(limite=LICENCAS_POR_DIA):
+    """Fichas antigas sem Licença (criadas antes de gravar_ficha trazer esse dado):
+    consulta o GitHub e preenche aos poucos, para não estourar o tempo nem o limite da API."""
+    alvos = []
+    for arq in (RAIZ / "fichas").rglob("*.md"):
+        t = arq.read_text(encoding="utf-8")
+        if re.search(r"^- Licença: *$", t, re.M):
+            m = re.search(r"^- Link: https://github\.com/([\w.-]+)/([\w.-]+)\s*$", t, re.M)
+            if m:
+                alvos.append((arq, m.group(1), m.group(2)))
+    alvos = alvos[:limite]
+
+    def pegar(item):
+        arq, o, r = item
+        try:
+            spdx = (repositorio("%s/%s" % (o, r)).get("license") or {}).get("spdx_id")
+        except (urllib.error.HTTPError, urllib.error.URLError, OSError, ValueError):
+            spdx = None
+        return arq, spdx
+
+    feitas = 0
+    with concurrent.futures.ThreadPoolExecutor(8) as ex:
+        for arq, spdx in ex.map(pegar, alvos):
+            if spdx and spdx != "NOASSERTION":
+                texto = arq.read_text(encoding="utf-8")
+                arq.write_text(re.sub(r"^- Licença: *$", "- Licença: " + spdx, texto, count=1, flags=re.M),
+                                encoding="utf-8")
+                feitas += 1
+    return feitas
+
+
 def falhas_recentes():
     todas = json.loads(FALHAS.read_text(encoding="utf-8")) if FALHAS.exists() else {}
     corte = str(datetime.date.today() - datetime.timedelta(days=DIAS_SEM_REPETIR))
@@ -258,6 +290,10 @@ def principal():
             print("%s: %d fichas novas" % (fonte, buscar()))
         except OSError as e:
             print("Busca (%s) falhou: %s" % (fonte, e))
+    try:
+        print("licenças: %d preenchidas" % preencher_licencas())
+    except OSError as e:
+        print("Preencher licenças falhou: %s" % e)
     feitos, fim = 0, time.monotonic() + MINUTOS_DE_EXAME * 60
     falhas = falhas_recentes()
     pendentes = iter([i for i in fila() if i[1] not in falhas])
