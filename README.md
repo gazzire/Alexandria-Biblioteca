@@ -1,5 +1,7 @@
 <p align="center"><img src="imagens/capa.gif" alt="Alexandria, the great library of GitHub" width="960"></p>
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) · [Legal notice](AVISO.en.md)
+
 <a href="README.pt-BR.md"><img src="https://img.shields.io/badge/Ler%20em-Portugu%C3%AAs-009c3b?style=for-the-badge" alt="Ler em Português"></a>
 
 # Alexandria, the Great Library of GitHub
