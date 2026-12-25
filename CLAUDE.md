@@ -44,6 +44,22 @@ Roda também sozinho em todo push e pull request (`.github/workflows/testar.yml`
 IA — ao mexer neles, teste manualmente com a chamada de rede trocada por uma função simulada
 (veja `preencher_licencas`, em `robo.py`, testada assim).
 
+## Auditor de alucinação: avaliado e descartado por ora
+
+Existe um projeto irmão, `gazzire/Auditoria-sentinela`, que audita texto gerado por IA
+(número, data, preço, link ou ação sem prova declarada). Foi avaliado como guarda do
+`revisor.py` e do `traduzir.py` e **não encaixa em nenhum dos dois**:
+
+- `revisor.py` só gera 3 valores fixos (`classe`) + uma frase (`motivo`) sem número, data
+  ou link — a pergunta real ali ("esse trecho faz o que o motivo diz?") é julgamento de
+  código, que o próprio Sentinela recusa fazer (ver seu README: "não roda nem julga código").
+- `traduzir.py` usa um modelo de tradução estatístico local (Argos/CTranslate2), não um LLM
+  que alucine fato — é tradução, não afirmação, e já tem guarda própria (descarta saída
+  grande demais ou que vaze segredo).
+
+Não implementar essa conexão até a Alexandria ganhar algo que afirme fato solto em linguagem
+natural (resumo livre, por exemplo). Decisão de 2026-12-25.
+
 ## Limites úteis de saber
 
 - Direto desta sessão de nuvem, chamadas da API do GitHub para repositório **não anexado** são
