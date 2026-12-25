@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zenstory-ai/oh-story
-- Licença: 
+- Licença: MIT
 - Estrelas: 9725
 - Cópias: 1350
 - Atualizado em: 2026-12-23

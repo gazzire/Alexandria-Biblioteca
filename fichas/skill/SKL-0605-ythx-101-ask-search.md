@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ythx-101/ask-search
-- Licença: 
+- Licença: MIT
 - Estrelas: 539
 - Cópias: 50
 - Atualizado em: 2026-12-23

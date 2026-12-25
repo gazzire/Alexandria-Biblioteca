@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OneWave-AI/claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 487
 - Cópias: 83
 - Atualizado em: 2026-12-22

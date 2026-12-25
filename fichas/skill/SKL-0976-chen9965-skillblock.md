@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/chen9965/skillblock
-- Licença: 
+- Licença: MIT
 - Estrelas: 250
 - Cópias: 52
 - Atualizado em: 2026-12-22

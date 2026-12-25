@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/boracomet/go-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 541
 - Cópias: 43
 - Atualizado em: 2026-12-23

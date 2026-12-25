@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/amElnagdy/guard-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1350
 - Cópias: 143
 - Atualizado em: 2026-12-23

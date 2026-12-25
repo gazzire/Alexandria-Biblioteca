@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/EverMind-AI/SkillCorpus
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 722
 - Cópias: 119
 - Atualizado em: 2026-12-21

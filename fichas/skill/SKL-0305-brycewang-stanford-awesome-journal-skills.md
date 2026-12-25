@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/brycewang-stanford/Awesome-Journal-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1602
 - Cópias: 194
 - Atualizado em: 2026-12-23

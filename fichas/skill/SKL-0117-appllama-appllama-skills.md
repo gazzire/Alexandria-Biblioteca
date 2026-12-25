@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Appllama/appllama-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6414
 - Cópias: 319
 - Atualizado em: 2026-12-23

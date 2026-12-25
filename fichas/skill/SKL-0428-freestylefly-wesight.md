@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/freestylefly/wesight
-- Licença: 
+- Licença: MIT
 - Estrelas: 988
 - Cópias: 216
 - Atualizado em: 2026-12-23

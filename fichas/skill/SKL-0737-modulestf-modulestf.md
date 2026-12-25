@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/modulestf/modulestf
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 394
 - Cópias: 57
 - Atualizado em: 2026-12-17

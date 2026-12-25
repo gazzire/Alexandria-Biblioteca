@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AlpacaLabsLLC/skills-for-architects
-- Licença: 
+- Licença: MIT
 - Estrelas: 508
 - Cópias: 106
 - Atualizado em: 2026-12-22

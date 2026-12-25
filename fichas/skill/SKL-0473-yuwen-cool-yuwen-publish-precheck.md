@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yuwen-cool/yuwen-publish-precheck
-- Licença: 
+- Licença: MIT
 - Estrelas: 837
 - Cópias: 77
 - Atualizado em: 2026-12-21

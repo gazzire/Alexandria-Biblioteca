@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Brhiza/mingyu
-- Licença: 
+- Licença: MIT
 - Estrelas: 668
 - Cópias: 167
 - Atualizado em: 2026-12-23

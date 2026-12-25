@@ -1,0 +1,121 @@
+[
+ {
+  "commit": "4332e5f8edf8b96090634812fef9738881ba857e",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "commands/commit.md",
+    82,
+    "/commit --no-verify"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "commands/safe-mode.md",
+    19,
+    "- <U+0060>chmod 777<U+0060>, <U+0060>curl|sh<U+0060>"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/permission-tuner/SKILL.md",
+    78,
+    "\"Bash(rm -rf *)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/permission-tuner/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "commands/safe-mode.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "settings.example.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "commands/commit.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/lib/system-one.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "references/settings-guide.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "settings.example.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "references/settings-guide.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "settings.example.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/__tests__/safe-mode-guard.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/lib/system-one.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/__tests__/hook-payloads.test.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "settings.example.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/__tests__/safe-mode-guard.test.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/context-engineer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/safe-mode-guard.js"
+   ]
+  ]
+ }
+]

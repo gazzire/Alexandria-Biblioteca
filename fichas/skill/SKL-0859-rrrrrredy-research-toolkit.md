@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rrrrrredy/research-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 306
 - Cópias: 34
 - Atualizado em: 2026-12-23

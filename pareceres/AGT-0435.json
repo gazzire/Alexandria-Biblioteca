@@ -1,0 +1,186 @@
+[
+ {
+  "commit": "fa1ef9ea789a282eba5afb59ca7a13f5ee985f2e",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "tools/build/upload.sh",
+    209,
+    "if ! body=$(curl --fail-with-body --silent --show-error --retry 3 --upload-file \"$1\" \"$2\"); then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "tools/build/upload.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "lib/platform/src/webdrive.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/tern/src/profiling/cpuprofile.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/tern/src/paste.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/tern/src/paste.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "tools/build/package-tern.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "app/tern/goldens/fixtures/complete-zsh/tern-complete"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "tools/build/package-tern.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lib/code/src/cells.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "app/tern-carly/src/memory.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/net/src/punch/stun.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/tern-plugins/src/api/parse.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "app/tern/src/daemon/remote/install/cron.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/tern-carly/src/memory.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/tern/src/daemon/remote/origin/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/tern-prompt/src/segment.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lib/platform/src/audio/web.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/tern-surface/src/kinds/block.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "lib/hpatch/fuzz/seeds/apply/raw-empty.hdiff"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bench/friend/starters/electron/package.json"
+   ]
+  ],
+  "cobertura": [
+   2617,
+   10424
+  ],
+  "fora": {
+   "código de terceiros": [
+    1039,
+    [
+     "app/tern/goldens/fixtures/files/data/pnpm/vendor/local-config/package.json",
+     "app/tern/goldens/fixtures/files/data/pnpm/vendor/theme/package.json",
+     "vendor/sysinfo/Makefile"
+    ]
+   ],
+   "testes": [
+    1160,
+    [
+     "app/tern/goldens/fixtures/files/data/pnpm/packages/utils/package.json",
+     "app/tern/goldens/fixtures/files/data/pnpm/packages/ui/package.json",
+     "app/tern/goldens/fixtures/files/data/pnpm/package.json"
+    ]
+   ],
+   "documentação": [
+    305,
+    [
+     "docs/src/guide/agents.md",
+     "docs/theme/mermaid.js",
+     "app/tern-surface/src/kinds/doc/history.rs"
+    ]
+   ],
+   "traduções": [
+    103,
+    [
+     "lib/i18n/src/lib.rs",
+     "lib/i18n/src/bundle.rs",
+     "lib/i18n/src/fmt.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3497,
+    [
+     "lib/notebook/kernel/tern_kernel/execute.py",
+     "lib/deps/src/lock.rs",
+     "lib/ui/src/paint/convert.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1690,
+    [
+     "app/tern-icons/svg/provider-vercel-ai-gateway.svg",
+     "app/tern-icons/svg/provider-opencode-zen.svg",
+     "app/tern-icons/svg/provider-opencode.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "app/tern/goldens/file-data-lock.txt",
+     "tools/css/bun.lock",
+     "bench/friend/starters/electron/bun.lock"
+    ]
+   ]
+  }
+ }
+]

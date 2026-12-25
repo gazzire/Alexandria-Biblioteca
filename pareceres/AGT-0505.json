@@ -1,0 +1,191 @@
+[
+ {
+  "commit": "f15ea3d98e6856c8db26bebae5da1c41c1d451d2",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/web/stories/work/mission.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/server/runner/app-programs.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/server/runner/migrate-script.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/desktop/src/control/first-run.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/server/runner/migrate-script.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/mobile/src/features/activity/noticeTitle.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/web/stories/chat/MessageDialogs.stories.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: padrão de busca)",
+    "packages/adapters/src/google-token.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/server/runner/computer-now.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/server/runner/migrate-script.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mobile/src/lib/secret-seal.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/mobile/src/features/calls/RecordingMark.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/browser-extension/e2e/panel.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/engine/src/agent-mail/self.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/web/stories/work/mission.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/server/src/operator/app.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "packages/engine/src/support-requests.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/engine/eval/resilience.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/server/src/routes/push-relay.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/src/ui/here.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/engine/src/wiki-git-repository.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "apps/server/runner/co-authors.ts"
+   ]
+  ],
+  "cobertura": [
+   4261,
+   10923
+  ],
+  "fora": {
+   "testes": [
+    3089,
+    [
+     "apps/web/test/fixtures/agent-import/paperclip-company/agents/ceo/AGENTS.md",
+     "apps/web/test/fixtures/agent-import/paperclip-company/skills/review/SKILL.md",
+     "apps/web/test/fixtures/agent-import/openmausbot-team/skills/launch-report/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    330,
+    [
+     "docs/examples/estudio/skills/ritmo-de-corte/SKILL.md",
+     "docs/design/desktop/render.sh",
+     "docs/skills/create-agent-package/SKILL.md"
+    ]
+   ],
+   "traduções": [
+    189,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/widen.ts",
+     "apps/web/src/i18n/i18next.d.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/engine/src/tools/confidential-lock.ts",
+     "tools/speech-helper/Cargo.lock",
+     "tools/catalog/bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2759,
+    [
+     "apps/mobile/src/features/shared/Face.tsx",
+     "apps/web/src/components/devices/PhoneLive.tsx",
+     "packages/ui/src/components/ChipField.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    291,
+    [
+     "apps/mobile/modules/home-widgets/android/src/main/res/drawable-mdpi/home_widget_checker.png",
+     "apps/mobile/modules/home-widgets/android/src/main/res/drawable-hdpi/home_widget_checker.png",
+     "apps/mobile/modules/home-widgets/android/src/main/res/drawable-xhdpi/home_widget_checker.png"
+    ]
+   ]
+  }
+ }
+]

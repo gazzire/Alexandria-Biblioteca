@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kajisho5/ffmpeg-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 18569
 - Cópias: 1404
 - Atualizado em: 2026-12-23

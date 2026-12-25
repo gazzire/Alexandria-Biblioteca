@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/flaviomartil/herdr-jev
-- Licença: 
+- Licença: MIT
 - Estrelas: 287
 - Cópias: 28
 - Atualizado em: 2026-12-20

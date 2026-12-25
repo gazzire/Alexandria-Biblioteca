@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "03b49d4f8bd9f76ffbaa49ad2671d2aa4ea3a068",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "deploy/cf-relay/CLIENT.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/desktop.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/publish-rolling.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/pr-checks.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "deploy/istoreos/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/bridge/src/main.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "desktop/core/src/mcp.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "desktop/mac/scripts/e2e.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/contributor-agreement.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/check-issue-template.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "native/ios-app/PokiTests/CodexKeychainMigrationTests.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/promotion.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/install/report.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "native/ios-app/Poki/Voice/VoiceModel.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "bin/voice-bridge.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "native/ios-app/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/build-ipa/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/core/certs/AppleRootCA.der"
+   ]
+  ],
+  "cobertura": [
+   1050,
+   1769
+  ],
+  "fora": {
+   "código de terceiros": [
+    88,
+    [
+     "poki-cli/vendor/pi-computer-use/scripts/make-signing-cert.sh",
+     "poki-cli/vendor/pi-computer-use/package.json",
+     "poki-cli/vendor/pi-computer-use/src/platform/coerce.ts"
+    ]
+   ],
+   "testes": [
+    224,
+    [
+     "test/fixtures/connector-initialize/Support.swift",
+     "test/fixtures/connector-probe/Support.swift",
+     "agent/test/fixtures/in-process-device-tool.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "src/input-lock.mjs",
+     "poki-cli/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    297,
+    [
+     "native/ios-app/Poki/ProviderIcons/anthropic.svg",
+     "native/ios-app/Poki/ProviderIcons/openrouter.svg",
+     "native/ios-app/Poki/ConnectorIcons/stripe.svg"
+    ]
+   ],
+   "documentação": [
+    69,
+    [
+     "docs/images/runner/play-badge.svg",
+     "docs/images/runner/README.md",
+     "docs/images/NOTICE.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    31,
+    [
+     "native/ios-app/Poki/Bear/Model/Outfits/BearOutfit-headphones.usdz",
+     "native/ios-app/Poki/Bear/Model/Outfits/BearOutfit-barista_cap.usdz",
+     "native/ios-app/Poki/Bear/Model/Outfits/BearOutfit-flight_jacket.usdz"
+    ]
+   ]
+  }
+ }
+]

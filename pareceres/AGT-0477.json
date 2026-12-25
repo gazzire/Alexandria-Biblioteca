@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "3a319831785ede6ba4a3a4002756233095c59e17",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "ace/cli/setup.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent-guides/logfire.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/openclaw/kayba-ace/learn_from_traces.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/openclaw/Dockerfile.ace"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_tracing.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "test_sm_tau_retail.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ace/core/sandbox.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ace/cli/setup.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "ace/integrations/claude_code.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "ace/integrations/claude_code.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mlflow.db"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "ace/cli/setup.py"
+   ]
+  ]
+ }
+]

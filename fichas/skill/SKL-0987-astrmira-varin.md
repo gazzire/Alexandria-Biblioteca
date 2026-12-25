@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Astrmira/Varin
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 247
 - Cópias: 18
 - Atualizado em: 2026-12-22

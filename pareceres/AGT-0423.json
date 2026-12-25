@@ -1,0 +1,203 @@
+[
+ {
+  "commit": "e2d88b18b6ceede030e3b83e407e9742a90a8ea5",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/backend/src/llm/store-providers/manifest.ts",
+    44,
+    "'azurewebsites.net', 'cloudfront.net', 'amazonaws.com', 'blogspot.com', 'wordpress.com', 'wixsite.com', 'webflow.io', 'framer.app', 'notion.site', 'replit.app',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/backend/src/llm/store-providers/manifest.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/core-ui/src/AppSettings.tsx"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/backend/src/tools/registry.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/backend/src/agent/context/installed-tools.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/backend/scripts/test-inbox.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "packages/backend/src/sandbox/types.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/backend/src/memory/runtime-install.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/backend/src/api/app.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/backend/src/memory/import/pipeline.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/account-service/src/service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/account-service/src/google-token.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/backend/python-scripts/tools/desktop/desktop.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/cli/src/utils/service-templates.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/backend/src/memory/outbox/projection.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/backend/src/tools/approvals.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/backend/skills/computer-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/backend/src/api/routes/backups.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/backend/src/tools/folder-guard.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/backend/src/vault/store.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "packages/backend/src/services/personality-library-profile.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/backend/src/services/online/server-user.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/backend/src/services/task-worktree.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/backend/src/config/isolated-env-check.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/backend/scripts/isolated-server.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "packages/backend/src/sandbox/types.ts"
+   ]
+  ],
+  "cobertura": [
+   2418,
+   5987
+  ],
+  "fora": {
+   "testes": [
+    1472,
+    [
+     "packages/backend/test/fixtures/store-apps/call-center/package.json",
+     "packages/backend/test/fixtures/store-apps/trading/package.json",
+     "packages/backend/test/fixtures/agent-connect-legacy/policy.js"
+    ]
+   ],
+   "traduções": [
+    462,
+    [
+     "locales/en/server.json",
+     "locales/zh-Hant/server.json",
+     "locales/de/server.json"
+    ]
+   ],
+   "documentação": [
+    112,
+    [
+     "packages/backend/src/docs/index.ts",
+     "packages/backend/src/memory/docs/chunk.ts",
+     "packages/backend/src/memory/docs/scan.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/backend/src/phone/suite-lock.ts",
+     "packages/core-ui/package-lock.json",
+     "packages/desktop/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1425,
+    [
+     "packages/backend/src/devices/coordinator.ts",
+     "packages/core-ui/src/memory-pages-contract.js",
+     "packages/desktop/src/memory-native-profile-producers.cjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    94,
+    [
+     "public/vercel.svg",
+     "packages/desktop/src/pages/trayTemplate.png",
+     "packages/desktop/src/pages/trayTemplate@2x.png"
+    ]
+   ]
+  }
+ }
+]

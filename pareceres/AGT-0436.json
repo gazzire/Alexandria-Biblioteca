@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "882469754efcb148c12b128dac7115d094d8e57b",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/manage-skills/SKILL.md",
+    155,
+    "rm -rf ~/.cursor/skills/my-skill"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/mocktrap/SKILL.md",
+    18,
+    "curl -fsSL https://raw.githubusercontent.com/realUdachnik/mocktrap/main/install.sh | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/manage-skills/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/mocktrap/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/scripts/learning-log.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/manage-skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/authentication-patterns/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/language-experts/python-engineer.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "mcp-configs/skill-security.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agents/data-ai/prompt-engineer.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/security-hardening/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/business-product/business-analyst.md"
+   ]
+  ]
+ }
+]

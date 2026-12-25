@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mankidev/codixel
-- Licença: 
+- Licença: MIT
 - Estrelas: 539
 - Cópias: 32
 - Atualizado em: 2026-12-23

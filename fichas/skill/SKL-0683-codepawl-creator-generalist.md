@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/codepawl/creator-generalist
-- Licença: 
+- Licença: MIT
 - Estrelas: 447
 - Cópias: 40
 - Atualizado em: 2026-12-23

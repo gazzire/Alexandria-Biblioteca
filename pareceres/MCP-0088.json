@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "08e2c5315683c00fc9567dfefd70a477caccc60d",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "utils/mail.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "utils/message.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "utils/message.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bun.lockb"
+   ]
+  ],
+  "cobertura": [
+   21,
+   33
+  ],
+  "fora": {
+   "testes": [
+    11,
+    [
+     "tests/setup.ts",
+     "tests/fixtures/test-data.ts",
+     "tests/integration/contacts-simple.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "apple-mcp.dxt"
+    ]
+   ]
+  }
+ }
+]

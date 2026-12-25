@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/heygen-com/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 621
 - Cópias: 100
 - Atualizado em: 2026-12-23

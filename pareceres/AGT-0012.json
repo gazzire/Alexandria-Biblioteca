@@ -172,5 +172,179 @@
     "browser_use/repl/session.py"
    ]
   ]
+ },
+ {
+  "commit": "9eee74e3a830a59669f2e5a0cb1212a02389196d",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "browser_use/repl/worker.py",
+    1207,
+    "tree = compile(code, f'<cell {n}>', 'exec', flags=ast.PyCF_ONLY_AST | flags)"
+   ],
+   [
+    "Envio de dado para fora",
+    "browser_use/telemetry/stats.py",
+    53,
+    "'ngrok-free.app',"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/qa/SKILL.md",
+    50,
+    "command -v uv || curl -LsSf https://astral.sh/uv/install.sh | sh   # the uv installer, only if missing"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/qa/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "browser_use/telemetry/stats.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/x402/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "browser_use/agent/prompt.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "browser_use/repl/worker.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "MIGRATING.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "browser_use/agent/service.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/lint.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bin/setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "browser_use/ax.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_telemetry.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "browser_use/domains.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "browser_use/skills/browser-use/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "browser_use/repl/worker.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_harness_cloud.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "browser_use/agent/loop.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/cloud/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_telemetry.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "browser_use/browser/browser.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/ISSUE_TEMPLATE/1_element_detection_bug.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/x402/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_local_browser.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_browser_use_skill_install_docs.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "browser_use/repl/session.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/ci/test_agent.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "browser_use/mcp/cli_mcp.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/qa/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "browser_use/repl/session.py"
+   ]
+  ]
  }
 ]

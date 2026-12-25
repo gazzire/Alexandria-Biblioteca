@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/epoko77-ai/im-not-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 7176
 - Cópias: 802
 - Atualizado em: 2026-12-23

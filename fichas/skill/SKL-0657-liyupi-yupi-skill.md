@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/liyupi/yupi-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 471
 - Cópias: 61
 - Atualizado em: 2026-12-23

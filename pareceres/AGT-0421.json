@@ -1,0 +1,191 @@
+[
+ {
+  "commit": "31419ccf96e624f9e40724c936c86147e1ca92bc",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "guest/AGENTS.md",
+    273,
+    "rootfs's own binaries are in <U+0060>/sbin<U+0060> (<U+0060>mkfs.btrfs<U+0060>, <U+0060>mkfs.ext4<U+0060>, <U+0060>e2fsck<U+0060>,"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "virt/arcbox-fc-driver/src/render/tests.rs",
+    417,
+    "s.disks[0].id = \"../../etc/shadow\".into();"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "virt/arcbox-vz/AGENTS.md",
+    57,
+    "with <U+0060>cargo package -p arcbox-vz --no-verify<U+0060> after touching the file set."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "guest/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "app/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "virt/arcbox-fc-driver/src/render/tests.rs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "virt/arcbox-vz/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "sdk/python/src/arcbox/_connection.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-please.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".agents/skills/e2e-testing.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "guest/arcbox-agent/src/machine_export/vfs/sidecar/side_entry/mount_tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "common/arcbox-constants/src/paths.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-vm-linux.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "computer/arcbox-computer-runtime/src/rootfs.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/e2e-testing.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "sdk/python/src/arcbox/_envelope.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/e2e-testing.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "app/arcbox-cli/src/commands/install/daemon.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "runner/arcbox-runner-agent/src/main.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/arcbox-cli/src/commands/install/daemon.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/arcbox-cli/src/commands/kubernetes.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/e2e-testing.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "app/arcbox-cli/src/commands/agent.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "guest/arcbox-agent/assets/VolumeIcon.icns"
+   ]
+  ],
+  "cobertura": [
+   1572,
+   2037
+  ],
+  "fora": {
+   "testes": [
+    318,
+    [
+     "tests/bench/hv-wake/busy0.sh",
+     "tests/bench/local-https/Dockerfile",
+     "tests/bench/signoz/probe_status_read.sh"
+    ]
+   ],
+   "documentação": [
+    141,
+    [
+     "docs/logs/TEMPLATE.md",
+     "docs/adr/TEMPLATE.md",
+     "docs/experiments/TEMPLATE.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "devenv.lock",
+     "assets.lock",
+     "sdk/python/uv.lock"
+    ]
+   ]
+  }
+ }
+]

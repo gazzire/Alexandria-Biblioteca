@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/arla6ka/design.how
-- Licença: 
+- Licença: MIT
 - Estrelas: 722
 - Cópias: 52
 - Atualizado em: 2026-12-22

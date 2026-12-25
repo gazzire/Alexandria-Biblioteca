@@ -1,0 +1,189 @@
+[
+ {
+  "commit": "c32b3ca03a80f2c74ee9362059e676c8e2f1ea58",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "source/lsp/server-discovery.ts",
+    197,
+    "'npm install -g marksman or download from https://github.com/artempyanykh/marksman/releases',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "source/lsp/server-discovery.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".husky/pre-commit"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/agent/harness.spec.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".changeset/bash-rm-guard-quoted-text.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "source/custom-tools/template.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "source/custom-tools/template.spec.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "source/daemon/ci-fix-path-guard.spec.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "source/daemon/install.ts"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "source/verify/redact-secrets.spec.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "source/ai-sdk-client/privacy-default.spec.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "source/commands/export.spec.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/pr-labeler.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/generate-contributors.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "source/utils/logging/redaction.spec.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".husky/pre-commit.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "source/tools/needs-approval.spec.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "source/cli-completions/render.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "source/lsp/server-discovery.spec.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/vscode/src/chat-webview-provider.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "source/tools/file-ops/path-validators.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "source/conversation/agents-md-imports.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "source/review/review-resolver.spec.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "source/vscode/discovery.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "source/ai-sdk-client/error-handling/provider-connection-errors.spec.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "source/tools/runtime/external-content.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/configuration/index.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/pr-checks.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "source/app/components/settings-environment.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "source/config/project-dotenv.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "source/config/project-dotenv.spec.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "source/hooks/chat-handler/utils/tool-signature.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

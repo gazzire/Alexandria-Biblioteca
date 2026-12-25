@@ -1,0 +1,81 @@
+[
+ {
+  "commit": "6f507b5f87795799649cfe5eb78d8644f8c2eac8",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Makefile",
+    117,
+    "pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ readmeai==$$(cat $(VERSION_FILE)) && \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Makefile",
+    117,
+    "pip install -i https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ readmeai==$$(cat $(VERSION_FILE)) && \\"
+   ],
+   [
+    "Envio de dado para fora",
+    "readmeai/assets/badges/shieldsio.json",
+    9558,
+    "\"ngrok\": ["
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "readmeai/assets/badges/shieldsio.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "readmeai/config/settings/dev-setup.toml"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Makefile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "readmeai/preprocessor/directory_cleaner.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/models/test_tokens.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "readmeai/retrievers/git/repository.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "readmeai/config/settings/dev-setup.toml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "setup/setup.sh"
+   ]
+  ]
+ }
+]

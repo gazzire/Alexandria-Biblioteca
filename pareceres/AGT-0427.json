@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "fedeb53f9539b2c57f4143d0aaf55cff843b7355",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/executor/src/agent_memory/executor/hosts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_regression_capture_secret_redaction.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/redteam/test_poisoning.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/adapters/src/agent_memory/adapters/openrouter.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/system/test_harness.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/adapters/src/agent_memory/adapters/auto_dream.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/core/src/agent_memory/core/prompts.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/core/src/agent_memory/core/search_index.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/redteam/test_poisoning.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/adapters/src/agent_memory/adapters/setup.py"
+   ]
+  ]
+ }
+]

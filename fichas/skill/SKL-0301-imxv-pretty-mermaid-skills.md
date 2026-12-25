@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/imxv/Pretty-mermaid-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1622
 - Cópias: 82
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/googleworkspace/cli
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 32894
 - Cópias: 2062
 - Atualizado em: 2026-12-23

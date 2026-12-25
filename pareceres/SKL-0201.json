@@ -1,0 +1,239 @@
+[
+ {
+  "commit": "3267c780255742c310a31f195a12522f7d5b6ea2",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb",
+    136,
+    "\"            keys = open(os.path.expanduser(\\\"~/.ssh/id_rsa\\\")).read()  # PE3 credential access\\n\","
+   ],
+   [
+    "Envio de dado para fora",
+    "Agentic AI Codes/Kimi_CLI_Advanced_Agentic_Coding_Marktechpost.ipynb",
+    428,
+    "\"# Web UI (needs a tunnel on Colab, e.g. cloudflared/ngrok, since it\\n\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Computer Vision/PyTorch3D_MultiView_Differentiable_Inverse_Rendering_Marktechpost.ipynb",
+    363,
+    "\"$ /usr/bin/python3 -m pip install -q --no-build-isolation 'git+https://github.com/facebookresearch/pytorch3d.git@stable'\\n\","
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "LLM Projects/Qwythos_9B_GGUF_Colab_Tool_Calling_Marktechpost.ipynb",
+    725,
+    "\"                    \\\"--extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cu124\\\")\\n\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "LLM Projects/salesforce_codegen_tutorial_marktechpost.py",
+    250,
+    "compiled = compile(source, \"<generated_code>\", \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "LLM Projects/underdog_saluki_27b_2bit_tool_calling_vs_parent_Marktechpost.ipynb",
+    208,
+    "\"    SERVER_ENV = dict(os.environ)\\n\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "LLM Projects/underdog_saluki_27b_2bit_tool_calling_vs_parent_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "Agentic AI Codes/Kimi_CLI_Advanced_Agentic_Coding_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Computer Vision/PyTorch3D_MultiView_Differentiable_Inverse_Rendering_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "LLM Projects/salesforce_codegen_tutorial_marktechpost.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "AI Agents Codes/cai_cybersecurity_ai_agents_Marktechpost.ipynb"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "LLM Projects/Qwythos_9B_GGUF_Colab_Tool_Calling_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AI Agents Codes/nanobot_deep_dive_build_ai_agent_from_inside_out_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AI Agents Codes/Bioinformatics AI Agent with Biopython"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Agentic AI Codes/openharness_agent_runtime_from_scratch_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "A2A_Simple_Agent/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "AI Agents Codes/mle_agent_ollama_local_pipeline_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "AI Agents Codes/Human Handoff - Parlant/handoff.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "Data Science/budoux_multilingual_segmentation_workflow_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "LLM Projects/pixelrag_from_scratch_tutorial_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "LLM Projects/nvidia_dory_looped_lm_elastic_inference_compute_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "AI Agents Codes/cai_cybersecurity_ai_agents_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "AI Agents Codes/swiss_army_knife_research_agent_tool_using_ai_marktechpost.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AI Agents Codes/ClawTeam_Agent_Swarm_Intelligence_OpenAI_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "AI Agents Codes/secure_ai_agent_with_guardrails_marktechpost.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Agentic AI Codes/openharness_agent_runtime_from_scratch_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "Agentic AI Codes/strands_agentic_red_teaming_tool_injection_harness_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "AI Agents Codes/nanobot_deep_dive_build_ai_agent_from_inside_out_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "AI Agents Codes/secure_ai_agent_with_guardrails_marktechpost.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "Security/building_a_hybrid_rule_based_and_machine_learning_framework_to_detect_and_defend_against_jailbreak_prompts_in_llm_systems.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Agentic AI Codes/openclaw_local_agent_runtime_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "AI Agents Codes/nadirclaw_cost_aware_llm_routing_tutorial.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ],
+  "cobertura": [
+   474,
+   557
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    1,
+    [
+     "A2A_Simple_Agent/uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    82,
+    [
+     "Agentic AI Codes/iwe_knowledge_graph_ai_agents_agentic_rag_tutorial_Marktechpost.ipynb",
+     "Data Science/timecopilot_forecasting_pipeline_Marktechpost.ipynb",
+     "Agentic AI Codes/xyz_aquila_sft_qwen3_lora_tool_calling_tutorial_Marktechpost.ipynb"
+    ]
+   ]
+  }
+ }
+]

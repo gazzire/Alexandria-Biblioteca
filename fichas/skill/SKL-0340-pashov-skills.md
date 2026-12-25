@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pashov/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1358
 - Cópias: 260
 - Atualizado em: 2026-12-23

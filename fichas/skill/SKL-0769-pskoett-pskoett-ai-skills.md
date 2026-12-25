@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pskoett/pskoett-ai-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 371
 - Cópias: 58
 - Atualizado em: 2026-12-23

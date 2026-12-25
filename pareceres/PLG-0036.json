@@ -1,0 +1,207 @@
+[
+ {
+  "commit": "e6502f69d8f4fcccd2775c00c8f7ad07b76313e8",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/make-installer-bundle.mjs",
+    164,
+    "& $npmCmd @npmArgs --registry=https://registry.npmmirror.com"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/make-installer-bundle.mjs",
+    315,
+    "fail '安装失败。可手动执行:npm install -g @deepseek-ai/dsh @deepseek-harness-tui/dsh-tui --registry=https://registry.npmmirror.com'"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/pty-conpty-probe.mjs",
+    15,
+    "const child = pty.spawn(process.execPath, ['--import', 'tsx/esm', 'scripts/pty-target.tsx'], {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/pty-conpty-probe.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/verify-clipboard-darwin.mjs"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/make-installer-bundle.mjs"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/make-installer-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/repro-model-switch-scrollback.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/probes/claude-auth-pin-probe.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/verify-osc8-sanitize.tsx"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/verify-approval-visibility.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/repro-diff-split.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "scripts/repro-diff-split.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/verify-update-extract.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/lib/acp-presentation-checks.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/review/scripts/contract-snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/verify-clipboard-darwin.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/components/questions/AskUserQuestionPanel.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/backends/claude/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/make-installer-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lib/acp-resume-cases.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/lib/acp-config-checks.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/lib/acp-agy-mode-checks.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "scripts/verify-hover-details.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2826,
+   3577
+  ],
+  "fora": {
+   "testes": [
+    163,
+    [
+     "scripts/fixtures/update-process-windows/harness.ps1",
+     "scripts/fixtures/third-party-backend/package.json",
+     "scripts/fixtures/update-process-windows/native-denial.ps1"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "vendor/mathjax-tex-svg/package.json",
+     "vendor/sqlite-island/package.json",
+     "vendor/sqlite-island/index.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/windows/payload-lock.mjs",
+     "scripts/windows/package-lock.json",
+     "standalone/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    210,
+    [
+     "scripts/verify-jumpback.ts",
+     "scripts/verify-win32-input.tsx",
+     "scripts/verify-extension-events.tsx"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "documentação": [
+    76,
+    [
+     "tui-profile/docs/plugins.en.md",
+     "tui-profile/docs/plugins.md",
+     "docs/assets/logo.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    286,
+    [
+     "assets/plugin-icon.svg",
+     "scripts/windows/assets/header.svg",
+     "scripts/windows/assets/icon.svg"
+    ]
+   ]
+  }
+ }
+]

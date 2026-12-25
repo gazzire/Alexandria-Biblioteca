@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/morluto/awesome-reverse-engineering
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 2667
 - Cópias: 574
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nucliweb/webperf-snippets
-- Licença: 
+- Licença: MIT
 - Estrelas: 1463
 - Cópias: 92
 - Atualizado em: 2026-12-09

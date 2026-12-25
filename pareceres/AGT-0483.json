@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "4d6707fa13e2b1f4a68178807d2e8e503682b115",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/plugins/openapi/src/index.ts"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "packages/plugins/threads/tests/emoji.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/skills/src/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/cli-contracts/runtime-deps.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/engines/rust-binaries/build.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/plugins/threads/src/client/vendor/emoji-picker/picker.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "packages/plugins/threads/tests/emoji.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/cli-contracts/doctor.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/parser/test/v011-containers.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/plugins/ai/src/client/index.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docker/docker-healthcheck.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/binary-publish.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/parser/src/markdown-processor.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/templates/summer/templates/layout.ejs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/parser/src/features/diff.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/parser/src/variables/registry.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/plugins/git/src/api.ts"
+   ]
+  ]
+ }
+]

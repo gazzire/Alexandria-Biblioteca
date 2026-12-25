@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "00c3cda1eb05fcefd1357110a5934ddebf9e7396",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "desktop/skills/app-feedback-admin/scripts/fetch_feedback.py",
+    54,
+    "config = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "desktop/skills/app-feedback-admin/scripts/fetch_feedback.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/skills/app-feedback-admin/scripts/fetch_feedback.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Plugin/agent-client.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Plugin/native-host/host.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "desktop/src-tauri/src/commands/skills_ai/marketplace.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Plugin/scripts/browser-client.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Plugin/native-host/host.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Plugin/scripts/smoke-browser-control-e2e.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "desktop/prompts/library/runtime/compression/context_snapshot.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "desktop/src-tauri/src/interactive_runtime_shared.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/branding/icons/app-icon.icns"
+   ]
+  ],
+  "cobertura": [
+   1099,
+   1296
+  ],
+  "fora": {
+   "código de terceiros": [
+    11,
+    [
+     "desktop/src/vendor/freecut/shared/ui/cn.ts",
+     "desktop/src/vendor/freecut/types/masks.ts",
+     "desktop/src/vendor/freecut/types/transform.ts"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     "desktop/src-tauri/tests/runtime_probe_cli.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    159,
+    [
+     "desktop/public/ecommerce-platform-icons/vipshop.png",
+     "desktop/public/provider-logos/volcengine.svg",
+     "desktop/public/provider-logos/stepfun.svg"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "desktop/docs/source-baseline.md",
+     "Plugin/docs/browser-playwright.md",
+     "docs/features/remote-access.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "package-lock.json",
+     "Plugin/pnpm-lock.yaml",
+     "desktop/src-tauri/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "desktop/branding/variants/beav/icons/icon.icns"
+    ]
+   ]
+  }
+ }
+]

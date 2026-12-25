@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/superdesigndev/superdesign-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1191
 - Cópias: 97
 - Atualizado em: 2026-12-23

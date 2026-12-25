@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/InternScience/Awesome-Scientific-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 634
 - Cópias: 69
 - Atualizado em: 2026-12-23

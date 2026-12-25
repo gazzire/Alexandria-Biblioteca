@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/swiftlysingh/excalidraw-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 323
 - Cópias: 16
 - Atualizado em: 2026-12-18

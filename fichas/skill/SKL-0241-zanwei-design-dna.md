@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zanwei/design-dna
-- Licença: 
+- Licença: MIT
 - Estrelas: 2316
 - Cópias: 148
 - Atualizado em: 2026-12-23

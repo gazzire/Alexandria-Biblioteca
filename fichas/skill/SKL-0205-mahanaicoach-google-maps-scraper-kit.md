@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Mahanaicoach/google-maps-scraper-kit
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 2893
 - Cópias: 596
 - Atualizado em: 2026-12-23

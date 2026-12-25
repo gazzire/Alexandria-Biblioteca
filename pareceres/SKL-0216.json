@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "b0acdfac8f9143862fd38ac4ddfe308dd0cffc85",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/test/claude.test.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "adapters/claude-plugin/scripts/ensure-lcu.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/INSTALLATION.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/offline.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lcu/cross_turn.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/node/update_apply.test.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/browser_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "adapters/audio-files.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/browser_runtime.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "adapters/devin.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "adapters/claude-plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux-gate.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "adapters/test/sandbox-meta-fixture.mjs"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "commit": "8395c26aedc430ed3f9a73737b4c12833df27b6f",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/commands/setup.md",
+    86,
+    "- **uv**: <U+0060>uv --version<U+0060>. If missing: \"Install with <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060> (macOS/Linux) or <U+0060>power"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/runpod-acestep/Dockerfile",
+    43,
+    "--index-url https://download.pytorch.org/whl/cu128"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/runpod-qwen-edit/Dockerfile",
+    67,
+    "RUN pip3 install --no-cache-dir git+https://github.com/huggingface/diffusers"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/commands/setup.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/runpod-qwen-edit/Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/runpod-acestep/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/unreal-studio/reference.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/commands/contribute.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker-build.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/modal-sadtalker/app.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/modal_setup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docker/modal-flux2/app.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/digital-samba-skill-demo/remotion/src/components/ProblemSlide.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/playwright-recording/reference.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/blender-studio/Pod.Dockerfile"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/unreal-studio/salad_probe.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker-build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lib/blender/market_worker.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "brands/digital-samba-ai-engineering/assets/voice-design-ref.wav"
+   ]
+  ],
+  "cobertura": [
+   1232,
+   1986
+  ],
+  "fora": {
+   "testes": [
+    207,
+    [
+     "tests/render-baseline/package.json",
+     "tests/render-baseline/src/index.ts",
+     "tests/render-baseline/remotion.config.ts"
+    ]
+   ],
+   "documentação": [
+    223,
+    [
+     "docs/blender/benchmarks/spheres.py",
+     "docs/blender/benchmarks/costs.py",
+     "docs/blender/benchmarks/head-runs.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    305,
+    [
+     "brands/video-toolkit/assets/mark-on-dark.svg",
+     "brands/video-toolkit/assets/mark-white.svg",
+     "brands/video-toolkit/assets/mark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    19,
+    [
+     "playwright/package-lock.json",
+     "templates/howto/package-lock.json",
+     "examples/sprint-review-cho-oyu/remotion/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

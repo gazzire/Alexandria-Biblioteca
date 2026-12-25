@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/maobao-ai/banana3-25d-parallax
-- Licença: 
+- Licença: MIT
 - Estrelas: 1392
 - Cópias: 142
 - Atualizado em: 2026-12-23

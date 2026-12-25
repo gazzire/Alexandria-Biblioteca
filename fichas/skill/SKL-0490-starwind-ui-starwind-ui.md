@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/starwind-ui/starwind-ui
-- Licença: 
+- Licença: MIT
 - Estrelas: 781
 - Cópias: 42
 - Atualizado em: 2026-12-19

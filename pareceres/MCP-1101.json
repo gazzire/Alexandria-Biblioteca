@@ -1,0 +1,161 @@
+[
+ {
+  "commit": "e3d6e2184d7d741772b512abaf0c0208d1af445c",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.browser",
+    143,
+    "pip install --no-cache-dir \"cloakbrowser @ git+${CLOAKBROWSER_REPO}@${CLOAKBROWSER_COMMIT}\" \\"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/dtk/api/routes/setup.py",
+    247,
+    "return await seed_from_env(dict(os.environ))"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/dtk/ops/channels.py",
+    53,
+    "TELEGRAM_API: Final[str] = \"https://api.telegram.org/bot{token}/sendMessage\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/dtk/api/routes/setup.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/dtk/ops/channels.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/dtk/api/routes/setup.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.browser"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/dtk/core/config.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "documents/en/01-quickstart.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/dtk/api/routes/system.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/browser_rpc/backends/cloak.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/RELEASE_v5.1.4.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_repo_hygiene.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web/src/lib/spacing.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/Dockerfile.downloader"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/smoke.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/dtk/ops/backup.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docker/browser_rpc/tests/test_rpc_api.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "tests/unit/test_session_checks.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/docker-publish.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/dtk/db/models.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_fetch_classification.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/dtk/db/migrations/versions/0017_remove_bilibili.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/dtk/ops/diagnose.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/dtk/api/routes/setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "e6c3492c47662817b767ddc924d1d4657a45abec",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".gitlab/ci/test-verify-fork.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "engine/scripts/cli_install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "engine/internal/provision/upgrade_test.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "engine/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "engine/scripts/cli_install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "engine/api/swagger-ui/swagger-ui-bundle.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "engine/internal/srv/api/util_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "engine/internal/provision/upgrade_integration_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "engine/test/2.logical_generic.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ui/packages/shared/pages/Logs/wsLogs.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "engine/internal/srv/server_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "engine/api/swagger-ui/swagger-ui-bundle.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ui/packages/shared/pages/Instance/Info/Connection/ConnectModal/Content/utils.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "engine/cmd/cli/commands/port_forwarding.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "engine/cmd/cli/commands/port_forwarding_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "engine/internal/webhooks/webhooks.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".gitlab/ci/fork-host.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "ui/package.json"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/KKKKhazix/human-writing
-- Licença: 
+- Licença: MIT
 - Estrelas: 5084
 - Cópias: 394
 - Atualizado em: 2026-12-23

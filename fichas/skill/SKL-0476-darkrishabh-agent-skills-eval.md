@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/darkrishabh/agent-skills-eval
-- Licença: 
+- Licença: MIT
 - Estrelas: 830
 - Cópias: 47
 - Atualizado em: 2026-12-21

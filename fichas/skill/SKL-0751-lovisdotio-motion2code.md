@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/lovisdotio/motion2code
-- Licença: 
+- Licença: MIT
 - Estrelas: 384
 - Cópias: 35
 - Atualizado em: 2026-12-20

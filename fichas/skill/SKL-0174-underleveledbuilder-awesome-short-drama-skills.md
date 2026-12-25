@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/UnderleveledBuilder/awesome-short-drama-skills
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 3686
 - Cópias: 420
 - Atualizado em: 2026-12-23

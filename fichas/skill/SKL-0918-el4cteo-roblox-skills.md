@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/EL4CTEO/roblox-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 273
 - Cópias: 33
 - Atualizado em: 2026-12-23

@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "acea185a9a1abb1788206fddc9c52a2693afaa39",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/openviking/SKILL.md",
+    68,
+    "echo 'export OPENVIKING_CONFIG_FILE=~/.openviking/ov.conf' >> ~/.bashrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/openviking/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/browser-use/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/health-check.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "BUG-REPORT.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "doctor.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/full-install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/pre-commit-hook.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/security-audit-2026-03-22.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/duchayuan-review.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/webhook-verify.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gui/server/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gui/server/index.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/setup-autostart.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "doctor.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/pre-commit-hook.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/self-improving-agent/package.json"
+   ]
+  ]
+ }
+]

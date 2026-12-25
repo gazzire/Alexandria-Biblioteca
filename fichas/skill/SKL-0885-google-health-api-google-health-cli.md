@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Google-Health-API/google-health-cli
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 290
 - Cópias: 32
 - Atualizado em: 2026-12-16

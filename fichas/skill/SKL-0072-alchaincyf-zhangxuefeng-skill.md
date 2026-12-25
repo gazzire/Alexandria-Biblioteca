@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/zhangxuefeng-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 10932
 - Cópias: 2696
 - Atualizado em: 2026-12-23

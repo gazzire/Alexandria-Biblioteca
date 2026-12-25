@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/GanyuanRan/Aegis
-- Licença: 
+- Licença: MIT
 - Estrelas: 1470
 - Cópias: 85
 - Atualizado em: 2026-12-21

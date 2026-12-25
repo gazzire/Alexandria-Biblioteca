@@ -1,0 +1,148 @@
+[
+ {
+  "commit": "659645acf217dbba9837ee4151cf6d7e160266a8",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "server/mcp/tools/assets.ts",
+    57,
+    "command: <U+0060>curl -sS -T \"<path-to-your-file>\" ${upload_url}<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "server/mcp/tools/assets.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/scripts/macos-universal.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "ios/README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "ios/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src-tauri/src/acp.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/doop/client.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/doop-storybook.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "server/routes/assets.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/chrome/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/src-tauri/src/claude.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1689,
+   2721
+  ],
+  "fora": {
+   "testes": [
+    826,
+    [
+     "tests/imageSizing.ts",
+     "tests/globalSetup.chrome.ts",
+     "tests/rendered.ts"
+    ]
+   ],
+   "traduções": [
+    118,
+    [
+     "src/lib/i18n/zh-CN/ui.ts",
+     "src/lib/i18n/en/common.ts",
+     "src/lib/i18n/zh-CN/common.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    59,
+    [
+     "vscode-extension/media/doop.svg",
+     "ios/Doop/Assets.xcassets/MicrosoftMark.imageset/microsoft.svg",
+     "src/components/ui/brand/app/linear.svg"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "docs/webhooks.md",
+     "docs/linear.md",
+     "docs/slack.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "desktop/bun.lock",
+     "ios/BlitzKit/rust/Cargo.lock",
+     "desktop/src-tauri/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "server/db/migrations/meta/0076_snapshot.json",
+     "server/db/migrations/meta/0077_snapshot.json",
+     "server/db/migrations/meta/0078_snapshot.json"
+    ]
+   ]
+  }
+ }
+]

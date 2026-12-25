@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "ae9b02952959278fa7a11fd0e5983bf066b80df7",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/tla/speculative-decision-failures/check.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/ai/package.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/swc-plugin-workflow/build.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "workbench/astro/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/commands/demo.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/render-benchmark-comment.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".changeset/changelog.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/measure-flow-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "scripts/generate-release-slack-payload.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/ai/src/agent/durable-agent.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/demo.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/web/app/server/workflow-server-actions.server.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1676,
+   3672
+  ],
+  "fora": {
+   "testes": [
+    1146,
+    [
+     "packages/cli/src/commands/command-flags.test.ts",
+     "packages/cli/src/commands/command-errors.test.ts",
+     "packages/web/app/lib/client/hooks/use-workflow-streams.test.ts"
+    ]
+   ],
+   "documentação": [
+    681,
+    [
+     "docs/package.json",
+     "docs/app/[lang]/(home)/components/vercel-com-visuals/globe/index.ts",
+     "docs/postcss.config.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "workbench/nextjs-turbopack/public/vercel.svg",
+     "workbench/nextjs-turbopack/public/window.svg",
+     "workbench/nextjs-turbopack/public/file.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "Cargo.lock",
+     "workbench/python/uv.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

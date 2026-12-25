@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/actionow-ai/vvv
-- Licença: 
+- Licença: MIT
 - Estrelas: 596
 - Cópias: 171
 - Atualizado em: 2026-12-22

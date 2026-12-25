@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "5116e61cf8ce0ab1dc223e4555826baeacdefadd",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/ai_write_x/crew_main.py",
+    220,
+    "json.dump(dict(os.environ), f, ensure_ascii=False, indent=2)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/ai_write_x/crew_main.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/ai_write_x/crew_main.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/ai_write_x/utils/path_manager.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/ai_write_x/crew_main.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/ai_write_x/web/static/lib/grapesjs/grapes.min.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/ai_write_x/tools/wx_publisher.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/ai_write_x/utils/utils.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/ai_write_x/assets/UI/icon.icns"
+   ]
+  ]
+ }
+]

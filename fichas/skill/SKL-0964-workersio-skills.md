@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/workersio/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 252
 - Cópias: 35
 - Atualizado em: 2026-12-12

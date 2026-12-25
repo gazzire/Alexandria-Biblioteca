@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "7e6239114e8f26f489109dbaf05b4ff3e2665fe2",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/adapters/noexamples.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bench/probe/lean_toolchain.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bench/redteam/lean/rt2_harness_20.lean"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "bench/fv/regrade.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "millennium_harness/problem.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/adapters/matharena.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "runs/e1-spec2/specs.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "adapters/opencode/src/server.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "adapters/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/agents.py"
+   ]
+  ],
+  "cobertura": [
+   1691,
+   1748
+  ],
+  "fora": {
+   "testes": [
+    16,
+    [
+     "bench/run_test.sh",
+     "tests/test_core.py",
+     "tests/test_rsi.py"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/assets/cm.ts",
+     "docs/assets/hero.tsx",
+     "docs/RESULTS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    36,
+    [
+     "runs/fv/curated.json.lock",
+     "runs/modal_ledger.jsonl",
+     "bench/looks.csv"
+    ]
+   ]
+  }
+ }
+]

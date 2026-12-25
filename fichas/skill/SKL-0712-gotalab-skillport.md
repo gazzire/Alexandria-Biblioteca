@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gotalab/skillport
-- Licença: 
+- Licença: MIT
 - Estrelas: 420
 - Cópias: 32
 - Atualizado em: 2026-12-13

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AvdLee/Xcode-Build-Optimization-Agent-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1285
 - Cópias: 53
 - Atualizado em: 2026-12-20

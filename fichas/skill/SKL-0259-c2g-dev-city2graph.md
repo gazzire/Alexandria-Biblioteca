@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/c2g-dev/city2graph
-- Licença: 
+- Licença: BSD-3-Clause
 - Estrelas: 2090
 - Cópias: 217
 - Atualizado em: 2026-12-19

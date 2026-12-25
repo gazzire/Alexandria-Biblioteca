@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nexu-io/open-design
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 113172
 - Cópias: 12662
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/DenisSergeevitch/agents-best-practices
-- Licença: 
+- Licença: MIT
 - Estrelas: 2474
 - Cópias: 225
 - Atualizado em: 2026-12-23

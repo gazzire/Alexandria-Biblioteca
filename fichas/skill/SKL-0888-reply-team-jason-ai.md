@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/reply-team/jason-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 289
 - Cópias: 24
 - Atualizado em: 2026-12-23

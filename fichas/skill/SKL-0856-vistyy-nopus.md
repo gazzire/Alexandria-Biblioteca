@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Vistyy/nopus
-- Licença: 
+- Licença: MIT
 - Estrelas: 306
 - Cópias: 12
 - Atualizado em: 2026-12-20

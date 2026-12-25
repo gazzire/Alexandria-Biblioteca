@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/PramodDutta/qaskills
-- Licença: 
+- Licença: MIT
 - Estrelas: 258
 - Cópias: 40
 - Atualizado em: 2026-12-23

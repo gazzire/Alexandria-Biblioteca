@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/DenisSergeevitch/ex-ussr-kinship-research
-- Licença: 
+- Licença: MIT
 - Estrelas: 3335
 - Cópias: 351
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yoli-mi/good-learning
-- Licença: 
+- Licença: MIT
 - Estrelas: 459
 - Cópias: 18
 - Atualizado em: 2026-12-23

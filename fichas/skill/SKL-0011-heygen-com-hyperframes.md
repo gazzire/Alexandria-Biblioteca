@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/heygen-com/hyperframes
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 112487
 - Cópias: 10579
 - Atualizado em: 2026-12-23

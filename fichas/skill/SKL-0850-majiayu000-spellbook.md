@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/majiayu000/spellbook
-- Licença: 
+- Licença: MIT
 - Estrelas: 310
 - Cópias: 36
 - Atualizado em: 2026-12-20

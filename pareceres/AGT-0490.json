@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "0af17bee1b61d4ad685a5fa88971db6476b5864c",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/webclaw-cli/src/main.rs",
+    2894,
+    "let is_discord = url.contains(\"discord.com/api/webhooks\");"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/webclaw-cli/src/main.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/webclaw-core/src/noise.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/webclaw-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/python.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/hetzner.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/webclaw-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/webclaw-core/src/llm/cleanup.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/webclaw-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy/hetzner.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "python/tests/test_webclaw_cli.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/webclaw-core/src/endpoints.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/query-crawl-fresh.jsonl"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/skillmatic-ai/awesome-agent-skills
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 708
 - Cópias: 301
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/coreyhaines31/makerskills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1001
 - Cópias: 92
 - Atualizado em: 2026-12-23

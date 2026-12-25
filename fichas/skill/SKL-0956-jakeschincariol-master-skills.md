@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Jakeschincariol/master-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 256
 - Cópias: 52
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/backnotprop/pstack
-- Licença: 
+- Licença: MIT
 - Estrelas: 8922
 - Cópias: 608
 - Atualizado em: 2026-12-23

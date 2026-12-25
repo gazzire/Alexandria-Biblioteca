@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/inkeep/openknowledge
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 5049
 - Cópias: 344
 - Atualizado em: 2026-12-23

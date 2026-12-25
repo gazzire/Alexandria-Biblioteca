@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/qufei1993/skills-hub
-- Licença: 
+- Licença: MIT
 - Estrelas: 1938
 - Cópias: 215
 - Atualizado em: 2026-12-22

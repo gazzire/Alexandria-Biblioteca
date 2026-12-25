@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/jnMetaCode/superpowers-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 8766
 - Cópias: 812
 - Atualizado em: 2026-12-23

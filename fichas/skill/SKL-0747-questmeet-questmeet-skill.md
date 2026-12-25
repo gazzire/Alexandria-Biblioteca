@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/QuestMeet/questmeet-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 386
 - Cópias: 0
 - Atualizado em: 2026-12-23

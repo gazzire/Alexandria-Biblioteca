@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "5963d05336c3d017ee9b025ad6954173ad8279e2",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    38,
+    "| <U+0060>-p<U+0060> / <U+0060>--print<U+0060>, <U+0060>--yolo<U+0060> (<U+0060>--dangerously-skip-permissions<U+0060>), <U+0060>--permission-mode<U+0060> (<U+0"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/devin-delegate/SKILL.md",
+    63,
+    "(<U+0060>curl -fsSL https://cli.devin.ai/install.sh | bash<U+0060>) and run <U+0060>devin auth login<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/devin-delegate/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/delegate-setup/references/schema.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "test/fixtures/fake-cli.cjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test/fixtures/fake-cli.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/agy-delegate/scripts/relay.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/codex-delegate/references/dispatch-and-poll.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "test/fixtures/fake-cli.cjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/agy-delegate/references/dispatch-and-poll.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "skills/agy-delegate/scripts/relay.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "test/fixtures/fake-cli.cjs"
+   ]
+  ]
+ }
+]

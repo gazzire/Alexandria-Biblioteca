@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/linzzzzzz/openclip
-- Licença: 
+- Licença: MIT
 - Estrelas: 588
 - Cópias: 72
 - Atualizado em: 2026-12-17

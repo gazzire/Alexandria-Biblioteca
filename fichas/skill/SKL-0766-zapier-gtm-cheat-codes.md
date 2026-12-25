@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zapier/gtm-cheat-codes
-- Licença: 
+- Licença: MIT
 - Estrelas: 373
 - Cópias: 25
 - Atualizado em: 2026-12-16

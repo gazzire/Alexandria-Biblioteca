@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yanhua1010/self-media-content-workflow
-- Licença: 
+- Licença: MIT
 - Estrelas: 790
 - Cópias: 120
 - Atualizado em: 2026-12-21

@@ -1,0 +1,258 @@
+[
+ {
+  "commit": "a2def3e283ae51e54c4927efdb15d55ed620c08b",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "CLAUDE.md",
+    62,
+    "(<U+0060>windowsConptySpawnOptions<U+0060>, <U+0060>src/core/windows-conpty-dll.ts<U+0060>, spread into both <U+0060>pty.spawn<U+0060>"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    1294,
+    "about a value or a spelling, so there is no mapping of <U+0060>manual<U+0060>/<U+0060>auto<U+0060>/<U+0060>bypassPermissions<U+0060> that"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md",
+    11129,
+    "- **<U+0060>curl | bash<U+0060> is a trap: download to a temp file first** (<U+0060>SHARE_INSTALL_SCRIPT<U+0060>). With no"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/uninstall.sh",
+    389,
+    "if security find-generic-password -s \"$APP_NAME Safe Storage\" >/dev/null 2>&1; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/uninstall.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/server/config.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src/core/pty-manager.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-tmux.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/shared/agents/launch.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/renderer/nodes/TerminalNode.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-server.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/core/speech/whisper-models.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/smoke-session-host-messaging.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/core/agents/hook-socket-owner.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/core/agent-env-ipc.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-server.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/core/github/report-issue-core.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/core/agents/hook-server.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/main/ssh-store.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/core/log-buffer.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/shared/shell-quote.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/sim-agent-messaging-windows.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/renderer/canvas/Canvas.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/core/codex-identity-proxy.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/renderer/state/controlConfirmGate.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1674,
+   3695
+  ],
+  "fora": {
+   "testes": [
+    1812,
+    [
+     "src/shared/agents/launch-shell.test.ts",
+     "src/shared/agents/config.control.test.ts",
+     "test/ssh-docker/entrypoint.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    65,
+    [
+     "src/shared/chat-fixtures/grok/inputs/skipped-lines.jsonl",
+     "src/shared/chat-fixtures/grok/inputs/reasoning-only.jsonl",
+     "src/shared/chat-fixtures/grok/inputs/model-effort-no-carry.jsonl"
+    ]
+   ],
+   "documentação": [
+    126,
+    [
+     "docs/announcements.example.json",
+     "docs/assets/social/README.md",
+     "docs/assets/mark.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "src/renderer/assets/claude.svg",
+     "src/renderer/assets/gemini-color.svg",
+     "src/renderer/assets/opencode.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "src/shared/chat-fixtures/expected/huge-last-line.pages.json",
+     "src/renderer/styles.css",
+     "src/shared/chat-fixtures/codex/expected/huge-last-line.pages.json"
+    ]
+   ]
+  }
+ }
+]

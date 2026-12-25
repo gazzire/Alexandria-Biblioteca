@@ -1,0 +1,187 @@
+[
+ {
+  "commit": "407f151323954d9f563b0a6809f3bffaf9a2bcf9",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/electron-builder/smokePackagedNative.cjs",
+    43,
+    "const child = pty.spawn(command, args, {"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/features/notification-channels/core/domain/routing.ts",
+    113,
+    "host !== 'hooks.slack.com' ||"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/electron-builder/smokePackagedNative.cjs"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/features/notification-channels/core/domain/routing.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/features/notification-channels/renderer/ui/providerSetupGuide.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/e2e/opencode-diagnostics/platform.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "landing/dist"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/features/runtime-provider-management/main/infrastructure/cli-companion/definitions/CursorAgentCompanionDefinition.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/e2e/announcements/fixtures.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/e2e/announcements/fixtures.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/release/github.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-teams-controller/src/internal/groupChats.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/kill-dev.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/renderer/components/settings/sections/ConnectionSection.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/main/services/infrastructure/SshConfigParser.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/main/utils/pathValidation.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/features/tmux-installer/core/domain/policies/buildTmuxAutoInstallCapability.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/e2e/opencode-diagnostics/windows-enumeration-probe.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/services/schedule/ScheduledTaskExecutor.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/shared/utils/inboxNoise.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "landing/package.json"
+   ]
+  ],
+  "cobertura": [
+   4076,
+   8163
+  ],
+  "fora": {
+   "testes": [
+    2607,
+    [
+     "test/renderer/hooks/useAutoScrollBottom.test.ts",
+     "test/renderer/hooks/useResizablePanel.test.ts",
+     "test/renderer/hooks/useTheme.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    21,
+    [
+     "vendor/terminal-platform/terminal-platform-node-stub/package.json",
+     "src/renderer/vendor/radixComposeRefs.ts",
+     "vendor/terminal-platform/terminal-platform-node-stub/index.mjs"
+    ]
+   ],
+   "traduções": [
+    240,
+    [
+     "src/features/localization/renderer/locales/zh/settings.json",
+     "src/features/localization/renderer/locales/id/settings.json",
+     "src/features/localization/renderer/locales/ms/settings.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "scripts/terminal-platform-lock.mjs",
+     "scripts/runtime-lock.mjs",
+     "scripts/ci/verify-runtime-lock.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    810,
+    [
+     "src/features/agent-graph/renderer/ui/GraphActivityHud.tsx",
+     "scripts/e2e/task-detail-tabs/taskEditingCases.ts",
+     "src/renderer/components/schedules/SchedulesView.tsx"
+    ]
+   ],
+   "documentação": [
+    311,
+    [
+     "docs/validation/gettok-native-r3-r9-ts7.txt",
+     "docs/announcements-drafts/macos-2171-manual-update/meta.json",
+     "landing/public/docs/index.html"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    90,
+    [
+     "landing/public/provider-logos/google.svg",
+     "landing/public/provider-logos/mistral.svg",
+     "resources/icons/png/16x16.png"
+    ]
+   ]
+  }
+ }
+]

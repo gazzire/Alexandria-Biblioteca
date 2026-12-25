@@ -1,0 +1,211 @@
+[
+ {
+  "commit": "b17e2e99f783f11328ac62637969f7f59e1121e0",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apps/ui/package.json",
+    276,
+    "\"@expo/ngrok\": \"^4.1.0\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/ui/package.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/release/release-assets-e2e/bin/remote-daemon-authenticated-cli-smoke.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/cli/scripts/env-wrapper.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/website/public/install-dev.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/attack-conclusion"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/src/cli/commands/self.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/cli/src/cli/commands/serviceRepair/renderDoctorRepairReport.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "scripts/ci/install_maestro.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/cli/src/backends/claude/models/gatewayTlsFixture.testkit.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/cli/src/daemon/service/resolveLinuxSystemUserPaths.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/stack/extras/swiftbar/lib/system.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/bootstrap/src/systemTasks/taskRuntime.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cli/scripts/permission_hook_forwarder.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/happier-review/scripts/bootstrap-review.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/stack/extras/swiftbar/lib/render.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/cli-common/src/service/launchd.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: frase de proibição ou bloqueio)",
+    "apps/stack/extras/swiftbar/lib/utils.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/release/release-assets-e2e/bin/remote-daemon-authenticated-cli-smoke.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/transfers/src/cache/fingerprintTransferEndpoints.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/cli/scripts/link-dev.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/cli/src/backends/opencode/acp/backend.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/cli/src/backends/auggie/acp/permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "apps/cli/src/backends/claude/models/certificatePinnedFetch.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/cli/package.json"
+   ]
+  ],
+  "cobertura": [
+   8588,
+   23171
+  ],
+  "fora": {
+   "testes": [
+    9771,
+    [
+     "apps/cli/src/cli/commands/machine.help.test.ts",
+     "apps/cli/src/cli/commands/status.command.test.ts",
+     "apps/ui/sources/components/sessions/agentInput/hooks/useExistingSessionMcpSelection.test.ts"
+    ]
+   ],
+   "documentação": [
+    263,
+    [
+     "apps/docs/package.json",
+     "apps/docs/AGENTS.md",
+     "apps/docs/src/styles.d.ts"
+    ]
+   ],
+   "código de terceiros": [
+    51,
+    [
+     "apps/ui/public/vendor/kokoro/resolveKokoroVoice.d.ts",
+     "apps/ui/src-tauri/vendor/tauri-plugin-mcp-bridge/src/logging.rs",
+     "apps/ui/src-tauri/vendor/tauri-plugin-mcp-bridge/build.rs"
+    ]
+   ],
+   "traduções": [
+    266,
+    [
+     "apps/website/src/i18n/overlays.server.ts",
+     "apps/website/src/i18n/head.ts",
+     "apps/website/src/i18n/rich.tsx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3431,
+    [
+     "apps/ui/sources/sync/ops/sessionDrafts/sessionDraftPersistenceStorage.ts",
+     "apps/ui/sources/sync/runtime/orchestration/serverScopedRpc/fetchSessionByIdWithServerScope.ts",
+     "apps/cli/src/terminal/prompts/promptMultipleChoice.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    757,
+    [
+     ".github/screenshots/voice/elevenlabs-dark.svg",
+     ".github/screenshots/voice/elevenlabs-light.svg",
+     "apps/ui/sources/assets/images/icon-voice.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "apps/cli/src/backends/claude/workState/__fixtures__/goal-status/cleared.jsonl",
+     "apps/cli/src/backends/claude/workState/__fixtures__/goal-status/edit-active.jsonl",
+     "dagger/yarn.lock"
+    ]
+   ]
+  }
+ }
+]

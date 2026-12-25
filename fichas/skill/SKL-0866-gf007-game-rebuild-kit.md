@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/GF007/game-rebuild-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 302
 - Cópias: 72
 - Atualizado em: 2026-12-23

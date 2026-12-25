@@ -1,0 +1,176 @@
+[
+ {
+  "commit": "4688cbd9f3b447e0561acfe4ec0ab53d82ecb691",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "docs/agents/development.md",
+    30,
+    "- The pre-commit validation gate is <U+0060>pnpm lint && pnpm test:ci && pnpm build<U+0060>. Fix failures instead of bypassing hooks with <U+0060>--no-verify<U+"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "servers/ssh-exec.json",
+    38,
+    "\"example\": \"$(cat ~/.ssh/id_rsa)\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/utils/cacheUtils.ts",
+    358,
+    "'--index-url',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "servers/ssh-exec.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "docs/agents/development.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/utils/cacheUtils.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src/middlewares/toolCallGuard.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "src/middlewares/toolCallGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/profile.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/middlewares/toolCallGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/middlewares/toolCallGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.ar.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "articals/intro2.md"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "servers/descope.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "servers/aws-cost-explorer.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/integration/audit-login-db.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/middlewares/toolCallGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/services/vectorSearchService.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/services/capabilitySnapshotService.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/verify-mcphub-image/scripts/probe.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/submit-server-from-issue.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/utils/bearerKeyToken.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "servers/m2m-ssh-gateway.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/middlewares/toolCallGuard.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/middlewares/toolCallGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/integration/oauth-insecure-token-endpoint.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "servers/pandoc.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/index.ts"
+   ]
+  ]
+ }
+]

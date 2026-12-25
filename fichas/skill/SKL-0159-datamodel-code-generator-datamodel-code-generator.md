@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/datamodel-code-generator/datamodel-code-generator
-- Licença: 
+- Licença: MIT
 - Estrelas: 4083
 - Cópias: 491
 - Atualizado em: 2026-12-23

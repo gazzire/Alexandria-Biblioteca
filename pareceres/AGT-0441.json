@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "006e617929890321ce00b1948ef1ccd138a93e43",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/main/agent-runtime/prompt/composers/generation-user.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build/after-pack.cjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/main/agent-runtime/provider/image/providers/gemini.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/main/agent-runtime/provider/image/providers/agnes-ai.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/main/io/export-handlers.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/main/agent-runtime/prompt/composers/generation-user.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   876,
+   1858
+  ],
+  "fora": {
+   "testes": [
+    227,
+    [
+     "tests/unit/io/pptx-geometry-package.test.ts",
+     "tests/unit/shared/local-asset.test.ts",
+     "tests/unit/presentation/chart-height.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "src/main/image-generation/fulfillment-retry-lock.ts",
+     "src/main/agent-runtime/lock/resource-lock.ts",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "src/renderer/src/i18n/index.ts",
+     "src/renderer/src/i18n/zh.ts",
+     "src/renderer/src/i18n/en.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    719,
+    [
+     "resources/google-fonts/ZCOOL_XiaoWei/400-normal-67.woff2",
+     "resources/google-fonts/ZCOOL_XiaoWei/400-normal-69.woff2",
+     "resources/google-fonts/ZCOOL_XiaoWei/400-normal-1.woff2"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/images/v3-template-genarate.webp",
+     "docs/images/88-api.jpg",
+     "docs/images/v3-home.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "resources/slide-pack-darwin-amd64",
+     "resources/slide-pack-windows-amd64.exe"
+    ]
+   ]
+  }
+ }
+]

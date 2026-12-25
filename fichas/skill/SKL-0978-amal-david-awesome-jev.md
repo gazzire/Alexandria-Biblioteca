@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Amal-David/awesome-jev
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 249
 - Cópias: 28
 - Atualizado em: 2026-12-18

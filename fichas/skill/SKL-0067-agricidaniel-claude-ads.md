@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AgriciDaniel/claude-ads
-- Licença: 
+- Licença: MIT
 - Estrelas: 11981
 - Cópias: 1714
 - Atualizado em: 2026-12-23

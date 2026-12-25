@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/fatihaydost/brand-identity-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 615
 - Cópias: 46
 - Atualizado em: 2026-12-23

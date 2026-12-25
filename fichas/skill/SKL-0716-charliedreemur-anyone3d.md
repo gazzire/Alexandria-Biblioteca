@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/CharlieDreemur/Anyone3D
-- Licença: 
+- Licença: MIT
 - Estrelas: 415
 - Cópias: 41
 - Atualizado em: 2026-12-23

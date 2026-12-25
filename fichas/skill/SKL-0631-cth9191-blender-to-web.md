@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/cth9191/blender-to-web
-- Licença: 
+- Licença: MIT
 - Estrelas: 504
 - Cópias: 68
 - Atualizado em: 2026-12-23

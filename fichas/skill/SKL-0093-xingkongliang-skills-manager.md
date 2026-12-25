@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/xingkongliang/skills-manager
-- Licença: 
+- Licença: MIT
 - Estrelas: 8217
 - Cópias: 688
 - Atualizado em: 2026-12-23

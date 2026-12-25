@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/quailyquaily/aqua
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 258
 - Cópias: 15
 - Atualizado em: 2026-12-19

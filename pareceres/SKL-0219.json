@@ -1,0 +1,76 @@
+[
+ {
+  "commit": "3acbc7f0e66c2236a3e483356a5b334aa228b6f0",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/legacy/export-svg.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/live/page.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/automatic-watch/voice.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   536,
+   829
+  ],
+  "fora": {
+   "testes": [
+    176,
+    [
+     "src/core/public.test.ts",
+     "src/review/viewer.test.mjs",
+     "src/runtime/formula.test.mjs"
+    ]
+   ],
+   "documentação": [
+    11,
+    [
+     "docs/RELIABILITY.md",
+     "docs/superpowers/specs/2026-11-22-everyday-visuals-and-modes-design.md",
+     "docs/LIVE.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    74,
+    [
+     "gallery/loops/nvidia-rubin-nvl72.webp",
+     "gallery/fonts/ibm-plex-mono-latin-500.woff2",
+     "src/render/fonts/ibm-plex-mono-latin-500.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    31,
+    [
+     "examples/escalator/voice.json",
+     "examples/watch-everyday/voice.json",
+     "examples/neuralink-n1/voice.json"
+    ]
+   ]
+  }
+ }
+]

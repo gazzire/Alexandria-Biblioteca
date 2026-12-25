@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Tim-Maes/Facet
-- Licença: 
+- Licença: MIT
 - Estrelas: 1216
 - Cópias: 58
 - Atualizado em: 2026-12-18

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/d2r-mobile/d2r-mobile
-- Licença: 
+- Licença: MIT
 - Estrelas: 441
 - Cópias: 83
 - Atualizado em: 2026-12-21

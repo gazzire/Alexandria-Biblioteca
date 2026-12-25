@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AaravKashyap12/advise-project-approach
-- Licença: 
+- Licença: MIT
 - Estrelas: 335
 - Cópias: 30
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Jakeschincariol/linkedin-agent-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 4769
 - Cópias: 793
 - Atualizado em: 2026-12-23

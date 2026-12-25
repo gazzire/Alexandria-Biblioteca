@@ -1,0 +1,169 @@
+[
+ {
+  "commit": "3aac964122415fe289a1b8af1000474b397c916b",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "py/telegram_client.py",
+    61,
+    "url = f\"https://api.telegram.org/bot{self.bot_token}/getUpdates\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "server.py",
+    12217,
+    "s.connect((\"8.8.8.8\", 80))  # 使用 Google DNS,不实际发送数据"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/officeCLI/SKILL.md",
+    16,
+    "curl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/officeCLI/SKILL.md"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "server.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "py/telegram_client.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "py/acpx_tools.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "main.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "py/cli_tool.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "py/cli_tool.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "py/discord_bot_manager.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "main.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "static/fontawesome/js/brands.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "main.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "py/cli_tool.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "py/acpx_tools.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "server.py"
+   ]
+  ],
+  "cobertura": [
+   677,
+   2898
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "tests/test_responses_adapter.py",
+     "skills/sap-extension-creator/references/node-entry-spec.md",
+     "skills/sap-extension-creator/references/package-json-spec.md"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "static/js/locales/zh-CN.js",
+     "static/js/locales/en-US.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    83,
+    [
+     "static/libs/@sparkjsdev/spark/dist/spark.cjs.js",
+     "static/fontawesome/js/solid.min.js",
+     "static/fontawesome/js/solid.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2087,
+    [
+     "static/source/icon_tray.png",
+     "static/fontawesome/svgs/solid/square-full.svg",
+     "static/fontawesome/svgs/solid/circle.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "LICENSE-third-party/ai_models.csv",
+     "LICENSE-third-party/py_licenses.csv",
+     "LICENSE-third-party/node_licenses.csv"
+    ]
+   ],
+   "documentação": [
+    35,
+    [
+     "docs/superpowers/specs/2025-07-09-calendar-panel-design.md",
+     "docs/superpowers/specs/2026-07-31-openai-responses-provider-design.md",
+     "doc/image/YT.png"
+    ]
+   ]
+  }
+ }
+]

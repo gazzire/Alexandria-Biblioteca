@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ikaijua/Awesome-AITools
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 6459
 - Cópias: 1396
 - Atualizado em: 2026-12-22

@@ -1,0 +1,198 @@
+[
+ {
+  "commit": "c2c784c6f2ccae71785b101fc18163654bd6782f",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "core/src/gpu/mod.rs",
+    28,
+    "const UPLOAD: &str = r#\"TGZ=$(mktemp) && tar -czf \"$TGZ\" -C \"$(dirname \"$SRC\")\" \"$(basename \"$SRC\")\" && if [ \"$METHOD\" = PUT ]; then curl -sSf -T \"$TGZ\" \"$URL\";"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "gui/packages/process-utils/src/claude-token.ts",
+    43,
+    "? <U+0060>${shellQuote(pythonPath)} -c 'import pty,sys; pty.spawn(sys.argv[1:])' /bin/sh -c ${shellQuote(command)}<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/malware-scan/SKILL.md",
+    87,
+    "- Startup items, LaunchAgents, Scheduled Tasks, or Run keys running encoded commands, scripts, <U+0060>curl | sh<U+0060>, <U+0060>mshta<U+0060>, <U+0060>wscript"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/malware-scan/SKILL.md",
+    87,
+    "- Startup items, LaunchAgents, Scheduled Tasks, or Run keys running encoded commands, scripts, <U+0060>curl | sh<U+0060>, <U+0060>mshta<U+0060>, <U+0060>wscript"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "gui/packages/process-utils/src/claude-token.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/malware-scan/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "core/src/gpu/mod.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/malware-scan/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/malware-scan/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "gui/apps/host-daemon/src/command-handlers/folder-search.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/install/agent-home.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "gui/apps/app/src/components/dialogs/AddMachineDialog.stories.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "gui/apps/app/src/components/ui/truncate-start.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "core/src/gpu/mod.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "gui/packages/process-utils/src/antigravity-status.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/src/runtime/cursor-history.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gui/apps/app/src/cloud/cloud-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/install/configure.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "core/install/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "core/src/mac/user-computer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "core/src/mac/user-computer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "core/src/workspace/repo_sync.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "core/install/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "gui/apps/app/vite-react-compiler.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "core/src/workspace/repo_sync.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "gui/apps/server/src/services/machines/git-credentials.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "gui/package.json"
+   ]
+  ],
+  "cobertura": [
+   3548,
+   6748
+  ],
+  "fora": {
+   "testes": [
+    1780,
+    [
+     "gui/apps/server/test/fixtures/plugins/bb-plugin-builtin-fixture/package.json",
+     "gui/apps/server/test/fixtures/plugins/bb-plugin-sdk-0.4.8-scaffold/package.json",
+     "gui/tests/scripted-echo-provider/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "gui/packages/host-workspace/src/checkout-mutation-lock.ts",
+     "gui/packages/config/src/file-lock.ts",
+     "gui/packages/environment-provider-host/src/process-local-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1251,
+    [
+     "gui/packages/provider-bridge-acp/src/bridge/model-discovery.ts",
+     "gui/plugins/director/src/scan-card.tsx",
+     "gui/apps/app/src/components/tools/SkillsCollection.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    131,
+    [
+     "gui/plugins/provider-acp/icons/omp.svg",
+     "gui/plugins/provider-acp/icons/opencode.svg",
+     "gui/plugins/provider-acp/icons/fx.svg"
+    ]
+   ],
+   "documentação": [
+    31,
+    [
+     "gui/examples/plugins/agent-enrichment/docs/testing.md",
+     "gui/examples/plugins/agent-enrichment/docs/conventions.md",
+     "gui/docs/codex-app-server.md"
+    ]
+   ]
+  }
+ }
+]

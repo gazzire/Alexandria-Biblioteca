@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/NousResearch/hermes-agent-self-evolution
-- Licença: 
+- Licença: MIT
 - Estrelas: 6114
 - Cópias: 752
 - Atualizado em: 2026-12-23

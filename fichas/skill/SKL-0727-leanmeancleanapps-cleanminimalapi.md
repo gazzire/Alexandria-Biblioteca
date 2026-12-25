@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LeanMeanCleanApps/CleanMinimalApi
-- Licença: 
+- Licença: MIT
 - Estrelas: 404
 - Cópias: 63
 - Atualizado em: 2026-12-21

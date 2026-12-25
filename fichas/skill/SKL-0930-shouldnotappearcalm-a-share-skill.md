@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/shouldnotappearcalm/a-share-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 268
 - Cópias: 50
 - Atualizado em: 2026-12-23

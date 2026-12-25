@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/boyang-hu/website-rebuild-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 2005
 - Cópias: 347
 - Atualizado em: 2026-12-23

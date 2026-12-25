@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Yuzzyuk/marketing-os
-- Licença: 
+- Licença: MIT
 - Estrelas: 593
 - Cópias: 116
 - Atualizado em: 2026-12-22

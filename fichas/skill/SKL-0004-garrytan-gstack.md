@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/garrytan/gstack
-- Licença: 
+- Licença: MIT
 - Estrelas: 145482
 - Cópias: 21509
 - Atualizado em: 2026-12-23

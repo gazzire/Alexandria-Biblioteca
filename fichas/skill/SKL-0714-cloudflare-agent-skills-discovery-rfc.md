@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/cloudflare/agent-skills-discovery-rfc
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 419
 - Cópias: 22
 - Atualizado em: 2026-12-22

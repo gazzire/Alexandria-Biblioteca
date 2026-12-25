@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "123d1f567b03cd221ed82976d75ad0b13f653db3",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".codex/skills/ssh-connection-import/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/extension-runtime/src/connection_import_provider/host.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/prune-cnb-releases.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/scp/src/command.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/terminal_view/src/view/paste_confirmation.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/markdown-editor/src/text_offsets.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/connection-import-protocol/src/model.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "crates/core/src/storage/credential_vault/keygen.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/navop_app/src/home/connection_import_draft_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/terminal/src/ssh_expect/step.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/terminal/src/zmodem/transfer.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/llm-connector/src/core/client.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/core/src/when_clause/parser.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/terminal_view/src/shell_command_hints.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".codex/skills/ssh-connection-import/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/core/src/storage/credential_vault/keygen.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/connection_tunnel/src/tunnel_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/terminal_view/src/view/keychain_prompt.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/ai/automation.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/public_mcp/src/tools/terminal_write_command.rs"
+   ]
+  ],
+  "cobertura": [
+   2156,
+   3315
+  ],
+  "fora": {
+   "testes": [
+    224,
+    [
+     "crates/db/tests/real_databases/mssql/mod.rs",
+     "crates/db/tests/real_databases/oracle/mod.rs",
+     "crates/db/tests/real_databases/duckdb/mod.rs"
+    ]
+   ],
+   "documentação": [
+    146,
+    [
+     "docs-site/docs/.vitepress/theme/index.ts",
+     "docs/extension-resource-plugins/examples/elasticsearch/ui/explorer.js",
+     "docs-site/docs/public/CNAME"
+    ]
+   ],
+   "código de terceiros": [
+    72,
+    [
+     "vendor/ferrum-flow/src/plugins/clipboard/copied_subgraph.rs",
+     "vendor/ferrum-flow/src/plugins/clipboard/mod.rs",
+     "vendor/ferrum-flow/src/builder_state.rs"
+    ]
+   ],
+   "traduções": [
+    31,
+    [
+     "crates/markdown-editor/src/i18n/mod.rs",
+     "crates/mcp_approval/locales/mcp_approval.yml",
+     "crates/remote_image_preview/locales/remote_image_preview.yml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    381,
+    [
+     "crates/ai_chat_view/src/acp/translate.rs",
+     "crates/app_kit/src/new_connection.rs",
+     "crates/sftp_view/src/context_menu_handler.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "crates/core/Cargo.lock",
+     "flake.lock",
+     "crates/universal-plugins/resources/nsh-host-test/view.js.map"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    300,
+    [
+     "crates/one-assets/assets/icons/status-connected.svg",
+     "crates/one-assets/assets/icons/status-disconnected.svg",
+     "crates/one-assets/assets/icons/dash.svg"
+    ]
+   ]
+  }
+ }
+]

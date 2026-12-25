@@ -1,0 +1,78 @@
+[
+ {
+  "commit": "28ee79b80bad2e5a7d713acdf2d9376e3a46e73e",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "archive/automation/collector.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "archive/assets/record_json/image_label_area_select.point.appears only once.default.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "archive/examples/demo_normal_pipline.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "archive/hcaptcha_challenger/utils.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/question.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "archive/hcaptcha_challenger/onnx/data/bpe_simple_vocab_16e6.txt.gz"
+   ]
+  ],
+  "cobertura": [
+   158,
+   686
+  ],
+  "fora": {
+   "testes": [
+    106,
+    [
+     "archive/tests/__init__.py",
+     "archive/tests/test_webm_to_mp4.py",
+     "tests/test_helper_webm_to_mp4.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    384,
+    [
+     "archive/assets/please click on the largest animal/hedgehog/t4.png",
+     "archive/assets/image_label_binary/diamond_bracelet/Challenge Image 3.png",
+     "archive/assets/image_label_binary/off_road_vehicle/This is a photo of the sedan car._1a1d94d1bc009f3dc067cdf6e53ecb24.png"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "docs/README_zh.md",
+     "docs/README.md",
+     "docs/README_vi.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

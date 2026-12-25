@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gosom/google-maps-scraper
-- Licença: 
+- Licença: MIT
 - Estrelas: 8931
 - Cópias: 1429
 - Atualizado em: 2026-12-23

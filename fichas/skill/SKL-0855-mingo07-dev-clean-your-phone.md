@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Mingo07-dev/Clean_your_phone
-- Licença: 
+- Licença: MIT
 - Estrelas: 306
 - Cópias: 25
 - Atualizado em: 2026-12-22

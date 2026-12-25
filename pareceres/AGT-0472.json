@@ -1,0 +1,122 @@
+[
+ {
+  "commit": "cf5b429ca715d9240ca5fea9839d375c991733fb",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Sources/CodeIsland/L10n.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Sources/CodeIsland/RemoteInstaller.swift"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Sources/CodeIsland/DebugHarness.swift"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "windows/scripts/build-release.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandTests/AppStateAnswerRoutingTests.swift"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandTests/ApprovalTrustBoundaryTests.swift"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Tests/CodeIslandCoreTests/PushPolicyTests.swift"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandCoreTests/PushRedactionTests.swift"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandCoreTests/CodexRichStatusTests.swift"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Sources/CodeIsland/RemoteInstaller.swift"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Sources/CodeIsland/Resources/codeisland-opencode-remote.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "Sources/CodeIsland/L10n.swift"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandCoreTests/PushChannelPayloadTests.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Sources/CodeIsland/RemoteInstaller.swift"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "windows/CodeIsland.Windows/StartupRegistration.cs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Sources/CodeIsland/L10n.swift"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "Sources/CodeIsland/KimiCodeVersionProbe.swift"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandTests/KimiCodeVersionGateTests.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-macos-arm-dmg.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Sources/CodeIsland/Resources/codeisland-pi.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "Tests/CodeIslandTests/ClaudeCodeHelperProcessTests.swift"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Sources/CodeIsland/Resources/8bit_approval.wav"
+   ]
+  ]
+ }
+]

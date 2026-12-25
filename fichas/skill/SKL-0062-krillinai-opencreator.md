@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/krillinai/OpenCreator
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 15173
 - Cópias: 1742
 - Atualizado em: 2026-12-23

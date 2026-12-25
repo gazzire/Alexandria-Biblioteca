@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/danielwh2/ply2d
-- Licença: 
+- Licença: MIT
 - Estrelas: 3069
 - Cópias: 243
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/social-media-skills/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 658
 - Cópias: 127
 - Atualizado em: 2026-12-23

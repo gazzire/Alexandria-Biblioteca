@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/trina-app/trina-ax
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 526
 - Cópias: 43
 - Atualizado em: 2026-12-22

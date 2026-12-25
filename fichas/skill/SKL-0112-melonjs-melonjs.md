@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/melonjs/melonJS
-- Licença: 
+- Licença: MIT
 - Estrelas: 6571
 - Cópias: 693
 - Atualizado em: 2026-12-23

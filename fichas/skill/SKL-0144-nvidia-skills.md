@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/NVIDIA/skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4595
 - Cópias: 651
 - Atualizado em: 2026-12-23

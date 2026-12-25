@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/eigent-ai/eigent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 16061
 - Cópias: 1893
 - Atualizado em: 2026-12-23

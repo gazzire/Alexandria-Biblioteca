@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "49ce5f23269a1ca14009cc1baac0b3cc6d5787ea",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/cross_packager_output.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/apply_adaptation.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/verify_target_safety.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/apply_adaptation.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/summarize_user_signals.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/verify_adaptation_safety.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/verify_output_execution_runs.py"
+   ]
+  ]
+ }
+]

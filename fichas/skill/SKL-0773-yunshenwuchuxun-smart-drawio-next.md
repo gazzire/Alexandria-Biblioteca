@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yunshenwuchuxun/smart-drawio-next
-- Licença: 
+- Licença: MIT
 - Estrelas: 365
 - Cópias: 48
 - Atualizado em: 2026-12-09

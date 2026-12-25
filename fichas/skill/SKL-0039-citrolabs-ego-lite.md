@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/citrolabs/ego-lite
-- Licença: 
+- Licença: MIT
 - Estrelas: 29428
 - Cópias: 1671
 - Atualizado em: 2026-12-23

@@ -1,0 +1,17 @@
+# planetscale/cli
+
+- CODEX: MCP-1095
+- Categoria: MCP
+- Status: SÓ CATÁLOGO
+- Etiquetas: mcp, tradução pendente
+- Data de entrada: 2026-12-25
+- Origem: robô (lista awesome)
+- Link: https://github.com/planetscale/cli
+- Licença: Apache-2.0
+- Estrelas: 678
+- Cópias: 75
+- Atualizado em: 2026-12-24
+
+## O que faz
+
+The CLI for PlanetScale Database

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ashutoshsinghpr7/wikiskill
-- Licença: 
+- Licença: MIT
 - Estrelas: 297
 - Cópias: 28
 - Atualizado em: 2026-12-13

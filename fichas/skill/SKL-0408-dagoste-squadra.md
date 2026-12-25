@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dagoSte/squadra
-- Licença: 
+- Licença: MIT
 - Estrelas: 1050
 - Cópias: 93
 - Atualizado em: 2026-12-23

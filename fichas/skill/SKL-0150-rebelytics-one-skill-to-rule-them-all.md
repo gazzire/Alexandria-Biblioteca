@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rebelytics/one-skill-to-rule-them-all
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 4257
 - Cópias: 441
 - Atualizado em: 2026-12-23

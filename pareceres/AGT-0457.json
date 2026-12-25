@@ -1,0 +1,254 @@
+[
+ {
+  "commit": "34daa9c40752b839b3aaf1b5d930c03b557e457e",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/after-code-change/SKILL.md",
+    64,
+    "Last, on the final code, one docs editor (or yourself) reads the diff and brings in step what it made stale: <U+0060>docs/<U+0060> (grep it and <U+0060>web/cont"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/untrusted-vm.py",
+    314,
+    "if timeout 3 bash -c \"exec 3<>/dev/tcp/192.168.5.2/$port\" 2>/dev/null; then bad \"reaches the Mac's localhost:$port\"; fi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/untrusted-vm.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/semgrep/capabilities.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "host/src/chat/team.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/find-animation-opportunities/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/after-code-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "host/src/analytics/errors.rs"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (poder sensível)",
+    "tools/semgrep/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/src/main/account.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cloud/src/cloud-setup.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/ios/Kit/Tests/CodyncKitTests/remote-relay-vectors.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/android/app/src/main/kotlin/com/codync/android/PairingView.kt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "host/crates/agent/src/backends.rs"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "apps/shared/Config/dev.plist"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "host/crates/agent/src/acp/codebuddy.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "host/src/tui/manage/replies.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/android/app/src/main/assets/terminal/bridge.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/e2e/sandbox.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede (dentro de texto codificado) (poder sensível)",
+    "tools/semgrep/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/android/tools/vendor-terminal.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/src/main/host-controller.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/after-code-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "host/crates/memory/src/check.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "host/crates/sandbox/src/linux.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/desktop/src/main/ssh-config.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/desktop/src/renderer/views/settings/ssh-model.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "host/src/keeper/record.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "host/src/chat/work/prompts.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "host/crates/memory/src/check.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "tools/pr-security-scan.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/src/main/ssh-command.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/after-code-change/plan.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/workflows/release-pr.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "host/crates/agent/src/backends/antigravity.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "host/crates/agent/src/modes.rs"
+   ]
+  ],
+  "cobertura": [
+   2785,
+   5941
+  ],
+  "fora": {
+   "testes": [
+    862,
+    [
+     "cloud/test/setup.ts",
+     "apps/desktop/src/shared/fill.test.ts",
+     "apps/android/core/src/test/kotlin/com/codync/android/core/FillTest.kt"
+    ]
+   ],
+   "documentação": [
+    240,
+    [
+     "web/app/docs/layout.tsx",
+     "web/app/docs/docs-nav.tsx",
+     "web/app/docs/page.tsx"
+    ]
+   ],
+   "código de terceiros": [
+    25,
+    [
+     "host/vendor/noq-udp/build.rs",
+     "host/vendor/noq-udp/src/cmsg/unix.rs",
+     "host/vendor/noq-udp/src/cmsg/windows.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    699,
+    [
+     "apps/ios/Kit/Sources/CodyncKit/Client/HostClient.swift",
+     "host/src/workflows/script_run.rs",
+     "host/src/tui/view/forms.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1313,
+    [
+     "apps/desktop/src/renderer/assets/agents/minimax-code.svg",
+     "apps/ios/Kit/Sources/CodyncUI/Resources/AgentIcons.xcassets/agent-minimax-code.imageset/minimax-code.svg",
+     "apps/desktop/src/renderer/assets/agents/omp.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "tools/agent-upstream/package-lock.json",
+     "skills-lock.json",
+     "private-relay/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

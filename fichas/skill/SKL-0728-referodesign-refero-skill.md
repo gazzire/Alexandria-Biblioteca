@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/referodesign/refero_skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 404
 - Cópias: 40
 - Atualizado em: 2026-12-21

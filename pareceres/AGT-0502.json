@@ -1,0 +1,238 @@
+[
+ {
+  "commit": "7a93978a7ea956b90dfa1a331087df0deebd7252",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/host/platform/login-shell.ts",
+    38,
+    "<U+0060>printf '\\\\n%s\\\\n' ${LOGIN_ENV_START}; ${COMPILED ? \"env BUN_BE_BUN=1 \" : \"\"}'${runtime}' --no-env-file --config=/dev/null -e 'process.stdout.write(JSON."
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/fake-release.test-helpers.ts",
+    63,
+    "<U+0060>answer() { printf '%s\\\\0' \"$PWD\" \"\\${args[@]}\" | curl -sS --fail-with-body --data-binary @- http://127.0.0.1:${this.server.port}/; }<U+0060>,"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/ovis-setup/SKILL.md",
+    56,
+    "nohup sh -c 'curl -fsSL https://ovis.sh/install.sh | sh -s -- --add --account <id>; echo \"install-exit=$?\"' >\"$HOME/ovis-install.log\" 2>&1 </dev/null &"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/ovis-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/host/platform/login-shell.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/fake-release.test-helpers.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/mobile/ios/OvisSshCore/Sources/OvisSshCore/SshCommands.swift"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/mobile/ios/App/App/OvisSshPlugin.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/host/agents/hermes/hermes-home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/host/approvals/codex-server-wire.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/host/herdr-host/windows-herdr-start.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/plugin-pair.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "packages/protocol/agent-catalog-command-tests.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/src/lib/customThemes.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/send-conformance/agents.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/host/platform/harmless-groups.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/ci-pty-host.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/host/agents/codex/codex-resume-hint.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cli/plugin-pair.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "apps/web/src/components/AgentMark.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/verify-attach-join/load.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/mobile/ios/OvisSshCore/Sources/OvisSshCore/SshCommands.swift"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/host/agents/claude/claude-code-mode.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/mobile/android/app/src/androidTest/java/sh/ovis/app/SshFixtureTest.java"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/host/services/ghostty-config.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/secret-input-regression.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/cli/plugin-pair.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/host/herdr-core/machine-bridge.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/host/agents/claude/claude-argv.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "apps/host/agents/resume-report.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3170,
+   7479
+  ],
+  "fora": {
+   "testes": [
+    2260,
+    [
+     "scripts/fixtures/phone-ssh/askpass.sh",
+     "scripts/fixtures/phone-ssh/down.sh",
+     "scripts/fixtures/phone-ssh/entrypoint.sh"
+    ]
+   ],
+   "traduções": [
+    82,
+    [
+     "apps/web/src/lib/i18n/current.ts",
+     "apps/web/src/lib/i18n/app-names.ts",
+     "apps/web/src/lib/i18n/settings-agents.zh.ts"
+    ]
+   ],
+   "código de terceiros": [
+    12,
+    [
+     "packages/crypto/vendor/paseo-e2ee/base64.ts",
+     "packages/crypto/vendor/paseo-e2ee/e2ee.ts",
+     "packages/crypto/vendor/paseo-e2ee/crypto.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    30,
+    [
+     "apps/host/platform/kernel-lock.ts",
+     "apps/host/services/machines/runtime-move-lock.ts",
+     "apps/host/herdr-core/core-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1575,
+    [
+     "apps/host/agents/common/start-screen.ts",
+     "apps/host/integrations/pi-ask.ts",
+     "apps/host/agents/opencode/opencode-service.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    331,
+    [
+     "next/client/kinds/markdown.svg",
+     "apps/mobile/android/app/src/main/res/mipmap-ldpi/ic_launcher_background.png",
+     "next/client/kinds/npm.svg"
+    ]
+   ],
+   "documentação": [
+    19,
+    [
+     "docs/agent-setup.md",
+     "docs/herdr-core-layout.md",
+     "docs/development.md"
+    ]
+   ]
+  }
+ }
+]

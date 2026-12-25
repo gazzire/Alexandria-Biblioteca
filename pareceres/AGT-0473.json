@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "9387dc44dec805248d4762fef5470fd6a51f8e57",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "js/app/examSessionMixin.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/evo-latest/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/generated/reading-exams/media/p3-low-54-fish-diagram.avif"
+   ]
+  ],
+  "cobertura": [
+   678,
+   1103
+  ],
+  "fora": {
+   "testes": [
+    299,
+    [
+     "developer/tests/run-unit-tests.bat",
+     "developer/tests/run-integration-tests.bat",
+     "developer/tests/e2e/reading_performance.node.js"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "assets/vendor/three.min.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9,
+    [
+     "js/bundles/practice-page-enhancer.bundle.js",
+     "js/bundles/browse.bundle.js",
+     "js/bundles/core-foundation.bundle.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    33,
+    [
+     "assets/images/favicon.ico",
+     "assets/images/favicon.svg",
+     "assets/generated/reading-exams/media/p3-low-175-termite-mound-diagram.svg"
+    ]
+   ],
+   "documentação": [
+    82,
+    [
+     "developer/docs/evidence/suite-export-309-example.md",
+     "developer/doc/Wiki/README.md",
+     "developer/docs/passage-six-new-and-dismissible-notices.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "developer/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

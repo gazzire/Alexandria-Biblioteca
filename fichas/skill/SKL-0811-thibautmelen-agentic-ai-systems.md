@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ThibautMelen/agentic-ai-systems
-- Licença: 
+- Licença: MIT
 - Estrelas: 339
 - Cópias: 36
 - Atualizado em: 2026-12-18

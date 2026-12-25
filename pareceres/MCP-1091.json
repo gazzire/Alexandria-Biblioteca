@@ -1,0 +1,235 @@
+[
+ {
+  "commit": "4d44b6df85877643ddffd63775cfac17d72e4146",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/jcode-base/src/telegram.rs",
+    4,
+    "const API_BASE: &str = \"https://api.telegram.org/bot\";"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/jcode-tui/src/tui/app/commands_dispatch.rs",
+    427,
+    "\"!cat ~/.ssh/config\","
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev_cargo.sh",
+    876,
+    "timeout \"$tcp_timeout\" bash -c \"exec 3<>/dev/tcp/$hostname/$port\" 2>/dev/null"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev_cargo.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/jcode-base/src/telegram.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/jcode-tui/src/tui/app/commands_dispatch.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/jcode-base/src/auth/cursor.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/jcode-app-core/src/tool/bash_destructive_gate.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/jcode-app-core/src/tool/bash_destructive_gate.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/jcode-command-risk/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/verify_windows_install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "packaging/crates-io-placeholder/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/jcode-app-core/src/tool/selfdev/setup.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/check_powershell_syntax.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/jcode-core/src/notification.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/jcode-base/src/session_tests/export_redaction.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/jcode-base/src/mobile_runner_git_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/jcode-app-core/src/server/reload_recovery.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/bench_resume_picker.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_browser_handoff_live.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/jcode-app-core/src/serverless_client/cancellation.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "scripts/test_discord_gallery_release.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/run_with_timeout.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/jcode-tui/src/tui/terminal_setup.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/cli/cloud_ephemeral.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/jcode-app-core/src/tool/computer/sys.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/jcode-app-core/src/tool/apply_patch_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/jcode-provider-openai-runtime/src/tenant.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/jcode-serverless/src/auth_proxy.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "crates/jcode-base/src/memory_jev_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/jcode-app-core/src/tool/bash_destructive_gate.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/bench_jcode_maki.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/compare_token_usage.py"
+   ]
+  ],
+  "cobertura": [
+   2533,
+   4164
+  ],
+  "fora": {
+   "testes": [
+    352,
+    [
+     "scripts/debug_socket_test.sh",
+     "tests/e2e/main.rs",
+     "crates/jcode-base/tests/menubar_config.rs"
+    ]
+   ],
+   "código de terceiros": [
+    113,
+    [
+     "vendor/ratatui-jcode/ratatui-core/src/symbols/half_block.rs",
+     "vendor/ratatui-jcode/ratatui-core/src/style/palette.rs",
+     "vendor/ratatui-jcode/ratatui-core/src/symbols/shade.rs"
+    ]
+   ],
+   "documentação": [
+    192,
+    [
+     "docs/reddit_dashboard.py",
+     "docs/badges/downloads.json",
+     "docs/THINKING_SPACING.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    907,
+    [
+     "crates/jcode-app-core/src/server/comm_plan_tests.rs",
+     "src/cli/commands_json_output.rs",
+     "crates/jcode-tui/src/tui/app/serverless_recovery.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "flake.lock",
+     "sdk/typescript/package-lock.json",
+     "tools/private-firefox/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    63,
+    [
+     "indian-man-portrait.svg",
+     "changelog/discord/selfdev-serverless-env-locality.png",
+     "changelog/discord/selfdev-serverless-numbered-prompts.png"
+    ]
+   ]
+  }
+ }
+]

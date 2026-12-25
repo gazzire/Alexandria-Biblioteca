@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/TheGreenCedar/codex-autoresearch
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 841
 - Cópias: 58
 - Atualizado em: 2026-12-11

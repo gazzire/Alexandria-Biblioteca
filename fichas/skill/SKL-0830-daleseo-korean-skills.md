@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/DaleSeo/korean-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 326
 - Cópias: 30
 - Atualizado em: 2026-12-22

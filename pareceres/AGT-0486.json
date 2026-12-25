@@ -1,0 +1,143 @@
+[
+ {
+  "commit": "575ffdc13e319d11042cafd088e8c96482b97262",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    211,
+    "verify: false                    # optional: opt this step out of acceptance auto-verify (top-level <U+0060>verify: false<U+0060> disables whole workflow; CLI -"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/main.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-desktop.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "integrations/hermes/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/connectors/antigravity-cli.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "website/public/prompts/ar/engineering/engineering-wechat-mini-program-developer.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/agents/loader.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check-readme-sponsors.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/probe-shengsuanyun-batch.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/main.cjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/connectors/cli-base.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-desktop.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/connectors/antigravity-cli.ts"
+   ]
+  ],
+  "cobertura": [
+   1788,
+   2368
+  ],
+  "fora": {
+   "traduções": [
+    5,
+    [
+     "agency-agents/scripts/i18n/localize-agents-zh.ps1",
+     "website/src/i18n/LanguageProvider.tsx",
+     "website/src/i18n/translations.ts"
+    ]
+   ],
+   "testes": [
+    144,
+    [
+     "test/job-observation.ts",
+     "test/apixo-config.mjs",
+     "test/beichen-api.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    126,
+    [
+     "website/public/logo/ao-mark-white.svg",
+     "website/public/logo/ao-mark.svg",
+     "website/public/favicon.svg"
+    ]
+   ],
+   "documentação": [
+    50,
+    [
+     "docs/releases/desktop-v0.4.12.md",
+     "docs/DESKTOP_RELEASE.md",
+     "docs/CODE_SIGNING_POLICY.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    252,
+    [
+     "website/public/prompts/ru/engineering/engineering-rapid-prototyper.md",
+     "website/public/prompts/zh/marketing/marketing-pr-communications-manager.md",
+     "website/public/prompts/ru/engineering/engineering-wechat-mini-program-developer.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "package-lock.json",
+     "website/package-lock.json",
+     "desktop/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

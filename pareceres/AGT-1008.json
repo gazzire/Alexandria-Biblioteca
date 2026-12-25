@@ -1,0 +1,163 @@
+[
+ {
+  "commit": "1c5d857c367a880bfefa004b84a700bbddfd4763",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "backend/docker/docker-entrypoint.sh",
+    492,
+    "exec bash -c \"exec 3<>'/dev/tcp/127.0.0.1/${BASEROW_INBOUND_EMAIL_SMTP_PORT:-25}'\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "backend/docker/docker-entrypoint.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/src/baserow/core/integrations/registries.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "embeddings/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "enterprise/web-frontend/node_modules"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/all-in-one/Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/src/baserow/test_utils/constants.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/src/baserow/core/import_export/handler.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/src/baserow/core/captcha/provider_types.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "web-frontend/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "web-frontend/modules/builder/applicationTypes.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/src/baserow/contrib/agent/previews.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/src/baserow/core/generative_ai/registries.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/vagrant/bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/src/baserow/test_utils/pytest_conftest.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/src/baserow/api/user/views.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "web-frontend/package.json"
+   ]
+  ],
+  "cobertura": [
+   4389,
+   12852
+  ],
+  "fora": {
+   "documentação": [
+    181,
+    [
+     "docs/development/init/primary-init.sh",
+     "docs/development/init/replica-entrypoint.sh",
+     "docs/plugins/boilerplate.md"
+    ]
+   ],
+   "testes": [
+    2703,
+    [
+     "backend/src/baserow/api/snapshots/__init__.py",
+     "backend/src/baserow/core/snapshots/__init__.py",
+     "backend/tests/__init__.py"
+    ]
+   ],
+   "traduções": [
+    399,
+    [
+     "web-frontend/i18n/i18n.config.ts",
+     "enterprise/web-frontend/modules/baserow_enterprise/locales/fa.json",
+     "enterprise/web-frontend/modules/baserow_enterprise/locales/fi.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4955,
+    [
+     "backend/src/baserow/contrib/builder/tools/types/element.py",
+     "web-frontend/modules/builder/elementTypes.js",
+     "backend/src/baserow/contrib/database/views/actions.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    215,
+    [
+     "web-frontend/modules/integrations/microsoft/assets/images/microsoft.svg",
+     "web-frontend/modules/core/assets/images/history-success.svg",
+     "web-frontend/modules/core/assets/icons/circle-empty.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "deploy/helm/baserow/Chart.lock",
+     "e2e-tests/yarn.lock",
+     "backend/email_compiler/yarn.lock"
+    ]
+   ]
+  }
+ }
+]

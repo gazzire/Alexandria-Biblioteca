@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/0xNyk/awesome-hermes-agent
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 6187
 - Cópias: 467
 - Atualizado em: 2026-12-23

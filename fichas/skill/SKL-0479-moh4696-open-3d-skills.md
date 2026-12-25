@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Moh4696/open-3d-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 822
 - Cópias: 99
 - Atualizado em: 2026-12-23

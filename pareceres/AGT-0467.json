@@ -1,0 +1,132 @@
+[
+ {
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/literature-review/SKILL.md",
+    224,
+    "curl -fsSL https://parallel.ai/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/literature-review/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/markitdown/references/security.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "scripts/README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/generate-image/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/infographics/scripts/generate_infographic_ai.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/citation-management/references/core_workflow.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/clinical-decision-support/references/security_validation.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".claude/skills/scientific-schematics/references/iterative_refinement.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "scripts/publish.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    ".claude/skills/parallel-web/references/web-extract.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/scientific-slides/references/visual_review_workflow.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/citation-management/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/publish.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scientific_writer/api.py"
+   ]
+  ],
+  "cobertura": [
+   1751,
+   1838
+  ],
+  "fora": {
+   "testes": [
+    12,
+    [
+     "tests/test_models.py",
+     "tests/test_cli.py",
+     "tests/test_docs.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    43,
+    [
+     ".claude/skills/clinical-reports/assets/adverse_event_aggregate_input_template.csv",
+     "scientific_writer/.claude/skills/clinical-reports/assets/adverse_event_aggregate_input_template.csv",
+     "skills/clinical-reports/assets/adverse_event_aggregate_input_template.csv"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/RELEASING.md",
+     "docs/SKILL_AUTHORING.md",
+     "docs/AGENT_PLUGINS.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "scientific_writer/.claude/skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+     "scientific_writer/.claude/skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+     "scientific_writer/.claude/skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd"
+    ]
+   ]
+  }
+ }
+]

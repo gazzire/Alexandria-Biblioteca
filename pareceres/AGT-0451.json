@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "0493346cf3ca98d850479de92de0a90d6dc9bb25",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "docs/agents/claude-code.md",
+    90,
+    "| <U+0060>claude<U+0060> requires permission prompts for <U+0060>webcmd<U+0060> | The Bash tool still asks before non-approved commands; run <U+0060>claude --da"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/collect-ci-diagnostics.ps1"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "docs/agents/claude-code.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/scripts/dev_browser_runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/external.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "benchmarks/tests/test_controller.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/scripts/run_controller.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/scripts/agent_browser_runtime.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skill-src/README.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/collect-ci-diagnostics.ps1"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/docs-sync-review.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e-headed.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/webcmd-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/scripts/run_controller.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmarks/scripts/run_controller.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

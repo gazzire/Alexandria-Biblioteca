@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/coreyhaines31/marketingskills
-- Licença: 
+- Licença: MIT
 - Estrelas: 67920
 - Cópias: 10181
 - Atualizado em: 2026-12-23

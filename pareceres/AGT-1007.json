@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "10e7c709c56425341a3282514c44bc8997c6b161",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/openui-cli/src/commands/create/lib/scaffold-example.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/browser-bundle/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/libraries/intelligent-ui-kotlin/openui-intelligent-ui/src/main/kotlin/com/openui/intelligentui/functions/FunctionSupport.kt"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/label-issues.yml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/app-frameworks/react-native/backend/src/app/api/chat/route.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/app-frameworks/angular/scripts/dev.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/intelligent-ui-swift.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/app-frameworks/jetpack-compose/android-app/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/app-frameworks/svelte/package.json"
+   ]
+  ],
+  "cobertura": [
+   4178,
+   6494
+  ],
+  "fora": {
+   "documentação": [
+    1385,
+    [
+     "docs/public/AGENTS.md",
+     "docs/app/debug/hooks/useMediaQuery.ts",
+     "docs/app/debug/hooks/useVersionList.ts"
+    ]
+   ],
+   "testes": [
+    829,
+    [
+     "packages/kotlin-lang/openui-ksp/src/test/incremental/check.sh",
+     "packages/react-lang/src/hooks/useStreamingObservability.test.ts",
+     "packages/react-lang/src/hooks/useStreamingObservability.integration.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    35,
+    [
+     "examples/miscellaneous/handsontable/public/vercel.svg",
+     "examples/miscellaneous/handsontable/public/window.svg",
+     "examples/miscellaneous/handsontable/public/file.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    67,
+    [
+     "benchmarks/samples/simple-table.vercel.jsonl",
+     "benchmarks/samples/chart-with-data.vercel.jsonl",
+     "benchmarks/samples/contact-form.vercel.jsonl"
+    ]
+   ]
+  }
+ }
+]

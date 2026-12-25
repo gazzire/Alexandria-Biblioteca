@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oliver-zehentleitner/keep-the-why
-- Licença: 
+- Licença: MIT
 - Estrelas: 245
 - Cópias: 14
 - Atualizado em: 2026-12-21

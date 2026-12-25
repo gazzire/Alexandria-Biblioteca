@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LunarXuan/image-prompt-reverse
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 1579
 - Cópias: 159
 - Atualizado em: 2026-12-23

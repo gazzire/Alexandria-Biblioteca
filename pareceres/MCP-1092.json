@@ -1,0 +1,151 @@
+[
+ {
+  "commit": "9accfcbcfccf5ca974c4da409ba04136876779b9",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/aws_utils/src/lib.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "npm-packages/version/convex/util/legacyGuidance.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "npm-packages/convex/src/cli/lib/plugins/claudeCode.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "npm-packages/components/ratelimiter/node10stubs.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "npm-packages/demos/presence-facepile/src/App.jsx"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "npm-packages/demos/clerk/src/main.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "npm-packages/dashboard-common/src/features/settings/components/EnvironmentVariables.stories.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "npm-packages/demos/http/src/App.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "npm-packages/@convex-dev/bundle-analyzer/src/lib/sourceMap.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/local_backend/src/beacon.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "npm-packages/dashboard-common/src/features/settings/lib/detectKind.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/common/src/query.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/aws_utils/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "npm-packages/dashboard-self-hosted/src/pages/_app.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "npm-packages/convex/src/cli/lib/login.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "npm-packages/convex/src/cli/lib/envvars.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm-packages/demo_browser_tests/package.json"
+   ]
+  ],
+  "cobertura": [
+   4397,
+   6612
+  ],
+  "fora": {
+   "testes": [
+    53,
+    [
+     "npm-packages/@convex-dev/eslint-plugin/src/test/fixtures/no-process-env/untyped/package.json",
+     "npm-packages/@convex-dev/eslint-plugin/src/test/fixtures/no-process-env/declared/package.json",
+     "npm-packages/@convex-dev/eslint-plugin/src/test/fixtures/no-process-env/nodenext/package.json"
+    ]
+   ],
+   "documentação": [
+    928,
+    [
+     "npm-packages/docs/scripts/vercel-git-origin.sh",
+     "npm-packages/docs/package.json",
+     "npm-packages/dashboard/src/docs/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "npm-packages/convex/src/vendor/jwt-encode/index.ts",
+     "npm-packages/convex/src/vendor/jwt-decode/index.ts",
+     "npm-packages/convex/src/vendor/progress/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1071,
+    [
+     "crates/application/src/application_function_runner/mod.rs",
+     "crates/database/src/database.rs",
+     "crates/common/src/knobs.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    26,
+    [
+     "crates/load_generator/package-lock.json",
+     "crates/convex/examples/quickstart/sampleData.jsonl",
+     "npm-packages/demos/python-quickstart/sampleData.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    128,
+    [
+     "npm-packages/private-demos/nextjs-15-app-clerk/public/vercel.svg",
+     "npm-packages/private-demos/nextjs-15-app/public/vercel.svg",
+     "npm-packages/private-demos/quickstarts/nextjs-app-dir/public/vercel.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/amElnagdy/delegate-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 2929
 - Cópias: 240
 - Atualizado em: 2026-12-22

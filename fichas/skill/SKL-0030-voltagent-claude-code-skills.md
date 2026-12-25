@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/VoltAgent/claude-code-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 38500
 - Cópias: 4567
 - Atualizado em: 2026-12-23

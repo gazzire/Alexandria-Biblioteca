@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Horace-Maxwell/horosa-skill
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 730
 - Cópias: 119
 - Atualizado em: 2026-12-21

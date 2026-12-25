@@ -1,0 +1,194 @@
+[
+ {
+  "commit": "a4a3aac3eb3a710af258a1f243402bdf331e9c4c",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "pinvou3-app/src-tauri/src/platform/paths.rs",
+    1546,
+    "let text = \"read /etc/shadow failed under ~/.pinvou3/scheduled/x\";"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "pinvou3-app/src-tauri/src/platform/paths.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pinvou3-app/resources/mcp-servers/app-automations/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pinvou3-app/resources/mcp-servers/app-automations/server.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "pinvou3-app/scripts/tauri/build-local-nsis.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pinvou3-app/src-tauri/src/features/codex_acp/install.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "pinvou3-app/src-tauri/src/platform/process.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "pinvou3-app/resources/mcp-servers/gongwen/server.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "pinvou-knowledge/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pinvou-knowledge/src/backup.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "pinvou3-app/src-tauri/resources/common/skill-marketplace/tencent-docs-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/eval-prompt-suite.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "pinvou3-app/resources/mcp-servers/pptx/test_make_pptx.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "remote-control-relay/server.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pinvou3-app/scripts/voice-normalize-eval.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pinvou-knowledge/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "pinvou-knowledge/deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pinvou-cli/crates/cli/src/files.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "pinvou-cli/crates/cli/src/agent_task.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "pinvou3-app/src-tauri/src/platform/download.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "pinvou3-app/src-tauri/src/core/endpoint_discovery.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "pinvou-cli/crates/cli/src/files.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mcp-server-contract-smoke.py"
+   ]
+  ],
+  "cobertura": [
+   1115,
+   2737
+  ],
+  "fora": {
+   "testes": [
+    444,
+    [
+     "pinvou3-app/tests/windows_rustup_repair_smoke.ps1",
+     "pinvou3-app/tests/windows_python_dependency_contract.ps1",
+     "pinvou3-app/tests/windows_runtime_cache_behavior.ps1"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "pinvou3-app/src/shared/i18n/tray/en.js",
+     "pinvou3-app/src/shared/i18n/tray/zh.js",
+     "pinvou3-app/src/shared/i18n/tray/ja.js"
+    ]
+   ],
+   "documentação": [
+    289,
+    [
+     "docs/prompt-optimization-evaluation/render_report_pdf.py",
+     "docs/prompt-optimization-evaluation/frozen-evaluator-v2.4.5/test_prompt_eval_repair.py",
+     "docs/prompt-optimization-evaluation/frozen-evaluator-v2.4.5/prompt_eval_repair_cases.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    671,
+    [
+     "pinvou-cli/crates/cli/src/voice.rs",
+     "pinvou3-app/src-tauri/src/features/codex_acp/workspace.rs",
+     "pinvou3-app/src/features/personas/personas-i18n.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    204,
+    [
+     "pinvou3-app/src/file-icons/theme/markdown.svg",
+     "pinvou3-app/src/file-icons/theme/toml.svg",
+     "pinvou3-app/src/file-icons/theme/audio.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "remote-control-relay/package-lock.json",
+     "pinvou3-app/scripts/codex-bridge-runtime/package-lock.json",
+     "pinvou-knowledge/Cargo.lock"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "pinvou3-app/src/vendor/README.md"
+    ]
+   ]
+  }
+ }
+]

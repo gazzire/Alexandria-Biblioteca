@@ -1,0 +1,229 @@
+[
+ {
+  "commit": "938af4eae85cb4af9f8320de3823271f1699f37c",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".claude/hooks/_common.py",
+    414,
+    "dict(os.environ), \"rev-parse\", \"--path-format=absolute\", \"--git-path\", \"index\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "benchmarks/competitive/sandbox/cocoindex.Dockerfile",
+    13,
+    "RUN pip install --no-cache-dir --require-hashes --no-deps --extra-index-url https://download.pytorch.org/whl/cpu -r /opt/requirements.txt \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "benchmarks/competitive/sandbox/cocoindex.Dockerfile",
+    13,
+    "RUN pip install --no-cache-dir --require-hashes --no-deps --extra-index-url https://download.pytorch.org/whl/cpu -r /opt/requirements.txt \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    ".claude/hooks/_common.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "benchmarks/competitive/sandbox/cocoindex.Dockerfile"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/jcodemunch_mcp/redact.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "benchmarks/competitive/sandbox/cocoindex.Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/hooks/_common.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/hooks/_common.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/repair-munch-installs.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "QUICKSTART.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/jcodemunch_mcp/parser/context/decorator_routes.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/jcodemunch_mcp/security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".claude/hooks/run_full.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "munch-bench/results/anthropic_claude-haiku-4-5_flask.json"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "benchmarks/competitive/sandbox/cocoindex.pins"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/inbound/scan.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/_common.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/inbound/scan.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/jcodemunch_mcp/service_installer.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packaging/debian/build_deb.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/agents/reviewer.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/jcodemunch_mcp/secret_classifier.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/jcodemunch_mcp/redact.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/jcodemunch_mcp/cli/hooks/_common.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/jcodemunch_mcp/groq/voice.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/jcodemunch_mcp/runtime/redact.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packaging/debian/build_deb.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/reviewer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/jcodemunch_mcp/service_installer.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "benchmarks/competitive/sandbox/cocoindex.pins.src"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ],
+  "cobertura": [
+   794,
+   2103
+  ],
+  "fora": {
+   "testes": [
+    1258,
+    [
+     "tests/fixtures/pkg_smoke/pyproject.toml",
+     "tests/fixtures/competitive/zvec_grep/run.sh",
+     "munch-bench/tests/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "plugin/jcodemunch/icon.svg",
+     "jcodemunch_whitepaper.pdf",
+     "assets/demo/demo.gif"
+    ]
+   ],
+   "documentação": [
+    43,
+    [
+     "docs/competitive/evidence/corpus_check_old_set.json",
+     "docs/competitive/fairness/jcodemunch.md",
+     "docs/comparisons/jcodemunch-vs-serena.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "benchmarks/competitive/sandbox/graft.package-lock.json",
+     "benchmarks/competitive/results/history.jsonl",
+     "vscode-extension/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "cc04a81c6d270851cd1ab800f8e9881228a27f51",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/claude-guardian/scripts/native_claude_state_mac.py",
+    5,
+    "<U+0060><U+0060>security find-generic-password<U+0060><U+0060> without ever printing a secret, and removed with"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/claude-guardian/references/advanced-route.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/claude-guardian/scripts/native_claude_state_mac.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/claude-guardian/references/illegal-tools-cleanup.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/claude-guardian/sources/S06-macos-cleanup-sanitized.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/claude-guardian/assets/mac-killswitch/guardian-pf-killswitch.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/claude-guardian/assets/remote-hardening/flclash-crash-heal.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/claude-guardian/references/source-library.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_native_claude_state_mac.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/claude-guardian/scripts/killswitch.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_remediation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/claude-guardian/scripts/transactions.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/claude-guardian/assets/killswitch/switch.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/claude-guardian/assets/remote-hardening/flclash-crash-heal.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_guides.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/claude-guardian/references/intake.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/claude-guardian/assets/remote-hardening/install-reverse-tunnel.sh"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_ci_environment_entry.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/claude-guardian/assets/mac-killswitch/guardian-pf-killswitch.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/claude-guardian/assets/killswitch/icon.icns"
+   ]
+  ]
+ }
+]

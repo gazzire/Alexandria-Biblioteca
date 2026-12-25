@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/htdt/godogen
-- Licença: 
+- Licença: MIT
 - Estrelas: 7840
 - Cópias: 732
 - Atualizado em: 2026-12-23

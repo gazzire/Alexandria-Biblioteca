@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OpenOSINT/OpenOSINT
-- Licença: 
+- Licença: MIT
 - Estrelas: 2124
 - Cópias: 329
 - Atualizado em: 2026-12-22

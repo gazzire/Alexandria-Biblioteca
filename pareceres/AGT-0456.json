@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "6cacb3c1e7fca2679f3bf95451f6b480efd9a783",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "voicemem/stream.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "voicemem/utils/audio/voiceprint/speaker_encoder.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/05_realtime_gpt_qwen.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evaluation/run.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/index.html"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tools/reembed.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/cafe_song.wav"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/countbot-ai/CountBot
-- Licença: 
+- Licença: MIT
 - Estrelas: 782
 - Cópias: 105
 - Atualizado em: 2026-12-21

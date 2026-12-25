@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ALLENLION35/geo-first-principles
-- Licença: 
+- Licença: MIT
 - Estrelas: 303
 - Cópias: 2
 - Atualizado em: 2026-12-21

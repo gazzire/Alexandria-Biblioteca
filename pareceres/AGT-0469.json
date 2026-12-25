@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "f2d0e42a291b4a0971c36dc0988cee8fb188bc07",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "server-plugins/openwebui/build.py",
+    105,
+    "compile(built, \"conduit_push.py\", \"exec\")"
+   ],
+   [
+    "Envio de dado para fora",
+    "tool/librechat_dev/record_sse.sh",
+    40,
+    "curl -sf -c \"$jar\" -A \"$ua\" -H 'Content-Type: application/json' -d @- \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "tool/librechat_dev/record_sse.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "desktop/crates/app/src/stores/files.rs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "server-plugins/openwebui/build.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "desktop/crates/app/src/views/chat/held_page.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/crates/daemon/src/paths.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/crates/app/src/stores/ui_requests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/crates/app/src/shell/open_url.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tool/librechat_dev/record_sse.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/packaging/macos/check_appcast.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/crates/app/src/e2e.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/crates/app/src/views/terminal/computer.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "desktop/crates/app/src/updates/feed.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "desktop/crates/daemon/src/secrets.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/crates/app/src/stores/files.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "desktop/crates/app/src/views/direct/mcp.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "desktop/crates/app/src/e2e/hermes_cards.rs"
+   ]
+  ],
+  "cobertura": [
+   2268,
+   7124
+  ],
+  "fora": {
+   "testes": [
+    2071,
+    [
+     "tool/local_owui/ports_test.sh",
+     "tool/local_owui/version_test.sh",
+     "packages/conduit_core/test/fixtures/legacy_install/generate.sh"
+    ]
+   ],
+   "código de terceiros": [
+    273,
+    [
+     "desktop/vendor/gpui-pre/src/platform/test.rs",
+     "desktop/vendor/gpui-pre/src/elements/mod.rs",
+     "desktop/vendor/gpui-pre/src/prelude.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2149,
+    [
+     "desktop/crates/app/src/stores/chat.rs",
+     "android/app/src/main/kotlin/app/cogwheel/conduit/ConduitPlatformApis.g.kt",
+     "ios/Runner/NativeSheetBridge.swift"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    328,
+    [
+     "android/app/src/main/res/drawable-night-v21/background.png",
+     "android/app/src/main/res/drawable-night/background.png",
+     "android/app/src/main/res/drawable-v21/background.png"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/internals/long-lived-providers.md",
+     "docs/store-badges/apple.webp",
+     "docs/internals/testing.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "android/Gemfile.lock",
+     "ios/Gemfile.lock",
+     "tool/pigeon_codegen/pubspec.lock"
+    ]
+   ]
+  }
+ }
+]

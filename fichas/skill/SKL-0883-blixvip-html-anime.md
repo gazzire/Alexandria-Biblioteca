@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/blixvip/html-anime
-- Licença: 
+- Licença: MIT
 - Estrelas: 292
 - Cópias: 83
 - Atualizado em: 2026-12-22

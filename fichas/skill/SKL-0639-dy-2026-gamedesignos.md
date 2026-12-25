@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/DY-2026/GameDesignOS
-- Licença: 
+- Licença: MIT
 - Estrelas: 492
 - Cópias: 60
 - Atualizado em: 2026-12-23

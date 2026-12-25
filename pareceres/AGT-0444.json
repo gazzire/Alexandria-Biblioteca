@@ -1,0 +1,221 @@
+[
+ {
+  "commit": "852485e70ae9e36519989192059c1727e5902753",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/setup.sh",
+    504,
+    "if ! (exec 3<>/dev/tcp/127.0.0.1/\"$_candidate\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/setup.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/relay/src/args.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/tauri/src-tauri/src/main.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/envoygo/ios/scripts/strip_adhoc_sqlite3.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-desktop.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/api/src/coding-provider-catalog.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/harness/src/backends.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/lib/source-files.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/envoygo/android/app/google-services.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/node/src/library-read-inbound.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/setup.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "OpenClawExtension/src/remind-payload.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "OpenClawExtension/src/bridge-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/cli/src/index.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/node/src/social-challenge.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/node/src/background-service.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: frase de proibição ou bloqueio)",
+    "scripts/home-node-service.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/identity/src/index.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/node/src/tool-impl.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/envoy-thin-client-dart/lib/services/redaction.dart"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/node/src/bridge/config.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/ui-ux-pro-max/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/node/src/envoy-terminal-session.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/social/src/lib/coding-composer-capabilities.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".agents/skills/ui-ux-pro-max/scripts/__pycache__/search.cpython-314.pyc"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1982,
+   4472
+  ],
+  "fora": {
+   "código de terceiros": [
+    509,
+    [
+     "vendor/dart_libp2p/AGENTS.md",
+     "vendor/dart_libp2p/test/integration/holepunch_network/containers/nat-gateway/Dockerfile",
+     "vendor/dart_libp2p/tool/generate_protos.sh"
+    ]
+   ],
+   "testes": [
+    1390,
+    [
+     "apps/social/test/hooks/useChatStickToBottom.test.ts",
+     "apps/social/test/hooks/useEnvoyLocalEmbedReadiness.test.ts",
+     "apps/social/test/hooks/useAgentDraftAttachments.test.ts"
+    ]
+   ],
+   "traduções": [
+    72,
+    [
+     "apps/social/src/i18n/messages/index.ts",
+     "apps/social/src/i18n/merge-messages.ts",
+     "apps/social/src/i18n/types.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "apps/node/src/outbound-send-lock.ts",
+     "packages/node-core/src/engine-lock.ts",
+     "apps/envoygo/ios/Podfile.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    249,
+    [
+     "apps/envoygo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+     "apps/envoygo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+     "apps/envoygo/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png"
+    ]
+   ],
+   "documentação": [
+    10,
+    [
+     "OpenClawExtension/docs/channels/envoymesh.md",
+     "docs/roadmap.md",
+     "docs/envoymesh-new-app-guide.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    248,
+    [
+     "apps/envoygo/store-release/appstore/listing.md",
+     "apps/envoygo/lib/screens/chains/recent_chains_screen.dart",
+     ".trae/documents/agent-network-reorganization.md"
+    ]
+   ]
+  }
+ }
+]

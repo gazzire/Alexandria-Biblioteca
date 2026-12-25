@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/0xS4N4TG/papercut-explainer
-- Licença: 
+- Licença: MIT
 - Estrelas: 331
 - Cópias: 36
 - Atualizado em: 2026-12-22

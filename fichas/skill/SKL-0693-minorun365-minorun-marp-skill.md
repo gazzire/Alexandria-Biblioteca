@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/minorun365/minorun-marp-skill
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 436
 - Cópias: 15
 - Atualizado em: 2026-12-13

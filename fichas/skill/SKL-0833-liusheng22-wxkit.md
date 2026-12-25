@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/liusheng22/wxkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 323
 - Cópias: 131
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kurbaitaev/ghost-editor
-- Licença: 
+- Licença: MIT
 - Estrelas: 1508
 - Cópias: 267
 - Atualizado em: 2026-12-23

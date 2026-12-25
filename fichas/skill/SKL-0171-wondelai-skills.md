@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wondelai/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 3761
 - Cópias: 372
 - Atualizado em: 2026-12-23

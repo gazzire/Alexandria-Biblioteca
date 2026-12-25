@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/patch-gg/pixelfx
-- Licença: 
+- Licença: MIT
 - Estrelas: 13792
 - Cópias: 1711
 - Atualizado em: 2026-12-23

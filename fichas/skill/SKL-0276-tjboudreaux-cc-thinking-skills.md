@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tjboudreaux/cc-thinking-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1827
 - Cópias: 201
 - Atualizado em: 2026-12-23

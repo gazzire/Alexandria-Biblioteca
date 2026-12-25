@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Cecilapp/Cecil
-- Licença: 
+- Licença: EUPL-1.2
 - Estrelas: 299
 - Cópias: 33
 - Atualizado em: 2026-12-16

@@ -1,0 +1,254 @@
+[
+ {
+  "commit": "fd1258dd57523ba57b23174a08c2893f58b97f9f",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "bench/harnesses/tui-real-simulation/pty-harness/rehearse-tui-drive.cjs",
+    14,
+    "const term = pty.spawn(<U+0060>${CR}/prefix/bin/omega<U+0060>, [\"chat\", \"--backend\", \"codex\", \"--model\", \"gpt-5.6-terra\"], {"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "rsi/runtime/py-kernel.mjs",
+    50,
+    "\"    exec(compile(_PRE, '<sandbox_preamble>', 'exec'), G)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "bench/harnesses/tui-real-simulation/pty-harness/rehearse-tui-drive.cjs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "rsi/runtime/py-kernel.mjs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "packages/core/src/baseline-bash-permission-guard.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "examples/multinode/two-machines/common.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docker/browser-takeover/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "packages/core/src/sandbox-kernel-receipt.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/cli/src/update/installer-release-source.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/cookbook/17-sandboxed-coding-helper/index.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/agent-harness/src/agents/edit-text.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/studio/src/prompts/secret-shapes.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/cookbook/22-secret-safe-memory-writer/index.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/hub/hub-test-support.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/studio-ui/src/run-options/snippet-code.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/version-policy/check-published-export-stability.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "sdks/python/omega_bridge/test_empty_reserved_env.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/architecture/stock-tree.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/harnesses/tui-real-simulation/pty-harness/tau2-user-simulator.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/architecture/common.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/agent-harness/src/agents/session-schema.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "docker/computer-use/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/omega-core/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/browser-tools-provider/src/playwright-chromium-installed.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/harness-os/agent-browser/content-screen.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/cli/src/society/execution-verifier-opt-in.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/cli/src/chat/paste-surface.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "packages/studio-protocol/src/dev.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "sdks/python/omega_bridge/test_persistence_backend_copy.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/cli/src/chat/credential-value.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/core/src/harness-os/agent-browser/content-screen.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/cookbook/22-secret-safe-memory-writer/index.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/terminal-bench/prepull-images.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/cookbook/41-nightly-scheduled-agent/index.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/agent-server/src/deploy/environment-name.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cli/src/deploy-local-record-proof.ts"
+   ]
+  ],
+  "cobertura": [
+   4533,
+   30456
+  ],
+  "fora": {
+   "testes": [
+    15494,
+    [
+     "examples/docs/gaps/gap-evolve/fixtures/invoice-task/total.sh",
+     "examples/docs/gaps/gap-evolve/fixtures/invoice-task/run-tests.sh",
+     "examples/docs/gaps/gap-evolve/fixtures/invoice-task/tests/test_total.sh"
+    ]
+   ],
+   "documentação": [
+    6148,
+    [
+     "examples/docs/gaps/gap-work/definitions/agents/untitled.md",
+     "examples/docs/gaps/gap-work/definitions/agents/tabbed.md",
+     "examples/docs/gaps/gap-work/definitions/agents/triage-copy.md"
+    ]
+   ],
+   "código de terceiros": [
+    61,
+    [
+     "packages/computer-use-provider/vendor/novnc/core/util/int.js",
+     "packages/computer-use-provider/vendor/novnc/vendor/pako/lib/zlib/messages.js",
+     "packages/computer-use-provider/vendor/novnc/core/decoders/copyrect.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    27,
+    [
+     "packages/cli/src/connect/core-file-lock.ts",
+     "packages/studio/src/runs/postgres-revision-lock.ts",
+     "packages/core/src/audit-file-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4190,
+    [
+     "packages/studio-ui/src/input/SchemaForm.tsx",
+     "rsi/components/self-heal.mjs",
+     "packages/cli/src/chat/tui/operational-lesson-recall.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "packages/studio-ui/src/theme/fonts/inter-latin-400-normal.woff2",
+     "packages/studio-ui/src/theme/fonts/inter-latin-500-normal.woff2",
+     "packages/studio-ui/src/theme/fonts/inter-latin-600-normal.woff2"
+    ]
+   ]
+  }
+ }
+]

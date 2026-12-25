@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/masonmosen/muse-video-prompt-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1048
 - Cópias: 167
 - Atualizado em: 2026-12-23

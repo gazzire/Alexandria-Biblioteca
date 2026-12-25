@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kostja94/marketing-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1206
 - Cópias: 172
 - Atualizado em: 2026-12-23

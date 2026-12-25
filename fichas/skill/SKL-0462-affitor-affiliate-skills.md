@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Affitor/affiliate-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 873
 - Cópias: 232
 - Atualizado em: 2026-12-23

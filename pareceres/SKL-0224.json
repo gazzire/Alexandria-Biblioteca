@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "726965078d5f03e4ddd74b5af6518bcc14067323",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "huashu-skill-updater/SKILL.md",
+    33,
+    "rm -rf ~/.claude/skills/<名字> && cp -r /tmp/huashu-skills-update/<名字> ~/.claude/skills/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "huashu-skill-updater/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "huashu-skill-updater/scripts/check_updates.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "huashu-agent-swarm/scripts/stop_swarm.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "huashu-douyin-script/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "huashu-wechat-image/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "huashu-agent-swarm/scripts/dashboard.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "huashu-agent-swarm/scripts/dashboard.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "huashu-agent-swarm/scripts/start_swarm.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "huashu-agent-swarm/scripts/agent_loop.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "huashu-slides/assets/.DS_Store"
+   ]
+  ]
+ }
+]

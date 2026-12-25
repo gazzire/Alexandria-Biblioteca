@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/frankxai/awesome-motion-design-agent-skills
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 369
 - Cópias: 80
 - Atualizado em: 2026-12-23

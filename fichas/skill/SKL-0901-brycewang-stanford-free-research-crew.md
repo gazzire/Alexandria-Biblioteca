@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/brycewang-stanford/Free-Research-Crew
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 282
 - Cópias: 20
 - Atualizado em: 2026-12-22

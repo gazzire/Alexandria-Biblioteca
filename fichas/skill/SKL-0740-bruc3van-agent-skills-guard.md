@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bruc3van/agent-skills-guard
-- Licença: 
+- Licença: MIT
 - Estrelas: 391
 - Cópias: 34
 - Atualizado em: 2026-12-18

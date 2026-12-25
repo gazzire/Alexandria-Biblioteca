@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nateherkai/scroll-craft
-- Licença: 
+- Licença: MIT
 - Estrelas: 6659
 - Cópias: 939
 - Atualizado em: 2026-12-23

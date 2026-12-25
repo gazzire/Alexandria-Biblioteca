@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ekar-is/okf-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 470
 - Cópias: 43
 - Atualizado em: 2026-12-19

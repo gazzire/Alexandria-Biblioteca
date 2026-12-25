@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Anionex/agent-vision-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1271
 - Cópias: 52
 - Atualizado em: 2026-12-23

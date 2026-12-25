@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AIDevGTM/gtm-cofounder
-- Licença: 
+- Licença: MIT
 - Estrelas: 354
 - Cópias: 33
 - Atualizado em: 2026-12-22

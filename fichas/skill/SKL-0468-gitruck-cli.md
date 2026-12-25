@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Gitruck/cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 862
 - Cópias: 4
 - Atualizado em: 2026-12-22

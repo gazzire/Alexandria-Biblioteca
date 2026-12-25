@@ -125,5 +125,132 @@
     "apps/api/native/package.json"
    ]
   ]
+ },
+ {
+  "commit": "f9f78beab42ab2d645514b072b978137822a5146",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    21,
+    "Never bypass <U+0060>knip<U+0060> failures (e.g. with <U+0060>git commit --no-verify<U+0060>). If the pre-commit <U+0060>knip<U+0060> check fails, fix the repor"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/dot-net-sdk/Firecrawl/FirecrawlHttpClient.cs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/local/src/serve.rs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-python-sdk.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "apps/java-sdk/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/api/src/lib/validate-country.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "apps/api/src/__tests__/snips/v2/scrape-skip-tls.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/api/src/__tests__/snips/v2/types-validation.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-php-sdk.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/__tests__/snips/v2/parse.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/__tests__/routes/error-code-metrics.routes.test.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "examples/openai_swarm_firecrawl_web_extractor/requirements.txt"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "apps/api/src/__tests__/snips/v2/scrape.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/audit-ci-vuln-scan.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/api/src/scraper/scrapeURL/lib/promptInjectionGuard.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/api/src/controllers/v2/crawl-status.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "apps/api/src/__tests__/snips/v2/safe-mode.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test-server.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-local.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/api/samples/sample.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/api/native/package.json"
+   ]
+  ]
  }
 ]

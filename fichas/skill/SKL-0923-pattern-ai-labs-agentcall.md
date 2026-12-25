@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pattern-ai-labs/agentcall
-- Licença: 
+- Licença: MIT
 - Estrelas: 271
 - Cópias: 40
 - Atualizado em: 2026-12-22

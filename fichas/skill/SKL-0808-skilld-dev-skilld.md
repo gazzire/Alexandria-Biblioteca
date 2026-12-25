@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/skilld-dev/skilld
-- Licença: 
+- Licença: MIT
 - Estrelas: 340
 - Cópias: 10
 - Atualizado em: 2026-12-20

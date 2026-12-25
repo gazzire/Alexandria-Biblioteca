@@ -1,0 +1,195 @@
+[
+ {
+  "commit": "4ef6530ff03b83aea953e4a426f95e012b8b70c5",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".aiox-core/development/skills/aiox-commit/SKILL.md",
+    29,
+    "- <U+0060>git push<U+0060>, <U+0060>--force<U+0060>, <U+0060>git commit --no-verify<U+0060> to bypass gates"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".aiox-core/hooks/gemini/before-tool.js",
+    26,
+    "'rm -rf /',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".aiox-core/hooks/gemini/before-tool.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "squads/claude-code-mastery/agents/config-engineer.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".aiox-core/core/permissions/prompt-guard.js"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".aiox-core/development/skills/aiox-commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".aiox-core/core/config/config-resolver.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".aiox-core/cli/commands/migrate/execute.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "squads/claude-code-mastery/tasks/audit-settings.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".aiox-core/scripts/diagnostics/diagnose-npx-issue.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".aiox-core/development/tasks/environment-bootstrap.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".aiox-core/infrastructure/tools/cli/railway-cli.yaml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/gemini-aiox-extension/commands/aiox-agents.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/installer/src/installer/post-install-validator.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/installer/src/installer/manifest-signature.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".aiox-core/cli/commands/workers/search-semantic.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".aiox-core/data/entity-registry.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".aiox-core/cli/commands/migrate/validate.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".aiox-core/core/permissions/prompt-guard.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".aiox-core/product/templates/gemini/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".aiox-core/development/tasks/kb-mode-interaction.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "squads/claude-code-mastery/agents/config-engineer.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    ".aiox-core/core/health-check/healers/index.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".aiox-core/infrastructure/scripts/llm-routing/install-llm-routing.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/aiox-analyst.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".aiox-core/core/execution/build-orchestrator.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".husky/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".aiox-core/infrastructure/scripts/grok-skills-sync/index.js"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1848,
+   3022
+  ],
+  "fora": {
+   "testes": [
+    511,
+    [
+     "tests/unit/squad/fixtures/analyze-test-squad/agents/lead-agent.md",
+     "tests/unit/squad/fixtures/analyze-test-squad/agents/helper-agent.md",
+     "tests/unit/squad/fixtures/extend-test-squad/agents/test-agent.md"
+    ]
+   ],
+   "documentação": [
+    660,
+    [
+     "docs/examples/squads/basic-squad/agents/greeter-agent.md",
+     "docs/examples/squads/squad-with-tools/agents/analyzer-agent.md",
+     "docs/examples/squads/multi-agent-squad/agents/writer-agent.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     ".aiox-core/scripts/diagnostics/health-dashboard/public/favicon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     ".aiox-core/scripts/diagnostics/health-dashboard/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

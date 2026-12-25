@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oil-oil/oil-ui
-- Licença: 
+- Licença: MIT
 - Estrelas: 4803
 - Cópias: 287
 - Atualizado em: 2026-12-23

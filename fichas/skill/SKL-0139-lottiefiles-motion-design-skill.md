@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LottieFiles/motion-design-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 4924
 - Cópias: 402
 - Atualizado em: 2026-12-23

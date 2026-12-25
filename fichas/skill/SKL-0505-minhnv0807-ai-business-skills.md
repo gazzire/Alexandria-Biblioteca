@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/minhnv0807/ai-business-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 757
 - Cópias: 245
 - Atualizado em: 2026-12-22

@@ -1,0 +1,163 @@
+[
+ {
+  "commit": "7d71975b74af1fa1dc1c154baa15ff995889c856",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/vork/SKILL.md",
+    18,
+    "If <U+0060>vork<U+0060> is not installed, install it first: <U+0060>curl -fsSL https://vork.world/install | sh<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/vork/SKILL.md"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "crates/moda-text/src/emoji.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/python/test_engine.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/vs-2d/prepare.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/vork-cli/src/update_notice.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/moda-text/src/emoji.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "crates/moda-text/src/emoji.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "crates/vork-render/src/canvas_text_qa_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/vs-2d/run.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/vs-2d/test_run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/vork-render/src/asset_revision.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/run.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "scripts/test_python_wheel.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "scripts/test_package_release.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/vork-encode/src/constants.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/python/test_fluid.py"
+   ]
+  ],
+  "cobertura": [
+   1304,
+   3290
+  ],
+  "fora": {
+   "código de terceiros": [
+    936,
+    [
+     "vendor/wgpu-hal/src/auxil/dxgi/mod.rs",
+     "vendor/harfrust/src/hb/ot/gsub/mod.rs",
+     "vendor/flo_curves/src/debug/mod.rs"
+    ]
+   ],
+   "testes": [
+    318,
+    [
+     "packages/ts/test/reference.test.mjs",
+     "crates/vork-cli/tests/previs_clay.rs",
+     "crates/vork-cli/tests/rigid_sphere_contacts.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    667,
+    [
+     "crates/vork-render/src/animation/tracks.rs",
+     "crates/vork-render/src/output_run.rs",
+     "crates/vork-render/src/cloth_tests.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "packages/python/uv.lock",
+     "packages/ts/package-lock.json",
+     "benchmarks/vs-2d/upstream-package-lock.json"
+    ]
+   ],
+   "documentação": [
+    56,
+    [
+     "docs/help/contract.md",
+     "docs/help/curves.md",
+     "docs/help/init.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "examples/world-type/fonts/NotoSansHebrew-Regular.ttf",
+     "examples/world-type/fonts/NotoSansDevanagari-Regular.ttf",
+     "scripts/color/agx-neutral.png"
+    ]
+   ]
+  }
+ }
+]

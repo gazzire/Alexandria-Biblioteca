@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "31d883d9158373994bcec54df772783d070e5b9e",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    6,
+    "registry=https://registry.npmmirror.com"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    18,
+    "RUN npm install -g pnpm@10.23.0 --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "clear-scheduled-tasks.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".backup/prompts/TOOLS.md.backup"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/main/connectors/wecom/wecom-connector.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/main/connectors/smart-kf/smart-kf-connector.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-dependencies.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/renderer/components/settings/EnvironmentConfig.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

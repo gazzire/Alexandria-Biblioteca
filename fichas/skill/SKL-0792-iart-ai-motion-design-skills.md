@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/iart-ai/motion-design-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 353
 - Cópias: 55
 - Atualizado em: 2026-12-22

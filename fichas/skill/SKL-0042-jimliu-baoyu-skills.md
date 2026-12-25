@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JimLiu/baoyu-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 28656
 - Cópias: 3096
 - Atualizado em: 2026-12-23

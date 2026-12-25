@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/uclanlp/OpenVLHarness
-- Licença: 
+- Licença: MIT
 - Estrelas: 724
 - Cópias: 75
 - Atualizado em: 2026-12-23

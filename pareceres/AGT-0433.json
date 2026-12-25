@@ -1,0 +1,189 @@
+[
+ {
+  "commit": "da01820de06f2b33b9c1265b8891d6e5d221b302",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/herdr-orchestration/SKILL.md",
+    95,
+    "--dangerously-skip-permissions \"<packet>\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/desktop-dev.sh",
+    37,
+    "(exec 3<> \"/dev/tcp/$host/$port\") 2>/dev/null"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/desktop-dev.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/projectfiles/paths.go"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/herdr-orchestration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/api/spec/browser_logins.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/use-modern-go/scripts/run-tool.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".agents/skills/use-modern-go/scripts/run-tool.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/site/lib/release/install-commands.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/procutil/account_shell_unix.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/exa-search/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/ci-changes.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/eng/eng-ui-screenshot/scripts/cap.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/assistant-ui/assistant-ui-streaming/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/impeccable/scripts/lib/is-generated.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "cmd/compozy-codegen/terminal_wire_render_docs.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/projectfiles/paths.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    ".agents/skills/security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/apt-mirror-fallback.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/golang-master/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/brand/scripts/product-shots-lab.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   9266,
+   30264
+  ],
+  "fora": {
+   "documentação": [
+    5046,
+    [
+     "packages/site/components/docs/hooks/use-docs-chrome.ts",
+     "web/src/drafts/docs/hooks/use-sdk.ts",
+     "web/src/drafts/docs/hooks/use-copied.ts"
+    ]
+   ],
+   "traduções": [
+    267,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/native.go",
+     "packages/i18n/vitest.config.ts"
+    ]
+   ],
+   "testes": [
+    3353,
+    [
+     "internal/subprocess/helper_ignore_windows_test.go",
+     "internal/acp/process_tree_constants_test.go",
+     "internal/daemon/acpmock_prebuild_unit_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11544,
+    [
+     "internal/logger/repeat_limit.go",
+     "web/src/systems/settings/adapters/settings-api-error.ts",
+     "web/src/systems/os/components/stories/os-shell-dialogs.stories.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    21,
+    [
+     "mobile/src/features/lock/app-lock.ts",
+     ".agents/skills/impeccable/scripts/live/source-lock.mjs",
+     "internal/demoseed/evidence/replay-cohorts.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    754,
+    [
+     "packages/brand/public/brand/product/tray/compozy-tray-idleTemplate.svg",
+     "packages/brand/public/brand/product/tray/compozy-tray-idleTemplate@2x.svg",
+     "packages/site/public/catalog-icons/compozy-plugins/chronograph-gp.png"
+    ]
+   ]
+  }
+ }
+]

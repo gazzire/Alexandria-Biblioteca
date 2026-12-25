@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sloemo01/diorama
-- Licença: 
+- Licença: MIT
 - Estrelas: 834
 - Cópias: 79
 - Atualizado em: 2026-12-22

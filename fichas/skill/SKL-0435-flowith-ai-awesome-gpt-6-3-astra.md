@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/flowith-ai/awesome-gpt-6.3-astra
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 976
 - Cópias: 106
 - Atualizado em: 2026-12-23

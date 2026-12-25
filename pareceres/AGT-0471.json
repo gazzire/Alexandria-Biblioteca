@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "d88065eb7a5b7ed3ce36b0beb19803a714ef5c3a",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/notify/notify.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/mintlify"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "web/src/pages/Register.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/isolation/cacopy_test.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/isolation/integration_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdks/sdk-typescript/tests/http.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "internal/catalog/catalog_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/daytona-openai-realtime/run.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/server/handle_oauth.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "internal/isolation/docker_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cmd/ca.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "examples/slack-agent-template/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/slack-agent-template/Dockerfile"
+   ]
+  ]
+ }
+]

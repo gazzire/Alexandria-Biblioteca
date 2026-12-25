@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/TheLunarCompany/lunar
-- Licença: 
+- Licença: MIT
 - Estrelas: 511
 - Cópias: 56
 - Atualizado em: 2026-12-17

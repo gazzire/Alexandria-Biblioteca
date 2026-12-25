@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/eugeniughelbur/obsidian-second-brain
-- Licença: 
+- Licença: MIT
 - Estrelas: 5765
 - Cópias: 697
 - Atualizado em: 2026-12-23

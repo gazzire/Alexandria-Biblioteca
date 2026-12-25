@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "2ce501bded6a76110ca212a47a4f5a382897c8bd",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "backend/slack/testdata/interactions/approve.json",
+    37,
+    "\"response_url\": \"https://hooks.slack.com/actions/T0AAA1111/1/secret\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/slack/testdata/interactions/approve.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/chart/test.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "backend/reviewadvice/prompt.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/connector/snowflake.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "mock/routes/ai.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/integration/foundry_actions.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mock/routes/databases.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-host/src/foundry.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/web/areas/data/event-source-prompt.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "backend/integration/foundry_actions.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-host/src/codex.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agent-host/src/install.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/agent/tools.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/web/areas/data/data-api.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/sample/acme-extractions/Acme Corp plans and pricing 2026.md.json.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1336,
+   2701
+  ],
+  "fora": {
+   "testes": [
+    1029,
+    [
+     "tests/stack/run.sh",
+     "backend/store/model/foundry_workflow_test.go",
+     "backend/pkg/namewords/export_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    255,
+    [
+     "backend/pb/gen/go/helix/foundry/v1/foundry.pb.gw.go",
+     "backend/pb/gen/go/helix/foundry/v1/foundry.pb.go",
+     "backend/pb/gen/go/helix/foundry/v1/types.pb.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "public/connectors/klaviyo-dark.svg",
+     "public/connectors/klaviyo.svg",
+     "public/connectors/clickhouse-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "backend/buf.lock",
+     "integrations/zapier/pnpm-lock.yaml",
+     "agent-host/pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

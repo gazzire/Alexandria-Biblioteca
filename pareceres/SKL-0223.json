@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "a4ca37731ed80a3fbb2a57144c6417eef7239e79",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/cli/src/skill-content.generated.ts",
+    2,
+    "a dark page. GitHub chooses between the two halves only through a <U+0060><picture><U+0060> pair, and gh leaves HTML alone, so the pair takes one more step. Pas"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/cli/src/skill-content.generated.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/action/scripts/publish.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/gitlab-component/test/component.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/slug.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/test/slug.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/cli/src/skill-content.generated.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/account.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".abide/rubric.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/canvas-claim.test.ts"
+   ]
+  ]
+ }
+]

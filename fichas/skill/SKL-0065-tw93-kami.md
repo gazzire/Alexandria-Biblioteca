@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tw93/Kami
-- Licença: 
+- Licença: MIT
 - Estrelas: 12884
 - Cópias: 597
 - Atualizado em: 2026-12-23

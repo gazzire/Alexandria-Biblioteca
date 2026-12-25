@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "f24a9a3a1fe6a7efafb26c9b152dd64851547642",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "xalpha/cons.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "xalpha/provider.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "xalpha/cons.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "xalpha/info.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   37,
+   100
+  ],
+  "fora": {
+   "documentação": [
+    40,
+    [
+     "doc/Makefile",
+     "doc/make.bat",
+     "doc/samples/notification.py"
+    ]
+   ],
+   "testes": [
+    22,
+    [
+     "tests/test_remain.py",
+     "tests/test_sql.py",
+     "tests/test_realtime.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "xalpha/caldate.csv"
+    ]
+   ]
+  }
+ }
+]

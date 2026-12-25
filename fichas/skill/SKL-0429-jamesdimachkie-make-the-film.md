@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JamesDimachkie/make-the-film
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 986
 - Cópias: 102
 - Atualizado em: 2026-12-23

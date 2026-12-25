@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "f5a195992d84c8fb075b0176d666967cd07d2081",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/terraform-skill/references/security-compliance.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "skills/terraform-skill/references/security-compliance.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/release/pre-commit.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/terraform-skill/references/ci-cd-workflows.md"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/lackeyjb/playwright-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 3376
 - Cópias: 263
 - Atualizado em: 2026-12-23

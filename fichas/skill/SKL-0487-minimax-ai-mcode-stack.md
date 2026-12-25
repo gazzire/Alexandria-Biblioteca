@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/MiniMax-AI/mcode-stack
-- Licença: 
+- Licença: MIT
 - Estrelas: 794
 - Cópias: 57
 - Atualizado em: 2026-12-23

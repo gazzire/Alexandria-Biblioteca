@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/SponsioLabs/Sponsio
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 432
 - Cópias: 27
 - Atualizado em: 2026-12-19

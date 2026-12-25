@@ -435,5 +435,170 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "dfb2f55ce201834caea941a30e639d33a96bc2bd",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/sentry-triage/SKILL.md",
+    132,
+    "- Follow WorldMonitor delivery rules (preflight, no <U+0060>--no-verify<U+0060>, no merge unless asked)."
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "pro-test/src/welcome/Agents.tsx",
+    10,
+    "{ cmd: 'npm i worldmonitor', href: 'https://www.npmjs.com/package/worldmonitor' },"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "pro-test/src/welcome/Agents.tsx"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "public/.well-known/agent-skills/assess-energy-shock/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/sentry-triage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".oss-scanner/build-runtime.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "pro-test/.env.production"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/verify-worldmonitor/steps/orbital-place-search.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/verify-worldmonitor/steps/orbital-map-popups.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/verify-worldmonitor/steps/data-centers.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/_shared/usage-identity.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "scripts/import-bounced-emails.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/lib/investigation-sanitize.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/dogfood/run-agent.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check-local-secret-dumps.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/sentry-autofix/sandbox.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "demos/verification-desk/package.json"
+   ]
+  ],
+  "cobertura": [
+   3704,
+   11283
+  ],
+  "fora": {
+   "código de terceiros": [
+    63,
+    [
+     "scripts/vendor/deepmerge/package.json",
+     "vendor/http-cache-semantics/package.json",
+     "vendor/braces/package.json"
+    ]
+   ],
+   "testes": [
+    4071,
+    [
+     "tests/fixtures/proto-codegen/write-fake-tool-path.sh",
+     "tests/helpers/premium-check-stub-true.ts",
+     "tests/helpers/premium-check-stub.ts"
+    ]
+   ],
+   "documentação": [
+    1149,
+    [
+     "docs/first-touch.js",
+     "docs/tool-anchors.css",
+     "docs/methodology/cii-next.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "perf/contract-lock.mjs",
+     "proto/buf.lock",
+     "docker/redis-rest/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1817,
+    [
+     "server/worldmonitor/scorecard/v1/_snapshot.ts",
+     "scripts/seed-ioda-connectivity.mjs",
+     "scripts/seed-notam-nms.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    403,
+    [
+     "public/favico/happy/favicon-16x16.png",
+     "public/favico/commodity/favicon-16x16.png",
+     "public/favico/energy/favicon-16x16.png"
+    ]
+   ],
+   "traduções": [
+    58,
+    [
+     "pro-test/src/locales/zh.json",
+     "pro-test/src/locales/zh-TW.json",
+     "pro-test/src/locales/en.json"
+    ]
+   ]
+  }
  }
 ]

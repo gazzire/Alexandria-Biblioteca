@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Moh4696/cinematic-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 2206
 - Cópias: 385
 - Atualizado em: 2026-12-23

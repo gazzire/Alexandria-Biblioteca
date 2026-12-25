@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/partme-ai/full-stack-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 754
 - Cópias: 110
 - Atualizado em: 2026-12-16

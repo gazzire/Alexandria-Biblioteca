@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/socai-io/jev-social
-- Licença: 
+- Licença: MIT
 - Estrelas: 249
 - Cópias: 44
 - Atualizado em: 2026-12-22

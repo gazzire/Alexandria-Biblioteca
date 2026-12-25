@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alirezarezvani/claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 31563
 - Cópias: 4290
 - Atualizado em: 2026-12-23

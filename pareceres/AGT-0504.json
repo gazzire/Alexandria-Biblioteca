@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "f69b130bacaa784289ec8dc2a9798d122cd8fe5a",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agentuniverse/agent/action/knowledge/reader/file/rar_reader.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agentuniverse/agent/action/knowledge/reader/file/rar_reader.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/sample_standard_app/image_build/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/sample_apps/toolkit_demo_app/uv_install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agentuniverse/agent/action/tool/common_tool/excel_tool_guide_md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agentuniverse/agent/action/knowledge/doc_processor/jina_reranker.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agentuniverse/agent/action/tool/common_tool/python_repl.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/sample_standard_app/image_build/shell/install_python.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "examples/sample_apps/sevenzip_reader_demo.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agentuniverse/agent/action/knowledge/store/pgvector_store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/third_party_examples/tools/rar_reader_demo.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/sample_apps/rag_app/db/agent_universe.db"
+   ]
+  ],
+  "cobertura": [
+   2628,
+   3495
+  ],
+  "fora": {
+   "testes": [
+    474,
+    [
+     "examples/sample_apps/is_agent_app/intelligence/test/__init__.py",
+     "tests/test_agentuniverse/unit/agent/action/knowledge/reader/__init__.py",
+     "tests/test_agentuniverse/unit/agent/action/knowledge/reader/image/__init__.py"
+    ]
+   ],
+   "documentação": [
+    320,
+    [
+     "docs/guidebook/zh/In-Depth_Guides/技术组件/其他/API参考.md",
+     "docs/guidebook/en/In-Depth_Guides/Tech_Capabilities/Others/API_Reference.md",
+     "docs/guidebook/zh/In-Depth_Guides/原理介绍/工具/工具及相关领域对象.md"
+    ]
+   ],
+   "traduções": [
+    32,
+    [
+     "examples/sample_apps/rag_app/intelligence/agentic/prompt/translation/translation_init_en.yaml",
+     "examples/sample_apps/react_agent_app/intelligence/agentic/prompt/translation/translation_init_en.yaml",
+     "examples/sample_apps/translation_agent_app/intelligence/agentic/prompt/translation/translation_init_en.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "examples/sample_apps/difizen_app/app/resources/python_tool.png",
+     "examples/sample_apps/react_agent_app/platform/difizen/resources/python_tool.png",
+     "examples/sample_apps/toolkit_demo_app/platform/difizen/resources/python_tool.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "dataset/peer_financial_training_dataset/v20240704/FinQA.jsonl",
+     "dataset/peer_financial_training_dataset/v20240704/planning_agent_data.jsonl",
+     "dataset/peer_financial_training_dataset/v20240704/expressing_agent_data.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "examples/sample_apps/rag_app/intelligence/db/criminal_law.db/0a7fb2e4-b0e8-4ab1-8922-f0e5bf4b2efa/data_level0.bin"
+    ]
+   ]
+  }
+ }
+]

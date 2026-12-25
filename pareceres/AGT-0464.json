@@ -1,0 +1,168 @@
+[
+ {
+  "commit": "99b8360149b662bb0846e548cdca12cff349ae41",
+  "data": "2026-12-25",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/dashboard/scripts/config-browser.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/src/commands/doctor-merge-identity.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/cli/src/adapters/opencode.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/cli/src/lib/prompts.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/mc-tokenizer/gen/gen-token-golden.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/cli/src/lib/issue-log-capture.fixture.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check-goldens.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/mc-tokenizer/gen/gen-claude-vocab.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/dashboard/src/lib/platform.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/mc-module/gen/gen-ingress-golden.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/mc-module/src/project_docs.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/restart-window.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/ci-sentinel.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/plugin/scripts/build-reference-seeds.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/mc-module/src/memory_render.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/plugin/src/features/magic-context/smart-notes/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/mc-module/src/project_docs.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/plugin/src/shared/npm-registry.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/dashboard/src-tauri/src/embedding_probe.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/ckmc-write-probe/pluginrows.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/ci/rust-dashboard-install-linux-dependencies.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cli/src/commands/doctor-identity-splits.ts"
+   ]
+  ],
+  "cobertura": [
+   2113,
+   5293
+  ],
+  "fora": {
+   "testes": [
+    2496,
+    [
+     "scripts/ci/check-dashboard-test.sh",
+     "tests/docker/run-lane.sh",
+     "scripts/ci/rust-mc-module-integration-run-system-prompt-delivery-integration-test.sh"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "packages/docs/package.json",
+     "packages/docs/src/content.config.ts",
+     "packages/docs/remark-base-links.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    573,
+    [
+     "packages/plugin/src/plugin/rpc-handlers.ts",
+     "packages/plugin/scripts/cache-bust-sentinel.ts",
+     "crates/mc-module/src/tail_hygiene.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "skills-lock.json",
+     "packages/plugin/scripts/test-fixtures/cache-bust-runners/thalamus-pi/sessions/2026-09-08T10-00-00-000Z_11111111-2222-4333-8444-555555555555.jsonl",
+     "scripts/ci/host-locks/oc2-2.1.0.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "packages/dashboard/src-tauri/icons/32x32.png",
+     "packages/dashboard/src-tauri/icons/tray-icon.png",
+     "packages/dashboard/src-tauri/icons/128x128.png"
+    ]
+   ]
+  }
+ }
+]

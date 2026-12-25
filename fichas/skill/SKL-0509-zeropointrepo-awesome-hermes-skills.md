@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ZeroPointRepo/awesome-hermes-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 742
 - Cópias: 246
 - Atualizado em: 2026-12-23

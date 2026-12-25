@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/plannotator/effective-html
-- Licença: 
+- Licença: MIT
 - Estrelas: 4475
 - Cópias: 298
 - Atualizado em: 2026-12-23

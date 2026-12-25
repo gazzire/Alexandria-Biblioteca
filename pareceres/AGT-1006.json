@@ -1,0 +1,232 @@
+[
+ {
+  "commit": "d0016e4c68f40cde306f840ccceaebea208f1551",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "mlflow/models/docker_utils.py",
+    198,
+    "return \"# Install MLflow\\nRUN pip install https://github.com/mlflow/mlflow/archive/refs/heads/master.zip\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "mlflow/utils/uv_utils.py",
+    266,
+    "These URLs are returned as <U+0060>--extra-index-url<U+0060> compatible strings."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "mlflow/models/docker_utils.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "mlflow/utils/logging_utils.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "mlflow/utils/uv_utils.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "libs/typescript/core/src/auth/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/scripts/install-ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mlflow/server/js/src/experiment-tracking/components/onboarding/AgentActionCard.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    ".claude/scripts/install-claude.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/advice.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "mlflow/genai/scorers/guardrails/__init__.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/rapids/mlflow_project/src/sample_server_query.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dev/clint/src/clint/rules/mock_patch_dict_environ.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "libs/typescript/core/src/core/utils/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/sandbox/otel-proxy.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/scripts/pr_context.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/advice.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/feature-verify/scripts/report.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "mlflow/assistant/providers/prompts.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "dev/setup-ssh.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "libs/typescript/core/src/auth/index.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "mlflow/agent/setup/setup.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mlflow/gateway/uc_function_utils.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/evaluation/evaluate_with_custom_code_metrics.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "mlflow/genai/scorers/guardrails/__init__.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "dev/dev-env-setup.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mlflow/models/wheeled_model.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mlflow/models/wheeled_model.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "libs/skinny/setup.py"
+   ]
+  ],
+  "cobertura": [
+   4202,
+   10784
+  ],
+  "fora": {
+   "testes": [
+    2661,
+    [
+     "tests/db/Dockerfile",
+     "tests/resources/example_docker_project/Dockerfile",
+     "tests/db/compose.sh"
+    ]
+   ],
+   "código de terceiros": [
+    1689,
+    [
+     "mlflow/server/js/vendor/design-system/dist-types/design-system/TypeaheadCombobox/hooks/index.d.ts",
+     "mlflow/server/js/vendor/design-system/dist-types/design-system/Select/hooks/useSelectContext.d.ts",
+     "mlflow/server/js/vendor/design-system/dist-types/design-system/Progress/hooks/useProgressContext.d.ts"
+    ]
+   ],
+   "documentação": [
+    1160,
+    [
+     "docs/api_reference/build-rdoc.sh",
+     "docs/api_reference/build-javadoc.sh",
+     "docs/api_reference/build-tsdoc.sh"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "mlflow/server/js/src/i18n/i18n.tsx",
+     "mlflow/tracing/otel/translation/google_adk.py",
+     "mlflow/server/js/src/i18n/loadMessages.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    915,
+    [
+     "mlflow/metrics/genai/model_utils.py",
+     "mlflow/server/js/src/experiment-tracking/components/experiment-page/components/traces-v4/utils/traceSearchQuery.ts",
+     "mlflow/server/js/src/experiment-tracking/pages/experiment-scorers/LLMScorerFormRenderer.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "mlflow/server/js/src/experiment-tracking/components/run-page/artifact-fixtures/jsonl/events.jsonl",
+     "mlflow/server/js/src/experiment-tracking/components/run-page/artifact-fixtures/csv/csv_broken.csv",
+     "mlflow/server/js/src/experiment-tracking/components/run-page/artifact-fixtures/csv/csv_colons.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    113,
+    [
+     "mlflow/server/js/src/experiment-tracking/components/run-page/artifact-fixtures/png/sample_small.png",
+     "mlflow/server/js/src/common/static/empty_state.svg",
+     "mlflow/server/js/src/common/static/chart-line.svg"
+    ]
+   ]
+  }
+ }
+]

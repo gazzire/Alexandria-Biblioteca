@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/digitalsamba/agent-video-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 3133
 - Cópias: 545
 - Atualizado em: 2026-12-23

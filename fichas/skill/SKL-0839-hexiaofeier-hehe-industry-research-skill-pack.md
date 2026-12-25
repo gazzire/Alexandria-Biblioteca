@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hexiaofeier/hehe-industry-research-skill-pack
-- Licença: 
+- Licença: MIT
 - Estrelas: 319
 - Cópias: 25
 - Atualizado em: 2026-12-19

@@ -1,0 +1,234 @@
+[
+ {
+  "commit": "59d0ff3e6b4b4b2c3da496a54a84213cd0a69089",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/sheprd-gpui/src/code_server/host/serve.sh",
+    45,
+    "fetch() { wget -q -T 300 -O \"$archive\" \"$url\"; }"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/sheprd-gpui/src/host_setup/recipe.rs",
+    113,
+    "r#\"[ -n \"${ANTHROPIC_API_KEY:-}\" ] || [ -s \"$HOME/.claude/.credentials.json\" ] || { [ \"$(uname -s)\" = Darwin ] && security find-generic-password -s 'Claude Code"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/sheprd-gpui/src/code_server/host/serve.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/sheprd-gpui/src/host_setup/recipe.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/sheprd-gpui/src/host_setup/recipe.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "android/app/src/main/kotlin/org/sheprd/remote/vault/VaultBiometric.kt"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/sheprd-memory/src/safety.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/tools/gradle_ci.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/gpui-mockup/scripts/wait.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/sheprd-chat-protocol/src/screen/tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/sheprd-automate/src/fingerprint/tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/sheprd-gpui/src/cloud_setup/agents.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/sheprd-gpui/src/titlebar/status/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/sheprd-push-relay/src/fcm/oauth.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "ios/tools/test_testflight.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/sheprd-chat-protocol/src/sharing/snapshot.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/relay-image.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/release/generate-sbom.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "android/tools/test_gradle_ci.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/sheprd-relay/typescript/relay.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/sheprd-gpui/src/browser/loopback/bridge.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/tools/gradle_ci.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/sheprd-gpui/src/launch_at_login/windows.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/sheprd-updater/src/install/bundle.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/sheprd-gpui/src/terminal/links/external.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/sheprd-client/src/relay_host/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/sheprd-gpui/src/endpoint/origin.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/sheprd-traces/src/redact.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/sheprd-chat-protocol/src/sharing/snapshot.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/sheprd-gpui/src/chat/tool_pane/command.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check-rich-chat-native.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/sheprd-acp/src/claude.rs"
+   ]
+  ],
+  "cobertura": [
+   4943,
+   14106
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    5,
+    [
+     "scripts/git/merge-cargo-lock.sh",
+     "scripts/git/refresh-cargo-lock.sh",
+     "flake.lock"
+    ]
+   ],
+   "testes": [
+    3703,
+    [
+     "crates/sheprd-gpui/tests/support/uia_tree.ps1",
+     "crates/sheprd-gpui/src/settings_window/tests/gitlab.rs",
+     "crates/sheprd-gpui/src/i18n/errors/tests/wsl_drop.rs"
+    ]
+   ],
+   "traduções": [
+    974,
+    [
+     "crates/sheprd-gpui/src/i18n/tests.rs",
+     "crates/sheprd-gpui/src/i18n/errors/wsl_drop.rs",
+     "crates/sheprd-gpui/src/i18n/errors/pane_carry.rs"
+    ]
+   ],
+   "documentação": [
+    738,
+    [
+     "docs/investigations/ios-agents-luau/harness/main.swift",
+     "docs/mockups/remote-control/mockup.js",
+     "docs/investigations/ios-agents-luau/harness/Preload.swift"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3311,
+    [
+     "crates/sheprd-updater/src/install/location.rs",
+     "android/app/src/main/kotlin/org/sheprd/remote/ui/components/TextFilePage.kt",
+     "crates/sheprd-gpui/src/sidebar/layout_tests/superset_pull_requests.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    431,
+    [
+     "assets/icons/providers/vercel.svg",
+     "assets/icons/status-mark-unknown.svg",
+     "assets/icons/status-outline-unknown.svg"
+    ]
+   ]
+  }
+ }
+]

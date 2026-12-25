@@ -1,0 +1,203 @@
+[
+ {
+  "commit": "b98b3b9392e71f8ffc1c76dbf762f917da9bc965",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/gflow/skills/gflow-cli/SKILL.md",
+    46,
+    "2. **uv** is installed (<U+0060>uv --version<U+0060>). If not, install: <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060> (or Windows equivalent f"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/llm-council/SKILL.md",
+    42,
+    "- **Working recipe (verified 2026-08-27):** <U+0060>agy --model <model> --mode plan --dangerously-skip-permissions --add-dir <absolute-repo-dir> --print-timeout"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/gflow_cli/telemetry.py",
+    239,
+    "sources: list[dict[str, str | None]] = [dict(os.environ)]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/gflow/skills/gflow-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/gflow_cli/telemetry.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/gflow_cli/api/_flow_session.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/llm-council/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".env.template"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/dev/cleanup.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "scripts/dev/har-spike/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/record_demo.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "cookbook/recipes/first-video.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/ci/check_commit_trailers.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "scripts/dev/spike_direct_create_second_account_1798.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/gflow_cli/docs_catalog.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/canary/run_canary.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/dev/har-spike/capture-media-scrape.ps1"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/dev/spike_direct_writes_1227.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/batch_from_config.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/gflow_cli/api/_flow_workspace.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "website/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/gflow_cli/api/_flow_workspace.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/gflow_cli/cli_image_upload.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    ".env.template"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/gflow_cli/cli_data.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/dev/spike_1298_pip_launcher.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "skills/release/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/gflow_cli/mcp/setup.py"
+   ]
+  ],
+  "cobertura": [
+   880,
+   2500
+  ],
+  "fora": {
+   "documentação": [
+    611,
+    [
+     "website/docs/agents.md",
+     "website/docs/javascripts/brand.js",
+     "website/docs/assets/favicon.svg"
+    ]
+   ],
+   "testes": [
+    994,
+    [
+     "tests/__init__.py",
+     "tests/api/__init__.py",
+     "tests/api/transports/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "website/landing/favicon.svg",
+     "website/landing/favicon-48.png",
+     "website/landing/apple-touch-icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "scripts/dev/mcpjam/package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

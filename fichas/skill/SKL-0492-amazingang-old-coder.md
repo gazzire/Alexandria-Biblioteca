@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AmazingAng/old-coder
-- Licença: 
+- Licença: MIT
 - Estrelas: 778
 - Cópias: 62
 - Atualizado em: 2026-12-18

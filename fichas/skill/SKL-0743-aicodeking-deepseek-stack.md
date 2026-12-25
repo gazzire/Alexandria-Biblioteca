@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aicodeking/deepseek-stack
-- Licença: 
+- Licença: MIT
 - Estrelas: 389
 - Cópias: 54
 - Atualizado em: 2026-12-23

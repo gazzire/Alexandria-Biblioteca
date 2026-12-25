@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/langfuse/langfuse-docs
-- Licença: 
+- Licença: MIT
 - Estrelas: 269
 - Cópias: 397
 - Atualizado em: 2026-12-22

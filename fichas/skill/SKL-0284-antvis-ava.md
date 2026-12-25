@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/antvis/AVA
-- Licença: 
+- Licença: MIT
 - Estrelas: 1751
 - Cópias: 194
 - Atualizado em: 2026-12-22

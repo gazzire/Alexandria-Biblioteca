@@ -1019,5 +1019,176 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "66e739eaa2808c719dc74e3785a866e9866f0b08",
+  "data": "2026-12-25",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "config/docker/daemon-shutdown-descendants/Dockerfile",
+    24,
+    "&& ORCA_BACKGROUND_LAUNCH=1 node -e \"const pty = require('node-pty'); const terminal = pty.spawn('/bin/sh', ['-c', 'exit 0'], { cwd: '/tmp', env: process.env })"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "config/docker/daemon-shutdown-descendants/Dockerfile"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "config/scripts/static-analysis/ratchets/renderer-state/check-host-list-render-ratchet.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "config/scripts/test-runtime/environment/vitest-bun-node-builtins.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/prepare-wayland-clipboard/build-or-validate.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cloud/apps/push/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/shared/bots/shared-with-me/shared-bot-owner-name.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/main/ssh/authentication/testing/ssh-security-key-identity.test-fixture.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/main/agent-hooks/installation/commands/windows-agent-hook-post-command.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cloud/apps/push/src/host-auth/canonical-base64.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mobile/src/account/service-request.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/cloud-sql-rollout-lease/gcloud-access-token.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "config/scripts/static-analysis/ratchets/renderer-state/check-host-list-render-ratchet.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/renderer/src/runtime/hosts/ssh/ssh-config-passive-sync.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "src/renderer/src/store/slices/ui/ui-slice-hydration-activity-bar.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/shared/shell/launch/agents/codex-shell-function.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "src/main/browser/agent-browser/helper-process/agent-browser-exec-options.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/install-ubuntu-apt-packages.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/claude/structured/launch/claude-structured-permission-options.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mobile/package.json"
+   ]
+  ],
+  "cobertura": [
+   14905,
+   47601
+  ],
+  "fora": {
+   "testes": [
+    4187,
+    [
+     "tests/tools/win-update-e2e/hold-file.ps1",
+     "tests/AGENTS.md",
+     "tests/e2e/fixtures/docker-ssh-host/Dockerfile"
+    ]
+   ],
+   "documentação": [
+    304,
+    [
+     "docs/site/package.json",
+     "docs/site/src/lib/demoMedia.ts",
+     "docs/site/src/components/docs/EmptyDocsNavTitle.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    95,
+    [
+     "src/shared/git/commands/git-operation-lock.ts",
+     "mobile/src/terminal/session/creation/terminal-create-lock.ts",
+     "src/main/claude/agent-view/agent-view-config-lock.ts"
+    ]
+   ],
+   "traduções": [
+    81,
+    [
+     "mobile/src/i18n/plural-rules-polyfill.web.ts",
+     "src/shared/i18n/i18n-catalog-object.ts",
+     "src/shared/i18n/ui-language-settings.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    27761,
+    [
+     "src/renderer/src/components/right-sidebar/ai-vault/session-list/AiVaultSessionSurfaceSwitchMenuItems.tsx",
+     "src/renderer/src/components/settings/advanced/SharedCodexServersExperimentalSetting.tsx",
+     "src/renderer/src/lib/workspace/catalog/repo-search.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    268,
+    [
+     "src/renderer/src/assets/connector-brands/vercel.svg",
+     "mobile/assets/favicon.png",
+     "src/renderer/src/assets/connector-brands/stripe.svg"
+    ]
+   ]
+  }
  }
 ]

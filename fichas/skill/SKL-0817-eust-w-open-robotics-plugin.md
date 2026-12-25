@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/eust-w/open-robotics-plugin
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 335
 - Cópias: 5
 - Atualizado em: 2026-12-21

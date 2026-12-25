@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Oldcircle/geo-sleuth
-- Licença: 
+- Licença: MIT
 - Estrelas: 8847
 - Cópias: 1040
 - Atualizado em: 2026-12-23

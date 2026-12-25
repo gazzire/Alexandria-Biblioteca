@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AbdelStark/awesome-typesafe-jev
-- Licença: 
+- Licença: MIT
 - Estrelas: 626
 - Cópias: 167
 - Atualizado em: 2026-12-21

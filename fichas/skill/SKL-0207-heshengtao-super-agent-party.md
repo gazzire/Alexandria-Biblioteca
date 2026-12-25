@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/heshengtao/super-agent-party
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 2881
 - Cópias: 303
 - Atualizado em: 2026-12-22
