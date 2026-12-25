@@ -34,10 +34,15 @@ Catálogo de skills, agentes, plugins e servidores MCP, com risco calculado pelo
 
 ## Testar antes de enviar
 
-Não há suite de testes automatizada para o motor (`conferir.py`, `contexto.py`, `cobertura.py`...).
-Ao mexer neles, rode manualmente contra uma ficha de exemplo ou um diretório temporário antes de
-enviar — veja como a função `preencher_licencas` foi testada em `robo.py` (repositorio() simulado,
-sem chamar a rede) como referência.
+`conferir.py`, `contexto.py` e `cobertura.py` têm testes em `testes/` (stdlib `unittest`, sem
+dependência nova). Rode antes de enviar:
+
+    python3 -m unittest discover -t . -s testes -v
+
+Roda também sozinho em todo push e pull request (`.github/workflows/testar.yml`). `porteiro.py`,
+`robo.py` e `revisor.py` não têm suite, por dependerem do GitHub, do Atalaia ou de uma chave de
+IA — ao mexer neles, teste manualmente com a chamada de rede trocada por uma função simulada
+(veja `preencher_licencas`, em `robo.py`, testada assim).
 
 ## Limites úteis de saber
 
