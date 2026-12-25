@@ -16,6 +16,7 @@ GAZIRE's collection of skills, agents and MCP servers, used by FUSION.
 | Robot | `robo.py` | Twice a day brings in new items and re-examines what changed |
 | Reviewer | `revisor.py` | Optional and paid: AI comments on high alerts, without changing the verdict |
 | Checker | `conferir.py` | Blocks records with a missing field, a repeated code or a password |
+| Enxugar | `ferramentas/enxugar/enxugar.mjs` | Reads what is installed locally and flags what seems unused; cross-references risk color with the catalog |
 
 ## How to use it
 
