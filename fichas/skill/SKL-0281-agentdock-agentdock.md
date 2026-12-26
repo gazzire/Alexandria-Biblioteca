@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AgentDock/AgentDock
-- Licença: 
+- Licença: MIT
 - Estrelas: 1789
 - Cópias: 130
 - Atualizado em: 2026-12-20

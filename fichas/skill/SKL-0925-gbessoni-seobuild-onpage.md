@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gbessoni/seobuild-onpage
-- Licença: 
+- Licença: MIT
 - Estrelas: 271
 - Cópias: 43
 - Atualizado em: 2026-12-19

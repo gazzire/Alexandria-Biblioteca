@@ -1,0 +1,78 @@
+[
+ {
+  "commit": "fc21cf3800c73ba01ad3422dc9d0f11b5edff3b3",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/re_index.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/interop_bench/harness.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/interop_bench/proto.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/interop_bench/harness.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/interop_bench/harness.py"
+   ]
+  ],
+  "cobertura": [
+   70,
+   456
+  ],
+  "fora": {
+   "testes": [
+    2,
+    [
+     "bench/tests/rv32emu.py",
+     "bench/tests/test_bench.py"
+    ]
+   ],
+   "documentação": [
+    376,
+    [
+     "docs/CNAME",
+     "docs/ba01980ae07ee5f67edb1f915010c41f.txt",
+     "docs/robots.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "assets/resurrected.svg",
+     "assets/demo.svg",
+     "assets/banner.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "bench/results/pilot-2026-11-excluded.jsonl",
+     "bench/results/pilot-2026-11.jsonl"
+    ]
+   ]
+  }
+ }
+]

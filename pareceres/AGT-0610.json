@@ -1,0 +1,199 @@
+[
+ {
+  "commit": "7672aeddfe9655b7e24461f1c125be63090c49d5",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "devtools/benchmarks/common/secrets.py",
+    271,
+    "ambient_address = str(os.environ.get(_LEGACY_ADDRESS) or \"\").strip()"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "devtools/benchmarks/editbench/make_fixtures_v2.py",
+    292,
+    "compile(text, label, \"exec\")  # in memory: no __pycache__ lands in the fixture"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "devtools/benchmarks/common/secrets.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "ouroboros/win_hosting_consent.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "ouroboros/skill_token.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "devtools/benchmarks/editbench/make_fixtures_v2.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "ouroboros/telegram_owner_bot.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "build_windows.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "build.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ouroboros/code_intelligence_module_map.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: padrão de busca)",
+    "ouroboros/peer_tls.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "devtools/_context_fit_readonly.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "devtools/benchmarks/terminal_bench/test_harbor_installed_agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "devtools/benchmarks/osworld/step_agent_actions.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ouroboros/gateways/search_api.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/host/build.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "devtools/benchmarks/osworld/cu_bridge_tool_policy.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "ouroboros/desktop_autostart.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "devtools/benchmarks/gaia/inspect_solver/ouroboros_solver.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "devtools/e2e_live/traces.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "ouroboros/gateway/engine_connection_contracts.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "android/host/build.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "devtools/benchmarks/gaia/inspect_solver/claude_code_solver.py"
+   ]
+  ],
+  "cobertura": [
+   1431,
+   7759
+  ],
+  "fora": {
+   "documentação": [
+    229,
+    [
+     "docs/examples/author_ui_kit/SKILL.md",
+     "docs/examples/error_tracker/SKILL.md",
+     "docs/examples/client_views/auth/login.js"
+    ]
+   ],
+   "testes": [
+    5003,
+    [
+     "tests/system_e2e/__init__.py",
+     "tests/__init__.py",
+     "devtools/benchmarks/editbench/fixtures/expected/config.py"
+    ]
+   ],
+   "código de terceiros": [
+    36,
+    [
+     "web/vendor/katex/contrib/auto-render.min.js",
+     "devtools/benchmarks/ple/vendor/task_mcp.py",
+     "web/vendor/qrcodegen/qrcodegen.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    969,
+    [
+     "ouroboros/route_inspection.py",
+     "ouroboros/memory_view_conversation_forms.py",
+     "ouroboros/cost_projection.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    83,
+    [
+     "web/providers/cloudru.svg",
+     "web/providers/openai-compatible.svg",
+     "web/providers/gigachat.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "requirements-runtime.lock",
+     "devtools/benchmarks/swe_bench_pro/e1v2/run_csv_probe.csv",
+     "devtools/benchmarks/swe_bench_pro/task_order_pro_70.csv"
+    ]
+   ]
+  }
+ }
+]

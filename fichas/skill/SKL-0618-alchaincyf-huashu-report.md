@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/huashu-report
-- Licença: 
+- Licença: MIT
 - Estrelas: 521
 - Cópias: 67
 - Atualizado em: 2026-12-23

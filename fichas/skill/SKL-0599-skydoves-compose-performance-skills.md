@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/skydoves/compose-performance-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 543
 - Cópias: 19
 - Atualizado em: 2026-12-22

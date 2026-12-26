@@ -103,5 +103,110 @@
     "plugins/claude_code_mod/tests/version.test.sh"
    ]
   ]
+ },
+ {
+  "commit": "3b707610afe676c3bfddd60cb02249a1609bc56d",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/antigravity/scripts/bqaa_agy.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-mod.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "plugins/antigravity/tests/test_hooks_and_transcript.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "plugins/antigravity/tests/test_cli_and_e2e.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/check_mod_release_sync.test.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/antigravity/tests/test_sanitize.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/antigravity/scripts/drainer.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugins/antigravity/tests/test_bigquery_and_spool.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/antigravity/tests/test_bigquery_and_spool.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/antigravity-ci.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/antigravity/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "plugins/antigravity/tests/test_sanitize.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugins/antigravity/tests/test_sql_dry_run.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "plugins/antigravity/scripts/sanitize.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "plugins/antigravity/tests/test_sanitize.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/claude_code_mod/tests/redaction.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/workflows/antigravity-ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "plugins/claude_code_mod/tests/version.test.sh"
+   ]
+  ]
  }
 ]

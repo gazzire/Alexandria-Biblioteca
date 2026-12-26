@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/SkillLens
-- Licença: 
+- Licença: MIT
 - Estrelas: 273
 - Cópias: 34
 - Atualizado em: 2026-12-22

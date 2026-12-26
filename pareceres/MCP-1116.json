@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "47143a8a65f2697c9b1aa910a600d3fb3017dfba",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "api/src/auth/auth.service.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "api/src/mail/render-conformance.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "api/src/webhook/webhook.service.spec.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "api/src/mail/render-conformance.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/src/app-connections/app-connection-input.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/src/analytics/meta-capi.service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/src/gateway/conversations.service.spec.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "web/app/(app)/dashboard/(components)/get-started/onboarding-states.test.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

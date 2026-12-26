@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/relai-ai/agent-eval-loop
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 400
 - Cópias: 29
 - Atualizado em: 2026-12-23

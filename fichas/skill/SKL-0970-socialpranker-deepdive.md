@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Socialpranker/deepdive
-- Licença: 
+- Licença: MIT
 - Estrelas: 251
 - Cópias: 7
 - Atualizado em: 2026-12-23

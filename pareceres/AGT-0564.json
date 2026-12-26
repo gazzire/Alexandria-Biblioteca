@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "6fd5941cce8c3f6f411fd14cde0daa663ccffa8f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "agents/engineering/engineering-feishu-integration-developer.md",
+    587,
+    "- Deploy to a publicly accessible environment (or use tunneling tools like ngrok for local development)"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/scripts/git-pre-commit.sh",
+    19,
+    "# Requires python3 + bash on PATH. Emergency bypass: git commit --no-verify"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/scripts/hook_runner.py",
+    142,
+    "# the old single-dash pattern missed: <U+0060>rm -rf /usr<U+0060>, <U+0060>rm --recursive"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/scripts/hook_runner.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "agents/engineering/engineering-feishu-integration-developer.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/scripts/git-pre-commit.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agents/scripts/install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agents/scripts/convert.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "agents/scripts/test_supply_chain.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "agents/scripts/test_memory_privacy.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agents/support/support-infrastructure-maintainer.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/engineering/engineering-feishu-integration-developer.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "agents/scripts/test_supply_chain.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/engineering/engineering-ai-data-remediation-engineer.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/engineering/engineering-threat-detection-engineer.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "agents/scripts/scan_rules_conflicts.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "agents/scripts/test_supply_chain.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "agents/scripts/test_supply_chain.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agents/scripts/_bash_py_guard.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/paid-media/paid-media-auditor.md"
+   ]
+  ]
+ }
+]

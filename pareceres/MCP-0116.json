@@ -1,0 +1,223 @@
+[
+ {
+  "commit": "cc7ee008b06fff65ab0d90147723b3b93a01b69b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/installation/install.py",
+    566,
+    "f\"--index-url={index_url}\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/nli/train_fourway_head.py",
+    585,
+    "\"pip install torch --index-url https://download.pytorch.org/whl/cpu\")"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/mcp_memory_service/cli/lifecycle.py",
+    385,
+    "udp_socket.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/mcp_memory_service/cli/lifecycle.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/nli/train_fourway_head.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "claude-hooks/CONFIGURATION.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/installation/install.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/plugin-mirror.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "claude-hooks/install_claude_hooks_windows.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "scripts/run/README_CLEANUP_WRAPPER.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/run/memory_wrapper_cleanup.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/setup-lightweight.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/hermes/install.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/maintenance/site_thumbnails.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/cleanup-images.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "claude-hooks/core/session-start.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/installation/install_macos_service.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/service/windows/update_and_restart.ps1"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/mcp_memory_service/web/oauth/middleware.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/maintenance/cleanup_association_memories_hybrid.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "opencode/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/installation/install.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/demo/ai_tinkerers_demo.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "opencode/memory-plugin.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "site/assets/videos/knowledge-graph-3d.webm"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   885,
+   1987
+  ],
+  "fora": {
+   "testes": [
+    804,
+    [
+     "scripts/testing/run_memory_test.sh",
+     "tests/bridge/package.json",
+     "tests/integration/package.json"
+    ]
+   ],
+   "documentação": [
+    217,
+    [
+     "docs/guides/AGENTS.md",
+     "docs/agents/README.md",
+     "docs/agents/langgraph.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "video/public/walkthrough/04-documents.png",
+     "video/public/walkthrough/07-quality.png",
+     "video/public/walkthrough/11-api-overview.png"
+    ]
+   ],
+   "traduções": [
+    13,
+    [
+     "dsh/memory-hooks/locale/zh.json",
+     "dsh/memory-hooks/locale/en.json",
+     "src/mcp_memory_service/web/static/i18n/zh.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "site/demo/assets/sqlite3.wasm",
+     "site/demo/assets/ort/ort-wasm-simd-threaded.wasm",
+     "site/demo/assets/models/Xenova/all-MiniLM-L6-v2/onnx/model_quantized.onnx"
+    ]
+   ]
+  }
+ }
+]

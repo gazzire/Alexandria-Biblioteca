@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yan-labs/yan-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 327
 - Cópias: 125
 - Atualizado em: 2026-12-23

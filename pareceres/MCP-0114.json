@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "b9c714e182422b9f18437242b80cf003adf1c7ea",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/start-tunnel-rds.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   44,
+   75
+  ],
+  "fora": {
+   "testes": [
+    21,
+    [
+     "tests/unit/ssl-ca.test.ts",
+     "tests/unit/select-star.test.ts",
+     "tests/integration/socket-connection.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     ".smithery/index.cjs"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/TESTING.md",
+     "docs/TROUBLESHOOTING.md",
+     "docs/PII-REDACTION.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "assets/bloome.png",
+     "assets/demo.gif"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

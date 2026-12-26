@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/phuryn/product-engineering
-- Licença: 
+- Licença: MIT
 - Estrelas: 1277
 - Cópias: 142
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/reactive-resume/reactive-resume
-- Licença: 
+- Licença: MIT
 - Estrelas: 46824
 - Cópias: 5058
 - Atualizado em: 2026-12-23

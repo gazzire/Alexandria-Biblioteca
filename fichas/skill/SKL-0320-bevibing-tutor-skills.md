@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bevibing/tutor-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1478
 - Cópias: 136
 - Atualizado em: 2026-12-22

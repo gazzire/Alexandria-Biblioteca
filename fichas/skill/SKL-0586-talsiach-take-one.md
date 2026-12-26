@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/talsiach/take-one
-- Licença: 
+- Licença: MIT
 - Estrelas: 568
 - Cópias: 80
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zjunlp/SkillX
-- Licença: 
+- Licença: MIT
 - Estrelas: 304
 - Cópias: 29
 - Atualizado em: 2026-12-04

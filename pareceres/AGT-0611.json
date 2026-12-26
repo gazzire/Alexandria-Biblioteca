@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "8cb3d926631a9349ab67f7ece41d218427ac7e24",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".dmux-hooks/AGENTS.md",
+    109,
+    "# url: Can be localhost or tunnel URL (ngrok, cloudflared, etc.)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".dmux-hooks/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/services/DmuxFocusService.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "__tests__/baseBranchAndPrefix.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "__tests__/baseBranchAndPrefix.test.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "__tests__/baseBranchAndPrefix.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".dmux-hooks/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs/src/main.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "scripts/generate-hooks-docs.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".dmux-hooks/examples/run_dev.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "__tests__/actions/closeAction.test.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex/hooks.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/src/components/Terminal.vue"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/services/AutoUpdater.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "__tests__/githubPullRequest.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/utils/agentLaunch.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/types.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "__tests__/agentLaunch.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "native/macos/sounds/dmux-braam.caf"
+   ]
+  ]
+ }
+]

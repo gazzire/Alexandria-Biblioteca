@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/basecamp/hey-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 437
 - Cópias: 58
 - Atualizado em: 2026-12-22

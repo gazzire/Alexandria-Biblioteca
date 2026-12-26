@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "b96dd3494bc5aaa978fd6fab80e40a263ba6f4e9",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/config/settings/base.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/apps/agent/services/workspace.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/apps/agent/tests/test_workspace.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/apps/agent/services/gateway.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/apps/projects/tests/test_production_service.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/apps/workflows/tests/test_legacy_run_columns.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/start_services.sh"
+   ]
+  ]
+ }
+]

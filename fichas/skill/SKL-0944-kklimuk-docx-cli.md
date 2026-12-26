@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kklimuk/docx-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 260
 - Cópias: 14
 - Atualizado em: 2026-12-22

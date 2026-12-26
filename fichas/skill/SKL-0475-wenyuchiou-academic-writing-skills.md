@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/WenyuChiou/academic-writing-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 832
 - Cópias: 62
 - Atualizado em: 2026-12-23

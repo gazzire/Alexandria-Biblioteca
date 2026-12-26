@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/jeremylongshore/tons-of-skills-marketplace
-- Licença: 
+- Licença: MIT
 - Estrelas: 3005
 - Cópias: 452
 - Atualizado em: 2026-12-23

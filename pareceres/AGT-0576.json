@@ -1,0 +1,303 @@
+[
+ {
+  "commit": "75f44dbcfba93cad08a79b5e072e4acc7ad8146e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "agent-plugin/cao-contributor/skills/cao-provider/SKILL.md",
+    27,
+    "- Does it support <U+0060>--dangerously-skip-permissions<U+0060> or similar flags?"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/cao-shelf/shelf-core/cao_shelf/http.py",
+    80,
+    "self.gateway = gateway or GatewayClient(dict(os.environ if environ is None else environ))"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/cli_agent_orchestrator/utils/mcp_resolution.py",
+    310,
+    "\"--extra-index-url\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "apps/cao-shelf/shelf-core/cao_shelf/http.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agent-plugin/cao/skills/cao-session-management/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/cli_agent_orchestrator/services/secret_gate.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "agent-plugin/cao-contributor/skills/cao-provider/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/cli_agent_orchestrator/utils/mcp_resolution.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/showcases/evolution-agent/evolution_schedule_guard.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".devcontainer/features/cao/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "examples/ui/apps/cao-shelf/hermes/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tui/src/env_guard.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/deploy/ec2/bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "test/agent_plugins/fixtures/corpus/skill-escapes-root/skills/escaped-skill"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.zh-CN.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tmux-install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/deploy/eks/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/cli_agent_orchestrator/services/wiki_compiler.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".gitleaks.toml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/integrations/obsidian-vault-demo/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/deploy/eks/test_broker.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agent-plugin/cao-ag-ui-builder/skills/agui-author/scripts/validate.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/cli_agent_orchestrator/agent_plugins/resolver.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/ui/ag-ui/cao-dojo/tools/record_trace.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/deploy/fleet/panel/app/main.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cao-shelf/hermes/desktop/plugin.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/integrations/plugins/cao-discord/env.template"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/pr-review/github_review.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "examples/deploy/eks/iac/cfn-infrastructure.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/cli_agent_orchestrator/graph/sinks/base.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/deploy/decision-model-host/aws/host/user-data.sh.tmpl"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/showcases/robotics/cross-zone-transport/viewer.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/cli_agent_orchestrator/cli/agent_guide.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent-plugin/cao/skills/cao-session-management/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli_agent_orchestrator/constants.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "skills/cao-code-coach/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/ui/ag-ui/ag-ui-operator-dashboard/view/token.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/cli_agent_orchestrator/services/backlog/store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-claude-code/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/deploy/eks/test_broker.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/herdr_tui_to_app.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/deploy/fleet/bin/fleet-conductor"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/ui/herdr-app-cao-window/assets/CAO.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "cao_mcp_apps/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-to-pypi.yml"
+   ]
+  ],
+  "cobertura": [
+   1499,
+   3916
+  ],
+  "fora": {
+   "testes": [
+    2095,
+    [
+     "test/cli/commands/__init__.py",
+     "test/hooks/__init__.py",
+     "test/agent_plugins/fixtures/corpus/manifest-invalid-json/plugin.json"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "vendor/cao-domutils-compat/package.json",
+     "skills/vendor/ext-apps/create-mcp-app/SKILL.md",
+     "skills/vendor/ext-apps/migrate-oai-app/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    196,
+    [
+     "docs/examples/loop_example.py",
+     "docs/examples/fanout_example.py",
+     "docs/examples/conditional_example.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    89,
+    [
+     "examples/ui/herdr-app-cao-window/mods/cao-window-side/crown.svg",
+     "examples/ui/herdr-app-cao-window/mods/cao-window-tabs/flows.svg",
+     "examples/ui/herdr-app-cao-window/mods/cao-window-side/pin-filled.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    21,
+    [
+     "examples/showcases/aidlc-portfolio/skills/aidlc-portfolio/bun.lock",
+     "examples/ui/ag-ui/cao-dojo/tools/package-lock.json",
+     "examples/ui/ag-ui/ag-ui-meta-dogfood/frames.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "docusaurus/blog/2026-12-01-mcp-apps-ag-ui-agent-plugins/mcp-apps-views-main-6234f1f5.webm"
+    ]
+   ]
+  }
+ }
+]

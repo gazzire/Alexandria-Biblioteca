@@ -1,0 +1,149 @@
+[
+ {
+  "commit": "b309e042808e2ae08c4203f275361956e975316c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/app/collection/[name]/page.tsx",
+    137,
+    "{collectionItemCount} country and region flags in three shapes. Install with <code>pnpm add @thesvg/flags</code> (<a className=\"underline\" href=\"https://www.npm"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/data/icon-tones.json",
+    865,
+    "\"ngrok\": \"light\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/data/icon-tones.json"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/app/collection/[name]/page.tsx"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "packages/flags/src/data/flags.generated.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "extensions/alfred/thesvg_search.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/recap-views.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/flags/src/data/flags.generated.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/capture-og.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/scripts/fetch-icon-stats.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/data/ui/sets/agents.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "extensions/alfred/thesvg_action.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "extensions/alfred/info.plist"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate-svg.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "extensions/browser/package.json"
+   ]
+  ],
+  "cobertura": [
+   766,
+   16182
+  ],
+  "fora": {
+   "testes": [
+    102,
+    [
+     "packages/cli/tests/commands/flag-hint.test.ts",
+     "packages/cli/tests/commands/list-search-options.test.ts",
+     "packages/cli/tests/commands/list.test.ts"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "src/i18n/provider.tsx",
+     "src/i18n/use-t.ts",
+     "src/i18n/locales.ts"
+    ]
+   ],
+   "documentação": [
+    45,
+    [
+     "src/app/docs/layout.tsx",
+     "src/components/docs/docs-nav-icon.tsx",
+     "src/components/docs/docs-text.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15244,
+    [
+     "public/icons/kotlin/mono.svg",
+     "public/icons/vercel/mono.svg",
+     "public/icons/kedro/mono.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "extensions/figma/package-lock.json",
+     "packages/mcp/package-lock.json",
+     "extensions/raycast/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "src/data/icons.json",
+     "src/data/ui/looks/glass.json",
+     "src/data/ui/looks/depth.json"
+    ]
+   ]
+  }
+ }
+]

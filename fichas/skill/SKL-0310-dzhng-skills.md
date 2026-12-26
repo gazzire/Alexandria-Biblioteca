@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dzhng/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1552
 - Cópias: 87
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LilMGenius/paperthin
-- Licença: 
+- Licença: MIT
 - Estrelas: 1508
 - Cópias: 124
 - Atualizado em: 2026-12-23

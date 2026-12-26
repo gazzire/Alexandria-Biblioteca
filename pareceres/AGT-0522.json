@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "7a7e03f67858f1959d5d404eada792ccca212bd1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/lab/docs-layout/docs-layout-lab.tsx"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "registry/remocn/streak-reward/index.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/remocn/skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "lib/describe/off-topic.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/remocn/agents/scene-reviewer.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3333,
+   7316
+  ],
+  "fora": {
+   "documentação": [
+    1281,
+    [
+     "components/docs/blocks/spacing.ts",
+     "components/docs/index/new-tag.tsx",
+     "components/docs/examples/settings-toggle-flow-example.tsx"
+    ]
+   ],
+   "testes": [
+    184,
+    [
+     "app/openapi.json/__tests__/route.test.ts",
+     "lib/agent-prompt.test.ts",
+     "registry/remocn/claude-code/__tests__/claude-code.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2408,
+    [
+     "registry/remocn-templates/launch-anything/assets.ts",
+     "registry/presets/command-menu-item.json",
+     "registry/presets/icon-crown.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    97,
+    [
+     "public/sponsors/aceternity-dark.svg",
+     "public/sponsors/aceternity.svg",
+     "public/sponsors/shieldcn.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "registry/presets/icon-lock.json",
+     "registry/presets/crosshair-lock.json",
+     "registry/presets/width-lock.json"
+    ]
+   ]
+  }
+ }
+]

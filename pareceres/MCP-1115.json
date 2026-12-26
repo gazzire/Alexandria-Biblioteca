@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "993f892acbdfa64b4101bc11223efdeadc549841",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "studio/src-tauri/sidecars/agent/dist/index.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmark/oaei/run_oaei_benchmark.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/canary.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/canary.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "case-studies/robot-safety-security-crosswalk/pipeline/selftest/invalid/crosswalk/fixture-valid.ttl"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "studio/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "benchmark/marketplace_benchmark.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "demo/build_certified_graph.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "case-studies/bio-kg-triage/demo.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark/compare.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/pack.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/canary.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "studio/src-tauri/sidecars/agent/dist/index.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/crosswalks.parquet"
+   ]
+  ],
+  "cobertura": [
+   1834,
+   3107
+  ],
+  "fora": {
+   "testes": [
+    836,
+    [
+     "studio/src/lib/__tests__/smoke.test.ts",
+     "studio/src/lib/__tests__/source-factory.test.ts",
+     "tests/sql_sync_watermark_timezone_test.rs"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "case-studies/foundry-owl-crosswalk/vendor/spts.ts",
+     "case-studies/foundry-owl-crosswalk/vendor/linkTypes.ts",
+     "case-studies/foundry-owl-crosswalk/vendor/interfaceTypes.ts"
+    ]
+   ],
+   "documentação": [
+    170,
+    [
+     "docs/assets/pixel-intro/render.js",
+     "docs/assets/hand-drawn/render.js",
+     "docs/assets/hand-drawn/owl.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    26,
+    [
+     "aeneas/oo-boundary/Cargo.lock",
+     "case-studies/skills-mobility/outputs/tables/sample_sizes.csv",
+     "case-studies/skills-mobility/outputs/tables/06_nested_r2.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    52,
+    [
+     "benchmark/vision/resized/red_square.png",
+     "benchmark/vision/samples/red_square.png",
+     "benchmark/vision/resized/overlapping_rects.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    177,
+    [
+     "demo/precomputed/corpus.json",
+     "case-studies/onto-correctness-bench/static-space/index.html",
+     "case-studies/heritage-aerial/data/real-whai-sample.ttl"
+    ]
+   ]
+  }
+ }
+]

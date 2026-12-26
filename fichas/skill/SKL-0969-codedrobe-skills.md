@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/CodeDrobe/skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 252
 - Cópias: 21
 - Atualizado em: 2026-12-23

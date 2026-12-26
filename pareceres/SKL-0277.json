@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "4bf9bffeb9a22fbf2c01232e73df56d75ea1d73b",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/mex-statechart/upstream/scripts/render.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "native/check/setup_guard.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/knowledge/gates.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/upgrade/marker.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/graph-engine-bench/parity.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/hub-contracts/src/setup-contact.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evaluate/agent-e2e-model.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evaluate/arm/lib/arms.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "native/internal/adapter/codex/codex.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "native/internal/shellparse/handin.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/graph/wasm/tree-sitter-python.wasm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2372,
+   3777
+  ],
+  "fora": {
+   "testes": [
+    1286,
+    [
+     "test/fixtures/wiki/scaffold/AGENTS.md",
+     "test/fixtures/wiki-migration/tier1/AGENTS.md",
+     "src/graph/__tests__/fixtures/python-package/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "src/setup/setup-lock.ts",
+     "scripts/delivery-replay/fixture.jsonl",
+     "flake.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "native/engine/langs/rust/grammar/parser.c",
+     "src/graph/wasm/tree-sitter-javascript.wasm",
+     "src/graph/wasm/tree-sitter-rust.wasm"
+    ]
+   ],
+   "documentação": [
+    95,
+    [
+     "docs/design/graph-engine-adding-a-language.md",
+     "docs/design/settings-route-js-calibration.json",
+     "docs/design/settings-heap-calibration.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "mascot/mex-ascii.svg",
+     "mascot/mex-mascot.svg",
+     "screenshots/mex-check1.jpg"
+    ]
+   ]
+  }
+ }
+]

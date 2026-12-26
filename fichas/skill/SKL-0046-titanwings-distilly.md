@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/titanwings/distilly
-- Licença: 
+- Licença: MIT
 - Estrelas: 27319
 - Cópias: 2311
 - Atualizado em: 2026-12-23

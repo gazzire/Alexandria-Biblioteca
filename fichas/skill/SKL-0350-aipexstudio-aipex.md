@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AIPexStudio/AIPex
-- Licença: 
+- Licença: MIT
 - Estrelas: 1297
 - Cópias: 139
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ZeroPointRepo/youtube-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1291
 - Cópias: 161
 - Atualizado em: 2026-12-21

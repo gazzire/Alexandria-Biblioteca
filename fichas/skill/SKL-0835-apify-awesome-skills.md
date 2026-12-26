@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/apify/awesome-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 322
 - Cópias: 188
 - Atualizado em: 2026-12-22

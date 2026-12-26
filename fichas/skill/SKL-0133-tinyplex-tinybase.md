@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tinyplex/tinybase
-- Licença: 
+- Licença: MIT
 - Estrelas: 5231
 - Cópias: 141
 - Atualizado em: 2026-12-21

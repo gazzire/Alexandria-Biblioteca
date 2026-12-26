@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/reacher-z/Awesome-REA
-- Licença: 
+- Licença: MIT
 - Estrelas: 4223
 - Cópias: 611
 - Atualizado em: 2026-12-23

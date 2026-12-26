@@ -1,0 +1,17 @@
+# BetterDB-inc/monitor
+
+- CODEX: MCP-1106
+- Categoria: MCP
+- Status: SÓ CATÁLOGO
+- Etiquetas: mcp, tradução pendente
+- Data de entrada: 2026-12-26
+- Origem: robô (lista awesome)
+- Link: https://github.com/BetterDB-inc/monitor
+- Licença: NOASSERTION
+- Estrelas: 2008
+- Cópias: 89
+- Atualizado em: 2026-12-25
+
+## O que faz
+
+The Valkey and Redis monitor that fixes what it finds. Detects the problem, proposes the fix, and runs it after you approve or on its own within limits you set. Then measures whether it helped. Self-hosted or cloud.

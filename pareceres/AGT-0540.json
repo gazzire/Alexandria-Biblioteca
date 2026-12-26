@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "aaa3e6d0dd1278df84344fec243ee58e3c841ead",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "bench/macos/clipimage.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/macos/input.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/daytona_bench.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "bench/env/sunshine.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/mlclient.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/tests/cliptest.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/tests/filestest.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/inputtest.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "bench/macos/clipimage.js"
+   ]
+  ]
+ }
+]

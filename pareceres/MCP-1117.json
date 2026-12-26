@@ -1,0 +1,163 @@
+[
+ {
+  "commit": "c39c72dfa6bbfcd61c65fae29231b99460e8bc7c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/helper-go/utils/whitelist.go",
+    259,
+    "\"/etc/shadow\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/helper-go/utils/whitelist.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/helper-go/utils/whitelist.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/windows-version-build.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "icns.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/windows-signpath-bundle.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/render/components/Antigravity/install.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/lang/ar/host.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/lang/fa/ai.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/fork/module/Host/HostFile.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/helper-go/utils/whitelist.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/fork/module/App/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/fork/module/Cron/UnixSystemScheduler.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/render/components/N8N/Users.vue"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "eslint.config.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux-version-build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/shared/WindowsSystemPaths.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "static/sh/Linux/project-new-wordpress.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".yarn/install-state.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3892,
+   4482
+  ],
+  "fora": {
+   "testes": [
+    241,
+    [
+     "plugins/tests/fixtures/mcp-runtime/plugin.json",
+     "scripts/helper-go-admin-test.ps1",
+     "plugins/tests/fixtures/mcp-runtime/render/Module.ts"
+    ]
+   ],
+   "documentação": [
+    126,
+    [
+     "docs/skills/flyenv-failure-boundaries/SKILL.md",
+     "docs/task/flyenv-ai-mem-task.md",
+     "docs/superpowers/plans/2026-10-21-mysql-cluster-dev-load.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    218,
+    [
+     "build/Icon.icon/Assets/thumb.svg",
+     "src/render/svg/task-stop.svg",
+     "src/render/svg/minimize.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "yarn.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "build/Icon.icns",
+     "build/Icon@256x256.icns",
+     "static/zip/Windows/openssl.7z"
+    ]
+   ]
+  }
+ }
+]

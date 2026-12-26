@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "e8cc331f724da378d4325e3c9035ff867bf9a522",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "nextpy/interfaces/jupyter/components/typography/markdown.py",
+    48,
+    "ast = compile(code, \"markdown\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "nextpy/ai/models/embedding/bedrock.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "nextpy/interfaces/jupyter/components/typography/markdown.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "nextpy/ai/engine/llms/_openai.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker-example/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "integration/init-test/in_docker_test_script.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/🌎/Español/README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nextpy/ai/models/audio/text_to_speech/google_cloud_tts.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app-examples/simple_crud/simple_crud/simple_crud.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "nextpy/ai/poetry.lock"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "nextpy/ai/rag/document_loaders/snscrape_twitter/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ai-notebooks/test_chain_of_thought.ipynb"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "nextpy/ai/models/embedding/bedrock.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "integration/test_background_task.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "nextpy/ai/rag/text_retrievers/vespa.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "nextpy/ai/engine/library/_shell.py"
+   ]
+  ]
+ }
+]

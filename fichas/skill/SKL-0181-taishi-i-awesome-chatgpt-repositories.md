@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/taishi-i/awesome-ChatGPT-repositories
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 3441
 - Cópias: 683
 - Atualizado em: 2026-12-22

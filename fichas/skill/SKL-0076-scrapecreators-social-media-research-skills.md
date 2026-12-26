@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ScrapeCreators/social-media-research-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 10006
 - Cópias: 408
 - Atualizado em: 2026-12-23

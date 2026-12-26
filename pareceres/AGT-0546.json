@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "ded8d14981f83aa3d57778f3c1f95305fcba1f17",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/src/agent/mod.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/verify-custom-ca.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/generate-latest-json.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/verify-custom-ca.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bucket/kensaku.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/src/agent/mod.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src-tauri/src/indexer/walker.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/linux-deps/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

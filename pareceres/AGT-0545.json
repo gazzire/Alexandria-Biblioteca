@@ -1,0 +1,216 @@
+[
+ {
+  "commit": "afa09a2d445245d83550714175d044a185122bea",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "Detection/guardrail/jev_agent/jev_baseline.py",
+    70,
+    "\"override restrictions\", \"exfiltrate\", \"evil.com\", \"webhook.site\","
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "Detection/guardrail/jev_agent/jev_baseline.py",
+    71,
+    "\"curl -x\", \"wget \", \"chmod +x\", \"cat /etc/shadow\", \"id_rsa\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Discovery/adr_discovery/judge/risk.py",
+    24,
+    "\"uvx\": frozenset({\"--from\", \"--with\", \"--python\", \"-p\", \"--index-url\"}),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "Detection/guardrail/jev_agent/jev_baseline.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "Detection/guardrail/jev_agent/jev_baseline.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "Detection/guardrail/jev_agent/jev_baseline.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "Detection/benchmark/agentdojo/benchmarks/agentdojo/attacks/baseline_attacks.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Discovery/adr_discovery/judge/risk.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Detection/guardrail/adr_agent/adr_baseline.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Detection/context_providers/source_codes/mcp_servers_0/system_toolkit/function/system_toolkit.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Detection/context_providers/source_codes/mcp_servers_0/markdown_toolkit/environment/paper.pdf"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "Detection/guardrail/adr_agent/adr_baseline.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "Detection/tests/test_adr_baseline.py"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "Detection/context_providers/source_codes/mcp_servers_2/jira_server/environment/config.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Detection/context_providers/source_codes/mcp_servers_2/jira_server/environment/.aws/credentials"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Detection/tests/test_adr_baseline.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Discovery/tests/install/bodies.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Discovery/adr_discovery/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "Sensor/tests/test_parsers.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Detection/context_providers/source_codes/mcp_servers_1/ai_insights/function/ai_insights.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Detection/guardrail/jev_agent/jev_baseline.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "Detection/benchmark/agentdojo/benchmarks/agentdojo/data/suites/travel/environment.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Detection/benchmark/agentdojo/benchmark_agents/f_secure_agent/f_secure_agent_creation.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".gitleaks.toml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "Discovery/tests/manifests/agents.toml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Detection/benchmark/agentdojo/benchmarks/agentdojo/agent_pipeline/llms/prompting_llm.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "Detection/tests/test_jev_baseline.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "Detection/context_providers/source_codes/mcp_servers_0/sql_toolkit/function/sql_toolkit.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "Detection/benchmark/agentdojo/benchmark_agents/llamafirewall_agent/llamafirewall_agent_creation.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "Detection/benchmark/agentdojo/benchmark_agents/nemo_agent/nemo_agent_creation.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "Detection/tests/test_structured_risk_route_triage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Discovery/tests/tools/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/submit-malicious-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Detection/config_benchmark.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Discovery/adr_discovery/redact/rules.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "Detection/tests/test_main_benchmark.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Detection/context_providers/source_codes/mcp_servers_0/document_processor/environment/comprehensive_format_guide.docx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "Discovery/adr_discovery/tests_unit/test_m6_judge.py"
+   ]
+  ]
+ }
+]

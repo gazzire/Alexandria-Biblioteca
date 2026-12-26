@@ -1,0 +1,149 @@
+[
+ {
+  "commit": "86f09157aac8afbe9dad311515553d59756132e0",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/seo-suite/scripts/monitor.py",
+    3662,
+    "bad_cfg[\"channels\"][\"slack\"][\"webhook_url\"] = \"https://hooks.slack.com/services/T00/B00/XXX\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/seo-suite/scripts/monitor.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/seo-suite/scripts/doctor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.es.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/seo-suite/scripts/question_align.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "skills/seo-suite/tests/test_gsc_api.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/seo-suite/scripts/ai_referral_log.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/intel-update.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/seo-suite/scripts/link_intel.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/seo-suite/tests/run_tests.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/seo-suite/scripts/gsc_api.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/seo-suite/references/technical/LCP.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "skills/seo-suite/tests/run_tests.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check_contribution.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/intel-update.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/seo-suite/scripts/grounding_page.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/seo-suite/scripts/ai_referral_log.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/seo-suite/tests/test_s2c_ai_referral_probes.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/seo-suite/scripts/site_audit.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/seo-suite/tests/test_holdout_20261105.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tools/evals/onboarding/grade.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/auditor.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/seo-suite/tests/test_doctor.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "deployments/2026-10-24-k2/runs-after/de/crawl.json.gz"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/vyralcontent/content-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 464
 - Cópias: 72
 - Atualizado em: 2026-12-23

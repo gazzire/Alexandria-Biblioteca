@@ -1,0 +1,139 @@
+[
+ {
+  "commit": "596fa61d47b5a8718f5674d7446e8ce7bcd0186e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/check_wheel.py",
+    38,
+    "before = dict(os.environ)"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/activation/ota.py",
+    161,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/activation/ota.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/check_wheel.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/check_wheel.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp/tools/app/scanner_linux.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/bundle_ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "documents/docs/zh/guide/images"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/activation/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "release.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp/plugins/subprocess_runtime.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/sounds/ar-SA/0.wav"
+   ]
+  ],
+  "cobertura": [
+   607,
+   944
+  ],
+  "fora": {
+   "documentação": [
+    137,
+    [
+     "documents/docs/.vitepress/theme/index.ts",
+     "documents/docs/.vitepress/guide/index.ts",
+     "documents/docs/about/team/Member.ts"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "src/i18n/__init__.py",
+     "src/i18n/manager.py",
+     "src/i18n/locales/zh_CN.json"
+    ]
+   ],
+   "testes": [
+    80,
+    [
+     "tests/test_runtime_cleanup_ownership.py",
+     "tests/test_package_resources.py",
+     "tests/test_activation_announcer.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    25,
+    [
+     "assets/AtomGit.svg",
+     "assets/dynadot-logo.png",
+     "assets/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "documents/yarn.lock",
+     "documents/pnpm-lock.yaml",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    86,
+    [
+     "assets/sounds/he-IL/4.wav",
+     "assets/sounds/he-IL/5.wav",
+     "assets/sounds/he-IL/7.wav"
+    ]
+   ]
+  }
+ }
+]

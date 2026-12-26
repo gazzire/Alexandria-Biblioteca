@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/evalstate/fast-agent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4010
 - Cópias: 492
 - Atualizado em: 2026-12-22

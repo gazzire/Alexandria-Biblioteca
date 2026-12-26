@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sergebulaev/linkedin-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6745
 - Cópias: 1081
 - Atualizado em: 2026-12-23

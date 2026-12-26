@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/Dataverse-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 276
 - Cópias: 70
 - Atualizado em: 2026-12-21

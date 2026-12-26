@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Hazenix/interview-prep-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 276
 - Cópias: 12
 - Atualizado em: 2026-12-21

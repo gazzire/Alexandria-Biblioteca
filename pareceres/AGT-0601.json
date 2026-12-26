@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "973ba41773a676669857252c3d84e650e66fcf4b",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bun.lock"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills/postgres/references/backfill-strategies.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "ingest/tests/fixtures/docs_repo/site/content/(01-start)/01-install.mdx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "ingest/tests/test_source.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ingest/postgres_docs.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "ingest/document_importer.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ingest-docs.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "ingest/postgres_docs.py"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/plmbr/notebook-intelligence
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 363
 - Cópias: 70
 - Atualizado em: 2026-12-14

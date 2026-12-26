@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "7175fb6109b3e85e2861692e02c75497f74ac32c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "models/SoulX-LiveAct/demo.py",
+    60,
+    "s.connect(('8.8.8.8', 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "models/SoulX-LiveAct/demo.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "models/MuseTalk/musetalk/utils/face_detection/utils.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "models/flash_head/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/internal/api/cors_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "inference/plugins/voice_llm/persona/subagents/runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/pages/SessionPage.vue"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/services/api.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "inference/plugins/voice_llm/persona/subagents/runner.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "models/flash_head/demos/gradio_app.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_funasr_plugin.py"
+   ]
+  ]
+ }
+]

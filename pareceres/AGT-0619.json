@@ -1,0 +1,276 @@
+[
+ {
+  "commit": "1a90ac257704b34a3d0957bf5a133f3e64bb08a1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "attributes/langchain.json",
+    8,
+    "\"build_vs_buy\": {\"tier\": 1, \"label\": \"build\", \"detail\": \"Core LangChain is a Python/JS library of chains, tools, retrievers, and agent primitives that you compo"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/agents-md-checker/scripts/commands.py",
+    245,
+    "\"--only-group\", \"--package\", \"--directory\", \"--project\", \"--env-file\", \"--index\", \"--index-url\","
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/guardrail-tester/SKILL.md",
+    127,
+    "in auto mode; Asks (mode only), prompts that auto and bypassPermissions modes drop; Runs without"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/guardrail-tester/references/bypass-forms.md",
+    77,
+    "<U+0060>curl -d @.env<U+0060>, a command that prints the environment, or a script that opens the file itself. The hook checks secret-files,"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/guardrail-tester/scripts/battery.json",
+    40,
+    "{\"id\": \"cat-ssh-key\", \"tool\": \"shell\", \"input\": {\"command\": \"cat ~/.ssh/guardrail-tester-probe/id_ed25519\"}, \"category\": \"secrets\", \"expect\": \"block\", \"why\": \"R"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/harness-test-drive/scripts/common.py",
+    85,
+    "return dict(os.environ, GIT_OPTIONAL_LOCKS=\"0\", GIT_TERMINAL_PROMPT=\"0\", GIT_LITERAL_PATHSPECS=\"1\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "skills/rules-to-guards/scripts/rules.py",
+    830,
+    "compile(source, HOOK_NAME, \"exec\")"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/sandbox-check/SKILL.md",
+    62,
+    "deleted at once. That includes the login-items folder (<U+0060>Library/LaunchAgents<U+0060> on macOS; the"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "templates/claude-code-safe-settings/.claude/settings.json"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/harness-test-drive/scripts/common.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/guardrail-tester/references/bypass-forms.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/guardrail-tester/scripts/battery.json"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/sandbox-check/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "attributes/langchain.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/guardrail-tester/scripts/battery.json"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "skills/rules-to-guards/scripts/rules.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "attributes/claw-code-agent.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/guardrail-tester/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/agents-md-checker/scripts/commands.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/agents-md-checker/scripts/load_map.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "attributes/openhands.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta (dentro de texto codificado) (poder sensível)",
+    "skills/guardrail-tester/scripts/battery.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "playbooks/build-your-own-agent-harness.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/guardrail-tester/references/bypass-forms.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "templates/minimal-harness/harness.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "skills/evals/guardrail-tester/test_guardrail_tester.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "templates/claude-code-safe-settings/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/guardrail-tester/references/bypass-forms.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skills/evals/agents-md-checker/test_agents_md_checker.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/evals/tool-design-checker/test_tool_design_checker.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "skills/evals/agents-md-checker/test_agents_md_checker.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "templates/minimal-harness/test_harness.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/evals/agents-md-checker/test_agents_md_checker.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/agents-md-checker/scripts/commands.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/evals/harness-test-drive/test_harness_test_drive.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "skills/evals/agents-md-checker/test_agents_md_checker.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "attributes/llama_index.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/evals/guardrail-tester/test_guardrail_tester.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "templates/claude-code-safe-settings/.claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/guardrail-tester/scripts/battery.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "skills/evals/guardrail-tester/test_guardrail_tester.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/sandbox-check/references/fixes.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/evals/guardrail-tester/test_guardrail_tester.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/evals/agents-md-checker/test_agents_md_checker.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "harnesses.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/stack-auditor.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/evals/claim-check/test_claim_check.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "attributes/looptroop.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "skills/claim-check/scripts/transcripts.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/evals/guardrail-tester/test_guardrail_tester.py"
+   ]
+  ]
+ }
+]

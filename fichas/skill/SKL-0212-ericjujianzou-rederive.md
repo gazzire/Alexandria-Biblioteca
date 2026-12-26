@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/EricJujianZou/rederive
-- Licença: 
+- Licença: MIT
 - Estrelas: 2714
 - Cópias: 147
 - Atualizado em: 2026-12-23

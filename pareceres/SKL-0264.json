@@ -1,0 +1,142 @@
+[
+ {
+  "commit": "e426cb5a8df08dda8d8fe3f7f580f4b2b2aa940d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "benchmarks/retrieval/data/queries.jsonl"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "synthadoc/auth/keys.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/retrieval/corpus.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "obsidian-plugin/src/credentials.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "synthadoc/cli/install.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/security/package/test_integrity.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/cli/test_demo_sync.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/test_ingest_agent.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/security/package/test_redact.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/auth_screens.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/security/package/test_integrity.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ui_screens.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "obsidian-plugin/src/api.integration.test.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "synthadoc/core/retract.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/retrieval/__main__.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/refresh_search_seeds.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "obsidian-plugin/src/main.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/auth/test_serve_notice.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "synthadoc/core/queue.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/skills/test_skill_run_commands.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "synthadoc/core/sanitizer.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/design.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "synthadoc/cli/_ownership.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "synthadoc/providers/coding_tool.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/cli/test_serve_tls.py"
+   ]
+  ]
+ }
+]

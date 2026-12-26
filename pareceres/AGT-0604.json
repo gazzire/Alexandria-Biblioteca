@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "7460c0e9420a88688bfed8a58ae837150113550f",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/cache.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/api/memory.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_profiles_api.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/services/replay_signer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/components/GatewayPanel.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/api/cron.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/test_model_analytics.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/collectors/gateway.py"
+   ]
+  ]
+ }
+]

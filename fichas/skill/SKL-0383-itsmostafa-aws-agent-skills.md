@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/itsmostafa/aws-agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1176
 - Cópias: 446
 - Atualizado em: 2026-12-23

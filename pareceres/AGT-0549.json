@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "96f6168f8037b6b7d1174db7e3296d9e42639fcd",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/server/domains/platform/handlers/platform-utils.ts",
+    297,
+    "label === 'frida' ? 'pip install frida-tools' : 'https://github.com/skylot/jadx/releases',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/server/domains/platform/handlers/platform-utils.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "openapi.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-packages.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/runtime-probes/constants.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/runtime-probes/phases/browser/core.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/runtime-probes/phases/runtime-observability/console-intercept-jsdom.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "openapi.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "DISCLOSURE"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/server/MCPServer.search.handlers.call.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/repo-hygiene.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/server/domains/tls-inspector/handlers/websocket-handlers.ts"
+   ]
+  ],
+  "cobertura": [
+   1739,
+   3923
+  ],
+  "fora": {
+   "testes": [
+    2033,
+    [
+     "tests/server/domains/instrumentation/hooks/exports.test.ts",
+     "tests/server/domains/instrumentation/hooks/preset-definitions.content.test.ts",
+     "tests/server/domains/instrumentation/hooks/preset-definitions.test.ts"
+    ]
+   ],
+   "documentação": [
+    150,
+    [
+     "docs/.vitepress/theme/shims-vue.d.ts",
+     "docs/.vitepress/theme/index.ts",
+     "docs/.vitepress/config.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

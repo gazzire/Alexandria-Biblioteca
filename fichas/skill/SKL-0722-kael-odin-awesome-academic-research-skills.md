@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kael-odin/awesome-academic-research-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 411
 - Cópias: 25
 - Atualizado em: 2026-12-22

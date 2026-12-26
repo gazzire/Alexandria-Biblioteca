@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OpenClaudia/openclaudia-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 779
 - Cópias: 71
 - Atualizado em: 2026-12-23

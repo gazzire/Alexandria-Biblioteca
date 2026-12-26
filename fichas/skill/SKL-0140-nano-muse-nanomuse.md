@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nano-muse/nanoMuse
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 4875
 - Cópias: 632
 - Atualizado em: 2026-12-23

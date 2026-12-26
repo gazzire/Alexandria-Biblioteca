@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "b85153e638ad34ffde003db6e7c154db88d730f9",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "website/src/content/docs/docs/reference/Commands/anyquery_completion_zsh.md",
+    15,
+    "echo \"autoload -U compinit; compinit\" >> ~/.zshrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "website/src/content/docs/docs/reference/Commands/anyquery_completion_zsh.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "other/llm/chatgpt-instructions-id.txt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "controller/update_check_test.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/sharedObject/nalgeon/sqlean/index.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "website/public/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "controller/dev.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "module/restrictions_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "other/llm/typingmind_function.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/update_cve.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "module/restrictions.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "module/restrictions_test.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "module/restrictions_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "controller/update_check.go"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/update_cve.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugins/sharedObject/nalgeon/sqlean/bun.lockb"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AlphaGBM/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 3515
 - Cópias: 384
 - Atualizado em: 2026-12-23

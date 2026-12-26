@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/CloudAI-X/claude-workflow-v2
-- Licença: 
+- Licença: MIT
 - Estrelas: 1425
 - Cópias: 185
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/KalarisLabs/research-agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 326
 - Cópias: 44
 - Atualizado em: 2026-12-23

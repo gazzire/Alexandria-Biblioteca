@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Anionex/dsh-vision-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 961
 - Cópias: 48
 - Atualizado em: 2026-12-21

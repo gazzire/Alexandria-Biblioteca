@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "6c1c3a0ab269b19738ea38b0b762e29f5308e859",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "openvidu-dashboard/dashboard-ce/tools/dev-lib.sh",
+    39,
+    "if (exec 3<>\"/dev/tcp/127.0.0.1/$port\") 2>/dev/null; then"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "openvidu-dashboard/dashboard.sh",
+    70,
+    "echo \"pnpm not found. Install ${spec:-pnpm} (Node no longer ships Corepack): npm install -g ${spec:-pnpm}, or https://pnpm.io/installation\" >&2"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "openvidu-dashboard/dashboard-ce/tools/dev-lib.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "openvidu-deployment/community/singlenode/azure/cf-openvidu-singlenode.bicep"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "openvidu-dashboard/dashboard.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "openvidu-components-angular/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "openvidu-dashboard/dashboard-ce/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "openvidu-dashboard/.claude/skills/openspec-apply-change"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "openvidu-dashboard/dashboard-ce/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "openvidu-deployment/pro/elastic/aws/cf-openvidu-elastic.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/openvidu-integration-tests.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/openvidu-components-angular-tests.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "openvidu-components-angular/projects/openvidu-components-angular/src/lib/services/e2ee/e2ee.service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "openvidu-dashboard/dashboard-ce/e2e/scripts/e2e.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "openvidu-deployment/community/singlenode/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "openvidu-deployment/community/singlenode/azure/cf-openvidu-singlenode.bicep"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/macos-e2e-deployment.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "openvidu-dashboard/.agents/skills/openspec-apply-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "openvidu-test-e2e/docker/barcode.y4m"
+   ]
+  ],
+  "cobertura": [
+   863,
+   1383
+  ],
+  "fora": {
+   "testes": [
+    431,
+    [
+     "openvidu-test-e2e/src/test/resources/node-publisher/package.json",
+     "openvidu-test-e2e/src/test/resources/ios-app/appium/package.json",
+     "openvidu-test-e2e/src/test/resources/react-native-app/package.json"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "openvidu-components-angular/projects/openvidu-components-angular/doc/scripts/generate-directive-tutorials.js",
+     "openvidu-components-angular/projects/openvidu-components-angular/doc/scripts/generate-directive-tables.js",
+     "openvidu-components-angular/projects/openvidu-components-angular/doc/tsconfig.doc.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "openvidu-components-angular/src/assets/backgrounds/thumbnails/bg-11.jpg",
+     "openvidu-components-angular/src/assets/backgrounds/thumbnails/bg-1.jpg",
+     "openvidu-components-angular/src/assets/backgrounds/thumbnails/bg-10.jpg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "openvidu-test-e2e/docker/openvidu-test-e2e-android/appium/package-lock.json",
+     "openvidu-test-integration/package-lock.json",
+     "openvidu-dashboard/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "openvidu-test-e2e/docker/fakeaudio.wav"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "0ac8e1f006014257b945e08f661d8348e7b9a2ff",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_brasil/settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pkg/transparencia/ssrf_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/_shared/test_feature.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/canary_sources.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "tests/_shared/test_validators.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/warmup_datasets.py"
+   ]
+  ]
+ }
+]

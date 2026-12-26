@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "450b83282d999763f00d7066d2e10c002e539f15",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/blackbox/hosttest.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "third_party/openGauss-connector-go-pq/certs/postgresql.key"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "third_party/openGauss-connector-go-pq/ssl_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/cli/config_curation_path_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/blackbox/mcp_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/blackbox/test_hosttest.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/blackbox/mcp_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bench-compare.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/cli/init_guide_test.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/fs/safe_inventory.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "internal/fs/sensitive_name_rules_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "internal/cli/database_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/full-confidence.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/blackbox/realrepo_db.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/blackbox/hosttest.py"
+   ]
+  ]
+ }
+]

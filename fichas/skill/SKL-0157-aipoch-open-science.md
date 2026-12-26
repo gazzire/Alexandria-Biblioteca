@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aipoch/open-science
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4146
 - Cópias: 500
 - Atualizado em: 2026-12-22

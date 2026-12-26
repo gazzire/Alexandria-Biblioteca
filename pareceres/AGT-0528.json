@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "29cc1862ce1ec385bbbfdf0f1cbc1b4b4cc5f3be",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/agent-gui/src/lib/chat/compaction/summaryPrompt.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/agent-gui/e2e/wdio.conf.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/agent-gui/src-tauri/src/commands/app/editors.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/agent-gui/e2e/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/agent-gui/src-tauri/src/services/cua_driver/mod.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/agent-ui/src/lib/settings/roles.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/agent-ui/src/lib/imaging/errors.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/agent-gui/src-tauri/src/commands/config/settings/tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/agent-gui/src-tauri/src/commands/app/diagnostics.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/agent-gateway/web/src/agent-ui-adapters/imagePreview.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/agent-gateway/web/src/lib/adminApi.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "crates/agent-ui/src/components/IconSet.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/agent-gui/e2e/scripts/build-app.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/agent-gui/src-tauri/src/commands/config/settings/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/agent-gui/src-tauri/src/runtime/sandbox.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/agent-gui/src-tauri/src/services/host_bridge/registration.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "crates/agent-gui/src-tauri/src/services/memory/mutations/risk.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/agent-gui/src-tauri/src/services/memory/tests.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "crates/agent-gui/src-tauri/src/services/memory/mutations/risk.rs"
+   ]
+  ],
+  "cobertura": [
+   2032,
+   4066
+  ],
+  "fora": {
+   "traduções": [
+    50,
+    [
+     "crates/agent-ui/src/i18n/index.ts",
+     "crates/agent-ui/src/i18n/translations/toastTranslations.ts",
+     "crates/agent-ui/src/i18n/translations/toolPermissionTranslations.ts"
+    ]
+   ],
+   "testes": [
+    1146,
+    [
+     "crates/agent-gui/test/image-studio/browser/vite.config.ts",
+     "crates/agent-gateway/web/test/live-markdown-caret.test.mjs",
+     "crates/agent-gui/test/chat/live-markdown-caret.test.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    58,
+    [
+     "crates/agent-gui/src-tauri/src/commands/workspace/fs.rs",
+     "crates/agent-gateway/web/src/lib/proto/gen/proto/v2/gateway_pb.ts",
+     "crates/agent-gateway/internal/proto/v2/gateway.pb.go"
+    ]
+   ],
+   "documentação": [
+    219,
+    [
+     "docs/worklog/rolldek-native-original-receipt.json",
+     "docs/testing/pr985/README.md",
+     "docs/plans/2026-10-28-session-sync/evidence/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    559,
+    [
+     "crates/agent-gui/src-tauri/icons/ios/AppIcon-20x20@1x.png",
+     "crates/agent-ui/src/assets/stt/tencent-cloud.ico",
+     "crates/agent-gui/src-tauri/icons/ios/AppIcon-29x29@1x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

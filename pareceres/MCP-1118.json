@@ -1,0 +1,128 @@
+[
+ {
+  "commit": "9f222b3b11b5f23b38e38b1a73ef8260fb984113",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/setup.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "sdk/python/src/kordoc/_client.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bench/hangul-com-pdf.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/form/batch.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sdk/python/src/kordoc/_config.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/collect-lib.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/collect-open-go-kr.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "bench/redact/cases.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/gongmunseo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/serve/worker.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/cli/commands-docs.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/pdf/hayro-pdf.wasm"
+   ]
+  ],
+  "cobertura": [
+   905,
+   2564
+  ],
+  "fora": {
+   "testes": [
+    1435,
+    [
+     "tests/gvisor/assert-gvisor.sh",
+     "tests/gvisor/opt-in.sh",
+     "tests/helpers/serve-clock-preload.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    66,
+    [
+     "rust/hayro-pdf/vendor/hayro-syntax/src/metadata.rs",
+     "rust/hayro-pdf/vendor/hayro-syntax/src/crypto/sha384.rs",
+     "rust/hayro-pdf/vendor/hayro-syntax/src/object/null.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "rust/xml-flat/Cargo.lock",
+     "rust/hayro-pdf/Cargo.lock",
+     "package-lock.json"
+    ]
+   ],
+   "documentação": [
+    138,
+    [
+     "docs/benchmarks.md",
+     "docs/benchmarks-en.md",
+     "docs/benchmarks/hwpforge.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "plugins/chatgpt/kordoc/assets/logo.png",
+     "plugins/kordoc/.claude-plugin/icon.png",
+     "bench/receipt/clean/r04.png"
+    ]
+   ]
+  }
+ }
+]

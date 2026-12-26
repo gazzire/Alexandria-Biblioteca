@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ilyautov/humanizer-ru
-- Licença: 
+- Licença: MIT
 - Estrelas: 709
 - Cópias: 41
 - Atualizado em: 2026-12-22

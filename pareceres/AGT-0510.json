@@ -1,0 +1,168 @@
+[
+ {
+  "commit": "dbce719bf7a6148efbbea6341ce8dabdf8a32633",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "App/memmy-agent/src/integrations/channels/providers/telegram/delivery.ts",
+    27,
+    "const endpoint = <U+0060>https://api.telegram.org/bot${token}/<U+0060>;"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "App/memmy-agent/src/integrations/channels/providers/telegram/delivery.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "App/backend/src/adapters/outbound/skill-writer/hermes/target.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "App/backend/src/services/assist/redact.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "App/shell/desktop/build/MemmyWindowsDataMigration.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "App/backend/src/services/assist/redact.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "App/memmy-agent/src/tools/computer-history/mac/wechat/permission_helper.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_yunxiao_github_sync.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "App/backend/src/adapters/outbound/cloud-client/http-cloud-client.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "App/backend/src/adapters/outbound/cloud-client/http-cloud-client.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "App/frontend/desktop/src/lib/xlsx-layout.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "App/backend/src/adapters/outbound/plugin-runtime/command-adapter.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "App/backend/src/services/assist/safety.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/auto-release-mac.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "App/memmy-agent/src/core/agent-runtime/runner.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "App/backend/src/services/assist/safety.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "App/backend/src/services/assist/redact.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "App/memmy-agent/src/skills/pdf/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "App/memmy-agent/src/tools/computer-history/mac/wechat/capture_keys.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "Memory/src/cli/npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   2136,
+   4840
+  ],
+  "fora": {
+   "testes": [
+    1881,
+    [
+     "App/native-computer-use/lock-screen/tests/test-offline.sh",
+     "App/memmy-agent/tests/tools/computer-history/win/win11-observer-scope.ps1",
+     "App/memmy-agent/tests/tools/computer-history/win/application-icon-shortcuts.ps1"
+    ]
+   ],
+   "traduções": [
+    8,
+    [
+     "App/frontend/desktop/src/i18n/use-translation.ts",
+     "App/frontend/desktop/src/i18n/i18n-provider.tsx",
+     "App/frontend/desktop/src/pages/channels/i18n/im-office-messages.ts"
+    ]
+   ],
+   "documentação": [
+    467,
+    [
+     "docs/components/teach-mode/TeachModeVideo.tsx",
+     "docs/components/teach-mode/TeachModeGuide.tsx",
+     "docs/cn/knowledge/meta.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "Migrations/src/runtime-config-lock.ts",
+     "plugins/office/package-lock.json",
+     "App/memmy-agent/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    227,
+    [
+     "App/shell/desktop/extensions/memmy-browser/background.js",
+     "App/backend/src/services/collab-assist-service.ts",
+     "Knowledge/src/ui/page.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    117,
+    [
+     "App/frontend/desktop/src/assets/agent-logos/opencode.svg",
+     "App/frontend/desktop/src/assets/agent-logos/pi.svg",
+     "App/frontend/desktop/src/assets/model-logos/anthropic.svg"
+    ]
+   ]
+  }
+ }
+]

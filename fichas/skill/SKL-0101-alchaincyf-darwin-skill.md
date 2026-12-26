@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/darwin-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 7424
 - Cópias: 748
 - Atualizado em: 2026-12-23

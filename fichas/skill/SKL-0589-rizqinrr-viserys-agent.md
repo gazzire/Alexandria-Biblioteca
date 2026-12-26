@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rizqinrr/viserys-agent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 565
 - Cópias: 19
 - Atualizado em: 2026-12-15

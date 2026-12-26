@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hanlulong/awesome-ai-for-economists
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 765
 - Cópias: 177
 - Atualizado em: 2026-12-23

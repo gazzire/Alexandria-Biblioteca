@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/milady-ai/milady
-- Licença: 
+- Licença: MIT
 - Estrelas: 353
 - Cópias: 66
 - Atualizado em: 2026-12-04

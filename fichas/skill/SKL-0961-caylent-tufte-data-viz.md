@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/caylent/tufte-data-viz
-- Licença: 
+- Licença: MIT
 - Estrelas: 254
 - Cópias: 10
 - Atualizado em: 2026-12-21

@@ -1,0 +1,98 @@
+[
+ {
+  "commit": "2720274a770a2f660070a8c0644ffaad52756a79",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "datasets/gold/dev/files/adv_d1.txt"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_domain_bench.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/oa-convert/src/archive.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/direction_bench.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/provider/ollama.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "datasets/open/cassettes/03f0bf09db63360b4fd1a0300f8427c82741af4888412385045337d51420f2ab.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/plugins/claude_cli.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/build_gold_extended.py"
+   ]
+  ],
+  "cobertura": [
+   15731,
+   20425
+  ],
+  "fora": {
+   "testes": [
+    1134,
+    [
+     "crates/oa-convert/tests/pdf-gold/build.sh",
+     "crates/oa-convert/tests/pdf-gold/src/quartz-cid.swift",
+     "tests/common/pg_shape.rs"
+    ]
+   ],
+   "documentação": [
+    33,
+    [
+     "docs/agents.md",
+     "docs/assets/how-it-works.sha256",
+     "docs/verifier-bench.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "examples/inventory.csv",
+     "examples/team.csv",
+     "datasets/sample/files/product_catalog.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3505,
+    [
+     "datasets/schema-robustness/cassettes/e66595bb4801a7cc7729a67db0311faed6e6107b721d41b6bcd53ab491b26971.json",
+     "datasets/open/cassettes/e7b611b1506b0e25818d609bb839b1f4d7a1c8c2c07bb4b906777719c3ff8f42.json",
+     "datasets/open/cassettes/5cf88026a4879d9614a7e962db49a3477adb9e16ef90925f8a457b4fb2987eda.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "datasets/sample/files/architecture_diagram.png",
+     "datasets/figures/offline_table.pdf",
+     "datasets/sample/files/highres_board.png"
+    ]
+   ]
+  }
+ }
+]

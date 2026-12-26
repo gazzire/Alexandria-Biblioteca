@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aiworkskills/wechat-article-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 819
 - Cópias: 115
 - Atualizado em: 2026-12-23

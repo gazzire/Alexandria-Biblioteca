@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mankidev/antialgorithm
-- Licença: 
+- Licença: MIT
 - Estrelas: 2177
 - Cópias: 138
 - Atualizado em: 2026-12-23

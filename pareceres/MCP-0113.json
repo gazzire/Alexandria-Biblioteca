@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "071ac7cc9f81ea3c2ccdb5f0d44f7a158a24833f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    154,
+    "- Bypass for genuine false positives: <U+0060>git commit --no-verify<U+0060>."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    334,
+    "**Install:** <U+0060>curl -sSL https://raw.githubusercontent.com/Dicklesworthstone/ultimate_bug_scanner/main/install.sh | bash<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/share_to_github_pages.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/share_to_github_pages.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".beads/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_archive_browser.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/test_endpoints.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_agent_mail/share.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/mcp_agent_mail/cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/share_to_github_pages.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/mcp_agent_mail/templates/mail_inbox.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_security_input_sanitization.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/mcp_agent_mail/http.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/notify-acfs.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp_agent_mail/cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/mcp_agent_mail/viewer_assets/vendor/sql-wasm.wasm"
+   ]
+  ]
+ }
+]

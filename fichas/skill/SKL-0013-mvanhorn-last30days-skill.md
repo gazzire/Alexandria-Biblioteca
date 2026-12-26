@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mvanhorn/last30days-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 86935
 - Cópias: 7746
 - Atualizado em: 2026-12-23

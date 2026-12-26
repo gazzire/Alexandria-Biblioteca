@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Tejashmakwana/motionmaxxing
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2375
 - Cópias: 255
 - Atualizado em: 2026-12-23

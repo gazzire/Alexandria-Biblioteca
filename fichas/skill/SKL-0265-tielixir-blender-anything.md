@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/TiElixir/blender-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 2040
 - Cópias: 157
 - Atualizado em: 2026-12-23

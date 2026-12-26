@@ -1,0 +1,169 @@
+[
+ {
+  "commit": "8faf07666761e44aaa2bad63ed92b26596a6bbb1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "dist/chunks/index-p71v9fjv.js",
+    7,
+    "a /dev device.\",example:\"diskutil eraseDisk APFS Untitled disk4\",intent:\"manual_only\"},{id:\"shred.target\",label:\"shred target\",description:\"Blocks shred against"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "dist/chunks/index-p71v9fjv.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dist/cli.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/setup"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/hosts/self-test.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/babysit"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".agents/setup"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/audit/display.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/gate/analyzer/base.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/core/redaction.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/audit/writer.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/notify-landing-page-release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/gate/harvested-verdicts.jsonl"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/cli.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/gate/harvested-verdicts.jsonl"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "tests/audit/writer.test.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/merge-pr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/assets/how-it-works-dark.svg"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/setup"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dist/amp/cc-safety-net/index.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/babysit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/e2e-live/protection.test.ts"
+   ]
+  ]
+ }
+]

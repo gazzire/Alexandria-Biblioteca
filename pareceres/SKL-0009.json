@@ -424,5 +424,147 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "61a8366a3cb50b2c6c69a0b9570adce324bcce15",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "archify/bin/investigation/snapshot.mjs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "integrations/github-action/lib/github.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/archify-tuning/scripts/collect.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/archify-tuning/scripts/replay.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/windows-path-fixtures.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "archify/bin/visual-check-browser.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "archify/modules/code-analysis/bin/serve.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/archify-tuning/scripts/collect.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "website/src/pages/index.astro"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "archify/bin/investigation/snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "archify/modules/code-analysis/lib/drift-capture.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "website/src/data/source-cases.mjs"
+   ]
+  ],
+  "cobertura": [
+   1253,
+   2599
+  ],
+  "fora": {
+   "testes": [
+    766,
+    [
+     "archify/modules/code-analysis/test/fixtures/jsx-project/package.json",
+     "archify/modules/code-analysis/test/fixtures/py-basic/app/util/__init__.py",
+     "archify/modules/code-analysis/test/fixtures/py-tasks/app/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    36,
+    [
+     "archify/explainer/vendor/pele/diagrams/venn.js",
+     "archify/explainer/vendor/pele/chunks/RVARI57O.js",
+     "archify/explainer/vendor/pele/diagrams/radar.js"
+    ]
+   ],
+   "documentação": [
+    319,
+    [
+     "docs/assets/site-language.js",
+     "docs/specs/explainer/prototypes/build.mjs",
+     "docs/research/2026-10-23-artifact-reader-baseline/capture-baseline.mjs"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "archify/locales/manifest.json",
+     "archify/examples/locales/fr.partial.json",
+     "archify/locales/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    169,
+    [
+     "archify/story/brand.svg",
+     "experiments/v3-mermaid-validation/output-A-stock/1.png",
+     "experiments/v3-mermaid-validation/screenshots/img-08-weo4.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "archify/modules/code-analysis/extract/rust/Cargo.lock",
+     "archify/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    35,
+    [
+     "CHANGELOG.md",
+     "benchmarks/ordinary-model-floor/results/2026-07-26-pi-three-models.json",
+     "benchmarks/ordinary-model-floor/results/2026-07-26-pi-three-models-quality-first.json"
+    ]
+   ]
+  }
  }
 ]

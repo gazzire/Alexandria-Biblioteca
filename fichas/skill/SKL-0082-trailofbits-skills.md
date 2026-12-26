@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/trailofbits/skills
-- Licença: 
+- Licença: CC-BY-SA-4.0
 - Estrelas: 9108
 - Cópias: 810
 - Atualizado em: 2026-12-23

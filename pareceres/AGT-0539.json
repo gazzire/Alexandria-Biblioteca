@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "5cd91c322b7361095954fb3aa4aa30b239d38ea4",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/utils/storage/index.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/ISSUE_TEMPLATE/config.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "frontend/src/components/Modals/NewConnectorModal.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/models/documentProcessor.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/endpoints/system.js"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "dd17b99a6668521174c36537d8e95c0baba70076",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "AGENTS.md",
+    90,
+    "| <U+0060>heard/service.py<U+0060> | macOS LaunchAgent integration. Writes <U+0060>~/Library/LaunchAgents/dev.heard.daemon.plist<U+0060> and runs <U+0060>launch"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md",
+    109,
+    "rm -f ~/Library/Application\\ Support/heard/daemon.sock ~/Library/Application\\ Support/heard/daemon.pid"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "heard/accessibility.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "heard/ui.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/issue-slack.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "heard/providers.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "heard/tts/speechify.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "heard/daemon.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/issue-slack.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "heard/accessibility.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "heard/service.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "heard/templates.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "heard/client.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packaging/heard.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/setup.py"
+   ]
+  ]
+ }
+]

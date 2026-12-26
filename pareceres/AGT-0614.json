@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "6ea1aa47b2ea3a439c224370fe1b4b2bc26ad6d8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "api/quota_manager.py",
+    260,
+    "url = f\"https://api.telegram.org/bot{telegram_bot_token}/sendMessage\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "docker/observer-ollama/observer_ollama/network_helper.py",
+    11,
+    "s.connect(('8.8.8.8', 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "docker/observer-ollama/observer_ollama/network_helper.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "api/quota_manager.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/src/utils/python_system_prompt.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/e2e/demos/media/make_audio.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cloud/supervisord.conf"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cloud/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "websites/landing/public/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/mcp/runner.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/apple_payments.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/gemini_handler.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "app/src/utils/contactInfo.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/messaging.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/e2e/demos/ad_banner.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "app/src/components/StartupDialogs.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "api/payments.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "docker/observer-ollama/test.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "api/marketplace.db"
+   ]
+  ]
+ }
+]

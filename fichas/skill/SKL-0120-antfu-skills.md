@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/antfu/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6171
 - Cópias: 345
 - Atualizado em: 2026-12-23

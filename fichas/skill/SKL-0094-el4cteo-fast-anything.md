@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/EL4CTEO/fast-anything
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 8194
 - Cópias: 660
 - Atualizado em: 2026-12-23

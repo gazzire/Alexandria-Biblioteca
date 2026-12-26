@@ -1,0 +1,265 @@
+[
+ {
+  "commit": "c3414deaf5f02bfa25147385128c1b2316f2a6cf",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "legacy_pi_mono_code/pi-mono/packages/pods/scripts/pod_setup.sh",
+    179,
+    "--extra-index-url https://wheels.vllm.ai/nightly || {"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/e2e/run_all.sh",
+    4983,
+    "perf_evidence_dir_raw = str(os.environ.get(\"PERF_EVIDENCE_DIR\", \"\")).strip()"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/error_hints.rs",
+    828,
+    "let error = Error::tool(\"read\", \"permission denied: /etc/shadow\");"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/extensions/exec_mediation.rs",
+    252,
+    "let bash_rev = lower.contains(\"/dev/tcp/\") && lower.contains(\"bash\");"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/extensions/exec_mediation.rs"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/e2e/run_all.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/extensions/exec_mediation.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/error_hints.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "legacy_pi_mono_code/pi-mono/packages/ai/src/providers/google-gemini-cli.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "legacy_pi_mono_code/pi-mono/packages/pods/scripts/pod_setup.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/subagent/agents.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/pi-agent-rust/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "legacy_pi_mono_code/pi-mono/packages/pods/scripts/pod_setup.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/approval.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".beads/beads.jsonl"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "legacy_pi_mono_code/pi-mono/packages/pods/scripts/pod_setup.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/test_published_extension_rendering.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_published_extension_rendering.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/btw.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/agent_hub/ipc/results/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/perf/run_provider_live_e2e.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "legacy_pi_mono_code/pi-mono/packages/ai/src/providers/amazon-bedrock.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "legacy_pi_mono_code/pi-mono/packages/agent/src/proxy.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "legacy_pi_mono_code/pi-mono/packages/web-ui/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/doom-overlay/doom-engine.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/bash_mediation.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "legacy_pi_mono_code/pi-mono/packages/pods/scripts/pod_setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "legacy_pi_mono_code/pi-mono/packages/web-ui/src/components/MessageEditor.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "legacy_pi_mono_code/pi-mono/packages/web-ui/example/src/custom-messages.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/interactive_ftui/info_commands.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "legacy_pi_mono_code/pi-mono/packages/ai/src/env-api-keys.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/sandbox/index.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check_ubs_staged_delta.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/extensions/exec_mediation.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".beads/.beads.db.schema-migration-20260814T164309.933290Z-95711-0.vacuum-wal-cert"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "legacy_pi_mono_code/pi-mono/package.json"
+   ]
+  ],
+  "cobertura": [
+   1244,
+   22478
+  ],
+  "fora": {
+   "testes": [
+    20384,
+    [
+     "tests/ext_conformance/artifacts/agents-wshobson/cicd-automation/agents/deployment-engineer.md",
+     "tests/ext_conformance/artifacts/plugins-official/hookify/hooks/__init__.py",
+     "tests/ext_conformance/artifacts/npm/agentsbox/dist/pi-extension/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    45,
+    [
+     "vendor/rquickjs-sys/src/lib.rs",
+     "vendor/rquickjs-sys/src/inlines/ptr_64.rs",
+     "vendor/rquickjs-sys/src/inlines/ptr_32_nan_boxing.rs"
+    ]
+   ],
+   "documentação": [
+    563,
+    [
+     "docs/evidence/pr-283/prepare_core_diagnostics.py",
+     "docs/provider_metadata_comprehensive.rs",
+     "docs/evidence/pr-283/recovery-final-independent-format.log"
+    ]
+   ],
+   "passou do limite de leitura": [
+    229,
+    [
+     "src/github.rs",
+     "src/interactive/tree_ui.rs",
+     "src/subagents/execution.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/custom-provider-anthropic/package-lock.json",
+     "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/with-deps/package-lock.json",
+     "legacy_pi_mono_code/pi-mono/packages/coding-agent/examples/extensions/sandbox/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "pi_agent_rust_illustration.webp",
+     "gh_og_share_image.png"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nuwa-skills/awesome-nuwa
-- Licença: 
+- Licença: MIT
 - Estrelas: 557
 - Cópias: 64
 - Atualizado em: 2026-12-23

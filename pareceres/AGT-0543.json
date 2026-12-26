@@ -1,0 +1,185 @@
+[
+ {
+  "commit": "5f683bcdd646514cab8dc3426d420f3c82f966d9",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "deploy/docker-compose.e2e.yml",
+    118,
+    "test: [\"CMD-SHELL\", \"wget -qO/dev/null -T 3 --tries=1 http://127.0.0.1:8080/api/healthz || exit 1\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "deploy/docker-compose.e2e.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/e2e/scripts/k8s-down.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "services/agent-server/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/web/src/components/projects/agents/acp-bridge-setup.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-acp-bridge.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/mcp/src/cli/merge.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/e2e/features/security/login.feature"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/mcp-pr-ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mcp/src/tools/git-tools.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/extension/src/content/api.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "deploy/.env.dev.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/mcp/src/cli/git-source.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/mcp/src/git/workspace.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "services/agent-runner/internal/executor/environment_context.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/web/src/components/projects/environments/environment-connect.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/e2e/scripts/k8s-up.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "services/api/internal/worker/automation_consumer.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/mcp/src/git/workspace.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e-k8s.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/acp-bridge/internal/provider/provider.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "services/agent-runner/internal/executor/provider_cli.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/web/src/components/files/__fixtures__/hostile.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/mcp/package.json"
+   ]
+  ],
+  "cobertura": [
+   1840,
+   3239
+  ],
+  "fora": {
+   "testes": [
+    1112,
+    [
+     "apps/web/src/hooks/use-document-title.test.ts",
+     "apps/web/src/hooks/use-table-paging.test.ts",
+     "apps/web/src/hooks/use-interaction-page-access.test.ts"
+    ]
+   ],
+   "traduções": [
+    159,
+    [
+     "apps/web/src/i18n/index.ts",
+     "apps/web/src/i18n/react-i18next.d.ts",
+     "apps/web/src/i18n/config.ts"
+    ]
+   ],
+   "documentação": [
+    93,
+    [
+     "apps/web/src/routes/_authenticated/projects/$projectId/docs/index.tsx",
+     "services/api/internal/domain/doc/folder_name.go",
+     "apps/web/src/routes/_authenticated/projects/$projectId/docs/$docId.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "apps/web/src/components/files/__fixtures__/hostile.svg",
+     "apps/web/public/provider-logos/openrouter.svg",
+     "apps/web/public/provider-logos/anthropic.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "deploy/helm/paca/Chart.lock",
+     "apps/e2e/bun.lock",
+     "apps/extension/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

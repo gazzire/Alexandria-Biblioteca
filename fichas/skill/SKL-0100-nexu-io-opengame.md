@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nexu-io/opengame
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 7508
 - Cópias: 1133
 - Atualizado em: 2026-12-23

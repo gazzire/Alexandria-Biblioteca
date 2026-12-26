@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/qshanx/docs-governance
-- Licença: 
+- Licença: MIT
 - Estrelas: 285
 - Cópias: 6
 - Atualizado em: 2026-12-23

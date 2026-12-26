@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/santosomar/AI-agents-for-cybersecurity
-- Licença: 
+- Licença: BSD-3-Clause
 - Estrelas: 286
 - Cópias: 110
 - Atualizado em: 2026-12-21

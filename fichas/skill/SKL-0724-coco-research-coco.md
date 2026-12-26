@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/coco-research/coco
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 409
 - Cópias: 30
 - Atualizado em: 2026-12-19

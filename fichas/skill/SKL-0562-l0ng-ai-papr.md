@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/l0ng-ai/papr
-- Licença: 
+- Licença: MIT
 - Estrelas: 620
 - Cópias: 72
 - Atualizado em: 2026-12-22

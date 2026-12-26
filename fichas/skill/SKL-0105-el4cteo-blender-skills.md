@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/EL4CTEO/blender-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 7147
 - Cópias: 630
 - Atualizado em: 2026-12-23

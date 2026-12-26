@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/liustack/modlens
-- Licença: 
+- Licença: MIT
 - Estrelas: 5221
 - Cópias: 170
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/topoteretes/cognee
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 34145
 - Cópias: 3641
 - Atualizado em: 2026-12-23

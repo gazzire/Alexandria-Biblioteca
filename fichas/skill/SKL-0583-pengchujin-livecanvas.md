@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pengchujin/livecanvas
-- Licença: 
+- Licença: MIT
 - Estrelas: 570
 - Cópias: 34
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ForgeCAD/forgecad-public-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 955
 - Cópias: 104
 - Atualizado em: 2026-12-09

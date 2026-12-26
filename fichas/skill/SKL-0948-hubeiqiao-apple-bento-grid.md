@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hubeiqiao/apple-bento-grid
-- Licença: 
+- Licença: MIT
 - Estrelas: 258
 - Cópias: 16
 - Atualizado em: 2026-12-20

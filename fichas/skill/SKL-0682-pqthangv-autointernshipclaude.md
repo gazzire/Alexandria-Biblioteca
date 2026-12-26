@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pqthangv/AutoInternshipClaude
-- Licença: 
+- Licença: MIT
 - Estrelas: 449
 - Cópias: 33
 - Atualizado em: 2026-12-23

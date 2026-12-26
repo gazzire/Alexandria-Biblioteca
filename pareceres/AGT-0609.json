@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "4d887e8378237fd4042ccd268a731059b6b87f20",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/unit/test_highlight_granular.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/support/adversarial_html.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/support/adversarial_html.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "extension/src/lib/security.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/infra/tus.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/domain/local_processor.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/domain/local_processor.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "api/infra/db/sqlite.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "llmwiki"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/real_pages/goldens.json.gz"
+   ]
+  ]
+ }
+]

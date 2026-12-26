@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AgnosticUI/agnosticui
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 839
 - Cópias: 44
 - Atualizado em: 2026-12-21

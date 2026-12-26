@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/StarKnightt/world-taste
-- Licença: 
+- Licença: MIT
 - Estrelas: 458
 - Cópias: 58
 - Atualizado em: 2026-12-23

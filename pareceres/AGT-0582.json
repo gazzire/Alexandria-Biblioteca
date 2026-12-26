@@ -1,0 +1,180 @@
+[
+ {
+  "commit": "a0971e0a101bc28b94aa3ca7f8a4c95b162cbfb7",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "codeexecutor/codeact/guest.py",
+    28,
+    "exec(compile(wrapped, \"<codeact>\", \"exec\"), scope, scope)"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "evolution/gates.go",
+    410,
+    "{\"etc_shadow\", regexp.MustCompile(<U+0060>/etc/shadow<U+0060>)},"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "openclaw/skills/xurl/SKILL.md",
+    54,
+    "curl -fsSL https://raw.githubusercontent.com/xdevplatform/xurl/main/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "openclaw/skills/xurl/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "openclaw/internal/octool/policy.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "evolution/gates.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "openclaw/skills/xurl/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "codeexecutor/codeact/guest.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "openclaw/skills/oracle/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "openclaw/app/app.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/check-current-module-sums.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/knowledge/chunking/samples/sample-edge.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "evolution/gates.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "openclaw/skills/gh-issues/SKILL.md"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "examples/sandboxcodeexecution/network_policy_scenarios.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "openclaw/skills/nano-banana-pro/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/a2ui/client/client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/update-star-history.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugin/guardrail/approval/review/message.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "openclaw/internal/octool/policy.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "storage/s3/options.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/graph/oneshotoverride/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/skill/skills/ocr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/claudecode/agent.go"
+   ]
+  ],
+  "cobertura": [
+   2854,
+   4860
+  ],
+  "fora": {
+   "documentação": [
+    339,
+    [
+     "docs/mkdocs/zh/blog/skill.md",
+     "docs/mkdocs/en/blog/skill.md",
+     "docs/mkdocs/zh/skill.md"
+    ]
+   ],
+   "testes": [
+    1452,
+    [
+     "test/openairesponses/doc.go",
+     "codeexecutor/codeact/compatibility_test.go",
+     "tool/dynamicworkflow/compatibility_test.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "examples/knowledge/chunking/samples/sample.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    200,
+    [
+     "examples/evaluation/promptiter/tooldesc/README.md",
+     "examples/go.mod",
+     "examples/evaluation/langfuse/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "examples/knowledge/exampledata/dir/transformer.pdf",
+     ".resource/images/examples/agui-copilotkit-react.png",
+     ".resource/images/examples/agui-copilotkit.png"
+    ]
+   ]
+  }
+ }
+]

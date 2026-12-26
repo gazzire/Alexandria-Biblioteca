@@ -1,0 +1,210 @@
+[
+ {
+  "commit": "e7581846de48f4ff2115d0a0b046841d55588bbf",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/agent-host/plugin-runtime/closed-places.ts",
+    61,
+    "'/etc/shadow',"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/terminal-host/pty-loader.ts",
+    122,
+    "const spawned = pty.spawn(file, args, options)"
+   ],
+   [
+    "Envio de dado para fora",
+    "tools/daemon/install.sh",
+    133,
+    "wget -q -T 15 --tries=1 -O \"$2\" \"$1\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/terminal-host/pty-loader.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "tools/daemon/install.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/agent-host/plugin-runtime/closed-places.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/agent-host/plugin-runtime/closed-places.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/agent-host/acp/agy-clean.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/plugin-api/sample-native/build.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tools/daemon/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/main/ssh-key-file.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/agent-host/pi/permissions.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent-host/acp/v2/terminals.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/plugin-api/sample-channel/sh.kettu/main.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/renderer/src/components/agents/marks/hermes.tsx"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "native/bridge/build.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/agent-host/autofix/prompt.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/agent-host/plugin-runtime/closed-places.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/shared/theme-components/reference.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/agent-host/plugin-runtime/tool-arguments.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/main/browser/signins/reader.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/agent-host/ssh/local-keys.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/agent-host/posix-toolchain-path.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "src/renderer/src/features/files/virtual-rows.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/agent-host/agents/antigravity.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/agent-host/acp/agy-access.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4409,
+   8375
+  ],
+  "fora": {
+   "testes": [
+    1812,
+    [
+     "src/agent-host/agents/devin.test.ts",
+     "src/agent-host/commands/service.test.ts",
+     "src/shared/artifact-dock-fit.test.ts"
+    ]
+   ],
+   "traduções": [
+    78,
+    [
+     "src/shared/locales/zh-CN/settings.json",
+     "src/shared/locales/en/settings.json",
+     "src/shared/locales/en/app.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "src/renderer/src/stores/web-lock.ts",
+     "src/renderer/src/features/artifacts/held-lock.ts",
+     "src/main/remote-desktop/screen-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1854,
+    [
+     "tools/build/third-party-notices.ts",
+     "src/daemon/host-pool.ts",
+     "src/renderer/src/features/sidebar/card-outputs.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    189,
+    [
+     "src/shared/theme-fixtures/frosted-glass/assets/tray-icon.png",
+     "src/shared/theme-fixtures/retro-terminal/assets/scanlines.svg",
+     "src/shared/theme-fixtures/retro-terminal/assets/icons/folder.svg"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/plugin-api/README.md",
+     "docs/plugin-api/listening.md",
+     "docs/plugin-api/background.md"
+    ]
+   ]
+  }
+ }
+]

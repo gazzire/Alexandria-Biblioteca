@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/karanb192/itr-wala
-- Licença: 
+- Licença: MIT
 - Estrelas: 899
 - Cópias: 134
 - Atualizado em: 2026-12-22

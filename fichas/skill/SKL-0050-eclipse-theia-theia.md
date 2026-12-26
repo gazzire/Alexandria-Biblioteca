@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/eclipse-theia/theia
-- Licença: 
+- Licença: EPL-2.0
 - Estrelas: 21852
 - Cópias: 2973
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/0xsline/OpenChatCut
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 3747
 - Cópias: 579
 - Atualizado em: 2026-12-23

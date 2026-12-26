@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "fe7077463c06e6d1572bb6c13d1b00525a4ff28e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/capture-environment/SKILL.md",
+    4,
+    "argument-hint: \"[project-dir] [--docker] [--no-verify] (project-dir defaults to repo root)\""
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/new-diagram/SKILL.md",
+    115,
+    "rm -f *.aux *.log *.out *.synctex.gz"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/new-diagram/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/file-issue.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/hook-battery.sh"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/capture-environment/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/hooks/claim-reconcile.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/respond-to-eval/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "guide/workflow-guide.qmd"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/portability/test_gitout.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/dirty-tree-guard.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/disclosure-check/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/adjudicate-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/file-issue.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/hook-battery.sh"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: frase de proibição ou bloqueio)",
+    "scripts/hook-battery.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/hooks/issue-guard.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/beamer-translator.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/hooks/dirty-tree-guard.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/scripts/statusline.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/portability/test_gitout.py"
+   ]
+  ]
+ }
+]

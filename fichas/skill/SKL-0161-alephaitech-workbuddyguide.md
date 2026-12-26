@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AlephAITech/WorkBuddyGuide
-- Licença: 
+- Licença: MIT
 - Estrelas: 4043
 - Cópias: 580
 - Atualizado em: 2026-12-23

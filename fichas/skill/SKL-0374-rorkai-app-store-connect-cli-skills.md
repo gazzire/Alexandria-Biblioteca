@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rorkai/app-store-connect-cli-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1200
 - Cópias: 74
 - Atualizado em: 2026-12-22

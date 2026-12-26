@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JourniOne-ai/JourniOne-Planning-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1216
 - Cópias: 175
 - Atualizado em: 2026-12-23

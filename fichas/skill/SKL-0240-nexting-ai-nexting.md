@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Nexting-ai/nexting
-- Licença: 
+- Licença: MIT
 - Estrelas: 2322
 - Cópias: 360
 - Atualizado em: 2026-12-23

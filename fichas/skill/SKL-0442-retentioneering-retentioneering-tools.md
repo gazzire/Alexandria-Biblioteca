@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/retentioneering/retentioneering-tools
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 955
 - Cópias: 142
 - Atualizado em: 2026-12-18

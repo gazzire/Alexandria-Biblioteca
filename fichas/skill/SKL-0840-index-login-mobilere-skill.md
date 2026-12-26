@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/index-login/MobileRE-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 318
 - Cópias: 85
 - Atualizado em: 2026-12-23

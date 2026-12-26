@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "6c16ad360c6b687d206547a10c6bea9328459173",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/src/core/device_sync/manifest.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src-tauri/src/core/device_sync/errors.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/src/core/tests/system_scheduler.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install-cli.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-cli.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/install-cli.Tests.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/src/cli/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/releases/v1.1.0/prototypes/skills-hub.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-desktop.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src-tauri/src/core/system_scheduler.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/manage-skills-hub/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/src/core/device_sync/manifest.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

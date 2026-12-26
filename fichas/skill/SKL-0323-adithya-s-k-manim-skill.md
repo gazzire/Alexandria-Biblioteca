@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/adithya-s-k/manim_skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1466
 - Cópias: 119
 - Atualizado em: 2026-12-23

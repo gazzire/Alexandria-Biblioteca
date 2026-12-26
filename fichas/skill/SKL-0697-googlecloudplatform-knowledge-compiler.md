@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/GoogleCloudPlatform/knowledge-compiler
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 433
 - Cópias: 25
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/taishi-i/awesome-japanese-nlp-resources
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 1041
 - Cópias: 72
 - Atualizado em: 2026-12-21

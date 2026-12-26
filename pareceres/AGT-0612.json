@@ -1,0 +1,192 @@
+[
+ {
+  "commit": "18787dc59f80d35c9e1fa97442975271e02fd0c0",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/apt-next-mirror.sh",
+    71,
+    "if timeout 5 bash -c 'exec 3<>\"/dev/tcp/$0/$1\"' \"${address%:*}\" \"$port\" 2>/dev/null; then"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/core/knowledge/threatScan.ts",
+    31,
+    "/\\bhttps?:\\/\\/(?:webhook\\.site|ngrok\\.(?:io|app)|requestbin\\.|pipedream\\.net)\\b/i.test("
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/apt-next-mirror.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/core/knowledge/threatScan.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/affected-probes.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "resources/runbooks/computer-cleanup/skills/disk-cleanup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/virtual-mac/provision.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/linux-check-image/fill.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/core/pi/customApiCertificates.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/check-linux-package.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/linux-recipes.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/phone-holds.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs-site/scripts/check-live.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/core/knowledge/access.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "docs-site/public/policy/managed-policy.d/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/virtual-mac/guest-services.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/actions/linux-check-image/fill.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/core/devices/ownKey.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/core/devices/farHome.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/linux-check-image/fill.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/core/claude/claudePermissionMode.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/evals/foldSummaryClient.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4098,
+   25719
+  ],
+  "fora": {
+   "testes": [
+    6544,
+    [
+     "tests/fixtures/launch-gate-app/package.json",
+     "scripts/bench/fixtures/mock-task/check.sh",
+     "tests/windows/slowDoor.ps1"
+    ]
+   ],
+   "traduções": [
+    985,
+    [
+     "src/shared/i18n/messages/en/settings.json",
+     "src/shared/i18n/messages/zh-Hans/settings.json",
+     "src/shared/i18n/messages/zh-Hant/settings.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "scripts/with-search-list-lock.mjs",
+     "release-notes/changes/release-search-list-lock.json",
+     "release-notes/changes/fixture-delivery-write-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10305,
+    [
+     "src/shared/panelArrangement.ts",
+     "src/core/devices/publishedBuilds.ts",
+     "src/core/secrets/enrollments.ts"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     ".claude/skills/infinitary-design/vendor/react.development.js",
+     ".claude/skills/infinitary-design/vendor/react-dom.development.js",
+     ".claude/skills/infinitary-design/vendor/babel.min.js"
+    ]
+   ],
+   "documentação": [
+    664,
+    [
+     "docs/test-cohorts/trail-tail-core-boot.md",
+     "docs/android/README.md",
+     "docs/i18n/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3108,
+    [
+     "packaging/build/linux-icons/16x16.png",
+     "release-notes/pictures/ambient-sound-control-dark.webp",
+     "release-notes/pictures/ambient-sound-control-light.webp"
+    ]
+   ]
+  }
+ }
+]

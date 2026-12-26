@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "0c3bfa108fbd1eb096756d7e863c85240aec08fa",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/harness/hooks/fast.mjs",
+    34,
+    "// The secrets policies also act on a folder above the keys (<U+0060>rm -rf $HOME<U+0060>, <U+0060>grep -r . /c/Users/me<U+0060>, <U+0060>cd ../.. && cp"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/harness/hooks/fast.mjs"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    ".claude/skills/embedded-captions/CATALOG.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/skills/hyperframes-cli/references/lambda.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/anime-cel/template/render.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/harness/hooks/fast.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/HARNESS.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".claude/harness/test/shell.test.mts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".claude/skills/video-clone/scripts/tests/test_score.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/media-use/audio/references/tts.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/media-use/audio/scripts/lib/gemini-auth_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/hyperframes-creative/scripts/contrast-report.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/media-use/audio/scripts/lib/gemini-tts.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/harness/lib/video.mts"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/embedded-captions/themes/README.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/embedded-captions/modes/cinematic/cinematic-cream/template.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/hyperframes-cli/references/lambda.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/media-use/audio/scripts/lib/gemini-auth.test.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/harness/lib/shell.mts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    ".claude/skills/crayon-storybook/template/package.json"
+   ]
+  ]
+ }
+]

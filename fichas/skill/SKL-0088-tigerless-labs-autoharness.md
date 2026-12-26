@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tigerless-labs/autoharness
-- Licença: 
+- Licença: MIT
 - Estrelas: 8758
 - Cópias: 610
 - Atualizado em: 2026-12-23

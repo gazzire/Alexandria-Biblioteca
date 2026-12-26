@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LC044/TrailSnap
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 982
 - Cópias: 126
 - Atualizado em: 2026-12-23

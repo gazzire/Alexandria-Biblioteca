@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aicodedecode/awesome-muse-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 664
 - Cópias: 113
 - Atualizado em: 2026-12-23

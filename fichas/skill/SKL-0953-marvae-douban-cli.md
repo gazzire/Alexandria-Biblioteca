@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Marvae/douban-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 257
 - Cópias: 12
 - Atualizado em: 2026-12-22

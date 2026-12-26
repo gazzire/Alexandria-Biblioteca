@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sleekdotdesign/agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 609
 - Cópias: 54
 - Atualizado em: 2026-12-19

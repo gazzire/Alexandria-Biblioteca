@@ -1,0 +1,314 @@
+[
+ {
+  "commit": "7188f65d3be2d6f77565d4c33f6f71ece85b3602",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/0verse/src/zeroverse/taint.py",
+    51,
+    "code = compile(tree, \"<par_slice>\", \"eval\")"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/cli/src/utils/install-origin.ts",
+    113,
+    "if ((probe.platform ?? process.platform) === \"win32\") return { kind: \"binary\", managed: false, instruction: <U+0060>Install Node.js 24 and run \\<U+0060>npm inst"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/engine/scripts/sandbox-linux-check.mjs",
+    39,
+    "const net = script(\"f.sh\", <U+0060>/usr/bin/wget -q -T 3 -O - http://127.0.0.1:${port}/ && echo NET-OK || echo net-blocked<U+0060>);"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/engine/src/agentconfig/launchers.ts",
+    59,
+    "if (word.startsWith(\"-\")) { if ([\"--python\", \"-p\", \"--with\", \"--index\", \"--index-url\", \"-i\", \"--extra-index-url\"].includes(word)) i++; continue; }"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "packages/engine/src/hooks/protected-paths.ts",
+    249,
+    "// <U+0060>rm -rf ~/.0<U+0060> style: the state directory itself, only for verbs that destroy or rewrite."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "packages/engine/src/hooks/protected-paths.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/engine/scripts/sandbox-linux-check.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/engine/src/redteam/catalog/audit-cases.ts"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/cli/src/utils/install-origin.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/cli/src/commands/sentinels-bitbucket.ts"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/0verse/src/zeroverse/taint.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/cli/src/commands/db.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/engine/src/agentconfig/launchers.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/0verse/src/zeroverse/llm/codex_llm.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/engine/src/agent/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install-e2e.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/engine/src/agentconfig/launchers.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "enterprise/src/saml/xml-guard.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/cli/src/commands/eval.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "enterprise/test-vectors/e2e-test-key.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/engine/src/agent/finding-validator.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/engine/src/redteam/catalog/audit-cases.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/inspect/test_inspect_example.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "enterprise/src/framework-packs.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "enterprise/src/siem/connectors.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/0verse/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/agents/_shared/harness.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/cli/src/commands/db.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/cli/src/web/pr-review.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "examples/mcp-streamable-http/server.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/cli/src/commands/worker.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/cli/src/commands/redteam-targets-bedrock.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/engine/src/redteam/targets/bedrock-agent.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/mcp-streamable-http/server.mjs"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "packages/web/src/console/panel/views/finding-actions.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/engine/src/agent/destructive-classifier.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/bench-redteam-lift-lib.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "packages/cli/src/bitbucket/client.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/cli/src/web/signed-webhook.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "packages/engine/src/plugins/extensions/mcp/core/definitions.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/engine/src/redteam/tactics/data.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/mcp-streamable-http/server.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/0verse/benchmarks/groundtruth/sources/cve_2012_0809_sudofmt.c"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/0verse/scripts/browser/replay-candidate.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/engine/src/redteam/catalog/audit-cases.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/engine/src/agentconfig/rules.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/engine/src/agent/tool-health.ts"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "packages/engine/src/sbom/cyclonedx.ts"
+   ]
+  ],
+  "cobertura": [
+   2715,
+   5354
+  ],
+  "fora": {
+   "documentação": [
+    231,
+    [
+     "docs/package.json",
+     "docs/src/content/docs/agents.md",
+     "docs/src/env.d.ts"
+    ]
+   ],
+   "testes": [
+    1821,
+    [
+     "packages/cli/src/commands/redteam-trace-ledger.test.ts",
+     "packages/cli/src/commands/feedback.test.ts",
+     "packages/cli/src/commands/findings-filter-values.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    38,
+    [
+     "packages/engine/src/plugins/extensions/adapters/state-lock.ts",
+     "packages/engine/src/storage/stale-lock.ts",
+     "scripts/bench/redteam-lift/results/2026-12-22-hosted/attempts.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    540,
+    [
+     "packages/engine/src/redteam/prompt-eval/assertions/validate.ts",
+     "packages/web/src/redteam/run-page.tsx",
+     "packages/engine/src/inventory/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "packages/web/src/assets/brands/openrouter-cloud.svg",
+     "packages/web/src/assets/brands/openrouter-ink.svg",
+     "packages/web/public/favicon.svg"
+    ]
+   ]
+  }
+ }
+]

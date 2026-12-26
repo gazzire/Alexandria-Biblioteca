@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kyy-logs/code-review-gate-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 530
 - Cópias: 13
 - Atualizado em: 2026-12-21

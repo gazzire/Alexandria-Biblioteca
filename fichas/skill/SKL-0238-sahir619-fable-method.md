@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Sahir619/fable-method
-- Licença: 
+- Licença: MIT
 - Estrelas: 2334
 - Cópias: 323
 - Atualizado em: 2026-12-20

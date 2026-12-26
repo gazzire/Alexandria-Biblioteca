@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kwalus/Canopy
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 306
 - Cópias: 26
 - Atualizado em: 2026-12-11

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OpenRaiser/NanoResearch
-- Licença: 
+- Licença: MIT
 - Estrelas: 1283
 - Cópias: 93
 - Atualizado em: 2026-12-21

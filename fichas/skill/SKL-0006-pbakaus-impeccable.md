@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pbakaus/impeccable
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 129929
 - Cópias: 7954
 - Atualizado em: 2026-12-23

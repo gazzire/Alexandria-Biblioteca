@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "3fdde696df81512db43c0b3696a7c2d3917ab24a",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deploy/computer-lib.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/export/sbom.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/bridge/cc-bridge/src/codex-daemon-transport.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/bridge/cc-bridge/src/cc-subagent-entry-authority.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/src/crypto-platform.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/src/app.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".github/export/EXPORT.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/export/export-gate.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/bridge/cc-bridge/src/scheduler-runners/os-sandbox/types.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/computer-lib.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/ios/CCDisplay/CCDisplaySupport.swift"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/bridge/cc-bridge/src/scheduler-runners/cli-runner.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/bridge/cc-bridge/src/e2e/keychain-identity.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/bridge/cc-bridge/src/scheduler-runners/os-sandbox/types.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/bridge/cc-bridge/src/bridge.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/bridge/cc-bridge/src/engine/claude-adapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/bridge/cc-bridge/src/bridge.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "hardware-opensource/enclosure/current-version/base.stl"
+   ]
+  ],
+  "cobertura": [
+   1151,
+   1593
+  ],
+  "fora": {
+   "testes": [
+    311,
+    [
+     "packages/bridge/cc-bridge/test/helpers/keychain-test-seam.test-impl.ts",
+     "devices/scripts/check-public-boundary.test.mjs",
+     "devices/scripts/simulator-contract.test.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "packages/bridge/cc-bridge/src/codex-file-cache-lock.ts",
+     "packages/bridge/desktop-bridge/src/platform/user-lock.ts",
+     "packages/connect/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    74,
+    [
+     "apps/ios/Lite/Assets.xcassets/AgentOpenCodeMark.imageset/opencode.svg",
+     "apps/ios/Lite/Assets.xcassets/AgentPiMark.imageset/pi.svg",
+     "apps/ios/Lite/Assets.xcassets/AgentAntigravityMark.imageset/antigravity.svg"
+    ]
+   ],
+   "documentação": [
+    46,
+    [
+     "devices/docs/availability.json",
+     "devices/docs/troubleshooting.md",
+     "devices/docs/compatibility-tunnel.md"
+    ]
+   ]
+  }
+ }
+]

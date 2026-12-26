@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/github/awesome-copilot
-- Licença: 
+- Licença: MIT
 - Estrelas: 42376
 - Cópias: 5631
 - Atualizado em: 2026-12-23

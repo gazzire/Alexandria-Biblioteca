@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/huashu-motion
-- Licença: 
+- Licença: MIT
 - Estrelas: 3832
 - Cópias: 400
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/foryourhealth111-pixel/Vibe-Skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3885
 - Cópias: 348
 - Atualizado em: 2026-12-22

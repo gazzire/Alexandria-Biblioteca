@@ -572,5 +572,189 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "99807607b652a36197568751315ed14405b5c9d4",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    98,
+    "- <U+0060>git reset --hard<U+0060>, <U+0060>git checkout .<U+0060>, <U+0060>git clean -fd<U+0060>, <U+0060>git stash<U+0060>, <U+0060>git add -A<U+0060>, <U+006"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/coding-agent/src/core/mcp-config-schema.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/coding-agent/src/extensions/mcp/cli.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/roam/src/api/v1/testing/chromium-path.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/roam-mac/AppTests/Support/PackagedApp.swift"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/roam-windows/Package/contents.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/roam/plugins/ssh/managed-key.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/roam/src/config/places.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/codemode/examples/cloudflare/agent/src/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".pi/extensions/import-repro.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/roam-mac/PiKit/Sources/Page/PageSignIn.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/roam/bench/codemode.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/env/daemon/src/agent/service.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/roam-mac/scripts/nightly-daemons.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/roam/plugins/ssh/messages.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/roam/plugins/ssh/address-fields.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/roam/plugins/ssh/contract.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/roam/plugins/sign-in/contract.server.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "apps/roam/src/things/people.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/env/daemon/src/http/testdata/ca.der"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3653,
+   9297
+  ],
+  "fora": {
+   "testes": [
+    4274,
+    [
+     "packages/chord/test/examples/50-plugin-imports/plugins/notes/package.json",
+     "packages/chord/test/examples/50-plugin-imports/plugins/peek/package.json",
+     "packages/chord/test/examples/50-plugin-imports/plugins/search/package.json"
+    ]
+   ],
+   "traduções": [
+    317,
+    [
+     "apps/roam/plugins/translations/plugin.json",
+     "apps/roam/plugins/translations/catalogs/es/preferences.ts",
+     "apps/roam/plugins/translations/catalogs/fr/preferences.ts"
+    ]
+   ],
+   "documentação": [
+    261,
+    [
+     "apps/roam/docs/recipes/rc-team/plugin.json",
+     "apps/roam/docs/recipes/rc-gauge/plugin.json",
+     "apps/roam/docs/recipes/rc-counter/plugin.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "apps/roam/plugins/radius/account-lock.ts",
+     "apps/roam/src/npm-lock.ts",
+     "apps/roam/scripts/release-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    6,
+    [
+     "packages/coding-agent/src/core/export-html/vendor/marked-cjk-friendly.min.js",
+     "packages/coding-agent/src/core/export-html/vendor/marked.min.js",
+     "packages/coding-agent/src/core/export-html/vendor/highlight.min.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    661,
+    [
+     "packages/coding-agent/src/config.ts",
+     "apps/roam/plugins/harness/agent-tools.ts",
+     "packages/chord/src/host/reference-source.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    114,
+    [
+     "apps/roam-mac/App/AppIcon.icon/Assets/pi-logo.svg",
+     "apps/roam-mac/App/AppIconDev.icon/Assets/pi-logo.svg",
+     "apps/roam-windows/Package/Assets/dev/Square44x44Logo.targetsize-16.png"
+    ]
+   ]
+  }
  }
 ]

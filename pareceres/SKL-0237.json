@@ -1,0 +1,108 @@
+[
+ {
+  "commit": "040662ff72f200fb3bedee779bc237c32a90052f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/cli/preparation-commands.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/operator-state/paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/compiler/confined-wiki-read.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/capability-providers/authority/credentials.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/evidence-benchmark/live-model.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/llmwiki-core/tsup.config.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/preparations/service-show.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/local-workflows/projection.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/ci/hang-snapshot.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/providers/claude-agent.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1726,
+   4180
+  ],
+  "fora": {
+   "testes": [
+    2378,
+    [
+     "test/fixtures/template-registry/package.json",
+     "test/commands/project-export-no-replace.test.ts",
+     "test/commands/ingest-text.test.ts"
+    ]
+   ],
+   "documentação": [
+    66,
+    [
+     "docs/AGENTS.md",
+     "docs/CLAUDE.md",
+     "docs/snippets/ProfileExplorer.jsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "src/workflows/with-lock.ts",
+     "src/profile/templates/taps/operator-lock.ts",
+     "src/operation-bundles/with-mutation-lock.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "src/viewer/assets/llmwiki-logo-64.png"
+    ]
+   ]
+  }
+ }
+]

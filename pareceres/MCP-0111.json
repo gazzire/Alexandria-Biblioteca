@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "78ea0528af46581b89f97d3af6ca182f41baa6eb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "telegram_mcp/install_guard.py",
+    182,
+    "'pip install \"git+https://github.com/chigwell/telegram-mcp.git\"'"
+   ],
+   [
+    "Envio de dado para fora",
+    "telegram_mcp/tools/media.py",
+    1818,
+    "<U+0060>curl --fail -T ./report.pdf \"<url>\"<U+0060>, then pass file_path to send_file,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "telegram_mcp/tools/media.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "telegram_mcp/install_guard.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "telegram_mcp/runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "telegram_mcp/media_links.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_media_info_untrusted.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/test_link_urls_sanitized.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_file_path_security.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "telegram_mcp/event_webhooks.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "telegram_mcp/transcription.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build_docs.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "telegram_mcp/runtime.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_message_events.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_get_chatlist_invite.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "telegram_mcp/runtime.py"
+   ]
+  ]
+ }
+]

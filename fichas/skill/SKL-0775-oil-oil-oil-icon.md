@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oil-oil/oil-icon
-- Licença: 
+- Licença: MIT
 - Estrelas: 364
 - Cópias: 31
 - Atualizado em: 2026-12-23

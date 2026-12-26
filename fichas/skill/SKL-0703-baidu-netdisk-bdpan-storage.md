@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/baidu-netdisk/bdpan-storage
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 425
 - Cópias: 25
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Dpro-at/Tel-Agent
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1111
 - Cópias: 237
 - Atualizado em: 2026-12-22

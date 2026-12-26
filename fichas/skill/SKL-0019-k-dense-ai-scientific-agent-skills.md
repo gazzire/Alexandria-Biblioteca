@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/K-Dense-AI/scientific-agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 61461
 - Cópias: 5355
 - Atualizado em: 2026-12-23

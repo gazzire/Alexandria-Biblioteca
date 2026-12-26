@@ -1,0 +1,50 @@
+[
+ {
+  "commit": "c5ea945ff34dccf0f28c278bda98c8d55d62a5f9",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/common.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "city2graph/transportation.py"
+   ]
+  ],
+  "cobertura": [
+   69,
+   252
+  ],
+  "fora": {
+   "testes": [
+    40,
+    [
+     "tests/docs/__init__.py",
+     "tests/benchmarks/__init__.py",
+     "tests/city2graph/__init__.py"
+    ]
+   ],
+   "documentação": [
+    142,
+    [
+     "docs/javascripts/mathjax.js",
+     "docs/javascripts/readthedocs.js",
+     "docs/hooks.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

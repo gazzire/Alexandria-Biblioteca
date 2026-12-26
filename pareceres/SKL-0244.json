@@ -1,0 +1,148 @@
+[
+ {
+  "commit": "29dab5bb0c0b055d7906fdbcfe457d7db206547e",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/windows-tests.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".codex/rules/od-harness.rules"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/e2e/windows.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/desktop-candidate.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/desktop-preview.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/client.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "web/src/components/interactive/PlayableDecisionOverlay.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/skills/store.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "REVIEW.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/prism_dev_warp.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "server/skills/store.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "server/agents/pi-tools.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/precommit.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/build/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1386,
+   2359
+  ],
+  "fora": {
+   "testes": [
+    550,
+    [
+     "tests/agents/adapter-startup.test.ts",
+     "tests/agents/loopback.ts",
+     "tests/agents/turn-language.test.ts"
+    ]
+   ],
+   "traduções": [
+    49,
+    [
+     "web/src/i18n/editor-save.ts",
+     "web/src/i18n/home-files.ts",
+     "web/src/i18n/telemetry.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "server/providers/config-lock.ts",
+     "server/projects/project-file-lock.ts",
+     "server/projects/library-lock.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    187,
+    [
+     "web/src/assets/brands/models/elevenlabs.svg",
+     "web/src/assets/brands/vercel.svg",
+     "web/src/assets/brands/models/suno.svg"
+    ]
+   ],
+   "documentação": [
+    178,
+    [
+     "docs/assets/readme/badges/opendesign-go.svg",
+     "docs/assets/readme/badges/node.svg",
+     "docs/assets/readme/models/elevenlabs.svg"
+    ]
+   ]
+  }
+ }
+]

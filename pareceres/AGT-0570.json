@@ -1,0 +1,178 @@
+[
+ {
+  "commit": "5947c7b06f992ce10b19f5f03375ec7a5c508e4f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/carrier-inpost/src/modules/carrier_inpost/webhook-guide.ts",
+    21,
+    "tunnelCommand: 'ngrok http 3000',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/carrier-inpost/src/modules/carrier_inpost/webhook-guide.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/enterprise-backup-storage-ssh/scripts/run-ssh-docker-qa.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".ai/skills/om-auto-upgrade-0.8.0-to-0.9.0/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".ai/skills/om-prepare-test-env/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/publish-packages.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".ai/skills/om-create-opencode-agent"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/starter/platform/start.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/ui/figma/empty-state-illustration.figma.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/storage-s3/src/modules/storage_s3/integration.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".ai/qa/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cache-provider-ignite/src/layout.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".ai/skills/codex/backend-ui-design/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/design/scripts/jest-global-setup.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/ai-assistant/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/create-app/agentic/claude-code/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/enterprise-backup-storage-ssh/scripts/run-ssh-docker-qa.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".ai/skills/om-auto-upgrade-0.10.0-to-0.11.0/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "docker/opencode/agents/deals_activity_scan.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   8562,
+   33166
+  ],
+  "fora": {
+   "traduções": [
+    672,
+    [
+     "packages/core/src/modules/translations/commands/index.ts",
+     "packages/core/src/modules/translations/commands/translations.ts",
+     "packages/core/src/modules/translations/lib/locale.ts"
+    ]
+   ],
+   "testes": [
+    12548,
+    [
+     "packages/queue/fixtures/partner-driver/package.json",
+     "packages/cache/fixtures/cache-provider-fixture/package.json",
+     "scripts/__tests__/fixtures/legacy-prepare-scope.sh"
+    ]
+   ],
+   "documentação": [
+    651,
+    [
+     "apps/docs/Dockerfile",
+     "apps/docs/package.json",
+     "apps/docs/types/docusaurus.d.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "packages/enterprise/src/modules/security/lib/mfa-verification-lock.ts",
+     "packages/cache-provider-jsonfile/src/file-lock.ts",
+     "packages/cli/src/lib/server-start-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10435,
+    [
+     "packages/ui/src/backend/dashboard/analyticsCatalog.ts",
+     "packages/shared/src/lib/crud/form-sections/field-rules.ts",
+     "packages/core/src/modules/warranty_claims/lib/replacementOrderUndo.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    283,
+    [
+     "apps/mercato/public/vercel.svg",
+     "packages/core/src/modules/design_system/gallery/assets/crypto-status-pending.svg",
+     "packages/core/src/modules/design_system/gallery/assets/crypto-menu.svg"
+    ]
+   ]
+  }
+ }
+]

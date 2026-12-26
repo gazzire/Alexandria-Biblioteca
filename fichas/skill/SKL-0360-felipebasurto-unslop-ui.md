@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/felipebasurto/unslop-ui
-- Licença: 
+- Licença: MIT
 - Estrelas: 1276
 - Cópias: 30
 - Atualizado em: 2026-12-23

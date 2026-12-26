@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "e7b6b03eab2c4c4ece7ac312a198449f395891dd",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/proxy/query.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "E2E.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/proxy/chatgpt/migrate/layout.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "E2E.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/e2e-boot-identity.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/e2e-thinking-display-interactive-driver.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/main.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/e2e-admin-cookie-login.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/build.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/src/migration.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "apps/desktop/src/detect.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/proxy/adapters/detect.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/proxy/tokenRefresh.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/proxy/oauthUsage.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/proxy/chatgpt/migrate/migrate.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/e2e-claude-code-captions-interactive-driver.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/e2e-claude-code-captions-interactive-driver.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/proxy/transforms/registry.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   823,
+   2579
+  ],
+  "fora": {
+   "documentação": [
+    1103,
+    [
+     "docs/maintenance/evidence/backlog-20261018/1410-live-heap/fixture-generator-runtime/package.json",
+     "docs/maintenance/evidence/1342-nix-runtime-20261012/runtime-launcher.sh",
+     "docs/maintenance/evidence/backlog-20261018/1399-correction/offline-sdk-commands.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "scripts/e2e-abandoned-turn-lock.sh",
+     "scripts/e2e-torn-turn-lock.sh",
+     "flake.lock"
+    ]
+   ],
+   "testes": [
+    633,
+    [
+     "src/__tests__/fixtures/bookkeeping-migrate.ts",
+     "src/__tests__/fixtures/bookkeeping-cli-cycles.ts",
+     "src/__tests__/fixtures/bookkeeping-bootstrap.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "assets/trayTemplate.png",
+     "assets/logo.svg",
+     "assets/icon.svg"
+    ]
+   ]
+  }
+ }
+]

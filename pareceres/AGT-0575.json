@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "d3889f51cf03da23b550f94cbd8d05276398c84e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scenario/mcp/sandbox.py",
+    96,
+    "compile(code, \"<scenario-mcp>\", \"exec\"), namespace"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scenario/mcp/sandbox.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scenario/blender/mcp_service.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-changelog.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_asset_organization.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/fuzz/fuzz_upload_policy.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scenario/blender/mcp_service.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_network_guard.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/blender/test_composer.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scenario/core/scene/model_references.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/blender/test_mcp_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scenario/blender/apply_video.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    ".clusterfuzzlite/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/unit/test_job_store_schema10.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_mcp_protocol.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-blender/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scenario/core/jobs/local_render.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/synthetic/audio-silence.ogg"
+   ]
+  ]
+ }
+]

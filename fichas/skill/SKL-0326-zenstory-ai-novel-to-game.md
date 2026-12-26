@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zenstory-ai/novel-to-game
-- Licença: 
+- Licença: MIT
 - Estrelas: 1436
 - Cópias: 203
 - Atualizado em: 2026-12-23

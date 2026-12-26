@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nexscope-ai/eCommerce-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1828
 - Cópias: 253
 - Atualizado em: 2026-12-23

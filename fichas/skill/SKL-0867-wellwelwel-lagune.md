@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wellwelwel/lagune
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 302
 - Cópias: 12
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tt-a1i/archify
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 113519
 - Cópias: 7822
 - Atualizado em: 2026-12-23

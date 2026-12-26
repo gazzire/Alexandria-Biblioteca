@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/TencentCloudBase/CloudBase-AI-Toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1180
 - Cópias: 154
 - Atualizado em: 2026-12-22

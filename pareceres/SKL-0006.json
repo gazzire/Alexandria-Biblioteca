@@ -562,5 +562,146 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "db524262c0fb5816e768eb54929d5ff7bcd0b143",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/account/src/session.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".hermes/plugins/impeccable-design-hook/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/bin/cli.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/context/src/critique_storage.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/cli/src/loop_listen.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".hermes/plugins/impeccable-design-hook/__init__.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agent/skills/impeccable/scripts/modern-screenshot.umd.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/context/assets/component-review.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".dsh/skills/impeccable/dsh-plugin/index.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/live/src/wrap_common.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "crates/hook/src/hook_lib.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/cli/src/walkthrough.rs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agent/skills/impeccable/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   980,
+   5348
+  ],
+  "fora": {
+   "testes": [
+    3082,
+    [
+     "tests/oracle/workspaces/detect-config/package.json",
+     "tests/oracle/workspaces/hook-umbrella/app/package.json",
+     "tests/oracle/workspaces/hook-umbrella/site/package.json"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/picks/ren-2866-live-bar/base.js",
+     "docs/VUE-ACCEPT.md",
+     "docs/WINDOWS-SIGNING.md"
+    ]
+   ],
+   "código de terceiros": [
+    6,
+    [
+     "ui/component-review/vendor/instrument-strip.js",
+     "ui/component-review/vendor/kit-css.ts",
+     "tests/oracle/workspaces/detect-config/src/vendor/ignored.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1224,
+    [
+     "crates/core/src/browser/page_checks.rs",
+     ".agent/skills/impeccable/scripts/live-browser.js",
+     ".agents/skills/impeccable/scripts/live-browser.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "skills-lock.json",
+     "bun.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     ".dsh/skills/impeccable/dsh-plugin/locale/en.json",
+     "skill/dsh-plugin/locale/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "extension/icons/icon.svg",
+     "extension/icons/icon-16.png",
+     ".dsh/skills/impeccable/dsh-plugin/icon.svg"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rshankras/claude-code-apple-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 960
 - Cópias: 86
 - Atualizado em: 2026-12-23

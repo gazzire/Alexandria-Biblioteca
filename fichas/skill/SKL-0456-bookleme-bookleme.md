@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bookleme/bookleme
-- Licença: 
+- Licença: MIT
 - Estrelas: 892
 - Cópias: 5
 - Atualizado em: 2026-12-22

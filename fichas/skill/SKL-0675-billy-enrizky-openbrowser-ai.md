@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/billy-enrizky/openbrowser-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 454
 - Cópias: 0
 - Atualizado em: 2026-12-23

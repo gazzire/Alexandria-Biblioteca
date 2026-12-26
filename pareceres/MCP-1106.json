@@ -1,0 +1,162 @@
+[
+ {
+  "commit": "4b0d04c4df003819c417fd30c3688edbf7fbbffd",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "Dockerfile",
+    259,
+    "CMD wget -T 2 -q --spider \"http://127.0.0.1:${PORT:-3001}/api/health/live\" || exit 1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/web/src/components/ConnectionSelector.tsx"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/agent/src/openeverest/fingerprint-key.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/api/src/migration/execution/redisshake-runner.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ai-facade-release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "proprietary/node_modules"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/web/src/components/ConnectionSelector.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "proprietary/entitlement/.env.example"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/auth/broker/broker-nonce.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/auth/broker/broker-session.plugin.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "apps/web/src/components/webhooks/WebhookForm.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ai-py-facade-release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "proprietary/entitlement/src/provisioning/provisioning.service.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/web/src/components/ConnectionSelector.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/api/src/database/ssh/ssh-tunnel.service.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "proprietary/actions/operators/kube-client.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/benchmark/system-prep.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "proprietary/actions/operators/kube-client.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "benchmarks/split-brain/results/stage1/trials.jsonl.gz"
+   ]
+  ],
+  "cobertura": [
+   2113,
+   3527
+  ],
+  "fora": {
+   "testes": [
+    1267,
+    [
+     "apps/web/src/hooks/useOutcomes.test.ts",
+     "apps/web/src/hooks/useNow.test.ts",
+     "apps/web/src/hooks/useActions.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    30,
+    [
+     "apps/api/src/auth/bootstrap-lock.ts",
+     "benchmarks/placement/pnpm-lock.yaml",
+     "benchmarks/split-brain/pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    108,
+    [
+     "docs/CNAME",
+     "docs/packages.md",
+     "docs/.gitignore"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "packages/openeverest-plugin/src/icon.svg",
+     "apps/web/public/symbol-white.svg",
+     "charts/betterdb-openeverest/hub/icon.png"
+    ]
+   ]
+  }
+ }
+]

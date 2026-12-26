@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/karanb192/awesome-claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 636
 - Cópias: 977
 - Atualizado em: 2026-12-22

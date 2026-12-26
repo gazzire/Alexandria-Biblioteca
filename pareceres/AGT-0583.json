@@ -1,0 +1,161 @@
+[
+ {
+  "commit": "55a74e45f1386d6f96f59acf63153ea78b55ba40",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "embed/compose/scripts/usage-report.sh",
+    252,
+    "curl -q --noproxy 127.0.0.1 --silent --show-error --fail --max-time 4 --user clickhouse:clickhouse --data-binary @- \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "embed/compose/scripts/usage-report.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/shared/pkg/factories/redis.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "embed/compose/scripts/host-teardown.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "embed/compose/scripts/preflight.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/orchestrator/pkg/template/build/core/filesystem/ext4.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/pr-tests-arm64.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "embed/compose/README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (dentro de texto codificado) (poder sensível)",
+    "packages/api/.env.local"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/orchestrator/pkg/template/build/phases/base/provision.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "embed/compose/scripts/usage-report.sh"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "embed/terraform/aws/README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "embed/compose/scripts/orchestrator-launch.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/shared/pkg/featureflags/logrouting.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "embed/terraform/aws/startup.sh.tftpl"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/orchestrator/pkg/template/build/core/rootfs/files/envd.openrc.tpl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/api/integration/internal/api/generated.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "spec/openapi.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "embed/compose/scripts/usage-report.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/build-packages/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "firecracker/fc-versions/scripts/validate.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/envd/debug.Dockerfile"
+   ]
+  ],
+  "cobertura": [
+   2272,
+   3756
+  ],
+  "fora": {
+   "testes": [
+    1471,
+    [
+     "packages/orchestrator/pkg/nfsproxy/e2e_test.sh",
+     "packages/scheduling-api/internal/server/export_test.go",
+     "packages/shared/pkg/sandboxstore/remote/export_test.go"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "packages/api/docs/scheduling-local.md",
+     "docs/RELEASING.md",
+     "embed/docs/layer-map.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "embed/compose/scripts/node/package-lock.json",
+     "packages/shared/scripts/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     ".github/assets/e2b-runtime-light.png",
+     ".github/assets/e2b-runtime-dark.png",
+     ".github/assets/e2b-embed-light.png"
+    ]
+   ]
+  }
+ }
+]

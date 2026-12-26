@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "f5aa90de99424f9beaec02f78cdcabbada3d2167",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/packman/packmanconf.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/brep_usdschema_validator_cli/validate_directory.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/packman/bootstrap/configure.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/repoman/py_package.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "source/SmPyLib/tests_usd/test_heal_file.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/brep_usdschema_validator_test/test_brep_handler.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "tools/pyproject/setup.py"
+   ]
+  ],
+  "cobertura": [
+   631,
+   1519
+  ],
+  "fora": {
+   "testes": [
+    97,
+    [
+     "tests/HYDRA_USD_BREP_test/HYDRA_USD_BREP_test.bat",
+     "tests/HYDRA_USD_BREP_test/HYDRA_USD_BREP_test.sh",
+     "tests/prog_test/prog_test.bat"
+    ]
+   ],
+   "documentação": [
+    10,
+    [
+     "docs/viewer/brep_mesh.py",
+     "docs/viewer/brep_glb.py",
+     "docs/viewer/static/brep-mesh/viewer.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    774,
+    [
+     "source/SMLib/src/SmSurfOfRevolution.cpp",
+     "source/SMLib/src/SmSurfaceCache.cpp",
+     "source/SMLib/src/SmBSplineCurve.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "proposals/UsdSolid/images/cube.png",
+     "proposals/UsdSolid/images/cube2.png",
+     "proposals/UsdSolid/images/image0.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

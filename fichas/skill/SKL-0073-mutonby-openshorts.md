@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mutonby/openshorts
-- Licença: 
+- Licença: MIT
 - Estrelas: 10787
 - Cópias: 2311
 - Atualizado em: 2026-12-23

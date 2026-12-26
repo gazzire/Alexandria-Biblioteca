@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/FANzR-arch/Numerologist_skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 2391
 - Cópias: 383
 - Atualizado em: 2026-12-23

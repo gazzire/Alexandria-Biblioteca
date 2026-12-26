@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/LemonFace0309/charles-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 684
 - Cópias: 59
 - Atualizado em: 2026-12-23

@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "100967e63f419d03c0038e095a40f62e82f3c65f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/publish-to-oap.sh",
+    32,
+    "if curl -X PUT -T \"$source_file_path\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/publish-to-oap.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/dive-mcp/src/service/fs.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/main/constant.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/linux-tauri-build/Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/dive-mcp/src/service/fs.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/publish-to-oap.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/App.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "electron/main/deeplink.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".vscode/.debug.script.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/dive-mcp/src/service/fs.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

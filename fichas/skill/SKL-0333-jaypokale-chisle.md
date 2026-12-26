@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JayPokale/Chisle
-- Licença: 
+- Licença: MIT
 - Estrelas: 1392
 - Cópias: 92
 - Atualizado em: 2026-12-22

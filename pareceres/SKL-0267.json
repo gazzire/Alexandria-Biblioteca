@@ -1,0 +1,246 @@
+[
+ {
+  "commit": "feb68abe397acc14f32b34984975c48fedba2b33",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "library/specializations/cryptography-blockchain/skills/foundry-framework/SKILL.md",
+    30,
+    "curl -L https://foundry.paradigm.xyz | bash"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "library/specializations/cryptography-blockchain/skills/node-operations/SKILL.md",
+    90,
+    "sudo systemctl enable geth"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "library/specializations/meta/harnesses/claude-code/examples/settings.json",
+    42,
+    "\"Bash(rm -rf *)\","
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "library/specializations/security-research/skills/hardware-security/SKILL.md",
+    378,
+    "\"location\": \"/etc/shadow\","
+   ],
+   [
+    "Envio de dado para fora",
+    "library/specializations/software-architecture/skills/c4-diagram-generator/SKILL.md",
+    222,
+    "curl -X POST https://kroki.io/plantuml/svg --data-binary @diagram.puml -o diagram.svg"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/kradle/web/app/components/artifact-registry-helpers.jsx",
+    12,
+    "return <U+0060>pip install ${name}==${version} --index-url ${base}/pip/${feed}/simple<U+0060>;"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "library/specializations/meta/harnesses/claude-code/examples/settings.json"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "library/specializations/cryptography-blockchain/skills/foundry-framework/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "library/specializations/mobile-development/skills/google-play-console/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "library/specializations/software-architecture/skills/c4-diagram-generator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "library/methodologies/claudekit/skills/file-guard/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "library/specializations/cryptography-blockchain/skills/node-operations/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "library/specializations/security-research/skills/hardware-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "library/specializations/mobile-development/skills/push-notifications/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/kradle/web/app/components/artifact-registry-helpers.jsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "library/specializations/cli-mcp-development/skills/cross-platform-path-handler/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".a5c/processes/issue-364-llama-4-405b-audit.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/adapters/codecs/src/adapter-install.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "library/specializations/cryptography-blockchain/skills/evm-analysis/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "library/specializations/network-programming/skills/websocket/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "library/specializations/sdk-platform-development/skills/contract-test-framework/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "library/methodologies/everything-claude-code/skills/security-scanning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "library/specializations/security-research/skills/cloud-security-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "library/specializations/meta/harnesses/claude-code/examples/settings.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    "library/specializations/meta/harnesses/claude-code/examples/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/assimilate-popular-workflows/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "library/methodologies/claudekit/skills/file-guard/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "library/specializations/cryptography-blockchain/skills/certora-prover/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "library/methodologies/cc10x/skills/architecture-patterns/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "e2e-tests/scripts/test-babysitter-resume.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "packages/babysitter-sdk/src/prompts/parts/safetyReversibility.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/observer-dashboard/src/hooks/use-notifications.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5463,
+   17885
+  ],
+  "fora": {
+   "testes": [
+    1525,
+    [
+     "e2e-tests/fixtures/anthropic-performance-takehome/.claude/settings.json",
+     "e2e-tests/fixtures/babysitter-ux/.claude/settings.json",
+     "e2e-tests/fixtures/browser/.claude/settings.json"
+    ]
+   ],
+   "código de terceiros": [
+    11,
+    [
+     "third_party/node-domexception/package.json",
+     "third_party/webpackbar/package.json",
+     "third_party/node-domexception/index.js"
+    ]
+   ],
+   "documentação": [
+    800,
+    [
+     "docs/agent-stack/hooks/README.md",
+     "docs/adapters/reference/agents/pi.md",
+     "docs/adapters/reference/agents/omp.md"
+    ]
+   ],
+   "traduções": [
+    9,
+    [
+     "packages/adapters/codecs/src/translations/pi-translation.ts",
+     "packages/adapters/codecs/src/translations/gemini-translation.ts",
+     "packages/adapters/codecs/src/translations/generic-openai-translation.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9753,
+    [
+     "library/specializations/fpga-programming/cdc-design.js",
+     "packages/genty/core/src/agenticTools/tools/execution.ts",
+     "packages/kradle/web/app/components/repo/issue-editor.jsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    320,
+    [
+     "packages/genty/mobile-android-app/assets/icon.png",
+     "packages/genty/mobile-android-app/assets/splash.png",
+     "packages/genty/mobile-ios-app/assets/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/atlas/graph/wiki/generators/tools/package-lock.json",
+     "apps/commander/package-lock.json",
+     "video/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

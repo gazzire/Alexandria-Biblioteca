@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zhuyansen/wx-favorites-report
-- Licença: 
+- Licença: MIT
 - Estrelas: 650
 - Cópias: 136
 - Atualizado em: 2026-12-18

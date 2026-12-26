@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/udaysharmadev/Gravitas
-- Licença: 
+- Licença: MIT
 - Estrelas: 1307
 - Cópias: 115
 - Atualizado em: 2026-12-23

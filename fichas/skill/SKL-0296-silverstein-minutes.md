@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/silverstein/minutes
-- Licença: 
+- Licença: MIT
 - Estrelas: 1659
 - Cópias: 195
 - Atualizado em: 2026-12-22

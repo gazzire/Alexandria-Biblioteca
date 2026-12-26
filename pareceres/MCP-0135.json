@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "b88c0de3f706f4f07337c9eda7133c736d1c9524",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "go.mod",
+    20,
+    "golang.ngrok.com/ngrok/v2 v2.1.1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "go.mod"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "pkg/handler/channels_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/slack-mcp-server/bin/index.js"
+   ]
+  ]
+ }
+]

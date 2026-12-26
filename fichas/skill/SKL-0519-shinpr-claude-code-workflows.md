@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/shinpr/claude-code-workflows
-- Licença: 
+- Licença: MIT
 - Estrelas: 727
 - Cópias: 105
 - Atualizado em: 2026-12-21

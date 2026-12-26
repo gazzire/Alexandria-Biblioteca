@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/boringmarketer/boring-marketing-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1122
 - Cópias: 352
 - Atualizado em: 2026-12-23

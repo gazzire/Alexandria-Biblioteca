@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/addyosmani/web-quality-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 3354
 - Cópias: 284
 - Atualizado em: 2026-12-23

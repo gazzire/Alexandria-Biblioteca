@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/MitchStares/drawio-design
-- Licença: 
+- Licença: MIT
 - Estrelas: 294
 - Cópias: 25
 - Atualizado em: 2026-12-23

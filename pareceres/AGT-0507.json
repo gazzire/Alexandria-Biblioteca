@@ -1,0 +1,155 @@
+[
+ {
+  "commit": "7e4c99f2388871a9a87f75682766db64a0dc3340",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "zeroshot/src/harnesses/adapters/contributed/hermes/native_environment.py",
+    71,
+    "before = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "zeroshot/src/harnesses/adapters/contributed/hermes/native_environment.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "npm/zeroshot/lib/skills.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci-cache-warm.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "zeroshot/src/native_v2_delivery/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "zeroshot/src/native_v2_delivery/transport/chaos_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "world/core/src/server/assets.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sdks/python/src/zeroshot/client.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/plugins.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "world/web/src/render-runner.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci-cache-warm.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "zeroshot/src/native_v2_comment_delivery.rs"
+   ],
+   [
+    "medio",
+    "Lê chave ou variável de ambiente (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "zeroshot/src/native_v2_cli/local/preflight_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "npm/zeroshot/lib/skills.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "zeroshot/src/harnesses/adapters/contributed/hermes/native_environment.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "world/core/src/world/health/evidence.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "zeroshot/src/harnesses/adapters/core/antigravity/permissions.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "zeroshot/src/native_v2_candidate/test_support.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/zeroshot/package.json"
+   ]
+  ],
+  "cobertura": [
+   2204,
+   3551
+  ],
+  "fora": {
+   "documentação": [
+    195,
+    [
+     "docs/CLAUDE.md",
+     "docs/AGENTS.md",
+     "docs/assets/release-factory/dry_run_migration.py"
+    ]
+   ],
+   "testes": [
+    1129,
+    [
+     "tests/mcp/probe.sh",
+     "zeroshot/src/harnesses/adapters/core/claude/tests/redaction.sh",
+     "zeroshot/src/native_v2_delivery/tests/transport_fixture.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "ui/src/assets/textures/paper-mottle.webp",
+     "ui/src/assets/textures/chalk-mottle.webp",
+     "ui/public/oec-mascot.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "protocol/openengine-cluster/v1/graph.schema.json",
+     "protocol/openengine-cluster/v1/hosted-run-list-page.schema.json",
+     ".github/workflows/release.yml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "package-lock.json",
+     "ui/package-lock.json",
+     "world/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

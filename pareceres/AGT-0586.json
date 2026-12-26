@@ -1,0 +1,276 @@
+[
+ {
+  "commit": "d54d45309022d832573660dbf003bc92822ab86b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "lego/cli/internal/code/launch.go",
+    47,
+    "return fmt.Errorf(\"no <U+0060>claude<U+0060> on PATH; install Claude Code with <U+0060>npm install -g @anthropic-ai/claude-code<U+0060> or see https://claude.co"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/alerts-verify.sh",
+    168,
+    "curl -sf -X POST \"$AM/api/v2/alerts\" -H 'Content-Type: application/json' -d @- >/dev/null <<JSON"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/ops/measure-sandbox-kubelet.sh",
+    88,
+    "exec 3<>/dev/tcp/$host/80"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/stripe-billing-secret.sh",
+    82,
+    "BEX_STRIPE_WEBHOOK_SECRET=\"$(security find-generic-password -s bex-stripe-test-webhook -w 2>/dev/null || true)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/ops/measure-sandbox-kubelet.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/alerts-verify.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "lego/cli/internal/code/launch.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/stripe-billing-secret.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".claude/skills/qa-find-bugs-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/qa-find-bugs-mcp/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lego/agent-image/driver/src/skills.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dashboard/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "dashboard/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "scripts/dev-env.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/deploy-app"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dashboard/src/features/sandbox-group-pages/lib/starter-code.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "plugins/opencode/bex/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dashboard/src/features/services/components/shell-sample-terminal.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "deploy/opensandbox/patches/server-main-container-workdir.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".pm/w9-routine/dev-9/bootstrap-key.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deploy/native-base/check-primary-python.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/ops/test_install_trivy.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".pm/w8-routine/done/m40/walkthrough.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dashboard/src/common/lib/client-errors.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "scripts/ops/lib/canary-api.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "scripts/secret-argv-validate.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/security-audit/safe-git.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/github-actions-validate.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "lego/agent-image/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/pm-brainstorm/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/mock-cluster/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/kind-kubeconfig-validate.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lego/backend/internal/registrycreds/registry.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "dashboard/src/features/api-keys/lib/bearer-key.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "dashboard/src/features/api-keys/types.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/mock-cluster/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/deploy-app/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lego/operator/internal/build/testdata/native-utilities/original-cases.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/skills/land/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "lego/operator/internal/build/testdata/native-legacy-python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   4120,
+   38090
+  ],
+  "fora": {
+   "testes": [
+    5661,
+    [
+     "lego/cli/internal/skills/pack/skills/bex-sandboxes/fixtures/legacy-python/pyproject.toml",
+     "plugins/claude-code/bex/skills/bex-sandboxes/fixtures/legacy-python/pyproject.toml",
+     "plugins/codex/bex/skills/bex-sandboxes/fixtures/legacy-python/pyproject.toml"
+    ]
+   ],
+   "documentação": [
+    394,
+    [
+     "docs/AGENTS.md",
+     "lego/backend/internal/agentsetup/docs/agents/pi.md",
+     "lego/backend/internal/agentsetup/docs/agents/claude-desktop.md"
+    ]
+   ],
+   "traduções": [
+    339,
+    [
+     "dashboard/src/features/legal/locales/zh.ts",
+     "dashboard/src/features/legal/locales/ko.ts",
+     "dashboard/src/features/legal/locales/es.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     "dashboard/src/features/metrics/components/pro-plan-lock.tsx",
+     "dashboard/src/features/services/lib/autoscaling-lock.ts",
+     "lego/operator/internal/build/testdata/native-ruby-qualification/Gemfile.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    27515,
+    [
+     "dashboard/src/features/databases/components/access-control-panel.tsx",
+     "lego/backend/internal/workspaces/kratos_verification.go",
+     "lego/backend/internal/metrics/stream_datastore_queries.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "lego/cli/internal/skills/packgen/assets/logo.svg",
+     "plugins/codex/bex/assets/logo.svg",
+     "plugins/cursor/bex/assets/logo.svg"
+    ]
+   ]
+  }
+ }
+]

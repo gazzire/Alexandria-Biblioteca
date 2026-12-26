@@ -1,0 +1,184 @@
+[
+ {
+  "commit": "7dc92834fcbc36279e10417edd57a16b5eae5214",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/tt-smi/Dockerfile",
+    14,
+    "pip3 install --no-cache-dir --no-build-isolation git+https://github.com/tenstorrent/tt-smi@v${TT_SMI_VERSION} && \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "docker/base/Dockerfile"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/tt-smi/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/misc/ray/tasks/pytorch-mnist.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "runner/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/base/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "runner/internal/shim/volumes.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "contributing/DEVELOPMENT.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/server/Dockerfile.nebius"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/dstack/_internal/server/testing/common.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "mkdocs/docs/concepts/backends.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/dstack/_internal/core/backends/slurm/compute.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/dstack/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "src/tests/plugins/builtin/rest_plugin/test_plugin.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/libs/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/services/artifact.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/docs/gen_cli_reference.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "frontend/src/pages/Presets/Details/Deploy/index.tsx"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "src/tests/_internal/core/backends/seeweb/test_compute.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "examples/single-node-training/axolotl/amd/.dstack.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mkdocs/docs/concepts/backends.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "docker/base/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "runner/internal/runner/executor/executor.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "runner/docs/shim.openapi.yaml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "frontend/src/pages/Models/Details/Chat/index.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/dstack/_internal/server/background/pipeline_tasks/jobs_running.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/dstack/_internal/server/migrations/versions/2024/08_15_1024_710e5b3fac8f_add_encryption.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-docs.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/tests/_internal/cli/services/presets/test_agent.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "docker/server/release/Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/tests/_internal/cli/services/presets/test_agent.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "examples/single-node-training/axolotl/amd/.dstack.yml"
+   ]
+  ]
+ }
+]

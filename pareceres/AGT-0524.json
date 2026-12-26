@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "4ad4356bf4a171b3e9b0467103b8fc674243cd16",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/commands/create-test-repo.md",
+    77,
+    "\"postCreateCommand\": \"curl -fsSL https://claude.ai/install.sh | bash\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "hatch_build.py",
+    8,
+    "<U+0060>pip install git+https://github.com/tractorjuice/arc-kit.git<U+0060> does, and what"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/commands/create-test-repo.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "extensions/arckit-codex/hooks/arckit-codex-hook.mjs"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "hatch_build.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/arckit-claude/agents/arckit-aws-research-reader.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "extensions/arckit-gemini/hooks/scripts/hook_utils.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "extensions/arckit-gemini/hooks/scripts/hook_utils.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/eval-headless.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "certification/worker/src/credential.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "extensions/arckit-codex/hooks/arckit-codex-hook.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/arckit-agent-architecture/commands/agent-design.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "extensions/arckit-codex/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".arckit/templates/codebase-audit-template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/arckit-claude/commands/evaluate.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "extensions/arckit-codex/hooks/arckit-codex-hook.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/create-test-repo.md"
+   ]
+  ],
+  "cobertura": [
+   2713,
+   5454
+  ],
+  "fora": {
+   "testes": [
+    543,
+    [
+     "plugins/arckit-uk-moj/evals/fixtures/visit-booking-repo/Dockerfile",
+     "plugins/arckit-uk-moj/evals/fixtures/visit-booking-repo/package.json",
+     "plugins/arckit-uk-defra/evals/fixtures/licence-checker-repo/.vscode/mcp.json"
+    ]
+   ],
+   "documentação": [
+    1505,
+    [
+     "docs/certification/config.js",
+     "docs/films.js",
+     "docs/certification/credential.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    51,
+    [
+     "plugins/arckit-claude/plugins/fde/templates/assets/default-mark.svg",
+     "plugins/arckit-fde/templates/assets/default-mark.svg",
+     "plugins/arckit-claude/plugins/uk/food/assets/icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "extensions/arckit-paperclip/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    640,
+    [
+     "plugins/arckit-uk-moj/templates/uk-moj-hosting-template.md",
+     "plugins/arckit-claude/plugins/au/energy/templates/au-aescsf-template.md",
+     "plugins/arckit-claude/plugins/uk/moj/templates/uk-moj-hosting-template.md"
+    ]
+   ]
+  }
+ }
+]

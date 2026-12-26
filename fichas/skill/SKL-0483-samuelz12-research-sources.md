@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/SamuelZ12/research-sources
-- Licença: 
+- Licença: MIT
 - Estrelas: 810
 - Cópias: 48
 - Atualizado em: 2026-12-20

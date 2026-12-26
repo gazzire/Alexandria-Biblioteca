@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/MemTensor/skills-vote
-- Licença: 
+- Licença: MIT
 - Estrelas: 311
 - Cópias: 19
 - Atualizado em: 2026-12-20

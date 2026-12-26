@@ -370,5 +370,148 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "73a4f071ed6c3fae9664b12c499d09db60ce5c84",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx",
+    66,
+    "if (example === 'asr') return curl + \" -F 'file=@sample.wav;type=audio/wav' --form-string \" + shellSingle('model=' + model)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/local-hub/agents/detect.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/aggregate.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/ui-preview.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "client.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "contracts/ofm-native/community-source.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".trae-html-share-packages/worker/dashboard.html.zip!worker/auth-github.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-macos.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/desktop/src-tauri/nsis-header.bmp"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   1053,
+   2141
+  ],
+  "fora": {
+   "testes": [
+    496,
+    [
+     "scripts/fixtures/updater-file-lock.ps1",
+     "packages/market-service/tests/service.test.mjs",
+     "src/magpie/tests/fixtures/posix-host.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    189,
+    [
+     "vendor/channel-pack/package.json",
+     "vendor/channel-pack/src/qoder-errors.ts",
+     "vendor/channel-pack/src/credit-expiry-window.ts"
+    ]
+   ],
+   "documentação": [
+    355,
+    [
+     "docs/verification/standalone-ui-phase1/long-list.json",
+     "docs/verification/standalone-ui-phase1/performance-before.json",
+     "docs/plans/toolshape-benchmark.jsonl"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "packages/desktop/src-tauri/icons/Square30x30Logo.png",
+     "packages/desktop/src-tauri/icons/32x32.png",
+     "packages/desktop/src-tauri/icons/Square44x44Logo.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/desktop/package-lock.json",
+     "package-lock.json",
+     "packages/standalone/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "src/plugin-platform/artifacts/consumer/sdk/artifact/generated/manifest-v3.schema.json",
+     "packages/plugin-sdk/generated/contracts.schema.json",
+     "src/plugin-platform/artifacts/consumer/sdk/artifact/generated/contracts.schema.json"
+    ]
+   ]
+  }
  }
 ]

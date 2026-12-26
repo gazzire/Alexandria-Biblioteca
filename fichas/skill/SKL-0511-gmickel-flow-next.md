@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gmickel/flow-next
-- Licença: 
+- Licença: MIT
 - Estrelas: 739
 - Cópias: 64
 - Atualizado em: 2026-12-16

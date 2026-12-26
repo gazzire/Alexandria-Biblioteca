@@ -1,0 +1,221 @@
+[
+ {
+  "commit": "70e9b13f9bf7466b5c37592f3d1aa2f56a48d683",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugin/hooks/hooks.json",
+    8,
+    "\"command\": \"if [ ! -f ~/.claude/.tooluniverse-plugin-cleanup-done ] && ls ~/.claude/skills/tooluniverse-* 1>/dev/null 2>&1; then rm -rf ~/.claude/skills/tooluni"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/hooks/hooks.json",
+    12,
+    "\"command\": \"command -v uvx >/dev/null 2>&1 || echo 'ToolUniverse: uv/uvx was not found, so the tooluniverse MCP server cannot start and its tools will be unavai"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugin/skills/setup-tooluniverse/SKILL.md",
+    271,
+    "echo 'export NCBI_API_KEY=\"key\"' >> ~/.zshrc  # Persist across sessions"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/tooluniverse-protein-lof-mechanism/SKILL.md",
+    56,
+    "- **esm package with SAE support**: <U+0060>pip install 'esm @ git+https://github.com/evolutionaryscale/esm@ee891c52'<U+0060>"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/setup-rfd4_proteina-remote-tool/SKILL.md",
+    52,
+    "package, so adding <U+0060>--extra-index-url https://download.pytorch.org/whl/cu132<U+0060>"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/tooluniverse/remote_resident/exec_env.py",
+    192,
+    "return argv, dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/tooluniverse/remote_resident/exec_env.py"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugin/skills/setup-tooluniverse/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/tooluniverse-protein-lof-mechanism/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/setup-rfd4_proteina-remote-tool/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/cache_usage_example.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/bixbench/scripts/download_capsules.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugin/skills/setup-tooluniverse/scripts/check_prerequisites.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/remote_validation/rfdiffusion2_live_validation.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "src/tooluniverse/remote/af3_torch/launch.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/bixbench/scripts/probe_tool_call.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/benchmarks/labbench/cli_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tooluniverse/evo2_variant_effect_tool.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/async_base_example.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "src/tooluniverse/remote/esm/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/bixbench/scripts/probe_tool_call.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/skills/setup-tooluniverse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/tooluniverse/bulk_table.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "plugin/skills/tooluniverse-protein-design-campaign/scripts/preflight_submission.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugin/skills/setup-tooluniverse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/agents/researcher.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/compact_mode/stdio_wrapper.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/claude_sdk_examples.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/tooluniverse/remote_resident/setup.py"
+   ]
+  ],
+  "cobertura": [
+   4699,
+   7497
+  ],
+  "fora": {
+   "testes": [
+    15,
+    [
+     "examples/mcp/mcp_server_test.py",
+     "src/tooluniverse/remote/expert_feedback/simple_test.py",
+     "src/tooluniverse/tools/PopGen_hwe_test.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2746,
+    [
+     "scripts/remote_validation/carbon_a_live_validation.py",
+     "src/tooluniverse/protacdb_tool.py",
+     "src/tooluniverse/remote/esmfold2/esmfold2_tool.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    35,
+    [
+     "src/tooluniverse/remote/carbonx/environment/requirements.lock",
+     "src/tooluniverse/remote/enformer_deepmind/environment/requirements.lock",
+     "src/tooluniverse/remote/apnovo/environment/requirements.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "mcpb/icon.png",
+     "src/tooluniverse/remote/expert_feedback/ui.jpg"
+    ]
+   ]
+  }
+ }
+]

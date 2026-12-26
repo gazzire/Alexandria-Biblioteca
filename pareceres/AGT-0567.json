@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "46f30f1b6617f991ecbd08f67e008db84f9c6550",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/web/src/lib/agent/skills/content/demos.md",
+    41,
+    "- **Use webhook.site instead** (for the whole tool’s delivery step) when:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/web/src/lib/agent/skills/content/demos.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/integration-test-manual.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/web/.env.local"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core/deno/deno-worker.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/core/deno-runtime/utils/files.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/api/ee/api-keys.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/core/auth/access-rule-evaluator.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/core/api/systems.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/core/deno-runtime/utils/logging.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/web/src/lib/external/anthropic-mcp/client/stdio.ts"
+   ]
+  ]
+ }
+]

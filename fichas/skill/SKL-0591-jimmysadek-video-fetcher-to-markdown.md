@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JimmySadek/video-fetcher-to-markdown
-- Licença: 
+- Licença: MIT
 - Estrelas: 563
 - Cópias: 51
 - Atualizado em: 2026-12-23

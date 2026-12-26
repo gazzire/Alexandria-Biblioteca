@@ -1,0 +1,182 @@
+[
+ {
+  "commit": "3622910f1cca19710ef48a90a9f0323a6bc706f2",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "nano-code2video/harness/tools/release/scan.py",
+    103,
+    "('Slack webhook', r'hooks\\.slack\\.com/services/[A-Za-z0-9/]{20,}', None, ('hooks.slack.com',)),"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "nano-code2video/harness/tools/release/selftest.py",
+    36,
+    "ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE='1', GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_SYSTEM=os.devnull,"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "nanolize/author_selfcheck.py",
+    822,
+    "compile(tree, path, \"exec\")"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "nanolize/cli_workflow.py",
+    330,
+    "prepare.add_argument(\"--index-url\", help=\"Package index for this install step (https, no credentials)\")"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "nanolize/scenario_runner.py",
+    163,
+    "os.dup2(stream.fileno(), number)"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "nanolize/skills/nanolize-run/SKILL.md",
+    1042,
+    "failure left it: no <U+0060>git reset<U+0060>, no <U+0060>--amend<U+0060>, no <U+0060>--no-verify<U+0060>, no change of the Git"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "nanolize/scenario_runner.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "nano-code2video/harness/tools/release/selftest.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "nano-code2video/harness/tools/release/scan.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "nanolize/author_selfcheck.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "nanolize/skills/nanolize-run/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "nanolize/cli_workflow.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "nano-code2video/harness/kit/archive/blendcheck.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "nano-code2video/harness/common/lib.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "nanolize/es_knockout.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "nano-code2video/harness/drivers/proofrun.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nano-code2video/harness/common/lib.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "nano-code2video/skill/assets/capture.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "nano-code2video/harness/checks/frametiles.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "nanolize/assets/trajectory.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "nanolize/confinement.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "nano-code2video/harness/kit/samehash.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "nano-code2video/harness/node/agent.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "nanolize/test_environment.py"
+   ]
+  ],
+  "cobertura": [
+   714,
+   2204
+  ],
+  "fora": {
+   "documentação": [
+    155,
+    [
+     "docs/examples/structure_index/project/scripts/build.sh",
+     "docs/examples/product_video/project/render.sh",
+     "docs/examples/structure_index/project/shapes/draw.py"
+    ]
+   ],
+   "testes": [
+    1194,
+    [
+     "nano-code2video/harness/tests/revreal.sh",
+     "nano-code2video/harness/tests/ckloop.sh",
+     "nano-code2video/harness/tests/box3.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    118,
+    [
+     "nanolize/graph_contract.py",
+     "nanolize/job_tools/freeze.py",
+     "nanolize/run_dashboard.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "nano-code2video/harness/kit/people/hm08/brows.png",
+     "nano-code2video/harness/kit/people/hm08/eyes.png",
+     "nano-code2video/harness/kit/flora/thumbs/spruce_dead.jpg"
+    ]
+   ]
+  }
+ }
+]

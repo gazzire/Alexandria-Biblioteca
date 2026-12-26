@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/VoltAgent/awesome-openclaw-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 54409
 - Cópias: 5111
 - Atualizado em: 2026-12-23

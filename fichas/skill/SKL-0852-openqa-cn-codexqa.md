@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/openqa-cn/codexqa
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 308
 - Cópias: 5
 - Atualizado em: 2026-12-19

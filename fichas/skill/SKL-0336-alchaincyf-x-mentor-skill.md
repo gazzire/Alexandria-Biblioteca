@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/x-mentor-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1385
 - Cópias: 207
 - Atualizado em: 2026-12-21

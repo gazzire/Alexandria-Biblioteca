@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "e9b78e70fe03b13c41e18eb2a896631080c3d7b8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "adapters/claude-code/hooks/hooks.json",
+    2,
+    "\"description\": \"TokenWise: replace the output of recognized Bash commands with a smaller projection (in bypassPermissions mode, run them through <U+0060>tokenwi"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "conformance/economy/corpus.json",
+    86,
+    "{\"id\":\"captured/yarn-add-not-found\",\"command\":\"yarn add not-a-real-pkg-xyz-12345\",\"stdout\":\"yarn add v1.22.22\\n[1/4] Resolving packages...\\nerror Error: https:/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "conformance/economy/corpus.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "adapters/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "FastCode/nanobot/nanobot/channels/discord.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "FastCode/api.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "FastCode/nanobot/SECURITY.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/hooks.spec.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/mechanisms/test/economy.spec.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "FastCode/nanobot/nanobot/agent/tools/fastcode.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "FastCode/nanobot/nanobot/agent/tools/shell.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "adapters/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "FastCode/README.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "packages/core/test/learned.spec.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "adapters/claude-code/commands/learn.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/protocol/src/hosts.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cli/src/claude-permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/hooks.spec.ts"
+   ]
+  ]
+ }
+]

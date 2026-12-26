@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/swaylq/master-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 246
 - Cópias: 33
 - Atualizado em: 2026-12-23

@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "283fde026df1fe2a82e3f655dd743315dca0dcb9",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "lib/content-review.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lib/languages.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/ses-events.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/o/[token]/route.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/(site)/docs/authentication/page.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/helpers/mongo.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "lib/content-review.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "lib/image-storage.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "lib/content-review.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/content-review.test.mjs"
+   ]
+  ]
+ }
+]

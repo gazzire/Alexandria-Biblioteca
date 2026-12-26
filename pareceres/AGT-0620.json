@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "05e5bdcb6117b9ef22790c6041bd8805917516d7",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "AGENTS.md",
+    740,
+    "- **Events:** Consume only via <U+0060>spec_kitty_events.*<U+0060> public imports. Vendored copies are removed. (<U+0060>spec-kitty-tracker<U+0060> was retired "
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/ci/check_legacy_lifecycle_log_untouched.py",
+    65,
+    "reason = skip_reason(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/ci/check_legacy_lifecycle_log_untouched.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/kernel/env_expand.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "kitty-specs/advancing-next-board-unification-01M3BGQ0/repro/repro_4980.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".github/CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/specify_cli/cli/commands/init.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/specify_cli/assets/skills/spec-kitty-mission-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/ci/sonarcloud_branch_review.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "kitty-specs/merge-seam-test-isolation-campsite-01M3F61E/research/global_state_scan_prototype.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/aggregate_source.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "site/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".kittify/test-suite-speedup-workflow.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/ci/nightly_xunit.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/ci/nightly_escalation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/ci/bot_pr_publish.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/ci/bot_pr_publish.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "kitty-specs/lane-worktree-friction-research-01M6QS30/research/scripts/classify.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "src/specify_cli/compat/remediation.py"
+   ]
+  ],
+  "cobertura": [
+   5420,
+   42204
+  ],
+  "fora": {
+   "testes": [
+    4491,
+    [
+     "tests/cli/commands/__init__.py",
+     "tests/specify_cli/cli/commands/__init__.py",
+     "tests/agent/cli/commands/__init__.py"
+    ]
+   ],
+   "documentação": [
+    3286,
+    [
+     "scripts/docs/__init__.py",
+     "src/specify_cli/docs/__init__.py",
+     "docs/reports/dead-code-review/2026-09-30/tooling/widened_stale.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5260,
+    [
+     "kitty-specs/002-lightweight-pypi-release/research/evidence-log.csv",
+     "kitty-specs/002-lightweight-pypi-release/research/source-register.csv",
+     "kitty-specs/005-refactor-mission-system/research/evidence-log.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    23741,
+    [
+     "kitty-specs/retrospect-synthesize-generator-proposals-01M68ZKX/tasks/WP04-docs-contract-changelog/baseline-tests.json",
+     "kitty-specs/route-kitty-specs-walkers-through-the-mission-predicate-01M66YN5/tasks/WP03-pin-and-docs/baseline-tests.json",
+     "kitty-specs/runtime-status-read-door-01M73HHB/tasks/WP01-board-status-value/review-cycle-1.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "src/specify_cli/tool_surface/bundles/assets/logo.png"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/DeadInternetStudios/unslop-godot
-- Licença: 
+- Licença: MIT
 - Estrelas: 1349
 - Cópias: 22
 - Atualizado em: 2026-12-22

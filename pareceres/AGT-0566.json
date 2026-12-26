@@ -1,0 +1,143 @@
+[
+ {
+  "commit": "8731360d4a839228272865a6a721a0b1e96bfe07",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/riti/auth/client_credential.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install/helm/openriti-control-plane/templates/portal-assistant/deployment.yaml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install/k3d/preload-images.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "samples/from-image/url-shortener/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/k3d/k3d-install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "samples/component-types/component-tls-service/tls-service-component.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/codecov.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/common/src/common/auth/authz_client.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/codecov.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_trivy_scan_targets.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/scripts/external_compatibility_scan.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agents/portal-assistant/src/templates/prompts/perch_prompt.j2"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "install/quick-start/.bashrc"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "cmd/event-forwarder/main.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/external_compatibility_scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "agents/portal-assistant/src/templates/prompts/perch_prompt.j2"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/community-label.yml"
+   ]
+  ],
+  "cobertura": [
+   2192,
+   3463
+  ],
+  "fora": {
+   "testes": [
+    1218,
+    [
+     "test/e2e/fixtures/build/paketo-node/package.json",
+     "test/e2e/fixtures/build/no-workload/server.sh",
+     "test/ui/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "install/helm/openriti-workflow-plane/Chart.lock",
+     "agents/portal-assistant/uv.lock",
+     "agents/finops-agent/uv.lock"
+    ]
+   ],
+   "documentação": [
+    35,
+    [
+     "docs/crds/README.md",
+     "docs/proposals/xxxx-proposal-template.md",
+     "docs/contributors/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "logo/icon/white/openriti-icon-white.svg",
+     "logo/icon/black/openriti-icon-black.svg",
+     "logo/stacked/white/openriti-stacked-white.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "install/helm/openriti-control-plane/values.yaml",
+     "install/helm/openriti-control-plane/values.schema.json",
+     "openapi/openriti-api.yaml"
+    ]
+   ]
+  }
+ }
+]

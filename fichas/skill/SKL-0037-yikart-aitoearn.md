@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yikart/AiToEarn
-- Licença: 
+- Licença: MIT
 - Estrelas: 30953
 - Cópias: 5300
 - Atualizado em: 2026-12-23

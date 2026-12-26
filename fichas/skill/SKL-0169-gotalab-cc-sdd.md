@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gotalab/cc-sdd
-- Licença: 
+- Licença: MIT
 - Estrelas: 3817
 - Cópias: 286
 - Atualizado em: 2026-12-22

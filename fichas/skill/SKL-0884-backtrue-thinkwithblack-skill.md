@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/backtrue/thinkwithblack-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 290
 - Cópias: 30
 - Atualizado em: 2026-12-22

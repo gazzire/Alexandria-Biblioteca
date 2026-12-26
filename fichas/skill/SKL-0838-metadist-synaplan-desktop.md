@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/metadist/synaplan-desktop
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 319
 - Cópias: 23
 - Atualizado em: 2026-12-23

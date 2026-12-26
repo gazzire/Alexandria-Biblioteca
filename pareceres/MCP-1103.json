@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "c0c98d367c55296bfe69e65680625b6db437af02",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/claude-code-plugin/commands/install-taskmaster.md",
+    89,
+    "npm install -g task-master-ai --registry https://registry.npmjs.org/"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "packages/claude-code-plugin/commands/install-taskmaster.md",
+    95,
+    "curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.0/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "packages/claude-code-plugin/commands/install-taskmaster.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/claude-code-plugin/commands/install-taskmaster.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".taskmaster/tasks/tasks.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".cursor/rules/commands.mdc"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "context/mcp-protocol-repo.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/tm-profiles/src/slash-commands/commands/solo/install-taskmaster.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/claude-dedupe-issues.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/tm-core/src/modules/auth/utils/cli-crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".taskmaster/tasks/tasks.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/sync-manifest-version.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/claude-code-plugin/commands/install-taskmaster.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/dedupe.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/extension/src/utils/mcpClient.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/tm-core/src/modules/loop/services/loop.service.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/tm-core/src/modules/loop/services/loop.service.spec.ts"
+   ]
+  ]
+ }
+]

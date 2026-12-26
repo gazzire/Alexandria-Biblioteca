@@ -1,0 +1,207 @@
+[
+ {
+  "commit": "2ce2db3d6ecf8aeadaaac82f45658c8a5c4997a1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/land-contribution.md",
+    18,
+    "- **Never bypass hooks**: no <U+0060>--no-verify<U+0060>, no <U+0060>NIMBALYST_ALLOW_PUSH=1<U+0060>, no <U+0060>NIMBALYST_LARGE_COMMIT=1<U+0060>. A failing pre-"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/commands/review-contribution.md",
+    248,
+    "- Any <U+0060>curl | sh<U+0060>, <U+0060>wget<U+0060>, or download-and-execute inside a <U+0060>run:<U+0060> block."
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/electron/build/verify-native-runtime.js",
+    38,
+    "assert.strictEqual(typeof pty.spawn, 'function', 'node-pty did not expose spawn()');"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/electron/build/verify-native-runtime.js"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/commands/review-contribution.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/commands/review-contribution.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/electron/src/main/services/mcpOAuth/urlPolicy.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/land-contribution.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crystal-run.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/commands/playwright.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crystal-run.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/electron/scripts/build-claude-helper.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/android/app/src/main/java/com/nimbalyst/app/documents/RunSheetOverview.kt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/runtime/src/ai/server/permissions/toolPermissionHelpers.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/electron/src/main/ipc/DataModelHandlers.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/browser-extension/src/background/background.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/extensions/project-graph/src/components/icons.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/commands/review-contribution.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/commands/review-contribution.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/extensions/knowledge/claude-plugin/skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/commands/investigate-performance.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/commands/review-contribution.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/runtime/src/ai/server/providers/claudeCode/claudeKeychain/index.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/e2e-runner.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/electron/src/main/services/gitEnv.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cloudflare-sandbox/container/checks/launcher-tls.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/check-push-range.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5151,
+   10448
+  ],
+  "fora": {
+   "testes": [
+    3109,
+    [
+     "packages/electron/marketing/fixtures/workspace/package.json",
+     "packages/collab-bundle/src/test/public-feedback-ui-typecheck.ts",
+     "packages/electron/src/main/services/__tests__/StytchAuthService.accountStatus.test.ts"
+    ]
+   ],
+   "documentação": [
+    177,
+    [
+     "packages/collab-bundle/types/internal/collab-client/src/docs/pageTypes/index.d.ts",
+     "packages/collab-client/src/docs/pageTypes/index.ts",
+     "packages/collab-bundle/types/internal/collab-client/src/docs/browserPageTypeItem.d.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1791,
+    [
+     "packages/electron/src/main/window/islandGeometry.ts",
+     "packages/electron/src/renderer/services/conversationAttachments.ts",
+     "packages/runtime/src/ai/server/providers/claudeCode/decisionSinkAdapter.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    215,
+    [
+     "packages/runtime/src/editor/images/icons/add-sign.svg",
+     "packages/runtime/src/editor/images/icons/minus-sign.svg",
+     "packages/runtime/src/editor/images/icons/plus.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "examples/example-spreadsheet.csv",
+     "packages/electron/resources/tutorial-project/revenue.csv",
+     "design/transcript-embed-samples/revenue.csv"
+    ]
+   ]
+  }
+ }
+]

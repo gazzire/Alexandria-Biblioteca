@@ -1538,5 +1538,229 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4ad168188726bc6c5c19c41881ba8e4fa14ee2ee",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/adapters/gemini-local/src/index.ts",
+    66,
+    "- Gemini shell commands may reject command substitution. Build JSON request bodies in workspace files and pass them with \\<U+0060>curl --data-binary @file\\<U+00"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/adapters/gemini-local/src/index.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "server/src/services/connectors/tailscale/pairing.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/smoke/hermes-gateway-e2e.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tools/experimental/channels-viewer/bin/paperclip-channels-viewer.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/src/commands/uninstall.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/create-agent-adapter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/company-creator"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/adapters/cursor-local/src/index.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/paperclip-runner/src/drivers/acpx/antigravity-native-commands.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/shared/src/tool-call-progress.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/google-sheets-mcp-server/src/tools.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/cursor-public-install-sandbox.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/paperclip-dev-workspace-run-verify-fix/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/authorize-storybook-deploy.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/get-bot-token.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "ui/src/lib/vite-api-proxy.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/create-agent-adapter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/create-agent-adapter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/src/commands/uninstall.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/src/onboarding-assets/first-task/skills/first-task/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "server/src/services/connectors/tailscale/pairing.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/plugins/sandbox-providers/cloudflare/bridge-template/src/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/adapter-utils/src/sandbox-install-command.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/check-pr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/skills/verify-paperclip/scripts/launch.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/adapters/claude-local/src/server/permissions.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5697,
+   20220
+  ],
+  "fora": {
+   "testes": [
+    7904,
+    [
+     "tests/runner-e2e/fixtures/git-streaming/AGENTS.md",
+     "tests/runner-e2e/fixtures/warm-continuity/AGENTS.md",
+     "tests/speko-voice-proof/package.json"
+    ]
+   ],
+   "documentação": [
+    1050,
+    [
+     "packages/skills-catalog/catalog/bundled/docs/doc-maintenance/SKILL.md",
+     "docs/api/agents.md",
+     "server/src/google-workspace-rest-tools/docs/index.ts"
+    ]
+   ],
+   "código de terceiros": [
+    5,
+    [
+     "server/src/vendor/paperclip-runner/live/linux-process-start.ts",
+     "server/src/vendor/paperclip-runner/live/index.ts",
+     "server/src/vendor/routines-catalog/index.ts"
+    ]
+   ],
+   "traduções": [
+    43,
+    [
+     "ui/src/i18n/index.ts",
+     "ui/src/i18n/locales.ts",
+     "ui/src/i18n/locale-validation.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     "packages/adapter-utils/src/remote-pid-lock.ts",
+     "server/src/services/source-coordinator-lock.ts",
+     "server/src/services/execution-workspace-lifecycle-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4982,
+    [
+     "ui/storybook/stories/chat-channels/speko/speko-task-launcher.stories.tsx",
+     "ui/storybook/stories/design-proposals/installable-routines/04-bot-recommendation-journey.stories.tsx",
+     "ui/src/pages/PluginPage.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    520,
+    [
+     "ui/public/brands/apps/vercel-dark.svg",
+     "ui/public/brands/apps/vercel.svg",
+     "ui/public/brands/apps/framer-dark.svg"
+    ]
+   ]
+  }
  }
 ]

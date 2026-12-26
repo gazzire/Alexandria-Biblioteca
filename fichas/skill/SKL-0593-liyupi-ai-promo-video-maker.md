@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/liyupi/ai-promo-video-maker
-- Licença: 
+- Licença: MIT
 - Estrelas: 560
 - Cópias: 82
 - Atualizado em: 2026-12-23

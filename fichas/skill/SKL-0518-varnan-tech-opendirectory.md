@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Varnan-Tech/opendirectory
-- Licença: 
+- Licença: MIT
 - Estrelas: 729
 - Cópias: 79
 - Atualizado em: 2026-12-22

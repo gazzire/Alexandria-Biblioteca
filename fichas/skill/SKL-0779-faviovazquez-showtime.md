@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/FavioVazquez/showtime
-- Licença: 
+- Licença: MIT
 - Estrelas: 361
 - Cópias: 35
 - Atualizado em: 2026-12-21

@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "4901b536e695eeab036e8c3317452a9f30784521",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "internal/mcp/upload.go",
+    153,
+    "\"curl --upload-file <your file> '%s'\\n\"+"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "internal/mcp/upload.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/agents/bundle.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "internal/apppkg/testdata/testapp/build.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/screencheck.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/screencheck.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/screencheck.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/screencheck.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/companion/app/src/main/res/values/phone_strings.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/pilot/memory.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/companion/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ],
+  "cobertura": [
+   1014,
+   2008
+  ],
+  "fora": {
+   "documentação": [
+    121,
+    [
+     "docs/notes/agents.md",
+     "docs/SKILL.md",
+     "docs/notes/virtual-display-probe/app/src/main/kotlin/app/pinky/vdprobe/Probe.kt"
+    ]
+   ],
+   "testes": [
+    703,
+    [
+     "internal/driver/android/stream_keyframe_test.go",
+     "internal/driver/ios/media_keyframe_test.go",
+     "internal/ocr/winrt_windows_test.go"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "cmd/pinky/locales/catalog_gen.go",
+     "cmd/pinky/locales/zh-Hans.json",
+     "cmd/pinky/locales/ja.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    165,
+    [
+     "assets/tray/pinkyTemplate.png",
+     "brand/export/menubar/pinkyTemplate.png",
+     "assets/tray/pinkyTemplate@2x.png"
+    ]
+   ]
+  }
+ }
+]

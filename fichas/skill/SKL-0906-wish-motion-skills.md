@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wish-motion/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 280
 - Cópias: 16
 - Atualizado em: 2026-12-23

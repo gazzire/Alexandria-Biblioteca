@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hassancs91/claude-youtube-editor
-- Licença: 
+- Licença: MIT
 - Estrelas: 421
 - Cópias: 136
 - Atualizado em: 2026-12-21

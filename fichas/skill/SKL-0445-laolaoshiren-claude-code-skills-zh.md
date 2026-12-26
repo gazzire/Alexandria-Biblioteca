@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/laolaoshiren/claude-code-skills-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 948
 - Cópias: 122
 - Atualizado em: 2026-12-23

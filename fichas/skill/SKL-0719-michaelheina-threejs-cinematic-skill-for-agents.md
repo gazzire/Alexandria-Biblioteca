@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/michaelheina/threejs-cinematic-skill-for-agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 412
 - Cópias: 53
 - Atualizado em: 2026-12-23

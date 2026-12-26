@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/elon-musk-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 609
 - Cópias: 132
 - Atualizado em: 2026-12-23

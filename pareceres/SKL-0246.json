@@ -1,0 +1,195 @@
+[
+ {
+  "commit": "3183ebbd38ccb925d724465f0a51f195223a0b6e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "capabilities/code_runner/sandbox.py",
+    46,
+    "exec(compile(source, \"user_code.py\", \"exec\"), ns)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "frontends/core-business/Dockerfile",
+    12,
+    "npm config set registry https://registry.npmmirror.com; \\"
+   ],
+   [
+    "Envio de dado para fora",
+    "frontends/core-business/src/pages/DomainKnowledgeDatasourceApiPush/index.tsx",
+    161,
+    "{<U+0060>curl -X POST \"${ingestUrl}\" -H \"X-Ingest-Key: <API Key>\" -F \"file=@./doc.pdf\"<U+0060>}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "frontends/core-business/src/pages/DomainKnowledgeDatasourceApiPush/index.tsx"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "capabilities/code_runner/sandbox.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "Reference/OpenKB/skills/openkb/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "frontends/core-business/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/migrate_openkb_model.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Reference/JonexWiki/scripts/migrate_split_source_index.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "frontends/_template/public/favicon.png"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Reference/LightRAG/Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "jonex_core/common/object_storage/__init__.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontends/core-business/src/pages/DomainKnowledgeDatasourceApiPush/index.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deploy/scripts/build_benchmark.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Reference/JonexWiki/src/jonex_wiki/adapters/agent_compile.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Reference/JonexAnything/src/jonex_anything/infra/asr.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Reference/JonexWiki/src/jonex_wiki/adapters/agent_direct.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Reference/LightRAG/lightrag/api/run_with_gunicorn.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Reference/LightRAG/lightrag/llm/hf.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "Reference/JonexWiki/src/jonex_wiki/adapters/evidence_view.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "capabilities/platform/services/tool_description_policy.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "reasoner/engines/konclude.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "deploy/env-check.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "frontends/core-business/src/pages/DomainKnowledgeCompileResults/WikiPageBrowser.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "Reference/LightRAG/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2643,
+   3533
+  ],
+  "fora": {
+   "traduções": [
+    43,
+    [
+     "Reference/OpenKB/frontend/src/locales/zh/settings.json",
+     "Reference/OpenKB/frontend/src/locales/en/settings.json",
+     "frontends/core-business/src/locales/i18n.ts"
+    ]
+   ],
+   "testes": [
+    311,
+    [
+     "Reference/Rag-anything/tests/test_actions/__init__.py",
+     "Reference/Rag-anything/tests/test_integration/__init__.py",
+     "Reference/Rag-anything/tests/test_models/__init__.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    479,
+    [
+     "Reference/OpenKB/openkb/config.py",
+     "Reference/OpenKB/openkb/agent/chat.py",
+     "Reference/OpenKB/frontend/src/components/KbSettingsSheet.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "frontends/shared/shell-sdk/pnpm-lock.yaml",
+     "frontends/shared/i18n-resources/pnpm-lock.yaml",
+     "frontends/shared/platform-theme/pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    35,
+    [
+     "Reference/LightRAG/lightrag/api/static/swagger-ui/favicon-32x32.png",
+     "frontends/_template/public/favicon-white.png",
+     "frontends/core-business/public/favicon-white.png"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "docs/dev/local-frontend-dev-guide.md",
+     "docs/examples/launch.json.example",
+     "docs/assets/logo-en.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,27 @@
+[
+ {
+  "commit": "d666bac3743574cecc98bcbf524558c2bf0d8e61",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cve_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/cve_mcp/api/dependency_scan.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/cve_mcp/server.py"
+   ]
+  ]
+ }
+]
