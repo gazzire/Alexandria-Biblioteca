@@ -4,6 +4,7 @@ import datetime
 import itertools
 import json
 import os
+import random
 import re
 import subprocess
 import sys
@@ -32,7 +33,8 @@ LIMITE_POR_EXAME = 120  # segundos
 DIAS_SEM_REPETIR = 30   # quem estourou o limite não trava a fila de todo dia
 LICENCAS_POR_DIA = 300  # fichas antigas sem licença, preenchidas aos poucos por execução
 FALHAS = porteiro.RAIZ / "pareceres" / "_falhas.json"
-MINUTOS_DE_EXAME = 25  # o job morre em 30: parar antes para gravar o que já foi feito
+MINUTOS_DA_RODADA = 25  # conta desde o início (buscas e fila incluídas); o passo morre em 32
+REVERIFICAR = 300  # examinados conferidos por rodada: a fila não cresce junto com o acervo
 # (pasta, prefixo, categoria, tema no GitHub, mínimo de estrelas)
 LISTAS = (("mcp", "MCP", "MCP", "mcp-server", 100),
           ("skill", "SKL", "Skill", "claude-skills", 100),
@@ -223,15 +225,20 @@ def fila():
         item = (int(campo(t, "Estrelas") or 0), campo(t, "CODEX"), campo(t, "Link"))
         (examinados if porteiro.historico(item[1]) else novos).append(item)
 
+    amostra = set(random.sample(range(len(examinados)), min(REVERIFICAR, len(examinados))))
+
     def mudou(item):
         if porteiro.historico(item[1])[-1].get("filtro") != contexto.VERSAO:
             return True
+        if item not in sorteados:
+            return False
         try:
             commit = porteiro.versao_atual(item[2])
         except (subprocess.SubprocessError, OSError, IndexError):
             return None
         return commit != porteiro.historico(item[1])[-1]["commit"]
 
+    sorteados = {examinados[n] for n in amostra}
     with concurrent.futures.ThreadPoolExecutor(8) as ex:
         mudaram = [i for i, m in zip(examinados, ex.map(mudou, examinados)) if m]
     def ordem(item):  # destacadas primeiro, depois por estrelas
@@ -294,10 +301,27 @@ def termometro():
 def falhas_recentes():
     todas = json.loads(FALHAS.read_text(encoding="utf-8")) if FALHAS.exists() else {}
     corte = str(datetime.date.today() - datetime.timedelta(days=DIAS_SEM_REPETIR))
-    return {c: d for c, d in todas.items() if d >= corte}
+    # formato antigo: só a data; novo: {"data", "motivo"}
+    return {c: v for c, v in todas.items() if (v["data"] if isinstance(v, dict) else v) >= corte}
+
+
+def motivo_da_falha(erro):
+    """Frase curta que explica por que o exame não saiu."""
+    if isinstance(erro, subprocess.TimeoutExpired):
+        return "passou do limite de %d s" % LIMITE_POR_EXAME
+    linhas = (getattr(erro, "stderr", None) or b"").decode("utf-8", "replace").strip().splitlines()
+    texto = linhas[-1][:200] if linhas else "saiu com erro sem mensagem"
+    return "erro (mensagem omitida: parecia conter chave)" if SEGREDO.search(texto) else texto
+
+
+def gravar_falhas(falhas):
+    FALHAS.parent.mkdir(exist_ok=True)
+    FALHAS.write_text(json.dumps(falhas, indent=1, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
 
 
 def principal():
+    fim = time.monotonic() + MINUTOS_DA_RODADA * 60
+
     def conhecidos():
         return {campo(t, "Link").lower() for t in porteiro.fichas()}
 
@@ -312,21 +336,18 @@ def principal():
         print("licenças: %d preenchidas" % preencher_licencas())
     except OSError as e:
         print("Preencher licenças falhou: %s" % e)
-    pct, exam, tot = termometro()
-    print("termometro: %d%% examinado (%d/%d)" % (pct, exam, tot))
-    feitos, fim = 0, time.monotonic() + MINUTOS_DE_EXAME * 60
     falhas = falhas_recentes()
     pendentes = iter([i for i in fila() if i[1] not in falhas])
-    feitos, fim = 0, time.monotonic() + MINUTOS_DE_EXAME * 60
+    feitos = tentados = 0
 
     def examinar(item):
         _, codigo, link = item
         try:  # processo separado, para um projeto problemático não travar o robô
             subprocess.run([sys.executable, str(RAIZ / "robo.py"), "--examinar", codigo, link],
                            check=True, timeout=LIMITE_POR_EXAME, capture_output=True)
-            return codigo, True
-        except subprocess.SubprocessError:
-            return codigo, False
+            return codigo, None
+        except subprocess.SubprocessError as e:
+            return codigo, motivo_da_falha(e)
 
     # em paralelo, um por núcleo: mesmos minutos do GitHub, mais exames
     nucleos = os.cpu_count() or 2
@@ -335,15 +356,24 @@ def principal():
             lote = list(itertools.islice(pendentes, min(nucleos, EXAMES_POR_DIA - feitos)))
             if not lote:
                 break
-            for codigo, ok in ex.map(examinar, lote):
-                if ok:
+            for codigo, motivo in ex.map(examinar, lote):
+                tentados += 1
+                if motivo is None:
                     feitos += 1
                 else:
-                    print("Não examinado: " + codigo)
-                    falhas[codigo] = str(datetime.date.today())
-    FALHAS.parent.mkdir(exist_ok=True)
-    FALHAS.write_text(json.dumps(falhas, indent=1) + "\n", encoding="utf-8")
-    print("%d exames" % feitos)
+                    print("Não examinado: %s (%s)" % (codigo, motivo))
+                    falhas[codigo] = {"data": str(datetime.date.today()), "motivo": motivo}
+                    gravar_falhas(falhas)
+    gravar_falhas(falhas)
+    print("%d exames, %d falhas" % (feitos, tentados - feitos))
+    pct, exam, tot = termometro()  # depois dos exames, para o número não sair atrasado
+    print("termometro: %d%% examinado (%d/%d)" % (pct, exam, tot))
+    resumo = os.environ.get("GITHUB_STEP_SUMMARY")
+    if resumo:
+        with open(resumo, "a", encoding="utf-8") as f:
+            f.write("Exames: %d. Falhas: %d. Total examinado: %d de %d (%d%%).\n" % (feitos, tentados - feitos, exam, tot, pct))
+    if exam < tot - len(falhas) and not feitos:
+        sys.exit("ALERTA: há itens pendentes e nenhum exame foi feito nesta rodada")
 
 
 if __name__ == "__main__":

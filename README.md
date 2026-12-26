@@ -22,7 +22,7 @@ GAZIRE's collection of skills, agents and MCP servers, used by FUSION.
 
 ## How to use it
 
-- In the browser: download `alexandria.html` and double-click it. The robot updates it every day.
+- In the browser: download [alexandria.html](https://gazzire.github.io/Alexandria-Biblioteca/alexandria.html) and double-click it. It is regenerated after every robot run.
 - In Claude Code: open this folder and accept the `porteiro` MCP server (`.mcp.json`).
 - In the terminal: `python3 porteiro.py buscar postgres` and `python3 porteiro.py consultar MCP-0002`.
 

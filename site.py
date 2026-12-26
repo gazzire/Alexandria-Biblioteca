@@ -1,5 +1,12 @@
-"""Gera alexandria.html: a biblioteca inteira em um arquivo, sem servidor."""
+"""Gera o site, sem servidor. Uso: python3 site.py [pasta]
+
+pasta/index.html       lista leve; os detalhes são baixados só quando a pessoa abre um item
+pasta/detalhes/*.json  parecer de cada item
+pasta/alexandria.html  a biblioteca inteira em um arquivo, para baixar e abrir sem internet
+"""
 import json
+import sys
+from pathlib import Path
 
 import explica
 import porteiro
@@ -94,7 +101,7 @@ const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca do GitHub",
  oficial:"★ Oficial ",tipos:{},veredito:{},versao:(v,d)=>"Versão "+v+", examinada em "+d,parcial:(a,b)=>"Exame parcial: "+a+" de "+b+" arquivos lidos. Não lidos:",
  motivos:{},ex:"Ex.: ",antes:(a,d,b)=>"Antes: "+a+" em "+d+". Agora: "+b+".",alto:"Riscos altos",medio:"Pontos de atenção",fazer:"O que fazer: ",maisN:n=>"E mais "+n+".",
  revisao:"Revisão por IA (apoio, não muda o veredito)",outra:(p,v)=>"Outra análise ("+p+"): "+v,apoio:(v,a,b)=>"Apoio, não muda o parecer do Atalaia. Versão "+v+". Provas conferidas: "+a+" de "+b+".",
- outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra."},
+ outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra.",carregando:"Carregando o parecer...",falhou:"Não foi possível carregar. Feche e abra de novo."},
 en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
  aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
  busca:"What are you looking for?",comentar:"Comment",gostei:"I like it",comentario:"Comment",naoIndico:"I don't recommend it",voto:" (click Create to record it)",ver:"See comments",
@@ -108,7 +115,7 @@ en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skil
  motivos:{"código de terceiros":"third-party code","testes":"tests","documentação":"documentation","traduções":"translations","imagens, vídeos e fontes":"images, videos and fonts","dados e arquivos gerados":"data and generated files","passou do limite de leitura":"over the reading limit"},
  ex:"E.g.: ",antes:(a,d,b)=>"Before: "+a+" on "+d+". Now: "+b+".",alto:"High risks",medio:"Points of attention",fazer:"What to do: ",maisN:n=>"And "+n+" more.",
  revisao:"AI review (support only, does not change the verdict; in Portuguese)",outra:(p,v)=>"Second analysis ("+p+", in Portuguese): "+v,apoio:(v,a,b)=>"Support only, does not change the Atalaia report. Version "+v+". Evidence checked: "+a+" of "+b+".",
- outraVersao:"Made on a different version of the project.",abrir:"Open on GitHub",itens:["item","items"],nada:"Nothing found. Try another word."}};
+ outraVersao:"Made on a different version of the project.",abrir:"Open on GitHub",itens:["item","items"],nada:"Nothing found. Try another word.",carregando:"Loading the report...",falhou:"Could not load. Close and open again."}};
 let lingua="pt";
 try{lingua=localStorage.getItem("lingua")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch(e){}
 if(!TEXTO[lingua])lingua="pt";
@@ -160,9 +167,26 @@ async function contar(){
   }catch(e){}
 }
 function cartao(i){
-  const d=el("details"),s=el("summary"),p=i.p[i.p.length-1];
-  s.append(el("b",i.n),el("small",(i.o?T.oficial+i.o+" · ":"")+(T.tipos[i.t]||i.t)+" · "+(p?T.icone[p.veredito]:T.nao)),el("p",lingua=="en"?i.de:i.d),icones(i));
+  const d=el("details"),s=el("summary");
+  s.append(el("b",i.n),el("small",(i.o?T.oficial+i.o+" · ":"")+(T.tipos[i.t]||i.t)+" · "+(i.v?T.icone[i.v]:T.nao)),el("p",lingua=="en"?i.de:i.d),icones(i));
   d.append(s);
+  const corpo=el("div");d.append(corpo);
+  let pronto=false;
+  d.ontoggle=async()=>{
+    if(!d.open||pronto)return;
+    pronto=true;
+    if(i.m&&!i.p){
+      corpo.replaceChildren(el("p",T.carregando,"meta"));
+      try{const r=await fetch("detalhes/"+i.c+".json");if(!r.ok)throw 0;Object.assign(i,await r.json())}
+      catch(e){pronto=false;corpo.replaceChildren(el("p",T.falhou,"meta"));return}
+    }
+    corpo.replaceChildren();
+    detalhar(i,corpo);
+  };
+  return d;
+}
+function detalhar(i,d){
+  const p=(i.p||[])[(i.p||[]).length-1];
   if(p){
     d.append(el("p",T.selo[p.veredito]),el("p",T.versao(p.commit.slice(0,7),p.data),"meta"));
     if(p.cobertura){
@@ -197,7 +221,6 @@ function cartao(i){
   c.append(link(T.comentar,REPO+"/issues/new?title="+encodeURIComponent("["+i.c+"] "+i.n)+"&body="+encodeURIComponent(T.modelo)),
     " · ",link(T.ver,REPO+"/issues?q="+encodeURIComponent('is:issue "'+i.c+'"')));
   d.append(c,el("p",i.c,"meta"));
-  return d;
 }
 function mostrar(){
   const termos=limpa($("q").value).split(/\\s+/).filter(Boolean);
@@ -237,8 +260,29 @@ contar();
 """
 
 
+def embutir(itens):
+    bruto = json.dumps(itens, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    return MODELO.replace("__DADOS__", bruto)
+
+
+def gerar(pasta, itens):
+    (pasta / "detalhes").mkdir(parents=True, exist_ok=True)
+    leves = []
+    for i in itens:
+        leve = {k: v for k, v in i.items() if k not in ("p", "x")}
+        if i["p"]:
+            leve["v"] = i["p"][-1]["veredito"]
+        if i["p"] or i["x"]:
+            leve["m"] = 1  # tem detalhes para baixar
+            (pasta / "detalhes" / (i["c"] + ".json")).write_text(
+                json.dumps({"p": i["p"], "x": i["x"]}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        leves.append(leve)
+    (pasta / "index.html").write_text(embutir(leves), encoding="utf-8")
+    completos = [dict(i, **({"v": i["p"][-1]["veredito"]} if i["p"] else {})) for i in itens]
+    (pasta / "alexandria.html").write_text(embutir(completos), encoding="utf-8")
+
+
 if __name__ == "__main__":
     itens = dados()
-    bruto = json.dumps(itens, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    (porteiro.RAIZ / "alexandria.html").write_text(MODELO.replace("__DADOS__", bruto), encoding="utf-8")
-    print("%d itens em alexandria.html" % len(itens))
+    gerar(Path(sys.argv[1] if len(sys.argv) > 1 else "publico"), itens)
+    print("%d itens no site" % len(itens))

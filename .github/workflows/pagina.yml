@@ -2,7 +2,7 @@ name: Publicar pagina
 on:
   push:
     branches: [main]
-    paths: [alexandria.html, .github/workflows/pagina.yml]
+    paths: [site.py, 'fichas/**', 'pareceres/**', 'analises/**', .github/workflows/pagina.yml]
   workflow_run:
     workflows: [Robo de Alexandria, Traduzir fichas]
     types: [completed]
@@ -24,8 +24,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - name: Separar somente a pagina
-        run: mkdir publico && cp alexandria.html publico/index.html
+      - name: Gerar a pagina
+        run: python3 site.py publico
       - uses: actions/upload-pages-artifact@v3
         with:
           path: publico

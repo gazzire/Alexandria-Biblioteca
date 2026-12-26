@@ -13,7 +13,7 @@ Catálogo de skills, agentes, plugins e servidores MCP, com risco calculado pelo
 | `conferir.py` | Valida as fichas e **regenera `indice.csv`** a partir delas (`--gravar` grava) |
 | `revisor.py` | Opcional e pago: comenta os alertas vermelhos com IA, nunca muda o veredito |
 | `moderador.py` | Esconde ofensa/acusação sem prova/spam nos comentários (Issues); não usa IA, não apaga |
-| `site.py` | Gera `alexandria.html` (o site inteiro, sem servidor) a partir das fichas |
+| `site.py` | Gera o site em `publico/` na hora de publicar (nada gerado vai para o git): lista leve, detalhes por item e `alexandria.html` para baixar |
 | `ferramentas/enxugar/` | Separado dos outros: audita o que está instalado **localmente**, não o catálogo |
 
 ## Regras ao editar

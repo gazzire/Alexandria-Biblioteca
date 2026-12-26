@@ -5,33 +5,47 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: robo
 jobs:
   robo:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Instalar o SDK do revisor
         if: vars.REVISOR == 'sim'
         run: pip install anthropic
       - name: Buscar novidades e examinar
+        timeout-minutes: 32
         env:
           REVISOR: ${{ vars.REVISOR }}
           REVISOR_MODELO: ${{ vars.REVISOR_MODELO }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 robo.py
+        run: python3 -u robo.py
       - name: Conferir e gravar
+        if: ${{ !cancelled() }}  # grava o que já foi examinado, mesmo se o passo anterior falhar
         run: |
           python3 conferir.py --gravar
-          python3 site.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fichas indice.csv alexandria.html .github/badges
+          git add fichas indice.csv .github/badges
           [ -d pareceres ] && git add pareceres
           git diff --cached --quiet && exit 0
           git commit -m "Robo: novidades e pareceres"
           git pull --rebase origin main
           git push origin HEAD:main
+      - name: Avisar que a rodada falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RODADA: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          aberto=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search 'in:title "Robô falhou"' --json number -q '.[0].number')
+          if [ -n "$aberto" ]; then
+            gh issue comment "$aberto" -R "$GITHUB_REPOSITORY" --body "Falhou de novo: $RODADA"
+          else
+            gh issue create -R "$GITHUB_REPOSITORY" --title "Robô falhou" --assignee "$GITHUB_REPOSITORY_OWNER" --body "Uma rodada falhou: $RODADA"
+          fi
