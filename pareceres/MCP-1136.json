@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "3887f3a1be75662890d59d137075477ab69b6a48",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/test_public_pcaps.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/gadget_e2e.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/usb_rea/capture.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_case_asus_ryujin.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/data/asus-tuf-lc3-lcd.pcap.gz"
+   ]
+  ]
+ }
+]

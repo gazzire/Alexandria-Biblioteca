@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wp-a/nature-academic-search
-- Licença: 
+- Licença: MIT
 - Estrelas: 453
 - Cópias: 28
 - Atualizado em: 2026-12-23

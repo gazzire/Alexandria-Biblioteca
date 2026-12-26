@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "a5237244aff2f3f724e20fcceeed4084c87e9c3a",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/schematics.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "firmware/scripts/lib/sanotts-model-image.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "firmware/host/modules/ai/ai-http-stream.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "firmware/mods/examples/avatar-dsl/tools/generate-oracle.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "firmware/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "case/backpack/backpack_400mah.stl"
+   ]
+  ],
+  "cobertura": [
+   1372,
+   2352
+  ],
+  "fora": {
+   "testes": [
+    561,
+    [
+     "firmware/scripts/lib/preflight-hook.test.sh",
+     "firmware/host/modules/ui/application/__tests__/mini-app-inset/mini-app-inset.test.js",
+     "firmware/mods/examples/ai_conversation/__tests__/ptt/voice.js"
+    ]
+   ],
+   "código de terceiros": [
+    60,
+    [
+     "firmware/vendor/sanotts-jp/moddable/sanotts-native.js",
+     "firmware/vendor/sanotts-jp/pcm/saan_pcm.c",
+     "firmware/vendor/stackchan-voice/moddable/stackchanvoice.js"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "web/src/lib/i18n/catalogs.ts",
+     "web/src/lib/i18n/locale.ts",
+     "web/src/lib/i18n/translate.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    159,
+    [
+     "firmware/mods/examples/image_avatar_lite/assets/image-avatar-lite-transparent.png",
+     "firmware/mods/examples/stackchan_minigames/assets/miss.png",
+     "firmware/mods/examples/stackchan_minigames/stackchan_catch/assets/miss.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "schematics/m5-pantilt/m5-pantilt-all-pos.csv",
+     "firmware/host/modules/audio/sanotts-jp/partitions.csv",
+     "web/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    172,
+    [
+     "docs/release-notes/deal-with-it-face.md",
+     "docs/release-notes/jitome-face.md",
+     "docs/release-notes/visual-programming-phase4.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    18,
+    [
+     "case/case_SG90/shell_SG90.stl",
+     "case/contributed/mongonta_case_for_SG90_and_M5GoBottomBoard/case_for_SG90andM5GoBottomBoard/Accessories_for_M5GoBottomShell/hat_hippo_ear_v1.0.stl",
+     "case/case_SCS0009/shell_SCS0009.stl"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AvdLee/Swift-Concurrency-Agent-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1746
 - Cópias: 101
 - Atualizado em: 2026-12-22

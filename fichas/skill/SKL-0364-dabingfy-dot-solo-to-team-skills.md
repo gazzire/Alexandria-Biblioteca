@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dabingfy-dot/solo-to-team-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1241
 - Cópias: 147
 - Atualizado em: 2026-12-23

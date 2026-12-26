@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/skillshield-hq/skillshield
-- Licença: 
+- Licença: MIT
 - Estrelas: 487
 - Cópias: 453
 - Atualizado em: 2026-12-22

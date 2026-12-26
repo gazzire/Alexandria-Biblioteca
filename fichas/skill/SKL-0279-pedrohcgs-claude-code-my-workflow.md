@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pedrohcgs/claude-code-my-workflow
-- Licença: 
+- Licença: MIT
 - Estrelas: 1808
 - Cópias: 3174
 - Atualizado em: 2026-12-23

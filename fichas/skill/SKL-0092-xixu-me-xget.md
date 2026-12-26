@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/xixu-me/xget
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 8225
 - Cópias: 1304
 - Atualizado em: 2026-12-22

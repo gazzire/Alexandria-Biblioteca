@@ -1,0 +1,111 @@
+[
+ {
+  "commit": "d5b96a27489be5b11431586e617c5d3e033b89a8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "integrations/openbot/SKILL.md",
+    73,
+    "- Ask before <U+0060>curl | sh<U+0060> / remote installers except official <U+0060>grft.dev/get/gg<U+0060> when the user already chose local hosting."
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "integrations/openbot/skills/graftcode-install-use-graft/SKILL.md",
+    37,
+    "@graft:registry=https://grft.dev/<GUID>__free/"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "integrations/openbot/skills/graftcode-shared/references/runtime-python.md",
+    223,
+    "python -m pip install --extra-index-url https://grft.dev/simple/<GUID>__free graft-nuget-energypriceservice==1.2.0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "integrations/openbot/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "integrations/openbot/skills/graftcode-shared/references/runtime-python.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "integrations/openbot/skills/graftcode-shared/references/runtime-typescript-node-nextjs.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "integrations/openbot/skills/graftcode-shared/references/trust-and-sources.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "integrations/openbot/skills/graftcode-install-use-graft/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/get.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cli/get.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test-get-ai-local.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/bin/grft"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli/install.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "cli/get.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-skills-pack.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "integrations/openbot/skills/graftcode-documentation-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "integrations/openbot/skills/graftcode-documentation-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/gg.sh"
+   ]
+  ]
+ }
+]

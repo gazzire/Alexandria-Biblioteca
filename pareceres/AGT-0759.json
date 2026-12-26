@@ -1,0 +1,199 @@
+[
+ {
+  "commit": "f06d330bdd52f72f7cae56c46cae0106ef48343a",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/daemon/src/pty-session.ts",
+    33,
+    "const proc = pty.spawn(launch.file, launch.args, { name: 'xterm-256color', cwd, cols, rows, env: launch.env, useConptyDll: process.platform === 'win32' })"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/desktop/src/main/linux-backend/managed-node.ts",
+    44,
+    "'  elif command -v wget > /dev/null 2>&1; then wget -q -T 30 -O \"$tmp\" \"$url\" 2> /dev/null || continue',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/daemon/src/pty-session.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/desktop/src/main/linux-backend/managed-node.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/core/src/channel-tools/project.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/desktop/src/renderer/src/components/McpSettingsSection.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/src/agent-cli-target.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/core/src/agents/antigravity/antigravity-account.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/core/src/agents/antigravity/antigravity-runtime.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/core/src/agents/codearts/codearts-cli.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/channel-cards.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/core/src/source-rework.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core/src/agents/openharmony-user-info.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/core/src/agents/cursor/cursor-cli-transcripts.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/src/agents/antigravity/antigravity-credentials.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/desktop/src/renderer/src/components/ChatToolIcon.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/core/src/bridge-install.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/core/src/backend-autostart.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/channel-tools/project.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/core/src/github-remote.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/core/src/devices/ios.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/core/src/agents/dsh/dsh-cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/core/src/agents/antigravity/antigravity-adapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/core/src/agents/codearts/codearts-cli.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2663,
+   4357
+  ],
+  "fora": {
+   "testes": [
+    1499,
+    [
+     "packages/core/src/agents/cli-version-check.test.ts",
+     "packages/core/src/agents/lockdown.test.ts",
+     "packages/core/src/agents/openharmony-user-info.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/core/src/core-home-lock.ts",
+     "packages/harmony-pc/src/host/host-lock.ts",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    67,
+    [
+     "packages/harmony/entry/src/main/resources/base/media/agent_hermes.svg",
+     "packages/harmony/entry/src/main/resources/base/media/agent_trae.svg",
+     "packages/harmony/entry/src/main/resources/base/media/agent_mcode.svg"
+    ]
+   ],
+   "documentação": [
+    118,
+    [
+     "docs/assets/agents/mcode.svg",
+     "docs/assets/agents/gemini.svg",
+     "docs/assets/agents/hermes.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "packages/harmony/entry/src/main/resources/base/element/string.json",
+     "packages/harmony-pc/entry/src/main/ets/browser/BrowserHost.ets",
+     "CHANGELOG.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "packages/desktop/src/shared/locales/zh-CN.json",
+     "packages/desktop/src/shared/locales/en.json",
+     "packages/desktop/src/shared/locales/pt-BR.json"
+    ]
+   ]
+  }
+ }
+]

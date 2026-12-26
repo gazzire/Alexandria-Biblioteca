@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Meet-Miyani/compose-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 310
 - Cópias: 25
 - Atualizado em: 2026-12-21

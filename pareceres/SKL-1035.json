@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "8d6d93e888011d7fcc7220bff4436b86cf5db535",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/update/shell-quote.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/commands/self-update.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "src/reporters/llm-reporter.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/rules/security/leaked-secrets.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/dashboard/audit-session.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/assets/desktop-demo.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/reporters/llm-reporter.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "src/update/update.test.ts"
+   ]
+  ]
+ }
+]

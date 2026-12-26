@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tobihagemann/turbo
-- Licença: 
+- Licença: MIT
 - Estrelas: 436
 - Cópias: 32
 - Atualizado em: 2026-12-22

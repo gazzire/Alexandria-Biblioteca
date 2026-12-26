@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "0bdbc6e2a24d35dd5aaaefa10ef2c5868c90d7dd",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "sections/20-observability/src/test.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "sections/04-hooks/src/test.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "sections/04-hooks/src/test.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "sections/07-skills/src/skills.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "sections/13-background-execution/src/demo.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "sections/20-observability/src/test.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sections/03-permission-sandbox/src/permissions.py"
+   ]
+  ]
+ }
+]

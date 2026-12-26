@@ -1,0 +1,166 @@
+[
+ {
+  "commit": "dc66e0ff73aaf60e95aa47562cc39a8b13699489",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    396,
+    "- Do not bypass pre-push hooks with <U+0060>--no-verify<U+0060> when pushing <U+0060>main<U+0060>."
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "runtime/adapters/opencode/src/config/opencode-runtime-config.ts",
+    109,
+    "createHash(\"sha256\").update(JSON.stringify(process.env)).digest(\"hex\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "runtime/adapters/opencode/src/config/opencode-runtime-config.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "runtime/adapters/opencode/src/config/opencode-runtime-config.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/formal-verification-tlc/run-tlc.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/formal-verification-tlc/run-tlc.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "clients/web/src/lib/__fixtures__/setup-bootstrap-bin-no-openmeld/npm"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/start/src/setup-download-command.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/dev/dev-isolated.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "clients/openmeld-cli/src/local-service/lifecycle/windows-task-command.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "clients/openmeld-cli/src/commands/auth-device-session-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/formal-verification-tlc/run-tlc.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "clients/openmeld-cli/src/config/daemon-service-update-worker-registration.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "services/remote-agent/agent-core/prompt/openmeld-kernel.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "services/remote-agent/agent-core/prompt/organization-brief.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "clients/openmeld-cli/src/local-service/projects/service-git-environment.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "clients/openmeld-cli/src/agent-activity/hook-ingest.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/debugging-ci-failures/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4932,
+   11015
+  ],
+  "fora": {
+   "testes": [
+    2974,
+    [
+     "clients/web/src/components/agents/agent-task-activity.test.ts",
+     "clients/web/src/components/agents/agent-profile-activity-preview.test.ts",
+     "clients/web/src/components/agents/agent-profile-operational-status.test.ts"
+    ]
+   ],
+   "documentação": [
+    134,
+    [
+     "clients/docs/package.json",
+     "clients/docs/src/lib/content.ts",
+     "clients/docs/src/routes/llms[.]txt.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "clients/openmeld-cli/src/commands/setup-command-lock.ts",
+     "clients/web/src/components/member-agents/member-agent-harness-lock.tsx",
+     "clients/openmeld-cli/src/provider-hosts/openclaw/bootstrap-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2836,
+    [
+     "clients/desktop/src/main/ipc-handlers.ts",
+     "scripts/release/website-domain-migration.mjs",
+     "clients/web/src/components/search/message-search.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    123,
+    [
+     "packages/ui/public/brand/openmeld-letter-o-mono-white-16.png",
+     "packages/ui/public/brand/openmeld-letter-o-mono-white-18.png",
+     "packages/ui/public/brand/openmeld-letter-o-mono-black-16.png"
+    ]
+   ]
+  }
+ }
+]

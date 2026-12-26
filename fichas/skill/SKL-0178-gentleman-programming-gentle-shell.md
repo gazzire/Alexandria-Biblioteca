@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Gentleman-Programming/gentle-shell
-- Licença: 
+- Licença: MIT
 - Estrelas: 3529
 - Cópias: 350
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Aboudjem/humanizer-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 351
 - Cópias: 49
 - Atualizado em: 2026-12-21

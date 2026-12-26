@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/BubbleBrainBB/BB-Video
-- Licença: 
+- Licença: MIT
 - Estrelas: 321
 - Cópias: 55
 - Atualizado em: 2026-12-23

@@ -1,0 +1,149 @@
+[
+ {
+  "commit": "f8c7ab42d885936ee54abc785528000260f4acc5",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    318,
+    "**Non-root Docker user:** Claude Code CLI hard-exits when --dangerously-skip-permissions is used by a root process. The container runs as the phantom user with "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/docker-deploy.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/deploy-to-specter-vm.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/agent/__tests__/hooks.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/getting-started.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/cli/doctor.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/skills/__tests__/linter.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "research/chat-experience/phase-10i-transcript-recovery-final-re-review.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/chat/__tests__/run-timeline.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/agent/research/__tests__/fetchers.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/docker-entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "chat-ui/src/hooks/use-notifications.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "chat-ui/src/hooks/use-attachments.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src/utils/__tests__/url-validator.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/reflection-subprocess.spec.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills-builtin/echo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/mcp/dynamic-handlers.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills-builtin/show-my-tools/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "public/dashboard/settings.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/agent/permission-options.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "chat-ui/src/lib/__tests__/chat-store.test.ts"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "4ac444ab25e33abd176a794f7627959c22350ce7",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ship.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/utils/diagnostics.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integration/search-relevance-benchmark.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/agent/tools/webSearch.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/providers/directory/catalog.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/skills/obsidian-integration-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/agent/tools/manageNotes.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/components/chat/ChatRecommendations.svelte"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "integration/S2B Test Vault/.obsidian/skills/dataview/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/actions/run-agent/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "integration/S2B Test Vault/Chats/New Chat.chat"
+   ]
+  ]
+ }
+]

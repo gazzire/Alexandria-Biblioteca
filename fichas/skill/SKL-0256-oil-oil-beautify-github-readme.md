@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oil-oil/beautify-github-readme
-- Licença: 
+- Licença: MIT
 - Estrelas: 2115
 - Cópias: 149
 - Atualizado em: 2026-12-23

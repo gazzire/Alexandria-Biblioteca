@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JackyST0/awesome-agent-skills
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 681
 - Cópias: 204
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/maxrave-dev/kotlin-footguns
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 3630
 - Cópias: 13
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/917Dhj/DeepPaperNote
-- Licença: 
+- Licença: MIT
 - Estrelas: 1603
 - Cópias: 109
 - Atualizado em: 2026-12-23

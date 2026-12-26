@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "deaa7510c4be165e29bd9feca5f11f4bcac9ddff",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/isolated-agent-eval/provider-config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/isolated-agent-eval/run.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".opencode/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ios-testflight.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/daemon.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ios/Packages/lexical-swift/Sources/Lexical/Documentation.docc/Introduction.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ios/Packages/ArtideckKit/Sources/ArtideckKit/Auth/AppSignIn.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/writing-skills/render-graphs.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/daemon.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   450,
+   7239
+  ],
+  "fora": {
+   "testes": [
+    380,
+    [
+     "docs/ryugi/skill-evals/2026-12-08-codex-route-inject/fixtures/bug/package.json",
+     "docs/ryugi/skill-evals/2026-12-08-route-small-changes/fixtures/shared/package.json",
+     "tests/kimi/run-tests.sh"
+    ]
+   ],
+   "documentação": [
+    6397,
+    [
+     "docs/ryugi/skill-evals/2026-11-27-brief-contract/run-codex.sh",
+     "docs/ryugi/skill-evals/tally.sh",
+     "docs/ryugi/skill-evals/2026-12-06-doc-read-outline/run.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "assets/logo/artideck-mark.svg",
+     "assets/artideck-small.svg",
+     "assets/app-icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "hook/Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

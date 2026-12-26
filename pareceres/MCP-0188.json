@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "70f2665fda9e56b067428222929b9195d8573e01",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/audit_test.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/auth_config_test.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/subscriptions_compat_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ads_mcp/tools/create_asset.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ads_mcp/utils.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "ads_mcp/tools/search.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "ads_mcp/audit.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/smoke/smoke_utils.py"
+   ]
+  ]
+ }
+]

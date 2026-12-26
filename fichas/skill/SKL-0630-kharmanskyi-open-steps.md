@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kharmanskyi/open-steps
-- Licença: 
+- Licença: MIT
 - Estrelas: 506
 - Cópias: 81
 - Atualizado em: 2026-12-20

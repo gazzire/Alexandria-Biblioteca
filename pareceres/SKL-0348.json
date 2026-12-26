@@ -1,0 +1,164 @@
+[
+ {
+  "commit": "0365f57a079b1332f95cf26e31dd2d5332a8399f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "devops/ci-cd/gitlab-ci/SKILL.md",
+    191,
+    "curl -L https://packages.gitlab.com/install/repositories/runner/gitlab-runner/script.deb.sh | sudo bash"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "devops/containers/podman/SKILL.md",
+    175,
+    "systemctl --user enable --now container-myapp.service"
+   ],
+   [
+    "Envio de dado para fora",
+    "devops/observability/alerting-oncall/SKILL.md",
+    137,
+    "slack_api_url: 'https://hooks.slack.com/services/xxx'"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "devops/observability/ebpf-observability/SKILL.md",
+    226,
+    "- \"/etc/shadow\""
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "infrastructure/it/startup-it-troubleshooting/SKILL.md",
+    187,
+    "Remove-Item \"C:\\Windows\\SoftwareDistribution\" -Recurse -Force"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "security/ai/ai-coding-agent-guardrails/SKILL.md",
+    287,
+    "echo \"If this is a false positive, use: git commit --no-verify\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "infrastructure/it/startup-it-troubleshooting/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "devops/ci-cd/gitlab-ci/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "devops/orchestration/argocd-gitops/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "devops/observability/alerting-oncall/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "devops/observability/ebpf-observability/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "devops/containers/podman/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "devops/observability/ebpf-observability/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "devops/ai/agent-evals/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "security/ai/ai-coding-agent-guardrails/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "security/operations/incident-response/references/ioc-hunting.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "security/hardening/windows-hardening/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "infrastructure/databases/database-backups/SKILL.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "devops/ai/agent-evals/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "compliance/auditing/audit-logging/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "infrastructure/cloud-gcp/gcp-cloud-functions/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "compliance/governance/asset-inventory/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "devops/release/semantic-versioning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "infrastructure/local-ai/openclaw-security-hardening/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "security/operations/incident-response/scripts/collect-evidence.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "compliance/frameworks/fedramp-compliance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "security/ai/llm-app-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "security/ai/ai-agent-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "compliance/governance/policy-as-code/SKILL.md"
+   ]
+  ]
+ }
+]

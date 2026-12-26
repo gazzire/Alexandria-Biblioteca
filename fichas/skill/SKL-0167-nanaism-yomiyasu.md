@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nanaism/yomiyasu
-- Licença: 
+- Licença: MIT
 - Estrelas: 3856
 - Cópias: 109
 - Atualizado em: 2026-12-23

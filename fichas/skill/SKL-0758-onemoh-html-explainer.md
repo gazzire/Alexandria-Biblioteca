@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OneMoh/html-explainer
-- Licença: 
+- Licença: MIT
 - Estrelas: 378
 - Cópias: 56
 - Atualizado em: 2026-12-23

@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "ed984a3eca7e00fa88cbfc3634e6bb4098da8778",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md",
+    47,
+    "curl -fsSL \"https://greptile.com/cli/install\" | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/install-pet/src/check-install-pet.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/smoke-linux-x64-deb.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "apps/desktop/tests/plugins/plugin-bridge-fuzz.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/pi/src/check-pi.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "apps/desktop/tests/plugins/plugin-bridge-fuzz.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/desktop/tests/control-center/feedback-ipc.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/app/menu-icons.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/lan/lan-controller.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/checks/artifact-payload.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "apps/desktop/tests/ipc/remote-control-redaction.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux-x64-packages.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/cli-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/assets/app-icon.icns"
+   ]
+  ]
+ }
+]

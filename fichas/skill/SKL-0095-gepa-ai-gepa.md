@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gepa-ai/gepa
-- Licença: 
+- Licença: MIT
 - Estrelas: 7949
 - Cópias: 679
 - Atualizado em: 2026-12-23

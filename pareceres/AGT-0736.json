@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "4b202abbcc055f6d72fe70daf45a5297c295245b",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/clawbench/eval/rescore.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/clawbench/eval/edgebench_adapter.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "test-cases/v1-lite/002-daily-life-food-doordash/task.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_edgebench_adapter.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/clawbench/eval/harbor_adapter.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/clawbench/runtime/runtime-server/server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/clawbench/runtime/runtime-server/server.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/icons/circle-question.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/clawbench/eval/reproduce.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_provenance.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/clawbench/tui.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_cli_entrypoints.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/clawbench/runtime/harnesses/claude-code-chrome-extension/run-claude-code-chrome-extension.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/clawbench/runtime/harnesses/claude-code/run-claude-code.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-pypi.yml"
+   ]
+  ]
+ }
+]

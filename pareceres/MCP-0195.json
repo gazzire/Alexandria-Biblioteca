@@ -1,0 +1,155 @@
+[
+ {
+  "commit": "f2e5d99a27668a47fc3942c028350e5b5f0b3cdb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "integrations/tunnels/tunnel-common.sh",
+    76,
+    "if ! prompt_install ngrok; then"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-pypi.sh",
+    156,
+    "--index-url https://test.pypi.org/simple/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "integrations/tunnels/tunnel-common.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/publish-pypi.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-pypi.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop-client/mcp_desktop_client/runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/agent_eval/harness.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/troubleshooting-exec.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/compliance/test_runtime_helpers.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/quickstart.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "integrations/tunnels/tunnel-common.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_changes_contract.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/compliance/test_runtime_helpers.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/mcp_http.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/compliance/test_dogfood_runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "coding_tools_mcp/protocol.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "infra/cloudflare/sandbox-control/src/index.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_tunnel_launchers.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/final-audit.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "coding_tools_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/compliance/test_runtime_helpers.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/publish-pypi.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/compliance/test_runtime_helpers.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/subprocess-encoding.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/desktop-client/mcp_desktop_client/runtime.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/compliance/test_security.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop-client/mcp_desktop_client/locales/app_zh_CN.qm"
+   ]
+  ]
+ }
+]

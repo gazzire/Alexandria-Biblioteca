@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/fadewalk/serenity-stock-choke
-- Licença: 
+- Licença: MIT
 - Estrelas: 541
 - Cópias: 54
 - Atualizado em: 2026-12-18

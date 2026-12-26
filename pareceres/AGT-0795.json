@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "72f32caa48e32e944a02c13b8a2d7e190c97cfdc",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "agentsociety/packages/agentsociety2/agentsociety2/agent/tool/security.py",
+    80,
+    "\"/etc/shadow\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/services/map_generation.py",
+    158,
+    "return str(os.environ[key]).strip()"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "agentsociety/packages/agentsociety2/agentsociety2/env/router_codegen.py",
+    860,
+    "exec(compile(async_code, \"<generated_async>\", \"exec\"), exec_globals, exec_locals)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/kev/Dockerfile",
+    9,
+    "RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \"torch==2.8.0+cpu\" \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "deploy/kev/Dockerfile",
+    9,
+    "RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \"torch==2.8.0+cpu\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/services/map_generation.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/services/map_generation.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "deploy/kev/Dockerfile"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "agentsociety/packages/agentsociety2/agentsociety2/agent/tool/security.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "agentsociety/packages/agentsociety2/agentsociety2/env/router_codegen.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "deploy/kev/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agentsociety/packages/agentsociety2/agentsociety2/agent/tool/security.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/routers/agent_skills.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/god.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agentsociety/packages/agentsociety2/agentsociety2/agent/tool/security.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/god.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/god.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_god_launcher.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/routers/god_setup.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agentsociety/frontend/src/components/packageImport.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/kev-cpu.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agentsociety/packages/agentsociety2/agentsociety2/backend/routers/experiments.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agentsociety/packages/agentsociety2/agentsociety2/agent/skills/__init__.py"
+   ]
+  ]
+ }
+]

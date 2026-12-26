@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/lynote-ai/ai-study-agent
-- Licença: 
+- Licença: MIT
 - Estrelas: 514
 - Cópias: 8
 - Atualizado em: 2026-12-21

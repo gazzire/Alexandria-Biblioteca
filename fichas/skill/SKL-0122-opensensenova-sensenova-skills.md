@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OpenSenseNova/SenseNova-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6130
 - Cópias: 452
 - Atualizado em: 2026-12-23

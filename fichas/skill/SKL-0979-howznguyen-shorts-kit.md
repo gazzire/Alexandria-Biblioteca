@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/howznguyen/shorts-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 249
 - Cópias: 76
 - Atualizado em: 2026-12-21

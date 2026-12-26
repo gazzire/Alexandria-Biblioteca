@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bybit-exchange/svg-diagram
-- Licença: 
+- Licença: MIT
 - Estrelas: 705
 - Cópias: 50
 - Atualizado em: 2026-12-22

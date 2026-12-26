@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "07cfc4e3c7c3f9ee1fb9ceab2c89fe8715ad4254",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/api/src/claudeUsage.ts",
+    512,
+    "const term = pty.spawn(binary, [\"--allowed-tools\", \"\"], {"
+   ],
+   [
+    "Envio de dado para fora",
+    "apps/api/src/terminalRuntime/hookProcessor.ts",
+    102,
+    "command: <U+0060>curl -s -X POST \"${apiBaseUrl}/api/hooks/session-start?octogent_session=$OCTOGENT_SESSION_ID\" -H 'Content-Type: application/json' -d @- || true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apps/api/src/claudeUsage.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/api/src/terminalRuntime/hookProcessor.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/api/tests/promptResolver.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/api/src/terminalRuntime/hookProcessor.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/api/src/claudeUsage.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/api/tests/createApiServer.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/api/src/claudeUsage.ts"
+   ]
+  ]
+ }
+]

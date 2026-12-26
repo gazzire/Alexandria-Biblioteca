@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "2457b9528dfbebfab3cbcacd610fc7452f93f5dd",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    84,
+    "- <U+0060>claude<U+0060>/<U+0060>qwen<U+0060> → append <U+0060>--dangerously-skip-permissions<U+0060> when <U+0060>skip_permissions<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/clawteam-dev/scripts/bootstrap_clawteam_dev.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "clawteam/cli/commands.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_paths.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_store.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "clawteam/board/gource.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "clawteam/cli/commands.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "clawteam/config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "clawteam/spawn/adapters.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_adapters.py"
+   ]
+  ]
+ }
+]

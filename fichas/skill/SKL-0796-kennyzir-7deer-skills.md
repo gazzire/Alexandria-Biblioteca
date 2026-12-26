@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kennyzir/7deer_skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 351
 - Cópias: 143
 - Atualizado em: 2026-12-22

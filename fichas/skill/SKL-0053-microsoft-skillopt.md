@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/SkillOpt
-- Licença: 
+- Licença: MIT
 - Estrelas: 20252
 - Cópias: 1914
 - Atualizado em: 2026-12-23

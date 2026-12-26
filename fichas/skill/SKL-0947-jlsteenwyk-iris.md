@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JLSteenwyk/iris
-- Licença: 
+- Licença: MIT
 - Estrelas: 259
 - Cópias: 6
 - Atualizado em: 2026-12-23

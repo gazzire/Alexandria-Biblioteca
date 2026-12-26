@@ -1,0 +1,216 @@
+[
+ {
+  "commit": "8af464db1719d78007b18bb60079f805ab857739",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/README.md",
+    266,
+    "# Method 1: Use --no-verify flag"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "engineering/docker-development/scripts/compose_validator.py",
+    259,
+    "sensitive_paths = [\"/etc/shadow\", \"/etc/passwd\", \"/root\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "c-level-advisor/ciso-advisor/scripts/security_posture_scorer.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "engineering/skill-security-auditor/assets/flawed_helper.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "engineering/docker-development/scripts/compose_validator.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".claude/hooks/pre_tool_secret_scan.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/README.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "engineering/git-guardrails/assets/git_guardrails_hook.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "engineering/bug-diagnosis/assets/repro-script-template.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".codex/skills/a11y-audit"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "marketing/content-creator/scripts/content_parse.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "site/assets/javascripts/lunr/min/lunr.sa.min.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "engineering/env-secrets-manager/assets/sample_leaky_config.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "engineering/senior-security/assets/sample_secrets_flawed.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "engineering/docker-development/scripts/compose_validator.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "project-management/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "engineering/senior-frontend/assets/templates/scaffold/files/auth_lib.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "engineering/api-test-suite-builder/assets/sample_tests/test_users.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/agents/security-auditor.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/agents/security-auditor.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "business-growth/onboarding-cro/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "engineering/release-orchestrator/scripts/preflight_checker.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "engineering/skill-security-auditor/scripts/prompt_injection_scanner.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "data-analytics/data-analyst/scripts/query_optimizer.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "engineering/prompt-governance/scripts/prompt_auditor.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "engineering/git-guardrails/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/changelog-manager.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "engineering/git-guardrails/assets/git_guardrails_hook.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "legal/legal-red-team/assets/malformed_input.bin"
+   ]
+  ],
+  "cobertura": [
+   1955,
+   7589
+  ],
+  "fora": {
+   "documentação": [
+    63,
+    [
+     "engineering/monorepo-navigator/assets/sound_monorepo/apps/docs/package.json",
+     "engineering/monorepo-navigator/assets/flawed_monorepo/apps/docs/package.json",
+     "engineering/monorepo-navigator/assets/sample_monorepo/apps/docs/package.json"
+    ]
+   ],
+   "testes": [
+    58,
+    [
+     "engineering/codebase-onboarding/assets/sound_project/tests/reminders.test.ts",
+     "engineering/senior-fullstack/assets/sound_project/tests/test_users.py",
+     "engineering/playwright-pro/assets/malformed/empty.spec.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4896,
+    [
+     "scripts/cs.py",
+     "engineering/devops-workflow-engineer/scripts/workflow_generator.py",
+     "ra-qm-team/pci-dss-specialist/scripts/pci_scope_analyzer.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    254,
+    [
+     "sales-success/account-executive/assets/malformed_opportunities.csv",
+     "personal-productivity/email-triage/assets/malformed_inbox.csv",
+     "marketing/ai-seo/assets/malformed_keywords.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    61,
+    [
+     "engineering/senior-computer-vision/assets/sample_coco_images/images/img_01.jpg",
+     "engineering/senior-computer-vision/assets/sample_coco_images/images/img_02.jpg",
+     "engineering/senior-computer-vision/assets/sample_coco_images/images/img_03.jpg"
+    ]
+   ]
+  }
+ }
+]

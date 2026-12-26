@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "f1a16f57fc9bf89314560f5150568e1b707c0a80",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/prepare-commit-msg.sh",
+    53,
+    "# Allow explicit bypass (analogous to --no-verify)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/prepare-commit-msg.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/powershell-smoke.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/selfupdate/self_update.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/lrc-install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "readme/README.fa.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "readme/README.fa.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "internal/staticserve/static/ui-connectors/providers.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tools/uidev/fixtures/blastradius.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/lrc-install.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/simulator/httpapi_test.go"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/staticserve/static/components/icons.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/staticserve/static/vendor/d3.v7.min.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/osv-scanner.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lrc_build.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/fake_review.sh"
+   ]
+  ]
+ }
+]

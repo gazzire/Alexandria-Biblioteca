@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "aeb33c4a7f9761f1428760579209344cbb7cb997",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/lib/win-shell-args.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/filesystem/__tests__/allowed-directories.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/lib/skill-manifest.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "src/filesystem/__tests__/delete-tools.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/filesystem/__tests__/file-resources.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/everything/__tests__/gzip-fetch-buffering.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/everything/__tests__/events-http.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/dependabot-alerts.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/sdk-watch.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/everything/package.json"
+   ]
+  ]
+ }
+]

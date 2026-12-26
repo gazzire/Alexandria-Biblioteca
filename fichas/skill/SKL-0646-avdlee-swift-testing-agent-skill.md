@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AvdLee/Swift-Testing-Agent-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 484
 - Cópias: 21
 - Atualizado em: 2026-12-20

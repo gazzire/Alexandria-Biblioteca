@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/instruktlabs/kiln
-- Licença: 
+- Licença: MIT
 - Estrelas: 379
 - Cópias: 50
 - Atualizado em: 2026-12-23

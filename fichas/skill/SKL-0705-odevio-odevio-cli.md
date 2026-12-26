@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Odevio/Odevio-CLI
-- Licença: 
+- Licença: MIT
 - Estrelas: 425
 - Cópias: 19
 - Atualizado em: 2026-12-13

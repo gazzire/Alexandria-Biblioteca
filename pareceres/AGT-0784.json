@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "8668010b5227d1bdccc63e3709a53afda19f9227",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml",
+    172,
+    "test: [\"CMD-SHELL\", \"nc -z localhost 6333 || timeout 3 bash -c '</dev/tcp/localhost/6333' || exit 1\"]"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/release-charts.sh",
+    25,
+    "curl --request POST --form \"chart=@${chart}-${VERSION}.tgz\" --user \"${CHART_REPO_USER}\":\"${CHART_REPO_PASSWD}\" ${CHART_REPO}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/release-charts.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/download_tiktokens.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/e2e-aperag.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e-aperag.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "aperag/utils/spider/zhihu.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/utils/release_gitlab.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "aperag/auth/authentication.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "aperag/docparser/audio_parser.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/utils/release_gitlab.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aperag/docparser/utils.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e-aperag.yml"
+   ]
+  ],
+  "cobertura": [
+   895,
+   1197
+  ],
+  "fora": {
+   "testes": [
+    80,
+    [
+     "scripts/test/celery-call-task.sh",
+     "scripts/test/celery-with-local-queue.sh",
+     "tests/unit_test/websearch/__init__.py"
+    ]
+   ],
+   "documentação": [
+    147,
+    [
+     "web/src/app/docs/page.tsx",
+     "web/src/app/docs/not-found.tsx",
+     "web/src/app/docs/layout.tsx"
+    ]
+   ],
+   "traduções": [
+    47,
+    [
+     "web/src/i18n/request.ts",
+     "web/src/i18n/zh-CN/page_docs.json",
+     "web/src/i18n/en-US/page_docs.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "web/public/favicon.ico",
+     "web/public/logo_dark_en_US.png",
+     "web/public/logo_dark_zh_CN.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "web/yarn.lock",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

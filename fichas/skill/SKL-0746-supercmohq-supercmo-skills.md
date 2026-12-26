@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/SupercmoHQ/superCMO-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 387
 - Cópias: 49
 - Atualizado em: 2026-12-21

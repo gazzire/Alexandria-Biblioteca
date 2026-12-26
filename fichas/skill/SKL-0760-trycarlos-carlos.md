@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/trycarlos/carlos
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 377
 - Cópias: 32
 - Atualizado em: 2026-12-22

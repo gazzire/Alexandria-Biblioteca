@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/0x0funky/agent-sprite-forge
-- Licença: 
+- Licença: MIT
 - Estrelas: 6962
 - Cópias: 700
 - Atualizado em: 2026-12-23

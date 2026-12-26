@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kukemc/bili-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 454
 - Cópias: 36
 - Atualizado em: 2026-12-22

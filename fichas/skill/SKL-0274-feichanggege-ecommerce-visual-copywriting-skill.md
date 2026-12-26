@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/feichanggege/ecommerce-visual-copywriting-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1879
 - Cópias: 215
 - Atualizado em: 2026-12-23

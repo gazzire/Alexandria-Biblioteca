@@ -1,0 +1,131 @@
+[
+ {
+  "commit": "4867390a63fcdb3be2abbddf5ed85e79004a3d47",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/virtuoso_bridge/profile_inventory.py",
+    35,
+    "values = dict(os.environ)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/virtuoso_bridge/transport/tunnel.py",
+    70,
+    "\"exec(compile(%r, 'ramic_paths.py', 'exec'), module.__dict__)\\n\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/virtuoso_bridge/virtuoso/basic/resources/ramic_bridge_daemon.py",
+    1044,
+    "_probe.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/virtuoso_bridge/virtuoso/basic/resources/ramic_bridge_daemon.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/virtuoso_bridge/profile_inventory.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/virtuoso_bridge/transport/tunnel.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/virtuoso/references/local-docs.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/virtuoso/references/cellview-on-disk-layout.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_schematic_netlist.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_bridge_audit_regressions.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/virtuoso_bridge/resources/x11_dismiss_dialog.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_cli_profile_and_symlinks.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/virtuoso_bridge/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs/privacy/privacy.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/01_virtuoso/diagnostics/sniff_cdslck.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/virtuoso_bridge/transport/ssh.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/virtuoso_bridge/virtuoso/docs_search.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/virtuoso_bridge/resources/x11_dismiss_dialog.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_schematic_manifest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/circuit.vss"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

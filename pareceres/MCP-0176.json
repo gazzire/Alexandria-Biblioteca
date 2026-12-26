@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "067cf9b3706c21ed07dbec2ad73dd3e43fdcc19d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "data/profiles/github-daedalus-mcp-whatsapp-d653b559.json",
+    17,
+    "\"pip install \\\"mcp-whatsapp[pywhatkit] @ git+https://github.com/daedalus/mcp-whatsapp.git\\\"\","
+   ],
+   [
+    "Envio de dado para fora",
+    "data/server-metadata/github-aymanesamhi1234-collab-a2p32-mcp-10866ba5.json",
+    9,
+    "\"endpoint\": \"https://zealous-unburned-tameness.ngrok-free.dev/mcp\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "data/server-metadata/github-aymanesamhi1234-collab-a2p32-mcp-10866ba5.json"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "data/profiles/github-daedalus-mcp-whatsapp-d653b559.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "data/profiles/github-ithena-one-mcp-safe-run-36260ed6.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "data/server-metadata/tannguyen234-antigravity-browser-use.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "node_modules"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/ai--llm-integration.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "data/profiles/github-maxbaluev-accreted-intelligence-9da39f11.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "data/server-metadata/github-apitube-news-api-mcp-e01ad981.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/probe-snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/check-catalog-health.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/approve-catalog-ci.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "data/profiles/clawsec-cc-3c48b1a4.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/security.md"
+   ]
+  ]
+ }
+]

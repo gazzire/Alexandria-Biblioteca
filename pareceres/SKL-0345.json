@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "dcc3f82c6c6aa714acaf0cee086f81b757dfa49a",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/x-infra-digest/SKILL.md",
+    182,
+    "<U+0060>~/Library/LaunchAgents/com.x-infra-digest-site.plist<U+0060> 常驻(<U+0060>KeepAlive<U+0060>,开机自启)。"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/x-infra-digest/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/sglang-explainer-video/scripts/cover_kit.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/sglang-explainer-video/scripts/make_cover.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/llm-serving-auto-benchmark/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/sglang-prod-incident-triage/scripts/replay_trusted_request_dump.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/llm-serving-auto-benchmark/scripts/inspect_sglang_recipes.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/x-infra-digest/scripts/run.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/llm-torch-profiler-analysis/examples/qwen4-ple/h200/fusion-0-DECODE.trace.json.gz"
+   ]
+  ],
+  "cobertura": [
+   527,
+   705
+  ],
+  "fora": {
+   "testes": [
+    37,
+    [
+     "tests/test_repository_metadata.py",
+     "tests/test_explainer_seg_check.py",
+     "tests/test_pipeline_coverage.py"
+    ]
+   ],
+   "documentação": [
+    10,
+    [
+     "docs/assets/sglang-model-day0-support-demo/sanitization-report.md",
+     "docs/assets/sglang-model-day0-support-demo/scope-contract.md",
+     "docs/assets/sglang-model-day0-support-demo/follow-up-ledger.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "skills/model-optimization/sglang-model-day0-support/assets/day0-bundle/release-lock.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "skills/sglang-explainer-video/assets/brand/follow-strip-example.png",
+     "skills/sglang-explainer-video/assets/brand/sglang-logo-square.png",
+     "skills/sglang-explainer-video/assets/brand/cover-example-bili.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    124,
+    [
+     "model-pr-optimization-history/vllm/deepseek-v3-r1/README.en.md",
+     "model-pr-optimization-history/sglang/glm46-glm47/README.en.md",
+     "model-pr-optimization-history/sglang/glm45/README.zh.md"
+    ]
+   ]
+  }
+ }
+]

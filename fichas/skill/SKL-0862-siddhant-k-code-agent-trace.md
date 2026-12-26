@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Siddhant-K-code/agent-trace
-- Licença: 
+- Licença: MIT
 - Estrelas: 304
 - Cópias: 31
 - Atualizado em: 2026-12-23

@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "946b4bdcff1f0ecb76be87fae629c512fd38e217",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pkg/mcp_server/content/skills/stackql-iac/references/walkthrough.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "packaging/mcpb/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "get-app/test-get-app.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "get-app/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "get-app/test-get-app.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "get-app/src/index.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".vscode/launch.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packaging/mcpb/scripts/test-packaging.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "cicd/python/test_build.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cicd/python/verify_release_assets.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cicd/examples/aws-nginx/image_inputs.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "cicd/examples/aws-nginx/user-data.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pkg/mcp_server/content/skills/stackql-iac/references/walkthrough.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "cicd/examples/aws-nginx/prepare.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cicd/python/build.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packaging/mcpb/Makefile"
+   ]
+  ],
+  "cobertura": [
+   614,
+   1686
+  ],
+  "fora": {
+   "testes": [
+    991,
+    [
+     "test/pyproject.toml",
+     "test/python/stackql_test_tooling/__init__.py",
+     "test/python/stackql_test_tooling/flask/retry/__init__.py"
+    ]
+   ],
+   "documentação": [
+    74,
+    [
+     "docs/examples/scripts/powershell/setup-win-vm.ps1",
+     "docs/examples/scripts/python/psycopg2_scratchpad.py",
+     "docs/examples/scripts/python/sqlalchemy_scratchpad.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "internal/stackql/contributors/contributors.csv",
+     "packaging/mcpb/npm/package-lock.json",
+     "packaging/mcpb/cargo/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "packaging/claude-plugin/.claude-plugin/icon.png",
+     "packaging/mcpb/assets/icon.png",
+     "packaging/openai-plugin/plugins/stackql/assets/icon.png"
+    ]
+   ]
+  }
+ }
+]

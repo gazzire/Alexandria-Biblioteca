@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "2e401f3ed81d32435ca6cfe85a3ac1404d318c84",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".cursor/rules/agent.mdc"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test-standalone.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/__tests__/error-cases.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/server.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/__tests__/e2e.test.ts"
+   ]
+  ]
+ }
+]

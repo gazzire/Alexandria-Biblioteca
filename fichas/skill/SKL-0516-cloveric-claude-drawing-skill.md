@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/cloveric/claude-drawing-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 732
 - Cópias: 90
 - Atualizado em: 2026-12-23

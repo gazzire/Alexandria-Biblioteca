@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mikehasa/golive-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1725
 - Cópias: 100
 - Atualizado em: 2026-12-23

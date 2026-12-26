@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "bdcd16b618bb3d6f865d76d01f2cb3d4606cf7af",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "src-tauri/AGENTS.md",
+    95,
+    "- 开机自启只使用当前用户注册表路径 <U+0060>HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Run<U+0060>,遵循最小权限。"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "src-tauri/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/src/agent_status/tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/device-battery/build.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/i18n/locales/ja.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/regression-pixels.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src-tauri/src/agent_status/relay_usage.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-legacy-name.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src-tauri/nsis/installer-hooks.nsh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/windows/island/api.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/scripts/signpath-bundle.test.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src-tauri/src/agent_status/session_mode.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

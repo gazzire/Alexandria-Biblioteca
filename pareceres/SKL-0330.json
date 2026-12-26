@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "8fcb69483ded2a1611ca18cb7936db6fc5280993",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/release-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "test/asset-hash-cache.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/srt.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/render.test.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "python/tests/test_client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/npm-trust-proof.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/npm-publish-new.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/untrusted-draft-fields.test.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".husky/pre-commit"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

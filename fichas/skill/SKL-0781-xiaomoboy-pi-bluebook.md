@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/xiaomoBoy/pi-bluebook
-- Licença: 
+- Licença: MIT
 - Estrelas: 359
 - Cópias: 24
 - Atualizado em: 2026-12-23

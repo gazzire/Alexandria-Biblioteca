@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "9675b5c2b1eebe51b27efa26d237c192826a7f3c",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docs.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/update.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/web/handlers/api/v1/gist_edit_test.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/web/handlers/gist/gist_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "public/ts/editor.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/.vitepress/theme/layouts/Home.vue"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "config.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/configuration/oauth-providers.md"
+   ]
+  ]
+ }
+]

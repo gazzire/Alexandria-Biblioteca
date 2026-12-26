@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/renezander030/capcut-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 1421
 - Cópias: 181
 - Atualizado em: 2026-12-23

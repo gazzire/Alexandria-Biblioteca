@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Intelfy-Co/virality-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 666
 - Cópias: 44
 - Atualizado em: 2026-12-23

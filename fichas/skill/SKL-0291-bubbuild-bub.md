@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bubbuild/bub
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1712
 - Cópias: 179
 - Atualizado em: 2026-12-19

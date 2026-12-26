@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "676efce43c9779f9f9e59a9181cb0746c6452650",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/konnect-core/src/kicad_install.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packaging/build-pcm.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/konnect-ipc/src/socket.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "crates/konnect/assets/agents/kicad-design-review-agent.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/konnect-core/tests/fixtures/board_only_footprint.ipc.bin"
+   ]
+  ]
+ }
+]

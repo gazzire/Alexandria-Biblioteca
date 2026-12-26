@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "e793fff4855f867ae45b508f99c7031eba02d8dc",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/windows/desktop-config.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/macos/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/copy-paste-setup.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/windows/common.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/static/windows-profile.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/macos/catalog_smoke.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/macos/catalog_smoke.py"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Gentleman-Programming/gentle-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 10089
 - Cópias: 927
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Agents365-ai/video-podcast-maker
-- Licença: 
+- Licença: MIT
 - Estrelas: 1760
 - Cópias: 186
 - Atualizado em: 2026-12-23

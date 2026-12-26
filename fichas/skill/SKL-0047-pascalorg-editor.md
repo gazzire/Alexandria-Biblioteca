@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/pascalorg/editor
-- Licença: 
+- Licença: MIT
 - Estrelas: 26775
 - Cópias: 3354
 - Atualizado em: 2026-12-23

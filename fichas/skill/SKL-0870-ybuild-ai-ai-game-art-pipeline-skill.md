@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ybuild-ai/ai-game-art-pipeline-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 299
 - Cópias: 12
 - Atualizado em: 2026-12-20

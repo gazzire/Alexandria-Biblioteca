@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Pinvou/pinvou-agent
-- Licença: 
+- Licença: MIT
 - Estrelas: 2945
 - Cópias: 420
 - Atualizado em: 2026-12-23

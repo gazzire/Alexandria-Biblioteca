@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/NarratorAI-Studio/narrator-ai-cli-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 3527
 - Cópias: 465
 - Atualizado em: 2026-12-22

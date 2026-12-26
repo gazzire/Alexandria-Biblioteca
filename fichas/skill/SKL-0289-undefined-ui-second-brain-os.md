@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/undefined-ui/second-brain-os
-- Licença: 
+- Licença: MIT
 - Estrelas: 1724
 - Cópias: 291
 - Atualizado em: 2026-12-23

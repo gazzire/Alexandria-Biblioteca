@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "b3f1b51fe44be74ce3303d63899f6a2ec0c59874",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/skillnet/references/security-privacy.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skillnet-ai/src/skillnet_ai/web/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/scientific_workflow_demo.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skillnet-ai/src/skillnet_ai/core/injection.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/scientific_workflow_demo.ipynb"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "skillnet-ai/tests/test_injection.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experiments/alfworld_run.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skillnet-ai/src/skillnet_ai/core/prompts.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skillnet-ai/tests/test_injection.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "skillnet-ai/src/skillnet_ai/core/injection.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skillnet-ai/tests/test_evaluator_injection_boundary.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skillnet-ai/setup.py"
+   ]
+  ]
+ }
+]

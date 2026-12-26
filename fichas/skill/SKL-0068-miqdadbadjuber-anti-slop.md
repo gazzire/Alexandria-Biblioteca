@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/miqdadbadjuber/anti-slop
-- Licença: 
+- Licença: MIT
 - Estrelas: 11790
 - Cópias: 780
 - Atualizado em: 2026-12-23

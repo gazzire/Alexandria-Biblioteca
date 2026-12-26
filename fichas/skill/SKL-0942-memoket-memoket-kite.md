@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/memoket/memoket-kite
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 262
 - Cópias: 26
 - Atualizado em: 2026-12-23

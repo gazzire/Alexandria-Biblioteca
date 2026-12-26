@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/23blocks-OS/ai-maestro
-- Licença: 
+- Licença: MIT
 - Estrelas: 876
 - Cópias: 117
 - Atualizado em: 2026-12-22

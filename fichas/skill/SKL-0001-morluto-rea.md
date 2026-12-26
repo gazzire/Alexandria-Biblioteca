@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/morluto/rea
-- Licença: 
+- Licença: MIT
 - Estrelas: 508346
 - Cópias: 121114
 - Atualizado em: 2026-12-23

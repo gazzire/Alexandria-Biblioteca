@@ -1,0 +1,233 @@
+[
+ {
+  "commit": "e411c5a3fd7d95f3abf9a4d065025ed4227b09c3",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "cmd/agent-deck/assets/skills/watcher-creator/SKILL.md",
+    155,
+    "- <U+0060>bind<U+0060> (string): Bind address. Default is <U+0060>\"127.0.0.1\"<U+0060>. Use a public address or set up a tunnel (e.g., ngrok) if GitHub must reac"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "cmd/agent-deck/assets/skills/watcher-creator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cmd/agent-deck/secret_cmd.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cmd/agent-deck/assets/skills/watcher-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/scripts/pr-check.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/providers/azure-vm/sandbox-init.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/agent-deck/provider_connect_azure_text.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/desknotify/desknotify.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/agentpaths/paths.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "cmd/agent-deck/watcher_cmd.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "cmd/agent-deck/testdata/claude_like_fake.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/web/static/app/push.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/web/static/app/InputPromptCard.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "scripts/watchdog/escalate.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr-check.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/docker/sandbox.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cmd/agent-deck/agents_cmd.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "cmd/agent-deck/update_cli.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "internal/update/timer.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/assistant/service.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/agent-deck/secret_cmd.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/docker/config.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/providers/docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/quota/zai.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/watcher/webhook.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/watchdog/watchdog.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cmd/agent-deck/claude_option_flags.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "cmd/agent-deck/hook_handler.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/providers/azure-vm/sandbox-setup.sh"
+   ]
+  ],
+  "cobertura": [
+   2219,
+   8407
+  ],
+  "fora": {
+   "testes": [
+    4234,
+    [
+     "tests/lighthouse/package.json",
+     "tests/e2e/package.json",
+     "scripts/check-fix-has-test.sh"
+    ]
+   ],
+   "documentação": [
+    147,
+    [
+     "docs/assistants/skills/codex/SKILL.md",
+     "docs/assistants/skills/claude/SKILL.md",
+     "docs/assistants/skills/hermes/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    8,
+    [
+     "internal/web/static/vendor/htm.mjs",
+     "internal/web/static/vendor/addon-fit.mjs",
+     "internal/web/static/vendor/preact-hooks.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1749,
+    [
+     "internal/session/conductor_bridge.py",
+     "cmd/agent-deck/main.go",
+     "internal/session/userconfig.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    35,
+    [
+     "site/favicon-32.png",
+     "site/logo-header-dark.svg",
+     "internal/web/static/icons/logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "internal/session/testdata/background_work/idle-monitor.jsonl",
+     "internal/obs/links/testdata/pi.jsonl",
+     "internal/recall/query/testdata/rows/claude-session/subagents/agent-agent42.jsonl"
+    ]
+   ]
+  }
+ }
+]

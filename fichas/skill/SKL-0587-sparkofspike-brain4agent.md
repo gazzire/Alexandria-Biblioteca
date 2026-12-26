@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/SparkofSpike/Brain4Agent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 568
 - Cópias: 52
 - Atualizado em: 2026-12-23

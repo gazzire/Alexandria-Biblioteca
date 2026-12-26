@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "f7b4b5840d555f2584c37a210c632a7078d58262",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "specstory-cli/pkg/providers/piagent/provider.go",
+    71,
+    "b.WriteString(\"• Install pi (<U+0060>npm install -g @earendil-works/pi-coding-agent<U+0060>, see https://pi.dev) and ensure <U+0060>pi<U+0060> is on your PATH.\\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "specstory-cli/pkg/providers/piagent/provider.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "specstory-cli/pkg/providers/cursoride/path_utils.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".specstory/history/2026-01-16_16-48-38Z-the-code-in-specstory.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "specstory-cli/.cursor/commands"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".specstory/history/2026-01-23_17-24-15Z-look-at-the-gh.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "specstory-cli/pkg/providers/claudecode/factory/install"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "specstory-cli/.specstory/history/2026-09-17_15-16-52Z-the-following-is-the.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "specstory-cli/.specstory/history/2026-07-20_12-35-45Z-diff-this-branch-to.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "lore/scripts/lib/patterns.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "lore/scripts/lib/indexer.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "specstory-cli/.specstory/history/2026-09-22_18-36-45Z-take-a-look-at.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "specstory-cli/pkg/cmd/login.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "lore/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "specstory-cli/pkg/config/config.go"
+   ]
+  ],
+  "cobertura": [
+   592,
+   990
+  ],
+  "fora": {
+   "testes": [
+    170,
+    [
+     "specstory-cli/pkg/spi/exit_test.go",
+     "specstory-cli/pkg/providers/geminicli/watcher_test.go",
+     "specstory-cli/pkg/providers/antigravitycli/reconstruct_test.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    50,
+    [
+     "specstory-cli/pkg/providers/grokbuild/testdata/session-noquery/chat_history.jsonl",
+     "specstory-cli/pkg/providers/grokbuild/testdata/session-1.0.34/scheduler/events.jsonl",
+     "specstory-cli/pkg/providers/grokbuild/testdata/session-malformed/chat_history.jsonl"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "specstory-cli/docs/git-provenance/standards/w3c-prov.md",
+     "specstory-cli/docs/git-provenance/standards/agent-trace.md",
+     "specstory-cli/docs/git-provenance/standards/in-toto-attestation.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    139,
+    [
+     "specstory-cli/.specstory/history/2026-09-18_14-18-21Z-read-docs-debug-raw.md",
+     "specstory-cli/.specstory/history/2026-02-24_13-47-24Z-use-gh-to-check.md",
+     "specstory-cli/.specstory/history/2026-01-29_16-26-43Z-command-message-pr-review.md"
+    ]
+   ]
+  }
+ }
+]

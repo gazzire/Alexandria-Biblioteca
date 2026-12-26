@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "98882325026ea84793c9b2bc3c48b4767fe2941d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/deserialize/SKILL.md",
+    42,
+    "curl -X POST https://target/api/deserialize --data-binary @payload.bin -H \"Content-Type: application/octet-stream\""
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/race/SKILL.md",
+    39,
+    "async with httpx.AsyncClient(transport=transport, verify=False) as c:"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/tools/sensitive.ts",
+    13,
+    "'/etc/shadow',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/deserialize/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/tools/sensitive.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/agent/systemPrompt.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/race/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/tools/shell.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/config/config.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/ui/permBridge.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/ui-opentui/ChatPane.test.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "PROJECT.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/userProfile/store.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/jwt/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/deserialize/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/ui/clipboard.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/browser/server.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src/ui/state.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/deserialize/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/supabase/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/agent/mentions.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/tools/file.sensitive.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/permission/permission.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/cli/index.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/jwt/payloads/alg-none-variants.txt"
+   ]
+  ]
+ }
+]

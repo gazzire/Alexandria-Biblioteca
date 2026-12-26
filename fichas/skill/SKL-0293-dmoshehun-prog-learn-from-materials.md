@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dmoshehun-prog/learn-from-materials
-- Licença: 
+- Licença: MIT
 - Estrelas: 1680
 - Cópias: 158
 - Atualizado em: 2026-12-23

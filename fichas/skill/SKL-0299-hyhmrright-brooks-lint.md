@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hyhmrright/brooks-lint
-- Licença: 
+- Licença: MIT
 - Estrelas: 1624
 - Cópias: 77
 - Atualizado em: 2026-12-23

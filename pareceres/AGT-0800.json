@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "a7f53568eba8e6fa4318ad8865715c1f40e919d0",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "src/hooks/useAgentInstall.test.ts",
+    29,
+    "command: 'irm https://example.test/install.ps1 | iex',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "src/hooks/useAgentInstall.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/assets/skills/alethe/scripts/hook.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/verify-appimage.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/lib/agents/agentInstall.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/lib/pty/ptyLaunchTarget.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/lib/agents/agentInstall.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/crates/alethe-voice-common/src/servers/netpolicy.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/lib/agents/agentCanvasUtils.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/components/WebPane/CdpBrowserSurface.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src-tauri/remote/app.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/specs/git-graph-screenshot.spec.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src-tauri/src/system/stats.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src-tauri/assets/skills/alethe/scripts/orchestrate.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src-tauri/assets/skills/alethe/references/manual.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src-tauri/src/orchestrator_core/launch.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "src/lib/workspace.types.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/orchestrator/status.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

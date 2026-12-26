@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nejib1/Free-LLM
-- Licença: 
+- Licença: MIT
 - Estrelas: 1434
 - Cópias: 208
 - Atualizado em: 2026-12-23

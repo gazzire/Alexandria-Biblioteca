@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/KKKKhazix/khazix-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 24521
 - Cópias: 2527
 - Atualizado em: 2026-12-23

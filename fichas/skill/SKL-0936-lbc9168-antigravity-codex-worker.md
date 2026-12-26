@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/lbc9168/antigravity-codex-worker
-- Licença: 
+- Licença: MIT
 - Estrelas: 264
 - Cópias: 9
 - Atualizado em: 2026-12-23

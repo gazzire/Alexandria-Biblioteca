@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ajnart/self-host
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1623
 - Cópias: 75
 - Atualizado em: 2026-12-22

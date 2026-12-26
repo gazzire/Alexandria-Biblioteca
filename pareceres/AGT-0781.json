@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "44ca11f0935b021b73020825da054b5c92cc1288",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/fixtures/osworld/ubuntu-chrome-no-active-window-captured.xml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "osworld_overlay/scripts/python/run_multienv_jev.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "sandbox/sandbox-reset"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "infra/gcp/startup.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_browser_loop.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_no_real_machine.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_answer.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "infra/gcp/startup.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "infra/gcp/startup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tests/fixtures/osworld/ubuntu-chrome-captured.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "typesafe_computer_use/writer.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_browser_report.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "infra/gcp/startup.sh"
+   ]
+  ]
+ }
+]

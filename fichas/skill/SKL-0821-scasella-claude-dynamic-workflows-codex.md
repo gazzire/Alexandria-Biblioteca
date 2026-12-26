@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/scasella/claude-dynamic-workflows-codex
-- Licença: 
+- Licença: MIT
 - Estrelas: 333
 - Cópias: 16
 - Atualizado em: 2026-12-06

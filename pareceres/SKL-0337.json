@@ -1,0 +1,177 @@
+[
+ {
+  "commit": "74ef3632c26d2e530090c567aa6cdd3b4948f511",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "install/install.sh",
+    265,
+    "body=\"$(wget -q -T 3 -t 1 -O - \"$AGENT_PROMPT_URL\" 2>/dev/null | head -c 65536)\" || return 1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "adapters/build/next/index.cjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/src/command/cli/cli-update-commands.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/e2e/install-sandbox.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/local-registry.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "adapters/realm/browser/src/actions/upload-input.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "action/ci-check.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "adapters/realm/browser/src/dom/project-attrs.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/reticle/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "bench/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/e2e/install-gate.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "server/src/judgement/runs/verify-server.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "server/src/command/setup/probe/page-probe.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "pre-commit.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "server/src/surface/tools/first-sentence.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/electron-vue-pinia/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "scripts/local-registry.sh"
+   ]
+  ],
+  "cobertura": [
+   2094,
+   4513
+  ],
+  "fora": {
+   "testes": [
+    2232,
+    [
+     "server/src/hooks/driven-by.test.ts",
+     "server/src/hooks/tool-log.test.ts",
+     "server/src/hooks/panel-events-reach-the-bus.test.ts"
+    ]
+   ],
+   "documentação": [
+    152,
+    [
+     "docs/skill.md",
+     "docs/matrix/2.5.0/claude-code-machine.json",
+     "docs/matrix/2.5.0/codex-machine.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "server/src/memory/project/file-lock.ts",
+     "bench/soak-history.jsonl",
+     "bench/history.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "adapters/realm/computer/native/mac/reticle-mark.svg",
+     "assets/Black.svg",
+     "assets/White.svg"
+    ]
+   ]
+  }
+ }
+]

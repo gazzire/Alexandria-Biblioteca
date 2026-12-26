@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/NiazMorshed2007/reanimate
-- Licença: 
+- Licença: MIT
 - Estrelas: 4268
 - Cópias: 443
 - Atualizado em: 2026-12-23

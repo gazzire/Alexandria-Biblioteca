@@ -1,0 +1,135 @@
+[
+ {
+  "commit": "04d097244859eadc35e5bc7b9613164dc99527fc",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/core/src/figma/pushFigma.ts",
+    138,
+    "? <U+0060>\\n\\n## Step 5 — upload the images\\n\\nThe clean-up part returned \\<U+0060>imageNodes\\<U+0060>: \\<U+0060>[{ ref, id }]\\<U+0060>. Call Figma's \\<U+0060>u"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/core/src/figma/pushFigma.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/content/assets/open-design/design-templates/ib-pitch-book/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/claude-plugin-local/scripts/open-design-mcp.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/extraction/run.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/core/src/figma/pushFigma.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/content/serverless/scripts/render.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/content/assets/open-design/design-templates/contact-widget/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/extraction/run.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/feima-design/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "deploy/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/core/src/export/motion/ffmpeg.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/evals/run.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/core/src/vendored/artifactManifest.ts"
+   ]
+  ],
+  "cobertura": [
+   5041,
+   7590
+  ],
+  "fora": {
+   "testes": [
+    316,
+    [
+     "evals/fixtures/acme-billing/package.json",
+     "evals/fixtures/habit-expo/package.json",
+     "deploy/smoke-test.sh"
+    ]
+   ],
+   "documentação": [
+    117,
+    [
+     "packages/content/assets/open-design/skills/doc/SKILL.md",
+     "packages/vscode/assets/open-design/skills/doc/SKILL.md",
+     "docs/test-cases/3d/blender-spike/knight.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "packages/claude-plugin-local/scripts/update-plugin-lock.mjs",
+     "packages/content/assets/open-design/examples/menu-cafe-square/items.csv",
+     "packages/content/local/examples/menu-cafe-square/items.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    106,
+    [
+     "packages/vscode/assets/icons/gallery.svg",
+     "packages/content/assets/open-design/examples/icon-set/assets/icons/send.svg",
+     "packages/content/local/examples/icon-set/assets/icons/send.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2004,
+    [
+     "openspec/changes/add-svg-checks/proposal.md",
+     "openspec/changes/archive/2026-11-04-add-editable-pptx-export/tasks.md",
+     "openspec/changes/archive/2026-12-05-add-design-critic/proposal.md"
+    ]
+   ]
+  }
+ }
+]

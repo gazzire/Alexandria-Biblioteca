@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Vincentwei1021/video-shotcraft
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 28543
 - Cópias: 2593
 - Atualizado em: 2026-12-23

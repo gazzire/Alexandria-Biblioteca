@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/agiwhitelist/auteur
-- Licença: 
+- Licença: MIT
 - Estrelas: 944
 - Cópias: 20
 - Atualizado em: 2026-12-23

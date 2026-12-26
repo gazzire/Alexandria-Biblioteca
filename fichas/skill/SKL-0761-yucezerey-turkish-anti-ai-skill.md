@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/yucezerey/turkish-anti-ai-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 376
 - Cópias: 25
 - Atualizado em: 2026-12-22

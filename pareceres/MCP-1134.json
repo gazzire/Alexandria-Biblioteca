@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "f2f969ccf038fa862e3e82bd47cb1a14f1b9dd85",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "benchmarks/experiments/pretext.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ai/dist/mcp-server.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/check-npm-trusted-publisher.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ],
+  "cobertura": [
+   2422,
+   6403
+  ],
+  "fora": {
+   "documentação": [
+    1259,
+    [
+     "docs/src/hooks/useContainerWidth.js",
+     "docs/src/hooks/useExplainerMotion.ts",
+     "docs/src/hooks/useAsyncAction.ts"
+    ]
+   ],
+   "testes": [
+    1580,
+    [
+     "docs/src/hooks/useExplainerMotion.test.ts",
+     "scripts/fixtures/packed-server-runtimes/node.cjs",
+     "scripts/fixtures/packed-server-runtimes/node.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    17,
+    [
+     "src/vendor/sankey-plus/find.js",
+     "src/vendor/sankey-plus/align.js",
+     "src/vendor/sankey-plus/nodeAttributes.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1106,
+    [
+     "integration-tests/network-frame.spec.ts-snapshots/network-widget-content-visible-webkit-linux.png",
+     "integration-tests/network-frame.spec.ts-snapshots/network-widget-content-visible-chromium-linux.png",
+     "integration-tests/physics-transition.spec.ts-snapshots/marks-light-chromium-canvas.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "deploy/cloud-run/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    17,
+    [
+     "evals/reports/openai-follow-up/trial-c/run-manifest.json",
+     "evals/reports/openai-follow-up/trial-b/run-manifest.json",
+     "evals/reports/openai-follow-up/trial-a/run-manifest.json"
+    ]
+   ]
+  }
+ }
+]

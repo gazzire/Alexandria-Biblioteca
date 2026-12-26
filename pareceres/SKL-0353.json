@@ -1,0 +1,146 @@
+[
+ {
+  "commit": "fe1ded6bd7438c351a976491d270db696e915434",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/hermes-runtime-closure.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agents/claude/workflow/model-casting.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agents/codex/workflow/check-sandbox.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-release-assets.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/windows-msys/token-default-proof/original-function.cc"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/windows-msys/portable-consumer/test_run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agents/codex/workflow/context-envelope.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/codex/workflow/phase-budget.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/native-platform.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/hermes-runtime-closure.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/native-platform.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/claude/agents/ap-roadmap-author.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agents/codex/workflow/safe-run-root.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agents/claude/workflow/supervisor.ps1"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "agents/claude/workflow/supervisor.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "agents/codex/workflow/darwin-coalition-runtime/coalition-helper-arm64"
+   ]
+  ],
+  "cobertura": [
+   1158,
+   1625
+  ],
+  "fora": {
+   "testes": [
+    405,
+    [
+     "tests/fixtures/providers/vscode/.github/agents/ap-implementer.agent.md",
+     "tests/fixtures/providers/vscode/.github/agents/autoprompt.agent.md",
+     "tests/fixtures/providers/vscode/.github/agents/ap-feature-coordinator.agent.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "scripts/install/operation-lock.cjs",
+     "agents/codex/workflow/mission-lock.js",
+     "package-lock.json"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/PULL_REQUEST_TEMPLATE.md",
+     "docs/faq/how-autonomous-is-autoprompt.md",
+     "docs/faq/does-autoprompt-mean-i-do-not-have-to-prompt.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "assets/terminal-bench-2.1.svg",
+     "assets/terminal-bench-2.1-leaderboard.svg",
+     "assets/how-it-works-hierarchy.svg"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "assets/i18n/ko/terminal-bench-2.1.svg",
+     "assets/i18n/es/terminal-bench-2.1.svg",
+     "assets/i18n/zh/terminal-bench-2.1.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9,
+    [
+     "release-source/parts/node-source-notices.tar.gz.part-0002",
+     "release-source/parts/bash-msys-source-notices.tar.gz.part-0005",
+     "agents/codex/workflow/windows-worker/bundle/assets/node-arm64.br"
+    ]
+   ]
+  }
+ }
+]

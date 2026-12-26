@@ -1,0 +1,81 @@
+[
+ {
+  "commit": "3d8023ae0f813e5cb084281ff4543b212f347f2e",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "showcase/neutomni/index.html"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/browser-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/enrich-styles.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/browser-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "showcase/fallow-press/ref-motion/ref-motion.webm"
+   ]
+  ],
+  "cobertura": [
+   440,
+   1193
+  ],
+  "fora": {
+   "código de terceiros": [
+    25,
+    [
+     "test/fixtures/build-project/vendor/lottie.min.js",
+     "test/fixtures/build-project/vendor/lenis.min.js",
+     "test/fixtures/build-project/vendor/split-type.min.js"
+    ]
+   ],
+   "testes": [
+    294,
+    [
+     "test/fixtures/build-project/neu-ix.js",
+     "test/fixtures/build-project/assets/site.js",
+     "test/fixtures/build-project/app.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    430,
+    [
+     "showcase/nio/assets/img/list-dot-1.svg",
+     "showcase/nio/assets/img/subtract.svg",
+     "showcase/nio/assets/img/list-dot-2.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "showcase/ridge/_qa/ridge-hover.webm",
+     "showcase/ridge/assets/aspen-scrollthrough.webm",
+     "showcase/ridge/_qa/aspen-hover.webm"
+    ]
+   ]
+  }
+ }
+]

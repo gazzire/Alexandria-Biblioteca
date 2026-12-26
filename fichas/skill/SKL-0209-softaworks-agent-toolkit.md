@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/softaworks/agent-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 2803
 - Cópias: 268
 - Atualizado em: 2026-12-23

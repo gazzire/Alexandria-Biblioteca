@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ckelsoe/prompt-architect
-- Licença: 
+- Licença: MIT
 - Estrelas: 346
 - Cópias: 36
 - Atualizado em: 2026-12-11

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/givemotion/givemotion
-- Licença: 
+- Licença: MIT
 - Estrelas: 603
 - Cópias: 76
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/UnderleveledBuilder/awesome-social-media-skills
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 463
 - Cópias: 102
 - Atualizado em: 2026-12-23

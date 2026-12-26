@@ -1,0 +1,197 @@
+[
+ {
+  "commit": "b84ab1de85fe816e519bf4d80ec996a156dc92d6",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "templates/bundle-packs/.claude/skills/moai-foundation-cc/SKILL.md",
+    228,
+    "- --dangerously-skip-permissions for trusted only"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/agents.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "templates/bundle-packs/.claude/skills/moai-ref-llm-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/update_keys.rs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "templates/bundle-packs/.claude/skills/moai-foundation-cc/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/agents.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".moai/evals/audit/cases-tuning.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".moai/specs/SPEC-20261117-installer-skill-agents/spec.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/claude.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "src/screen_text.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/redact.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/auto_update.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/hook_bash_boundary.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "templates/bundle-packs/.claude/skills/moai-ref-secops/modules/devsecops.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/gate_schedule.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/agents_local_merge.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/moai/references/internal/questions.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/agents.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/hook_guards.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/claim_verify.rs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "templates/bundle-packs/.claude/agents/moai/e2e-tester.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "install/git-hooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/claude.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "templates/bundle-packs/.claude/skills/moai-foundation-cc/reference/claude-code-cli-reference-official.md"
+   ]
+  ],
+  "cobertura": [
+   1189,
+   3291
+  ],
+  "fora": {
+   "testes": [
+    1345,
+    [
+     "tests/fixtures/skills/no-license/SKILL.md",
+     "tests/fixtures/skills/with-license/SKILL.md",
+     "tests/fixtures/go_hooks/v3.0.0-rc1-pre-push.sh"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "docs-site/src/content/i18n/ko.json",
+     "docs-site/src/content/i18n/zh-CN.json",
+     "docs-site/src/content/i18n/ja.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "docs-site/public/favicon-16x16.png",
+     "docs-site/public/favicon-32x32.png",
+     "docs-site/src/assets/moai-wide-ink.svg"
+    ]
+   ],
+   "documentação": [
+    112,
+    [
+     "docs-site/src/content/docs/help/agent-tips.md",
+     "docs-site/src/content/docs/zh/help/agent-tips.md",
+     "docs-site/src/content/docs/ko/help/agent-tips.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    624,
+    [
+     ".moai/specs/SPEC-20261119-ac-verify-recorded-followups/spec.md",
+     ".moai/specs/SPEC-20261120-generated-scope-followup/spec.md",
+     ".moai/specs/SPEC-20261120-card-shared-line-lease/spec.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Cargo.lock",
+     "docs-site/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

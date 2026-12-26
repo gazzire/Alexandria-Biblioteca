@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Claude-Guardian/Claude-Guardian
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 2558
 - Cópias: 284
 - Atualizado em: 2026-12-23

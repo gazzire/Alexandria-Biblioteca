@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aannoo/hcom
-- Licença: 
+- Licença: MIT
 - Estrelas: 733
 - Cópias: 121
 - Atualizado em: 2026-12-23

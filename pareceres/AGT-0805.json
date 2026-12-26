@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "485fd4062be1c71b27c1c9e5585ac4cd2faa7e06",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install-harness.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-harness.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/installer/test-install-harness-modes.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/decisions/0025-latest-release-self-update-and-human-directed-conflicts.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install-harness.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/audit-onboarding-proposal/scripts/validate_evidence_capsule.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/harness-release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/workflow/test-onboarding-evidence.py"
+   ]
+  ]
+ }
+]

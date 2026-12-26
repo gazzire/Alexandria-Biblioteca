@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/huashu-mac-use
-- Licença: 
+- Licença: MIT
 - Estrelas: 357
 - Cópias: 52
 - Atualizado em: 2026-12-21

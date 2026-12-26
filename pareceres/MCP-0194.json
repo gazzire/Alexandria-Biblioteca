@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "616f5db42c1cb2eecf39d5d3abcbd20541346ca6",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/formal/tlc-mutants.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/mcp/src/openapi/bytes.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/verify-mcp-apps-serving/serving.matrix.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-lint-rules.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/auth/account-access.ts"
+   ]
+  ],
+  "cobertura": [
+   2362,
+   2601
+  ],
+  "fora": {
+   "testes": [
+    154,
+    [
+     "packages/mcp/test/stubs/cloudflare-workers.ts",
+     "tests/d1-studio-side-fold.test.ts",
+     "tests/helpers/kv.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    80,
+    [
+     "src/generated/forge-mcp/workers/versions/tools.ts",
+     "src/generated/forge-mcp/cloudforceOne/priorityIntelligence/matches/tools.ts",
+     "src/generated/forge-mcp/cloudforceOne/threatIntel/datasets/tools.ts"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/worker-diagram.md",
+     "docs/mcp-apps.md",
+     "docs/mcp-events.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "src/d1-studio/app/fonts/PaperMono-Regular.subset.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

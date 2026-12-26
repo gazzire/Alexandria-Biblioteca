@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/Resource2Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 664
 - Cópias: 77
 - Atualizado em: 2026-12-22

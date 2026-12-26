@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "a0a61564f54e3eb1c69dd23c0397cc3643fdc669",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/cli/src/commands/dev/ready.ts",
+    151,
+    "value: <U+0060>curl -X POST \"http://127.0.0.1:${appPort}/cdn-cgi/local/email?from=someone@example.net&to=hello@example.com\" --data-binary @message.eml<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/cli/src/commands/dev/ready.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/every-app-gateway/src/client/components/admin/UserActionsMenu.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/commands/create/steps/appId.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/design-pass/scripts/sheet.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/design-pass"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/desktop/ui/src/screens/Notepad.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/sdk/src/dev/keypair.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/lib/gateway/release.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/cli/src/commands/dev/command.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/every-app-gateway/src/server/mcp-auth/own-domain.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/demo/src/usage.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/leak-check.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/scripts/preview-mac.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/cli/src/lib/gateway/release.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/sdk/src/internal/aiProviders.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/sdk/src/internal/remoteMcp.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/sdk/src/internal/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/cli/src/lib/cf/privateDir.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/toolbus/claude-code/compact-surface.claude.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/build/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1743,
+   2899
+  ],
+  "fora": {
+   "testes": [
+    679,
+    [
+     "apps/desktop/test/no-electron.ts",
+     "packages/cli/src/test/version.ts",
+     "apps/desktop/ui/src/test/setup.ts"
+    ]
+   ],
+   "documentação": [
+    418,
+    [
+     "landing-page/src/routes/docs/agent/{$}[.]md.ts",
+     "landing-page/src/routes/docs/{$}[.]md.ts",
+     "packages/cli/src/commands/docs/command.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "apps/desktop/resources/tray/idleTemplate.png",
+     "apps/desktop/resources/tray/recordingTemplate.png",
+     "apps/desktop/resources/tray/attentionTemplate.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/QinghongLin/paperdoctor
-- Licença: 
+- Licença: MIT
 - Estrelas: 257
 - Cópias: 29
 - Atualizado em: 2026-12-23

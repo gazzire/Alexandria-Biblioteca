@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/momozi1996/awesome-ai-persona-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1145
 - Cópias: 112
 - Atualizado em: 2026-12-23

@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "e0c63f4b6e53c51e4867bdab0148b42d7e7a8d38",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/fpf_query_token_gate.sh",
+    113,
+    "--index-url=https://pypi.org/simple \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/fpf_query_token_gate.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Taskfile.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Taskfile.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".goreleaser.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "data/haft/local-practice/typed-memory/README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/haft-pi/extensions/haft/bridge.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".haft/decisions/dec-20260716-11f33e36.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "internal/cli/skill/h-commission/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "lefthook.yml"
+   ]
+  ],
+  "cobertura": [
+   1537,
+   2614
+  ],
+  "fora": {
+   "testes": [
+    1052,
+    [
+     "cmd/race-shard/testdata/pass/pass_test.go",
+     "cmd/race-shard/testdata/fail/fail_test.go",
+     "cmd/race-shard/testdata/splitfail/splitfail_test.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "skills-lock.json",
+     "packages/haft-pi/pnpm-lock.yaml",
+     "packages/haft-pi/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "assets/banner.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    19,
+    [
+     "internal/authority/testdata/legacy_authority_schema43.sqlite.b64.gz",
+     "data/haft/local-practice/typed-memory/candidates/1.1.0.yaml",
+     "data/haft/local-practice/typed-memory/candidates/1.2.0.yaml"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,241 @@
+[
+ {
+  "commit": "f83b859a173802a73d978197e92328ab2bf57a6e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "install.sh",
+    274,
+    "die \"npm install failed. Re-run with --verbose to see details, or report at https://github.com/Prismer-AI/PrismerCloud/issues\""
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "sdk/cloud/catalog/skills/prismer-computer-use/SKILL.md",
+    325,
+    "| <U+0060>blocked pattern in type text<U+0060> | You tried to <U+0060>type<U+0060> a shell command matching the dangerous-pattern block list (<U+0060>curl ... \\"
+   ],
+   [
+    "Envio de dado para fora",
+    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/troubleshooting.md",
+    44,
+    "preview, ngrok/cloudflared tunnel, staging domain)? Public DNS isn't"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "sdk/cloud/catalog/skills/prismer-himalaya/references/configuration.md",
+    51,
+    "# backend.auth.cmd = \"security find-generic-password -a user@example.com -s imap -w\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "sdk/prismer/src/daemon/terminal-sessions/session-manager.ts",
+    147,
+    "term = this.pty.spawn(this.config.shell, [], {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "sdk/prismer/src/daemon/terminal-sessions/session-manager.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "sdk/cloud/catalog/skills/prismer-computer-use/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/troubleshooting.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "sdk/cloud/catalog/skills/prismer-github/references/repo-management.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "install.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "sdk/cloud/catalog/skills/prismer-himalaya/references/configuration.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "sdk/cloud/skill/Skill.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "sdk/apc/env/manifest.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/security-privacy.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "sdk/prismer/src/daemon/fs-read.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "sdk/cloud/catalog/skills/claim-agent-ownership/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sdk/cloud/catalog/skills/skill-creator/scripts/improve_description.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "sdk/prismer/plugins/tools/prismer-recall/test_actor_thread.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "sdk/aip/python/aip/identity.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdk/apc/harness/report-card.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "sdk/aip/scripts/verify-conformance-negative.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "sdk/cloud/catalog/skills/claude-api/shared/managed-agents-environments.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "sdk/cloud/python/prismer/daemon.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "sdk/cloud/catalog/skills/okr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "sdk/apc/skills/sdk-release/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "sdk/cloud/catalog/skills/prismer-github/references/auth.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "sdk/cloud/catalog/skills/codebase-design/references/requesting-code-review/GUIDE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "sdk/apc/skills/bug-reproduce/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "sdk/cloud/catalog/skills/prismer-google-workspace/scripts/google_api.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sdk/prismer/src/adapters/coding/claude-code/agent.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "sdk/prismer/src/adapters/coding/claude-code/config-isolation.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "sdk/cloud/catalog/skills/prismer-google-workspace/scripts/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1377,
+   1972
+  ],
+  "fora": {
+   "documentação": [
+    45,
+    [
+     "docs/demo-script.sh",
+     "sdk/cloud/docs/typescript-samples.ts",
+     "sdk/aip/docs/es/README.md"
+    ]
+   ],
+   "testes": [
+    493,
+    [
+     "sdk/build/smoke-test.sh",
+     "sdk/cloud/python/tests/__init__.py",
+     "sdk/cloud/tests/unit/environment-default.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "sdk/prismer/src/daemon/sandbox-manager/Cargo.lock",
+     ".test/package-lock.json",
+     "sdk/cloud/python/uv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    54,
+    [
+     "sdk/cloud/catalog/skills/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+     "sdk/cloud/catalog/skills/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+     "sdk/cloud/catalog/skills/canvas-design/canvas-fonts/Silkscreen-Regular.ttf"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "2f8ab6a35eee75fffb7d2bdd9b0c419ef9dc6883",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "vendor/cdk-spilman/src/bindings/basic.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/nostr-vpn-app-core/src/ffi/runtime_service.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.linux-release"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "windows/installer/windows-installer-migrate.tests.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test-linux-egress-lifecycle"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/e2e-umbrel-web-docker.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "linux/scripts/e2e-field-report.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/fleet_release_canary_remote_linux.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/nostr-vpn-cli/tests/linux_egress_lifecycle.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "linux/scripts/e2e-field-report.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "macos/Sources/AppManagerUpdates.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/desktop-mobile-manual-join-atspi.py"
+   ]
+  ]
+ }
+]

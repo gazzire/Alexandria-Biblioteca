@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/RayVelez27/instalanding.ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 310
 - Cópias: 30
 - Atualizado em: 2026-12-22

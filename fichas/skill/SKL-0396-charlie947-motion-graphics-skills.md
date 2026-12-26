@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/charlie947/motion-graphics-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1108
 - Cópias: 147
 - Atualizado em: 2026-12-23

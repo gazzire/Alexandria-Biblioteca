@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/skill-recorder
-- Licença: 
+- Licença: MIT
 - Estrelas: 6040
 - Cópias: 679
 - Atualizado em: 2026-12-23

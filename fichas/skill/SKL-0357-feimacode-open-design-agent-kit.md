@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/feimacode/open-design-agent-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1285
 - Cópias: 147
 - Atualizado em: 2026-12-22

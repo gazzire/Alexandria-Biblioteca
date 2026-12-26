@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/jal-co/shieldcn
-- Licença: 
+- Licença: MIT
 - Estrelas: 979
 - Cópias: 46
 - Atualizado em: 2026-12-23

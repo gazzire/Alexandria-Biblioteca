@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/nuwa-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 41052
 - Cópias: 5137
 - Atualizado em: 2026-12-23

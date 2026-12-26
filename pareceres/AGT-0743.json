@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "53129ba36b6d5900c9459bec61d3909a70750e84",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/agentlas-build/SKILL.md",
+    18,
+    "No runner: tell the user to install (<U+0060>curl -fsSL https://raw.githubusercontent.com/agentlas-ai/Agentlas-OS/main/scripts/install-all-runtimes.sh | bash<U+"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "agentlas_cloud/_vendor/attr/_make.py",
+    226,
+    "bytecode = compile(script, filename, \"exec\")"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "agentlas_cloud/feature_preferences.py",
+    330,
+    "hosts = {str(runtime or \"\").strip().lower(), str(os.environ.get(\"AGENTLAS_HOST_RUNTIME\") or \"\").strip().lower()}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/agentlas-build/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "agentlas_cloud/feature_preferences.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agentlas_cloud/memory_translate.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "agentlas_cloud/_vendor/attr/_make.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agentlas_cloud/agent_home.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agentlas_cloud/agent_graph/okf.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-desktop.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "agentlas_cloud/content_guard.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".agents/workflows/agentlas-build.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-all-runtimes.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "agentlas_cloud/agent_home.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "agentlas_cloud/content_guard.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agentlas_cloud/experience_privacy.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agentlas_cloud/cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agentlas_cloud/first_run_tidy.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agentlas_cloud/_vendor/attr/_make.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agentlas_cloud/content_guard.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "claude/plugins/agentlas-core-engine-meta-agent/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "agentlas_cloud/prompt_composition.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agentlas_cloud/build_workspace.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "agentlas_cloud/networking/card_migrate.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "agentlas_cloud/content_guard.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agentlas_cloud/context_markers.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "agentlas_cloud/content_guard.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/agentlas-core-engine-meta-agent.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agentlas_cloud/build_telemetry.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "agentlas_cloud/one_workspace.py"
+   ]
+  ],
+  "cobertura": [
+   1537,
+   1624
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "assets/readme/characters/orange-dino.webp",
+     "assets/readme/characters/red-triangle.webp",
+     "assets/readme/characters/cloud-yellow.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    31,
+    [
+     "claude/plugins/agentlas-core-engine-meta-agent/schemas/super-ontology-contract.schema.json",
+     "codex/plugins/agentlas-core-engine-meta-agent/schemas/super-ontology-contract.schema.json",
+     "schemas/super-ontology-contract.schema.json"
+    ]
+   ]
+  }
+ }
+]

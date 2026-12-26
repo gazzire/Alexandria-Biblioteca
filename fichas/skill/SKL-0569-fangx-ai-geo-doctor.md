@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Fangx-AI/geo-doctor
-- Licença: 
+- Licença: MIT
 - Estrelas: 605
 - Cópias: 119
 - Atualizado em: 2026-12-23

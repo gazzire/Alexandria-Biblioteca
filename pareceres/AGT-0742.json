@@ -1,0 +1,63 @@
+[
+ {
+  "commit": "f4c03320c1a3042903c6276542c554c1b02ae2e5",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "paritok/strategies/local_model.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "paritok/proxy/codex_setup.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "paritok/proxy/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eval_model/harness.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   106,
+   165
+  ],
+  "fora": {
+   "testes": [
+    57,
+    [
+     "tests/test_seg_unwrap.py",
+     "tests/test_pricing_cache_read.py",
+     "tests/test_tool_discovery_floor.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "paritok-compression.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "paritok/data/bge-small-onnx/model_optimized.onnx"
+    ]
+   ]
+  }
+ }
+]

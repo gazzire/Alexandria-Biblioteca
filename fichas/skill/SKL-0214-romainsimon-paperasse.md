@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/romainsimon/paperasse
-- Licença: 
+- Licença: MIT
 - Estrelas: 2674
 - Cópias: 204
 - Atualizado em: 2026-12-22

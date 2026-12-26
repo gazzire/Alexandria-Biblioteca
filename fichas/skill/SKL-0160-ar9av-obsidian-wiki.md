@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Ar9av/obsidian-wiki
-- Licença: 
+- Licença: MIT
 - Estrelas: 4076
 - Cópias: 404
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sno-ai/agent-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 889
 - Cópias: 657
 - Atualizado em: 2026-12-22

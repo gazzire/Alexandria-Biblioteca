@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "2b501f81525bdc0525ad356b0406fdc981fdd2ce",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "fastlane/fetch_images.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "feature/webview/src/main/java/com/shifenmiao/webview/resource/interceptor/LocalFileInterceptor.kt"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "web/file_transfer/js/core/api.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "feature/chinese-zodiac/src/main/java/com/wanbaohe/chinesezodiac/ai/ChineseZodiacAiService.kt"
+   ]
+  ],
+  "cobertura": [
+   5198,
+   11968
+  ],
+  "fora": {
+   "código de terceiros": [
+    86,
+    [
+     "feature/xiangqi/third_party/fairy-stockfish/src/Makefile",
+     "feature/xiangqi/third_party/fairy-stockfish/src/main.cpp",
+     "feature/cloud-storage/src/main/java/com/wanbaohe/cloud/storage/data/vendor/HuaweiObsSigner.kt"
+    ]
+   ],
+   "testes": [
+    48,
+    [
+     "feature/chess/src/test/java/com/wanbaohe/chess/ui/board/ChessBoardCoordinateTest.kt",
+     "feature/chess/src/test/java/com/wanbaohe/chess/domain/GameArbiterTest.kt",
+     "feature/xiangqi/src/test/java/com/wanbaohe/xiangqi/ui/board/XiangqiBoardGeometryTest.kt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5483,
+    [
+     "feature/online/src/main/java/com/shifenmiao/online/ui/PlaygroundCard.kt",
+     "core/resources/src/main/java/com/t8rin/imagetoolbox/core/resources/icons/line/LineUndo.kt",
+     "core/resources/src/main/java/com/t8rin/imagetoolbox/core/resources/icons/line/LineArrowCircleRight.kt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1151,
+    [
+     "libs/collages/src/main/assets/frame/collage_1_0.webp",
+     "libs/collages/src/main/assets/frame/collage_2_1.webp",
+     "libs/collages/src/main/assets/frame/collage_2_13.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     ".github/aw/actions-lock.json"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/modules.md"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "5d0a87bdc1f432c11d87ff80d2461376c38f7295",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/chisle-run.js",
+    19,
+    "// skip. Hence: only in bypassPermissions mode (CHISLE_COMPRESS_WRAP=1 opts in"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hooks/chisle-statusline.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "benchmarks/results/raw-314-sidebyside/large-s1/authflow__chisle.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "benchmarks/results/raw-314-sonnet/ANSWERS.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/chisle-run.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/agentic/run.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/agentic/fixtures/diffreview/setup.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/src/components/GetStarted.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bin/lib/mcp.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "benchmarks/results/raw-314-opus-direct/large-s1/authflow__caveman.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/results/raw-314-opus-direct/large-s2/authflow__chisle.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/results/raw-314-sidebyside/large-s1/authflow__vanilla.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/agentic/fixtures/diffreview/setup.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "benchmarks/results/raw-nov-sidebyside/large-s1/apidesign__chisle-3.8.1.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    ".github/plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "hooks/chisle-statusline.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test_run.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmarks/agentic/run.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/build-readme-art.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_run.js"
+   ]
+  ]
+ }
+]

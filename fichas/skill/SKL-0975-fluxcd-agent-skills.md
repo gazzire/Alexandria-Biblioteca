@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/fluxcd/agent-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 250
 - Cópias: 12
 - Atualizado em: 2026-12-15

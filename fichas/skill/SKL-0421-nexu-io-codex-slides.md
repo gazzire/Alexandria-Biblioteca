@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nexu-io/codex-slides
-- Licença: 
+- Licença: MIT
 - Estrelas: 1022
 - Cópias: 94
 - Atualizado em: 2026-12-21

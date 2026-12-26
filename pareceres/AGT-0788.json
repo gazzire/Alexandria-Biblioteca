@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "f54a798ac94d5138fd8d0ed94c48a1c7e494987c",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código embaralhado",
+    "src/plugin/channel.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/plugin/llm-agent-proxy.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "town-frontend/dist/assets/models/buildings/base.bin"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   759,
+   914
+  ],
+  "fora": {
+   "testes": [
+    17,
+    [
+     "town-frontend/src/data/__tests__/extractSoulId.test.ts",
+     "src/bridge/__tests__/NpcEventQueue.test.ts",
+     "src/bridge/__tests__/RouteManager.test.ts"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "town-frontend/src/i18n/index.ts",
+     "town-frontend/src/i18n/banwei-en.ts",
+     "town-frontend/src/i18n/en.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    105,
+    [
+     "town-frontend/src/assets/status-success.svg",
+     "town-frontend/src/assets/status-error.svg",
+     "town-frontend/src/assets/status-working.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "town-frontend/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "town-frontend/dist/assets/models/characters/character-female-c.glb",
+     "town-frontend/public/assets/models/characters/character-female-c.glb",
+     "town-frontend/dist/assets/models/characters/character-female-b.glb"
+    ]
+   ]
+  }
+ }
+]

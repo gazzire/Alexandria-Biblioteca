@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "6ea128c31173cde27fd5b6bd0dcf1e56eaffbb99",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/cli/src/components/AuthPrompt.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/core/src/permissions/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/permissions/config.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/web/src/app/dashboard/page.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cli/src/auth/device-auth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/cli/src/components/DeviceAuthFlow.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/cli/src/components/AuthPrompt.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/cli/src/components/InputArea.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/core/src/__tests__/permissions/config.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/core/src/permissions/config.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "packages/core/src/prompts/tools/bash.ts"
+   ]
+  ]
+ }
+]

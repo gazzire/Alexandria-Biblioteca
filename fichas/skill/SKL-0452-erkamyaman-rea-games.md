@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/erkamyaman/rea-games
-- Licença: 
+- Licença: MIT
 - Estrelas: 922
 - Cópias: 196
 - Atualizado em: 2026-12-23

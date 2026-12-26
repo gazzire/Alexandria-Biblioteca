@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/VintLin/skill-flow
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 270
 - Cópias: 18
 - Atualizado em: 2026-12-18

@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "386962ea771253944ed2f33ac99b098270770d76",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/box/src/deny.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/cli/bin/skill.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/box-offline-query/run.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/e2e-icp-local.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "plugins/cursor-knolo/skills/knolo"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "conformance/composition/v1/run.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "experiments/kar-generalization/src/compile.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/knolo-verify/install-cli.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/box/src/deny.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/check-package-archives.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "conformance/packs/corrupted/section-digest.knolo"
+   ]
+  ],
+  "cobertura": [
+   1200,
+   2118
+  ],
+  "fora": {
+   "testes": [
+    744,
+    [
+     "tests/icp-local/run-local.sh",
+     "packages/box/test/errors-box-error.test.mjs",
+     "packages/core/test/pack-v4-readascii-utf8.test.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "packages/box/src/build-lock.ts",
+     "packages/core-rust/Cargo.lock",
+     "conformance/queries/retrieval.jsonl"
+    ]
+   ],
+   "documentação": [
+    158,
+    [
+     "examples/kar-producers/contracts/docs/permit.md",
+     "examples/kar-producers/contracts/docs/except.md",
+     "examples/kar-producers/contracts/docs/bar.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "packages/mcp/listings/cline/logo.svg",
+     "packages/mcp/listings/cline/logo.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "experiments/kar-theory/results/results.json"
+    ]
+   ]
+  }
+ }
+]

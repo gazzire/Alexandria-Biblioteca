@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/huytieu/COG-second-brain
-- Licença: 
+- Licença: MIT
 - Estrelas: 1611
 - Cópias: 204
 - Atualizado em: 2026-12-23

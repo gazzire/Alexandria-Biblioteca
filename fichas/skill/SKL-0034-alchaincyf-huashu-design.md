@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/huashu-design
-- Licença: 
+- Licença: MIT
 - Estrelas: 32721
 - Cópias: 3384
 - Atualizado em: 2026-12-23

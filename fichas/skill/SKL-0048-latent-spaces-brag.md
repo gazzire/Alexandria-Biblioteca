@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/latent-spaces/brag
-- Licença: 
+- Licença: MIT
 - Estrelas: 24738
 - Cópias: 1936
 - Atualizado em: 2026-12-23

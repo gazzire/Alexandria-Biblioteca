@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/erkamyaman/rust-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 18113
 - Cópias: 1521
 - Atualizado em: 2026-12-23

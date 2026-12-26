@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sickn33/agentic-awesome-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 54441
 - Cópias: 7795
 - Atualizado em: 2026-12-23

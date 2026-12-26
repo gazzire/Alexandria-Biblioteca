@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/chengyi-ai/native-subtitle-quote-image
-- Licença: 
+- Licença: MIT
 - Estrelas: 3062
 - Cópias: 298
 - Atualizado em: 2026-12-23

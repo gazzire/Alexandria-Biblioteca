@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/luchasarie/bro-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 510
 - Cópias: 19
 - Atualizado em: 2026-12-18

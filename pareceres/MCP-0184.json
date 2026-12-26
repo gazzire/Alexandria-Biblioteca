@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "28c06cbaa896cb4f89239d30cb20152a74c78cdb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "data/wwdc/videos/2022-10077.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "data/wwdc/videos/2017-513.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "data/wwdc/videos/2021-10269.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "data/wwdc/videos/2022-110357.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "data/wwdc/videos/2024-10155.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "data/wwdc/videos/2022-110360.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "data/wwdc/videos/2022-10109.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "data/wwdc/videos/2023-10266.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "data/wwdc/videos/2017-717.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "data/wwdc/videos/2022-110345.json"
+   ]
+  ],
+  "cobertura": [
+   1070,
+   1420
+  ],
+  "fora": {
+   "testes": [
+    36,
+    [
+     "tests/mocks/http-client.mock.ts",
+     "tests/basic.test.ts",
+     "tests/setup.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    312,
+    [
+     "data/wwdc/videos/2025-278.json",
+     "data/wwdc/videos/2021-10085.json",
+     "data/wwdc/videos/2019-104.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

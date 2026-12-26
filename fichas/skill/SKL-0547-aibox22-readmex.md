@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/aibox22/readmeX
-- Licença: 
+- Licença: MIT
 - Estrelas: 660
 - Cópias: 25
 - Atualizado em: 2026-12-18

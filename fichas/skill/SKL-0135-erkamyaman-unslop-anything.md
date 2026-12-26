@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/erkamyaman/unslop-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 5119
 - Cópias: 439
 - Atualizado em: 2026-12-23
