@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kitlangton/2password
-- Licença: 
+- Licença: MIT
 - Estrelas: 355
 - Cópias: 10
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dotnet/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6616
 - Cópias: 539
 - Atualizado em: 2026-12-23

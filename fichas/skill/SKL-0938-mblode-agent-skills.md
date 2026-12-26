@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mblode/agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 263
 - Cópias: 27
 - Atualizado em: 2026-12-22

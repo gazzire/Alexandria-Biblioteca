@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/OthmanAdi/planning-with-files
-- Licença: 
+- Licença: MIT
 - Estrelas: 28743
 - Cópias: 2373
 - Atualizado em: 2026-12-23

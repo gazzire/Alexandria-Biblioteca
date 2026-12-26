@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/arvindrk/extract-design-system
-- Licença: 
+- Licença: MIT
 - Estrelas: 421
 - Cópias: 39
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/shaom/infocard-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 520
 - Cópias: 39
 - Atualizado em: 2026-12-22

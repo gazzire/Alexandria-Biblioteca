@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Leonxlnx/taste-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 132647
 - Cópias: 9025
 - Atualizado em: 2026-12-23

@@ -1,0 +1,196 @@
+[
+ {
+  "commit": "30f86630a122e56b79a2938ee0dd7bf8dcefe0a2",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cli/mcp.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/doctor.rig.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bridge/tricks/switches.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-windows-payload.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/setup-findings.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "cli/installer-embed.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bridge/agent-skills.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "web/src/lib/draft-match.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bridge/access-jwt.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/triage.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "web/src/components/collie-blaze-mark.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bridge/account-identity.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "bridge/instance-files.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "bridge/mux/herdr-core/machine-list.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "bridge/mux/host-candidates.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "bridge/crew/ops-store.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "cli/token.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "bridge/surface/key-gate.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "bridge/client-tokens.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/harness-canary/lab/redact.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/install-kind.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bridge/launcher-recipes.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/docs-line.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bridge/activity.ts"
+   ]
+  ],
+  "cobertura": [
+   2098,
+   7340
+  ],
+  "fora": {
+   "testes": [
+    4063,
+    [
+     "bridge/tricks/fixtures/hello/program.sh",
+     "web/src/hooks/use-push.test.ts",
+     "web/src/hooks/use-float-region.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    264,
+    [
+     "web/src/hooks/use-root-overscroll-lock.ts",
+     "scripts/check-flake-lock.sh",
+     "web/src/hooks/use-idle-lock.ts"
+    ]
+   ],
+   "traduções": [
+    15,
+    [
+     "web/src/lib/i18n/template.ts",
+     "web/src/lib/i18n/locale.ts",
+     "web/src/lib/i18n/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    794,
+    [
+     "bridge/tricks/approved.ts",
+     "bridge/error-codes.ts",
+     "bridge/mux/tmux/fixture.ts"
+    ]
+   ],
+   "documentação": [
+    68,
+    [
+     "docs/images/crew/crew-ssh-rides.svg",
+     "docs/images/crew/crew-deputy-standby.svg",
+     "docs/images/deployment/variant-d-off-host-proxy.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "web/public/badge-96x96.png",
+     "web/public/fonts/ui-play-2.101-cyrillic.woff2",
+     "web/public/favicon-dev.ico"
+    ]
+   ]
+  }
+ }
+]

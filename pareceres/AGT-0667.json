@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "5ad3b7611ddcd2dd6897ac942b01cf5c8cc9545e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/tooling/antigravity-takeover/run.sh",
+    53,
+    "socket.create_connection((\"1.1.1.1\", 443), 3)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/tooling/antigravity-takeover/run.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/crates/agents/src/antigravity/account_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/crates/agents/src/devin/process.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/crates/agents/src/droid/rules.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/crates/platform/src/os/linux/mod.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/crates/agents/src/deepseek/mod.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/crates/platform/src/kap/calls.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/apps/installer/lib/install/linux.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    "src/packages/app/examples/turn-log/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/crates/host/src/system/windows.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/crates/host/src/system/mod.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/tooling/antigravity-takeover/record_hook.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/crates/platform/src/delivery/fixtures.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/crates/platform/src/delivery/starts/consent.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/crates/agents/src/antigravity/acp.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/apps/desktop/src-tauri/icons/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   1963,
+   2313
+  ],
+  "fora": {
+   "testes": [
+    218,
+    [
+     "src/crates/platform/src/delivery/starts/tests/link_unix.rs",
+     "src/crates/core/src/tests/held_files_windows.rs",
+     "src/packages/ui/test/plan-value.test.ts"
+    ]
+   ],
+   "documentação": [
+    79,
+    [
+     "docs/community.zh-CN.md",
+     "docs/community.md",
+     "docs/buttons/mac.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    39,
+    [
+     "src/apps/browser-extension/icons/icon-16.png",
+     "src/packages/hud/src/assets/opencode.png",
+     "src/packages/hud/src/assets/opencode-dark.png"
+    ]
+   ],
+   "traduções": [
+    11,
+    [
+     "src/packages/protocol/locales/en.json",
+     "src/packages/protocol/locales/zh-Hant.json",
+     "src/packages/protocol/locales/zh-Hans.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "src/apps/acp/Cargo.lock",
+     "Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

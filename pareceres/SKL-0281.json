@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "4d9eb73747deda96eb23aea4755e160d8d482eba",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agentdock-core/src/storage/__tests__/test-runner.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agentdock-core/src/storage/secure-storage.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agentdock-core/src/storage/adapters/pinecone/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agentdock-core/src/storage/adapters/cloudflare-d1/index.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

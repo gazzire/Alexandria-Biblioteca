@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "fbf5f21a14ecf328239016a24c4d764c626b4967",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/china/Dockerfile",
+    6,
+    "RUN python3 -m pip install -U 'mineru[torch,webui]>=4.0,<5' -i https://mirrors.aliyun.com/pypi/simple --break-system-packages && \\"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/check_transformers5_dependencies.py",
+    183,
+    "\"--index-url\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/china/Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/check_transformers5_dependencies.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "webui/mineru_webui/resources/office_preview/assets/font-source-load-UR6jhEJ9-Bjb-MjYk.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "webui/mineru_webui/resources/epub_preview/epub.min.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mineru/utils/stdio.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "webui/mineru_webui/resources/epub_preview/epub.min.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mineru/doclib/client.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "webui/mineru_webui/resources/render/fonts/mathjax-newcm-font/svg.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mineru/cli/commands/read.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mineru/doclib/core/fts_content.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mineru/config.py"
+   ]
+  ],
+  "cobertura": [
+   992,
+   2068
+  ],
+  "fora": {
+   "documentação": [
+    387,
+    [
+     "docs/assets/examples/tasks-curl.sh",
+     "docs/javascripts/repo-stats.js",
+     "docs/_hooks/check_site.py"
+    ]
+   ],
+   "testes": [
+    363,
+    [
+     "tests/unittest/test_middle_json_validator.py",
+     "tests/unittest/test_flash_model.py",
+     "tests/unittest/test_legacy_office_model_paths.py"
+    ]
+   ],
+   "código de terceiros": [
+    284,
+    [
+     "webui/mineru_webui/resources/pdf_preview/vendor/pdfjs/wasm/jbig2_nowasm_fallback.js",
+     "webui/mineru_webui/resources/pdf_preview/vendor/pdfjs/wasm/openjpeg_nowasm_fallback.js",
+     "webui/mineru_webui/resources/pdf_preview/vendor/pdfjs/legacy/web/pdf_viewer.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    33,
+    [
+     "webui/mineru_webui/resources/office_preview/assets/docx-CGf8lfcQ.js",
+     "webui/mineru_webui/resources/office_preview/assets/render-worker-BloaYi5G-BVMyTSGy.js",
+     "webui/mineru_webui/resources/office_preview/assets/render-worker-Cpp5_MeT-Bu5EjdNl.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "mineru/resources/onnx_calibration/line-5.png",
+     "mineru/resources/onnx_calibration/line-3.png",
+     "mineru/resources/onnx_calibration/line-6.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "webui/frontend/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "632cc196002275d42dbf93ad3f1241ff853deb80",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "internal/hooks/validator_test.go",
+    27,
+    "command: \"echo test; rm -rf /\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "internal/hooks/validator_test.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "sdk/mcphost.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/hooks/mcp-monitor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/hooks/bash-validator.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "examples/hooks/bash-validator.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "internal/auth/credentials_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/hooks/validator_test.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "sdk/README.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".iteratr/data/jetstream/$G/streams/iteratr_events/msgs/1.blk"
+   ]
+  ]
+ }
+]

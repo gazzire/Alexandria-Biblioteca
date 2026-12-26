@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Leonxlnx/cinetic
-- Licença: 
+- Licença: MIT
 - Estrelas: 10968
 - Cópias: 679
 - Atualizado em: 2026-12-23

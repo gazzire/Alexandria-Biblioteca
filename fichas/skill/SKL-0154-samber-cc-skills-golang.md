@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/samber/cc-skills-golang
-- Licença: 
+- Licença: MIT
 - Estrelas: 4193
 - Cópias: 282
 - Atualizado em: 2026-12-23

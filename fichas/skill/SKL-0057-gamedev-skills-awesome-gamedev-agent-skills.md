@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gamedev-skills/awesome-gamedev-agent-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 17505
 - Cópias: 1888
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/coji/natural-japanese
-- Licença: 
+- Licença: MIT
 - Estrelas: 2147
 - Cópias: 63
 - Atualizado em: 2026-12-23

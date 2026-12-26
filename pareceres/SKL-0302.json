@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "d9b07bbafb03e43a6b7fb69690d834da2982fc2d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    ".claude/skills/dream/SKILL.md",
+    179,
+    "Nothing runs on a schedule until the user adds it. To run <U+0060>/dream<U+0060> nightly with cron, add this line with <U+0060>crontab -e<U+0060>:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".claude/skills/dream/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/lizard/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/hooks/safety-gate.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/hooks/safety-gate.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/hooks.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test-hooks.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/hooks.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test-hooks.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/context-bill.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/release-video/scripts/gen_audio.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/feature-doc/tools/screenrec.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".claude/skills/vector-cover/template.html"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    ".claude/skills/team-brief/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/secrets-guard.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/release-video/templates/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/skillify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test-hooks.sh"
+   ]
+  ]
+ }
+]

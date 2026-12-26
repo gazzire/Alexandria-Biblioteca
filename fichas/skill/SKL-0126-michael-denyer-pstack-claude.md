@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/michael-denyer/pstack-claude
-- Licença: 
+- Licença: MIT
 - Estrelas: 5812
 - Cópias: 555
 - Atualizado em: 2026-12-23

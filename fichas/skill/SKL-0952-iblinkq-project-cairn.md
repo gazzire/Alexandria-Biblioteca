@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/iBlinkQ/project-cairn
-- Licença: 
+- Licença: MIT
 - Estrelas: 257
 - Cópias: 50
 - Atualizado em: 2026-12-21

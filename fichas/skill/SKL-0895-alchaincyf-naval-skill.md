@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/naval-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 286
 - Cópias: 74
 - Atualizado em: 2026-12-22

@@ -1,0 +1,186 @@
+[
+ {
+  "commit": "3764db1da7dc6cd060b8de3abc219a127d6f283d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "docs/agents/mcp-add.md",
+    26,
+    "- pi resolves <U+0060>${NAME}<U+0060>, <U+0060>$NAME<U+0060> and a leading <U+0060>!command<U+0060> in env values, header values and <U+0060>oauth.clientSecret<"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "lib/mcp-import-core.ts",
+    1020,
+    "const pkg = firstOperand(rest, new Set([\"--from\", \"--with\", \"--python\", \"-p\", \"--index-url\", \"--spec\"]));"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packaging/macos/launcher/main.swift",
+    296,
+    "let script = \"process.stdout.write(\\\"\\(marker)\\\"+JSON.stringify(process.env)+\\\"\\(marker)\\\")\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "docs/agents/mcp-add.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packaging/macos/launcher/main.swift"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "docs/agents/files-and-access.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "docs/agents/session-sidebar.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "lib/mcp-import-core.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/api/cwd/validate/route.test.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/site-pages.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "app/api/mcp/route-add.test.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/adr/0006-mcp-and-code-mode.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "components/McpAddServer.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "e2e/chat-bidi.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "components/McpConfig.test.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "components/mcp-add-helpers.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "components/OAuthPastePanel.test.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/windows-app.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "lib/git-changes.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/api/sessions/export-route.test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/api/agent/command-route.integration.test.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/windows-app.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/api/file-index/route.test.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "docs/agents/mcp-settings.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packaging/windows/launcher/Support.cs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/windows-app.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "docs/agents/files-and-access.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "lib/session-file-references.test.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "app/api/mcp/route.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "components/ProjectTrustDialog.test.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/adr/0005-built-in-subagent-disable.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "lib/terminal-manager.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lib/terminal-manager.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

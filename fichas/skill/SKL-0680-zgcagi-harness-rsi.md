@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zgcagi/Harness-RSI
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 451
 - Cópias: 16
 - Atualizado em: 2026-12-23

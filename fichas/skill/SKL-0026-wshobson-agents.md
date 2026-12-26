@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wshobson/agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 44051
 - Cópias: 4656
 - Atualizado em: 2026-12-23

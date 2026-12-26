@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/trump-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 282
 - Cópias: 48
 - Atualizado em: 2026-12-10

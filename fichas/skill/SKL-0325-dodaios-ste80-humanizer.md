@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Dodaios/ste80-humanizer
-- Licença: 
+- Licença: MIT
 - Estrelas: 1449
 - Cópias: 100
 - Atualizado em: 2026-12-23

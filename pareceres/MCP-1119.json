@@ -1,0 +1,176 @@
+[
+ {
+  "commit": "6d462d75cebc8b5cd281d6315a50a397437de03e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/ci/report-nightly-failure.sh",
+    44,
+    "curl -sS --fail -X POST -H 'Content-Type: application/json' --data @- \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/sandbox/utils/package-manager.ts",
+    139,
+    "'pnpm install --lockfile-only --registry=https://registry.npmjs.org/ --reporter=ndjson';"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/ci/report-nightly-failure.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/sandbox/utils/package-manager.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent-eval/lib/codex-luna-instructions.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/rebuild-restart-storybook/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/greptile/setup.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/build-it"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "agent-eval/scripts/setup-compare-stats.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/minor-release/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/handle-release-branches.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent-eval/patches/@vercel-agent-eval-npm-1.2.0-861deb21a0.patch"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-eval/lib/agentic-reference/external-mcp.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/replace-pr-body-markers.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "code/core/src/shared/open-service/toolsets/review/definition.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-node-and-install/package-managers/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/canary/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "code/core/src/common/js-package-manager/JsPackageManagerFactory.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/tasks/dev.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ecosystem-qa-plan.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "agent-eval/lib/agentic-reference/metrics/coverage.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "agent-eval/evals/812-first-story-empty-project/package.json"
+   ]
+  ],
+  "cobertura": [
+   6943,
+   9938
+  ],
+  "fora": {
+   "testes": [
+    1474,
+    [
+     "code/core/src/common/js-package-manager/fixtures/pnpm-workspace/package/package.json",
+     "code/core/src/common/js-package-manager/fixtures/pnpm-workspace/package.json",
+     "code/core/src/common/js-package-manager/fixtures/multiple-lockfiles-pnpm-closer/inner/package.json"
+    ]
+   ],
+   "documentação": [
+    1443,
+    [
+     "code/addons/docs/package.json",
+     "code/addons/docs/src/blocks/controls/options/index.ts",
+     "code/addons/docs/src/mdx-react-shim.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "code/core/src/common/utils/file-lock.ts",
+     "code/.storybook/storybook.lock",
+     ".github/actions/setup-node-and-install/package-managers/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    39,
+    [
+     "code/core/src/core-server/utils/__mockdata__/src/__screenshots__/Button.stories.tsx/Primary.png",
+     "test-storybooks/portable-stories-kitchen-sink/nextjs/public/vercel.svg",
+     "code/lib/create-storybook/rendererAssets/common/assets/youtube.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "CHANGELOG.v6.md",
+     "CHANGELOG.prerelease.md",
+     "MIGRATION.md"
+    ]
+   ]
+  }
+ }
+]

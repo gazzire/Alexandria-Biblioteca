@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/scenario-labs/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 5985
 - Cópias: 551
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/datopian/portaljs
-- Licença: 
+- Licença: MIT
 - Estrelas: 2378
 - Cópias: 341
 - Atualizado em: 2026-12-19

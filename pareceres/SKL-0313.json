@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "ef9d8695b04a65e1aa958c94a987cbb0f2b6296f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/evo/src/evo/backends/sandbox_providers/azure.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/evo/src/evo/core.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador (dentro de texto codificado) (poder sensível)",
+    "plugins/evo/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/evo/npm/extensions/evo/index.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/live/test_release_smoke.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/evo/bin/evo"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/live/test_inject_v044.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_telemetry.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/e2e/test_e2e.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_ack_channel.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/evo/src/evo/backends/remote_state.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/evo/src/evo/static/app.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "plugins/evo/uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/evo/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (poder sensível)",
+    "plugins/evo/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/evo/.kimi-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/evo/src/evo/static/index.html"
+   ],
+   [
+    "medio",
+    "Lê chave ou variável de ambiente (dentro de texto codificado) (poder sensível)",
+    "plugins/evo/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/evo/src/evo/backends/sandbox_providers/azure.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "plugins/evo/src/evo/telemetry.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_telemetry.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/live/test_inject_v044.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/evo/agents/benchmark-reviewer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/evo/src/evo/cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/evo/src/evo/hosts/claude_fork.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/test_e2e.py"
+   ]
+  ]
+ }
+]

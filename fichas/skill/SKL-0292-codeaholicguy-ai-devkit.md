@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/codeaholicguy/ai-devkit
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1684
 - Cópias: 260
 - Atualizado em: 2026-12-22

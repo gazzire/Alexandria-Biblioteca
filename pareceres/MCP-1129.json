@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "5a97acc4c0b66c6f5036210a5dfb7ccb4771303a",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "gpt_researcher/utils/research_cache.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/server/server_utils.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/docs/gpt-researcher/frontend/discord-bot.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile.fullstack"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/scripts.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_redirect_security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bing_max_results.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "gpt_researcher/llm_provider/image/image_generator.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs/npm/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/quality_eval/benchmark.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_filter_urls_guards.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/server/server_utils.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "deep_agents/benchmark_data/internal_docs/product/vlx500_product_brief.docx"
+   ]
+  ]
+ }
+]

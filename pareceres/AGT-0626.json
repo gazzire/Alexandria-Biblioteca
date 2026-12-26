@@ -1,0 +1,126 @@
+[
+ {
+  "commit": "d7044a415ecc4e6ef6782acd07931d66c03961da",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    553,
+    "- Every per-agent value is one field of that agent's <U+0060>AgentSpec<U+0060> in <U+0060>src/agent/spec.rs<U+0060>; functions read the table rather than matchi"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "benchmark/skills/benchmark/SKILL.md",
+    21,
+    "| **uv** | <U+0060>curl -LsSf https://astral.sh/uv/install.sh \\| sh<U+0060> |"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "docker/sandbox.sh",
+    86,
+    "CLAUDE_CREDS=\"$(security find-generic-password -s 'Claude Code-credentials' -w 2>/dev/null || true)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "benchmark/skills/benchmark/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "docker/sandbox.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "docker/sandbox.sh"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmark/swebench/benchmark.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmark/swebench/benchmark.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "benchmark/swebench/benchmark.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/tui/app_tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/config_tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark/swebench/benchmark.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "benchmark/swebench/benchmark.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/git_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Cargo.toml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/tui/app_tests.rs"
+   ]
+  ]
+ }
+]

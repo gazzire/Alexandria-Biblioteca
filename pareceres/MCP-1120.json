@@ -1,0 +1,274 @@
+[
+ {
+  "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/merging-prs/SKILL.md",
+    183,
+    "- If the failure is clearly caused by this PR **and** the fix is obvious, fix it, push (the <U+0060>ci:preflight<U+0060> pre-push hook must pass — never <U+0060"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/run-posthog/SKILL.md",
+    16,
+    "- **flox** 1.16+ provisions the toolchain — <U+0060>curl -fsSL https://get.flox.dev | sh<U+0060>"
+   ],
+   [
+    "Envio de dado para fora",
+    ".agents/skills/setting-up-support-slack-locally/SKILL.md",
+    82,
+    "ngrok http --host-header=localhost 8010"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "tools/infra-scripts/mcp/mcp-grafana-wrapper.sh",
+    82,
+    "export GRAFANA_SERVICE_ACCOUNT_TOKEN=\"$(security find-generic-password -a \"$USER\" -s \"$KEYCHAIN_SERVICE\" -w 2>/dev/null)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/run-posthog/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".agents/skills/setting-up-support-slack-locally/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".agents/skills/managing-github-actions-secrets/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "tools/infra-scripts/mcp/mcp-grafana-wrapper.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "products/signals/skills/signals-scout-skills-store/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/triaging-warehouse-sync-tickets/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/merging-prs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/agent/packages/agent/src/adapters/claude/plan/utils.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/qa-team/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".flox/env/direnv-setup.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "hog/release/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/qa-team/SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "products/tasks/backend/management/commands/setup_background_agents.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/debugging-signals-pipeline/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "common/replay-shared/src/utils.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/analyzing-experiment-query-performance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "nodejs/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "ee/benchmarks/measure.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "products/workflows/skills/designing-email-templates/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/react-doctor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/implementing-warehouse-sources/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hog/release/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "products/aeo/scout/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "frontend/src/scenes/experiments/MetricsView/hooks/useColumnWidthSync.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/skills/managing-github-actions-secrets/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "products/tasks/skills/working-with-task-comments/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "posthog/clickhouse/migrations/0200_initial_logs_migration.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/depot-ci/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/playwright-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/agent/packages/agent-contracts/src/exec-types.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/debugging-ci-failures/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "common/hogql_parser/setup.py"
+   ]
+  ],
+  "cobertura": [
+   16716,
+   78688
+  ],
+  "fora": {
+   "documentação": [
+    528,
+    [
+     "docs/onboarding/package.json",
+     "docs/onboarding/metrics/index.ts",
+     "docs/onboarding/product-analytics/_snippets/sdkDefaults.ts"
+    ]
+   ],
+   "testes": [
+    20087,
+    [
+     "rust/common/hogvm/tests/compile_tests.sh",
+     "services/credentials-service/tests/integration/postgres/Dockerfile",
+     "hog/evals/fixtures/storefront/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "products/desktop/packages/electron-trpc/src/vendor/unpromise/index.ts",
+     "products/logs/backend/vendor/__init__.py",
+     "products/logs/backend/vendor/drain3/__init__.py"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "products/ai_observability/backend/translation/__init__.py",
+     "products/ai_observability/backend/translation/constants.py",
+     "products/ai_observability/backend/translation/llm.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    34,
+    [
+     "packages/agent/packages/git/src/rw-lock.ts",
+     "hog/src/core/file-lock.ts",
+     "clickhouse-udfs/util/cmd/json_drop_keys_udf/testdata/benchmarks/dotted.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    38024,
+    [
+     "posthog/migrations/1349_delete_persistedfolder_from_state.py",
+     "products/dashboards/frontend/summarizeSharingDebug.ts",
+     "products/error_tracking/frontend/components/ExceptionCard/Tabs/RecordingEmptyState.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3196,
+    [
+     "frontend/public/services/alation.png",
+     "frontend/public/services/anodot_cost.png",
+     "frontend/public/services/anomalo.png"
+    ]
+   ]
+  }
+ }
+]

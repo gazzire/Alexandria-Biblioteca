@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "2370ee6464f9692df565c8a4b895b24258a499c4",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "techniques/data-curation/pii-toxicity-and-opt-out-filtering.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release-archive.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/catalog.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/link-rot-audit.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/mirror-and-publish.yml"
+   ]
+  ]
+ }
+]

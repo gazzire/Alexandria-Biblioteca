@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "cd47aa7166f371007b2fa9b0d97d716f7a2a2c68",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "python/src/uagents/agent.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "python/scripts/generate_api_docs.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "python/tests/test_chat_tool_results.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "python/tests/test_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "python/src/uagents/agent.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "python/uagents-adapter/uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "python/scripts/do_release.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "python/src/uagents/agent.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "python/tests/test_bureau.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "python/src/uagents/setup.py"
+   ]
+  ]
+ }
+]

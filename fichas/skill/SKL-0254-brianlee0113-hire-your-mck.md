@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/brianlee0113/hire-your-mck
-- Licença: 
+- Licença: MIT
 - Estrelas: 2133
 - Cópias: 297
 - Atualizado em: 2026-12-23

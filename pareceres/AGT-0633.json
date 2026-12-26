@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "b955e6c9be2dbde955747b81362bdf05eafb6bc8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "config/app.php",
+    66,
+    "| tunnel like ngrok) when the app URL isn't reachable from the internet."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "config/app.php"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".agents/skills/passport-development/SKILL.md"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "resources/js/lib/app/emojis.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lang/ar/posts.php"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "resources/js/lib/app/emojis.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "app/Mcp/Tools/Post/RequestMediaUploadTool.php"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".agents/skills/cashier-stripe-development/references/testing.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "app/Mcp/Tools/Post/RequestMediaUploadTool.php"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/laravel-best-practices/rules/scheduling.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/in-app-copy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/changelog.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/lint.yml"
+   ]
+  ],
+  "cobertura": [
+   3780,
+   4935
+  ],
+  "fora": {
+   "código de terceiros": [
+    17,
+    [
+     "resources/views/vendor/mail/text/footer.blade.php",
+     "resources/views/vendor/mail/text/panel.blade.php",
+     "resources/views/vendor/mail/text/subcopy.blade.php"
+    ]
+   ],
+   "testes": [
+    971,
+    [
+     "tests/Feature/App/UsageControllerTest.php",
+     "tests/Feature/App/Database/MediaUploadTokenColumnTest.php",
+     "tests/Unit/Config/AiConfigTest.php"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    164,
+    [
+     "public/images/flags/ID.svg",
+     "public/images/flags/PL.svg",
+     "public/images/flags/JP.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "maizzle/package-lock.json",
+     "package-lock.json",
+     "composer.lock"
+    ]
+   ]
+  }
+ }
+]

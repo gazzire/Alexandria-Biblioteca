@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mdpsec/bug-bounty-hunting-prompts
-- Licença: 
+- Licença: MIT
 - Estrelas: 1091
 - Cópias: 226
 - Atualizado em: 2026-12-23

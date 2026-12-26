@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Melvynx/video-agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 346
 - Cópias: 74
 - Atualizado em: 2026-12-23

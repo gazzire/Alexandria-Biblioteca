@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/everyinfra/seo-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2093
 - Cópias: 25
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Leonxlnx/cook
-- Licença: 
+- Licença: MIT
 - Estrelas: 1260
 - Cópias: 94
 - Atualizado em: 2026-12-23

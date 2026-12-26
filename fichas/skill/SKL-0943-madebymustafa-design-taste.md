@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/madebymustafa/design-taste
-- Licença: 
+- Licença: MIT
 - Estrelas: 261
 - Cópias: 21
 - Atualizado em: 2026-12-23

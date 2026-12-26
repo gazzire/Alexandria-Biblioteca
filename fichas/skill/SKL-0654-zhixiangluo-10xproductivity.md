@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ZhixiangLuo/10xProductivity
-- Licença: 
+- Licença: MIT
 - Estrelas: 477
 - Cópias: 60
 - Atualizado em: 2026-12-22

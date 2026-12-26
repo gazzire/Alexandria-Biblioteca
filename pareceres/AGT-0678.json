@@ -1,0 +1,185 @@
+[
+ {
+  "commit": "74d0491b06f479184eafb075b5f04138c36c60b5",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "assets/completions/pip.json",
+    1,
+    "\":[],\"generators\":[]}],\"required\":false,\"repeatable\":false,\"hidden\":false},{\"names\":[\"--abi\"],\"description\":\"Only use wheels compatible with Python abi <abi>, e"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/terminal/generator.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "crates/tty7-cli/src/keys.rs"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "assets/completions/pip.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/tty7-cli/src/address.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/bundle-appimage.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/tty7-core/src/core/cli_agent.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/bundle-windows.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "assets/completions/git.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/tty7-core/src/core/keychain.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/tty7-core/src/core/github/markdown.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mobile/src/main.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/tty7-core/src/daemon/control.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/tty7-cli/src/backend.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/scripts/bundle-macos.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "assets/completions/deno.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/tty7-core/src/core/kitty_graphics.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/check-host-boundary.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "assets/completions/bun.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/tty7-core/src/core/cli_agent.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/tty7.icns"
+   ]
+  ],
+  "cobertura": [
+   501,
+   871
+  ],
+  "fora": {
+   "código de terceiros": [
+    85,
+    [
+     "vendor/simple-dns/src/seek.rs",
+     "vendor/simple-dns/src/dns/wire_format.rs",
+     "vendor/simple-dns/src/dns/rdata/null.rs"
+    ]
+   ],
+   "testes": [
+    20,
+    [
+     "crates/tty7-mobile-client/tests/mdns.rs",
+     "tests/edns_z_flag.rs",
+     "crates/tty7-server/tests/stdio_conformance.rs"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "src/ui/i18n/mod.rs",
+     "src/ui/i18n/en.rs",
+     "src/ui/i18n/zh.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    181,
+    [
+     "assets/icons/agents/opencode.svg",
+     "mobile/src/assets/agents/opencode.svg",
+     "assets/icons/settings/plus.svg"
+    ]
+   ],
+   "documentação": [
+    74,
+    [
+     "docs/images/agents/opencode.svg",
+     "docs/logo/logo.svg",
+     "docs/images/agents/cursor.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "mobile/package-lock.json",
+     "mobile/src-tauri/Cargo.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "assets/windows/conpty/x64/OpenConsole.exe",
+     "assets/windows/conpty/arm64/OpenConsole.exe"
+    ]
+   ]
+  }
+ }
+]

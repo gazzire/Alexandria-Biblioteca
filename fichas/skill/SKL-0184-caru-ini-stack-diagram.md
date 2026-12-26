@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/caru-ini/stack-diagram
-- Licença: 
+- Licença: MIT
 - Estrelas: 3378
 - Cópias: 189
 - Atualizado em: 2026-12-23

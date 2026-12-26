@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/helloo1568/slidemuse
-- Licença: 
+- Licença: MIT
 - Estrelas: 339
 - Cópias: 35
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Jakeschincariol/replica-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 12792
 - Cópias: 2335
 - Atualizado em: 2026-12-23

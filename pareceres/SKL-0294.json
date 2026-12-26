@@ -1,0 +1,157 @@
+[
+ {
+  "commit": "56540c86a9f6267c1a5cb8b8a48c5f5f59d9cefb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/lock-scanners.mjs",
+    49,
+    "[\"pip\", \"compile\", \"--quiet\", \"--generate-hashes\", \"--no-header\", \"--no-annotate\", \"--python-version\", recipe.python, \"--python-platform\", triple, \"--only-binar"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "benchmark/index/runs/2026-10-24-25e37262-martian-library.json"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/lock-scanners.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmark/suites/clean/candidates.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmark/cases/demo-polyglot/case.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/check-self-update.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/actions/gate/action.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/cli/src/agents/toml-keys.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "benchmark/outside/reviewbench/entry.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmark/ingest/clean.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmark/lib/aacr-relay.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark/build-cli.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/cli/templates/codex/hooks.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/scanners/src/toolchain/fetch.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/scanners/src/toolchain/check-cases.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/cli/src/feedback.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "benchmark/index/runs/2026-10-28-55a9d696-martian-control.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmark/lib/cases.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cli/src/providers.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cli/src/agents/push-command.ts"
+   ]
+  ],
+  "cobertura": [
+   2851,
+   4102
+  ],
+  "fora": {
+   "testes": [
+    1203,
+    [
+     "packages/scanners/test/fixtures/sample/Dockerfile",
+     "packages/graph/corpus/frameworks/junit/junit-explicit-import-wins/base/src/test/java/shop/Test.java",
+     "packages/graph/corpus/frameworks/junit/junit-metadata-edit/base/src/test/java/shop/Test.java"
+    ]
+   ],
+   "documentação": [
+    24,
+    [
+     "docs/agents.md",
+     "benchmark/suites/doc-drift/py-changed-default-docstring/base/docs/configuration.md",
+     "benchmark/suites/doc-drift/go-doc-claims-absent-flag/base/docs/cli.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "packages/graph/corpus/typescript/workspace/workspace-published-same-name/base/pnpm-lock.yaml",
+     "examples/demo-repo/baseline/package-lock.json",
+     "examples/demo-repo/planted/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "assets/mark.svg",
+     ".github/assets/benchmark-dark.svg",
+     ".github/assets/benchmark-light.svg"
+    ]
+   ]
+  }
+ }
+]

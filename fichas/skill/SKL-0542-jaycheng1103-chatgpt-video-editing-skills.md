@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Jaycheng1103/chatgpt-video-editing-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 666
 - Cópias: 112
 - Atualizado em: 2026-12-22

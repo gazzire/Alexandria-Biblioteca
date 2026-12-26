@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/software-mansion/argent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3435
 - Cópias: 176
 - Atualizado em: 2026-12-22

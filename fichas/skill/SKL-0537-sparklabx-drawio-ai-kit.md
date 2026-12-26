@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sparklabx/drawio-ai-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 669
 - Cópias: 123
 - Atualizado em: 2026-12-22

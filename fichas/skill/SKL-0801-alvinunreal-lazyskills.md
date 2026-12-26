@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alvinunreal/lazyskills
-- Licença: 
+- Licença: MIT
 - Estrelas: 347
 - Cópias: 25
 - Atualizado em: 2026-12-23

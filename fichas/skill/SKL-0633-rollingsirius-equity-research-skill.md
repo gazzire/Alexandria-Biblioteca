@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rollingSirius/equity-research-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 503
 - Cópias: 59
 - Atualizado em: 2026-12-21

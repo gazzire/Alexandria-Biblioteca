@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "4b5180c5ba8e1b456c53b36b7f90f17964131a16",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "pkg/catalog/registry_to_catalog.go",
+    251,
+    "command = append(command, \"--index-url\", pkg.RegistryBaseURL)"
+   ],
+   [
+    "Envio de dado para fora",
+    "pkg/secretsscan/rules.go",
+    131,
+    "expression: <U+0060>https:\\/\\/hooks.slack.com\\/services\\/[A-Za-z0-9+\\/]{44,48}<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "pkg/secretsscan/rules.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pkg/gateway/docker_binds.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "pkg/secretsscan/rules.go"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "pkg/catalog/registry_to_catalog.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pkg/client/config.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tools/jcat/Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/sqlite-vec/test.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pkg/gateway/ui-resource.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pkg/gateway/docker_binds.go"
+   ]
+  ],
+  "cobertura": [
+   442,
+   6789
+  ],
+  "fora": {
+   "código de terceiros": [
+    6045,
+    [
+     "vendor/github.com/dop251/goja/token/Makefile",
+     "vendor/github.com/klauspost/compress/gen.sh",
+     "vendor/github.com/go-sourcemap/sourcemap/Makefile"
+    ]
+   ],
+   "testes": [
+    147,
+    [
+     "test/servers/elicit/Dockerfile",
+     "pkg/policy/policy_test.go",
+     "pkg/fetch/fetch_test.go"
+    ]
+   ],
+   "documentação": [
+    141,
+    [
+     "docs/telemetry/testing/test-telemetry.sh",
+     "docs/generator/generate.go",
+     "docs/database/testing/test_migration_race.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12,
+    [
+     "examples/tool_registrations/assets/docker-mark-blue.svg",
+     "img/client/cursor.svg",
+     "img/client/continue.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "examples/tool_registrations/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "examples/otel/metrics/otel_metric_example"
+    ]
+   ]
+  }
+ }
+]

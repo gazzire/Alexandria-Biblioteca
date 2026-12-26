@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dmmulroy/anti-slop
-- Licença: 
+- Licença: MIT
 - Estrelas: 6806
 - Cópias: 193
 - Atualizado em: 2026-12-23

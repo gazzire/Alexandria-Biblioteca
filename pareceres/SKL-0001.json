@@ -1386,5 +1386,144 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "b18d847f1dc6db0eb021879227e73735cce2ff75",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py",
+    24,
+    "exec(compile(source, implementation, \"exec\"), {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bridge/pwndbg/launch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/ci/install-required-node.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/verify/source-tokens.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bridge/pwndbg/launch_impl.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bridge/agentenv/test_solve_cleanup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/coverage-merge-provider.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/lib/browser-capture-metadata-budget-e2e.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bridge/agentenv/solve_cleanup.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/verify/apple/macos-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/application/DesktopBuildDoctor.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lib/windows-job-memory-limit.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4187,
+   11584
+  ],
+  "fora": {
+   "testes": [
+    5809,
+    [
+     "tests/conformance/readiness/electron/package.json",
+     "tests/conformance/readiness/javascript-cli/package.json",
+     "scripts/fixtures/web-source-map-toolchain/package.json"
+    ]
+   ],
+   "documentação": [
+    265,
+    [
+     "docs/.vitepress/config.ts",
+     "docs/.vitepress/documentation.ts",
+     "docs/assets/x-dark.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1246,
+    [
+     "src/domain/firmware/androidOtaPayload.fixture.ts",
+     "src/ports/AnalysisProvider.ts",
+     "src/domain/firmware/devicetreeParser.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "scripts/verify-tools/skills/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "website/artwork/notion.svg",
+     "website/public/assets/figures/analyst-thinking.svg",
+     "website/artwork/environments.svg"
+    ]
+   ],
+   "código de terceiros": [
+    8,
+    [
+     "third_party/evmole/LICENSE",
+     "third_party/pwndbg/LICENSE.md",
+     "third_party/evmole/README.md"
+    ]
+   ],
+   "traduções": [
+    29,
+    [
+     "website/locales/languages.json",
+     "website/locales/README.md",
+     "website/locales/messages.pot"
+    ]
+   ]
+  }
  }
 ]

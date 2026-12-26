@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JuneYaooo/rea-video
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 21242
 - Cópias: 2971
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Haruhi764/OmniCAD-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 526
 - Cópias: 67
 - Atualizado em: 2026-12-23

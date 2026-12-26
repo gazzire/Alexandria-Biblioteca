@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "49d422a1190ffb245271be7661f6e19e64368588",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/edit111-execute.mjs",
+    74,
+    "exec(compile(source, 'distance.py', 'exec'), ns)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/edit111-execute.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/session-start.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/_shared"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "evals/results/2026-09-14T12-51-55-464Z/aggregate-result.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "evals/codex/duty102-observations.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/grid-transfer.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "evals/codex/evidence-runs.json"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "evals/codex/go-checks.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/behavior54/build.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "evals/results/pilot2-01-pr29-provider-remap/aggregate-result.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/consistency-qa.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/brooks-verify/scripts/lean_review.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/sarif.mjs"
+   ]
+  ],
+  "cobertura": [
+   1081,
+   1729
+  ],
+  "fora": {
+   "documentação": [
+    446,
+    [
+     "docs/research/npm-2.1.0/package.json",
+     "docs/research/logic-lens-002/upstream/buggy.sh",
+     "docs/research/logic-lens-002/upstream/fixed.sh"
+    ]
+   ],
+   "testes": [
+    141,
+    [
+     "commands/brooks-test.md",
+     "docs/research/logic-lens-coverage/remaining/capture_test.go",
+     "scripts/test-completeness.test.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    42,
+    [
+     "package-lock.json",
+     "evals/open18/overlap.csv",
+     "evals/persist/negative/abc-v1.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12,
+    [
+     "assets/logo.svg",
+     "assets/banner-en.svg",
+     "assets/banner-es.svg"
+    ]
+   ]
+  }
+ }
+]

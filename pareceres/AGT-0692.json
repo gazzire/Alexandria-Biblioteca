@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "3516ad06d28baf89ebf087a56aeb33a43b7e9976",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    80,
+    "- Never run history- or worktree-destroying commands: <U+0060>git reset --hard<U+0060>, <U+0060>git checkout .<U+0060>, <U+0060>git clean -fd<U+0060>, <U+0060>g"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "test/custom-agents.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "test/agent-file-bom.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/workflow/saved.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/workflow/worker-source.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "test/fixtures/.pi/agents/all-and-alpha-selected.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/worktree.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "test/worktree.test.ts"
+   ]
+  ]
+ }
+]

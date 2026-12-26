@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alexgaoth/awesome-reverse-engineered
-- Licença: 
+- Licença: MIT
 - Estrelas: 1950
 - Cópias: 301
 - Atualizado em: 2026-12-23

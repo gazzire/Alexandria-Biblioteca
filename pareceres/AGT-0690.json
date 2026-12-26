@@ -1,0 +1,194 @@
+[
+ {
+  "commit": "8bdb51f585b5280b18daefbe83be4cd24fdea3e0",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/hiddenClaude.ts",
+    379,
+    "ptyProc = pty.spawn(spawnFile, spawnArgs, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/main/hiddenClaude.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/main/mail.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/shared/integrations.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src/main/hive.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/main/hiddenClaude.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "blog/package.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "blog/src/posts/how-to-install-and-use-munder-difflin.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/main/engineSetup.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/shared/attachmentKind.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/renderer/src/components/CalendarHeldCards.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/renderer/src/markdown/mdLinks.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/contributor-role.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "blog/scripts/generate-images.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "blog/scripts/generate-images.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "branding/source/build.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/index.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/main/officeFile.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/main/index.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/shared/untrustedText.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/main/nodeInstall.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "resources/skills/capabilities/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/hiddenClaude.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/main/config.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "branding/app-icon/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   720,
+   1917
+  ],
+  "fora": {
+   "testes": [
+    647,
+    [
+     "test/fixtures/file-reader-run.cjs",
+     "test/prompt-of.cjs",
+     "test/privacy-policy.cjs"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "src/renderer/src/i18n/useCopyLinkLabelSync.ts",
+     "src/renderer/src/i18n/useGodNameSync.ts",
+     "src/renderer/src/i18n/index.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    188,
+    [
+     "branding/logo/mark/png/struck-m-dark-16.png",
+     "branding/logo/mark/png/struck-m-light-16.png",
+     "branding/logo/mark/png/struck-m-on-cream-16.png"
+    ]
+   ],
+   "documentação": [
+    356,
+    [
+     "docs/hero.json",
+     "docs/pr-evidence/README.md",
+     "docs/designs/agent-profile.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "blog/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

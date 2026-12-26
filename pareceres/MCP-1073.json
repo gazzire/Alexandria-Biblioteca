@@ -1,0 +1,148 @@
+[
+ {
+  "commit": "cbf4fbf8abef36259904c3f27721a5704534e8dc",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md",
+    119,
+    "rm -rf ~/.terravision"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "modules/security_scan.py",
+    52,
+    "\"(pip install checkov) or Trivy (https://trivy.dev), then try again.\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "modules/llm.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "modules/security_scan.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcpb/src/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "llms.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "modules/mcp_service.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "modules/html_renderer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "modules/llm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish-to-pypi.yml"
+   ]
+  ],
+  "cobertura": [
+   431,
+   2766
+  ],
+  "fora": {
+   "testes": [
+    288,
+    [
+     "tests/fixtures/aws_terraform/api_gateway_rest_lambda/index.py",
+     "tests/conftest.py",
+     "tests/test_node_connect.py"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "modules/vendor/d3.min.js"
+    ]
+   ],
+   "documentação": [
+    99,
+    [
+     "docs/google45744a6bf26ab64e.html",
+     "docs/assets/diagrams/wordpress-fargate-flows.annotations.yml",
+     "docs/assets/logo/terravision-icon.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1944,
+    [
+     "images/cross.svg",
+     "images/maybe.svg",
+     "resource_images/aws/terravision/blank.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "poetry.lock"
+    ]
+   ]
+  }
+ }
+]

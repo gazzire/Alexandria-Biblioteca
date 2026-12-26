@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Sunghwan0112/spritecast
-- Licença: 
+- Licença: MIT
 - Estrelas: 668
 - Cópias: 75
 - Atualizado em: 2026-12-21

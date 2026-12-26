@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/addyosmani/agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 126362
 - Cópias: 13143
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/petergyang/video-explainer
-- Licença: 
+- Licença: MIT
 - Estrelas: 945
 - Cópias: 117
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/evo-hq/evo
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1540
 - Cópias: 121
 - Atualizado em: 2026-12-22

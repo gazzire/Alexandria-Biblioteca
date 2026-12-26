@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ckryptickunal/OpenDesigner
-- Licença: 
+- Licença: MIT
 - Estrelas: 252
 - Cópias: 24
 - Atualizado em: 2026-12-22

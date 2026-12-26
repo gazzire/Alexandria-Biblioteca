@@ -1,0 +1,176 @@
+[
+ {
+  "commit": "6f281fc47e3897062945150041a4dfc7c14d7eab",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "compose/accelerated/docling/Dockerfile",
+    51,
+    "-r /opt/accel/requirements-torch.txt --index-url \"${IDX}\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "frontend/src/assets/templates/privacy.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "compose/accelerated/docling/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/scripts/prepare-resources.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/frontend-e2e-extract.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "frontend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/frontend-e2e-extract.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/backend.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "opencontractserver/utils/zip_security.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/cla/cla.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cloudflare-og-worker/src/metadata.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/production-release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "opencontractserver/pipeline/authority_source_providers/agentic_web_locator_provider.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "opencontractserver/llms/tools/delegation_tools.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "frontend/src/assets/templates/privacy.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "frontend/src/components/annotator/renderers/txt/TxtAnnotator.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "opencontractserver/mcp/server.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "opencontractserver/corpuses/migrations/0064_finish_guardian_upgrade.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/desktop-app.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "frontend/package.json"
+   ]
+  ],
+  "cobertura": [
+   2371,
+   4659
+  ],
+  "fora": {
+   "documentação": [
+    816,
+    [
+     "docs/agents/location_tagger.md",
+     "docs/test_scripts/run_gold_questions.py",
+     "docs/test_scripts/smoke_reingest_remap.py"
+    ]
+   ],
+   "testes": [
+    1423,
+    [
+     "opencontractserver/discovery/tests/__init__.py",
+     "opencontractserver/tests/__init__.py",
+     "opencontractserver/tests/architecture/__init__.py"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "locale/README.rst"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    42,
+    [
+     "frontend/src/assets/brand/wordmark_light.svg",
+     "frontend/public/favicon-16.svg",
+     "frontend/src/assets/brand/wordmark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "cloudflare-og-worker/package-lock.json",
+     "desktop/package-lock.json",
+     "frontend/yarn.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "frontend/test-assets/test.pawls",
+     "frontend/test-assets/mockDocumentKnowledgeAndAnnotations.json",
+     "CHANGELOG.md"
+    ]
+   ]
+  }
+ }
+]

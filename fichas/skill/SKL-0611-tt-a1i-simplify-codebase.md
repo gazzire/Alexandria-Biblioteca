@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tt-a1i/simplify-codebase
-- Licença: 
+- Licença: MIT
 - Estrelas: 534
 - Cópias: 29
 - Atualizado em: 2026-12-20

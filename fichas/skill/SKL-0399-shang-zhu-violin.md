@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/shang-zhu/violin
-- Licença: 
+- Licença: MIT
 - Estrelas: 1099
 - Cópias: 159
 - Atualizado em: 2026-12-18

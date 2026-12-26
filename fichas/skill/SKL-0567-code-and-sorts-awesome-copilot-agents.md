@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Code-and-Sorts/awesome-copilot-agents
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 608
 - Cópias: 116
 - Atualizado em: 2026-12-22

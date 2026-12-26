@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AI45Lab/OpenART
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 292
 - Cópias: 36
 - Atualizado em: 2026-12-23

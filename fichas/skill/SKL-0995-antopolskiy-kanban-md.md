@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/antopolskiy/kanban-md
-- Licença: 
+- Licença: MIT
 - Estrelas: 244
 - Cópias: 35
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/advai-x/advai-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 267
 - Cópias: 6
 - Atualizado em: 2026-12-17

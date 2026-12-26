@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dongshuyan/compass-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 776
 - Cópias: 63
 - Atualizado em: 2026-12-21

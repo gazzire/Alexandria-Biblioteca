@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Johnson-Durui/ApexCluster
-- Licença: 
+- Licença: MIT
 - Estrelas: 336
 - Cópias: 15
 - Atualizado em: 2026-12-19

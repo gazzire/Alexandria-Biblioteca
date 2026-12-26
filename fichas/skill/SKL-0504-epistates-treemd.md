@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Epistates/treemd
-- Licença: 
+- Licença: MIT
 - Estrelas: 760
 - Cópias: 32
 - Atualizado em: 2026-12-22

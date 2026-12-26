@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nishant-Tiwari24/cracked
-- Licença: 
+- Licença: MIT
 - Estrelas: 400
 - Cópias: 64
 - Atualizado em: 2026-12-22

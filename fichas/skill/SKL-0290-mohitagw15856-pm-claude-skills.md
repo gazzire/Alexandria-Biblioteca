@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/mohitagw15856/pm-claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1719
 - Cópias: 312
 - Atualizado em: 2026-12-23

@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "09ac4efb5029ad3a136d3ffa96c935da000efbcc",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "_devextras/planning/20261016-out-of-process-plugins/spike-2/run.sh",
+    124,
+    "docker compose exec -T backend wget -qO- -T 3 http://word-tools:8000/mcp"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "_devextras/planning/20261016-out-of-process-plugins/spike-2/run.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deploy/aws/scripts/harden.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/src/Controller/WebhookController.php"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/aws/scripts/harden.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "deploy/aws/scripts/firstboot.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".vscode/.php-cs-fixer.dist.php"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "_devextras/_1st_install_linux.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/src/Service/Chat/Loop/ChatRunSources.php"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "_devextras/testing/cloud-apps/fixture-app/selftest.php"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "_devextras/planning/20261016-out-of-process-plugins/spike/run.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "_devextras/freeapi-fake/selftest.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "_devextras/mcp-tool-loop-probe.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "backend/src/Service/Notification/SlackNotificationService.php"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "_devextras/freeapi-fake/selftest.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "sidecars/synaplan-compute/internal/runner/hostconfig.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/aws/scripts/provision.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/src/Service/Chat/Loop/ChatRunDocuments.php"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deploy/aws/scripts/harden.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/src/AI/Provider/Google/GoogleImageGeneration.php"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "backend/src/Repository/PromptRepository.php"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/install-swagger.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "sidecars/c2pa-signer/server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sidecars/synaplan-compute/scripts/nightly-up.sh"
+   ]
+  ],
+  "cobertura": [
+   4853,
+   10544
+  ],
+  "fora": {
+   "testes": [
+    3778,
+    [
+     "_devextras/test/package.json",
+     "sidecars/synaplan-compute/tests/hostile/run.sh",
+     "_devextras/testing/platform-links/json_get.test.sh"
+    ]
+   ],
+   "traduções": [
+    135,
+    [
+     "frontend/src/i18n/locales/en/settings.json",
+     "frontend/src/i18n/locales/tr/settings.json",
+     "frontend/src/i18n/locales/es/settings.json"
+    ]
+   ],
+   "documentação": [
+    114,
+    [
+     "backend/src/Service/SelfAware/Docs/DocsPage.php",
+     "backend/src/Service/SelfAware/Docs/PlatformDocsHit.php",
+     "backend/src/Service/SelfAware/Docs/PlatformDocsHits.php"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1612,
+    [
+     "sidecars/synaplan-transcriber/src/pluginSession.js",
+     "backend/src/Service/Document/DocumentEditCoordinator.php",
+     "backend/src/Controller/StreamController.php"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "sidecars/synaplan-compute/examples/csv-chart/data.csv",
+     "package-lock.json",
+     "sidecars/synaplan-voice/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    42,
+    [
+     "frontend/src/assets/cloud-glyphs/badge-dot.svg",
+     "frontend/src/assets/cloud-glyphs/badge-pause.svg",
+     "frontend/src/assets/cloud-glyphs/badge-arrows.svg"
+    ]
+   ]
+  }
+ }
+]

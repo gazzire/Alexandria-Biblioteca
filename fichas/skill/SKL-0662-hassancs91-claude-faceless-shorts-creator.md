@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hassancs91/claude-faceless-shorts-creator
-- Licença: 
+- Licença: MIT
 - Estrelas: 466
 - Cópias: 160
 - Atualizado em: 2026-12-23

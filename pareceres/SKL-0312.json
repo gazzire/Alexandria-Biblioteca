@@ -1,0 +1,230 @@
+[
+ {
+  "commit": "c63b5f7bc9d137b4bda98a47077a5e79bc96054b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "benchmarks/external/workbuddy/suite.py",
+    167,
+    "if token in ['--index-url','--extra-index-url','--find-links','--trusted-host']:"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "benchmarks/runs/oma/.agents/skills/oma-dev-workflow/SKILL.md",
+    164,
+    "curl https://mise.run | sh"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "benchmarks/runs/oma/.agents/skills/oma-dev-workflow/SKILL.md",
+    167,
+    "echo 'eval \"$(~/.local/bin/mise activate)\"' >> ~/.zshrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "benchmarks/runs/oma/.agents/skills/oma-dev-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "benchmarks/runs/oma/.agents/skills/oma-dev-workflow/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    ".agents/skills/oma-translation/resources/lang/ko.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "benchmarks/external/workbuddy/suite.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/external/full_run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/eval/oma-refactor/projects/four-candidates/setup.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "benchmarks/runs/oma/.agents/workflows/pdf.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".agents/skills/oma-hwp/resources/execution-protocol.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cli/commands/search/strategies/api/duckduckgo.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "benchmarks/runs/vanilla/src/app/teacher/page.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/oma-code-core/src/place.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/oma-qa/resources/execution-protocol.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/external/full_run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/eval/work/projects/club/repo/src/passwords.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/eval/oma-refactor/projects/two-clients/hidden/original/reserve.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks/core/code-fingerprint.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/oma-security/resources/skill-scanning.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/domains/frontend/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "benchmarks/runs/oma/.agents/skills/oma-scholar/resources/setup-openalex.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "cli/io/schedule/adapters/crontab.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE/03-docs.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/eval/oma-market/no-websearch-fallback.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/hooks/core/scm-guard.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "cli/state/agentmemory-auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/hooks/core/code-intelligence-guard.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/verify-cli-release.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".agents/skills/oma-orchestration/config/cli-config.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "benchmarks/run.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".agents/eval/oma-scm/hook-rejects-message.yaml"
+   ]
+  ],
+  "cobertura": [
+   3670,
+   6230
+  ],
+  "fora": {
+   "documentação": [
+    875,
+    [
+     ".agents/skills/docs/SKILL.md",
+     "docs/demo/demo-combined.sh",
+     "docs/demo/demo-v2.sh"
+    ]
+   ],
+   "traduções": [
+    495,
+    [
+     "web/i18n/zh/docusaurus-plugin-content-docs/current/core-concepts/agents.md",
+     "web/i18n/nl/docusaurus-plugin-content-docs/current/core-concepts/agents.md",
+     "web/i18n/pl/docusaurus-plugin-content-docs/current/core-concepts/agents.md"
+    ]
+   ],
+   "testes": [
+    764,
+    [
+     "cli/test/setup-install-context.ts",
+     "cli/commands/migrations/028-profile-sessions.test.ts",
+     "cli/test/workflow-wrapper.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "cli/utils/owned-directory-lock.ts",
+     ".agents/hooks/core/state-index-lock.ts",
+     "cli/utils/install-lock.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    204,
+    [
+     "benchmarks/runs/ecc/public/vercel.svg",
+     "benchmarks/runs/omc/public/vercel.svg",
+     "benchmarks/runs/superpowers/public/vercel.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    215,
+    [
+     ".agents/skills/oma-security/resources/ci.md",
+     ".claude-plugin/directory/skills/oma-security/resources/ci.md",
+     ".claude-plugin/domains/security/skills/oma-security/resources/ci.md"
+    ]
+   ]
+  }
+ }
+]

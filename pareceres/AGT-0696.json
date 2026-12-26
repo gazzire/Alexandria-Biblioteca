@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "03cc4f7716d5dc008646282e546a80ae059bea82",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "server/agent-shell-policy.ts",
+    164,
+    "'scp', 'rsync', 'ssh', 'ssh-copy-id', 'rclone', 'ngrok', 'cloudflared',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "server/agent-shell-policy.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/main-probe.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "electron/document-export/ipc.test.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/package-windows-store.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/native-agents.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/upstream-audit.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "renderer/src/features/documents/ui/markdown/writing-aids.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "electron/external-navigation/handler.test.cjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check-release-channels.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "electron/account/auth-network-smoke.cjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "electron/main-probe.test.cjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "assets/readme/architecture-dark.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "server/agent-shell-policy.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "server/__tests__/agent-approval-memory.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "server/__tests__/agent-approval-memory.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/verify-upstream-agents.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/agent.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "server/__tests__/agent.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icon.icns"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alextnetto/res
-- Licença: 
+- Licença: MIT
 - Estrelas: 342
 - Cópias: 71
 - Atualizado em: 2026-12-22

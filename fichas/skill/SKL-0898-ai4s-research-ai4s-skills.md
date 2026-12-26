@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ai4s-research/ai4s-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 284
 - Cópias: 29
 - Atualizado em: 2026-12-23

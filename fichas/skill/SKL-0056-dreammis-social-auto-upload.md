@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dreammis/social-auto-upload
-- Licença: 
+- Licença: MIT
 - Estrelas: 17730
 - Cópias: 3004
 - Atualizado em: 2026-12-23

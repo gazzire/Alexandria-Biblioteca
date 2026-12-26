@@ -1,0 +1,175 @@
+[
+ {
+  "commit": "1f2180ff60e3cea45c33f06c70a4e657ef5839a2",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/drivers/types/codex/codex-monitor.sh",
+    187,
+    "(exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/internal/grok-session-witness.sh",
+    419,
+    "printf 'unknown\\ngrok'\"'\"'s leader (pid %s) was started with --leader-socket, but its socket path could not be read\\n' \"$cpid\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/drivers/types/codex/codex-monitor.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/internal/grok-session-witness.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/test_helper.bash"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/src-tauri/src/addons/denylist.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/check-errexit-status-reads.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_ext_tool_jev_handle.bats"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/opencode.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "app/scripts/bundle-core.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_install.bats"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "app/addons/fileview/app-panes/fileview/web/assets/index-6q05wv4s.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_ext_tool_slack_handle.bats"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "app/addon-kit/fixtures/install-cases.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test_remote.bats"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/src/TerminalPane.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/build-bats-inputs.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/daemon.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_agmsgd_daemon_sh.bats"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/drivers/types/antigravity/template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/src-tauri/src/addons/git.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/src-tauri/src/addons/denylist.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_ext_tool.bats"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/perf/apply-blob.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/bats-trace.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/perf/apply-blob.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/daemon/channels/claude-code-queue.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/drivers/types/antigravity/antigravity-tui-supervisor.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/agmsgd_claude_code_queue.test.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

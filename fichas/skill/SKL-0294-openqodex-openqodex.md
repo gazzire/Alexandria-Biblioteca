@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/openqodex/openqodex
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1679
 - Cópias: 113
 - Atualizado em: 2026-12-22

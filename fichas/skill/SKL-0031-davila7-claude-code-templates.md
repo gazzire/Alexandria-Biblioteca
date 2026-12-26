@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/davila7/claude-code-templates
-- Licença: 
+- Licença: MIT
 - Estrelas: 35185
 - Cópias: 4457
 - Atualizado em: 2026-12-23

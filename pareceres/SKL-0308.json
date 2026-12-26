@@ -1,0 +1,177 @@
+[
+ {
+  "commit": "6298788538ea7db916e47a0ba18ac1b57d09c441",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "internal/cli/actions.go",
+    2128,
+    "npm install --global --prefix \"$dir\" --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org \"pnpm@$requested\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/cli/egress.go",
+    1848,
+    "return \"if command -v nc >/dev/null 2>&1; then nc -z \" + shellQuote(host) + \" \" + shellQuote(port) + \" >/dev/null 2>&1; else timeout 1 bash -lc \" + shellQuote(\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/cli/egress.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/cli/azure.go"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "internal/cli/actions.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "internal/providers/smolvm/client.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/macos-virtualization/test_utm_workload.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/macos-virtualization/test_utm_workload.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "internal/cli/actions.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/native-node-bootstrap-proof.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "worker/src/gcp.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/macos-virtualization/test_utm_workload.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "internal/providers/sprites/transport.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "internal/cli/actions.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/cli/ssh.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/applevmhelper/runtime_darwin_arm64.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/fuel-evidence.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/cli/actions.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/cli/attest.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/providers/nvidiabrev/ssh_config.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/slurm-external-provider/slurm-cbx.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/crabbox-quickstart/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/slurm-external-provider/slurm-cbx.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/providers/phala/testdata/real_tdx_quote.bin"
+   ]
+  ],
+  "cobertura": [
+   2007,
+   3815
+  ],
+  "fora": {
+   "testes": [
+    1482,
+    [
+     "tools/crabbox-wasmtime-meter/fixture/Dockerfile",
+     "internal/cli/race_enabled_test.go",
+     "internal/cli/race_disabled_test.go"
+    ]
+   ],
+   "documentação": [
+    320,
+    [
+     "docs/commands/resume.md",
+     "docs/commands/pause.md",
+     "docs/commands/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "internal/providers/wandb/proto/buf.lock",
+     "scripts/package-lock.json",
+     "tools/crabbox-wasmtime-meter/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "testdata/emudhra/old-published-roots.pem",
+     "CHANGELOG.md"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/posit-dev/great-docs
-- Licença: 
+- Licença: MIT
 - Estrelas: 368
 - Cópias: 23
 - Atualizado em: 2026-12-19

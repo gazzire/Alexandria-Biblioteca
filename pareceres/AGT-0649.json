@@ -1,0 +1,194 @@
+[
+ {
+  "commit": "0e5f566db4024e26b3ca57584c7ad9ebb8a876ea",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "neurosploit-rs/crates/harness/src/ad_recipe.rs",
+    174,
+    "tool_hint: \"secretsdump -sam -security @127.0.0.1 / netexec lsassy / cat /etc/shadow\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "neurosploit-rs/app/src/main.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "neurosploit-rs/crates/harness/src/ad_recipe.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "neurosploit-rs/crates/harness/src/taint.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agents_md/ai/llm_prompt_injection_direct.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "agents_md/chains/chain_sqli_to_rce_to_lpe.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/bin/postinstall.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/scope.example.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "TUTORIAL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/scope.example.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "neurosploit-rs/crates/harness/src/agentic_tools.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/github-actions/neurosploit-mention.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "agents_md/vulns/http_smuggling.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "agents_md/vulns/api_key_exposure.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "neurosploit-rs/crates/harness/src/adaptive.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "neurosploit-rs/crates/harness/src/c2/manager.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "neurosploit-rs/crates/harness/src/c2/templates.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "neurosploit-rs/crates/harness/src/c2/client.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "neurosploit-rs/app/src/main.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "web/public/app.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/run.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "examples/scopes/nasa.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "neurosploit-rs/crates/harness/src/c2/templates.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "neurosploit-rs/crates/harness/src/provenance.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "neurosploit-rs/app/src/main.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "neurosploit-rs/crates/harness/src/deep_sast.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "neurosploit-rs/crates/harness/src/keystore.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mcp/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "neurosploit-rs/crates/harness/src/deliverables.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "neurosploit-rs/crates/harness/src/models.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp/package.json"
+   ]
+  ]
+ }
+]

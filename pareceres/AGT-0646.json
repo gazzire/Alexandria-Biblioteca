@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "07edef684a0143a6e0e6052ba81f4d4da495ff7e",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/kubectl-testkube/commands/common/install_source.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "cmd/kubectl-testkube/commands/install_local.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release-cli-manual.yaml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-cli-manual.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pkg/controlplane/declarative/qualitygate.go"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "choco/testkube.nuspec"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/kubectl-testkube/commands/common/helper.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "pkg/localinstall/cluster.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "pkg/localinstall/doc.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cmd/kubectl-testkube/commands/common/install_source.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cmd/tcl/devbox-mutating-webhook/main.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "pkg/utilization/core/testdata/metrics_valid_metadata.influx"
+   ]
+  ],
+  "cobertura": [
+   2150,
+   3185
+  ],
+  "fora": {
+   "testes": [
+    1005,
+    [
+     "test/cypress/cypress-14/package.json",
+     "test/cypress/cypress-9/package.json",
+     "test/cypress/cypress-12/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "package-lock.json",
+     "k8s/helm/testkube-operator/Chart.lock",
+     "k8s/helm/testkube-runner/Chart.lock"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "docs/README.md",
+     "docs/release-notes/unreleased-mcp-http-auth.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    23,
+    [
+     "assets/favicon.png",
+     "assets/logo-rect-white.png",
+     "assets/logo-rect-dark.png"
+    ]
+   ]
+  }
+ }
+]

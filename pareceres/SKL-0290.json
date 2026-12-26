@@ -1,0 +1,184 @@
+[
+ {
+  "commit": "e5a2906808b3eda2118ef2bae109c2fbc74e96b0",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "package.json",
+    6,
+    "\"description\": \"1876 professional Agent Skills (SKILL.md) + subagents + slash commands for Claude, ChatGPT, Gemini, Cursor, Codex & Hermes. It's a CLI, not a li"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md",
+    31,
+    "| **Code & command execution** | <U+0060>eval<U+0060>/<U+0060>exec<U+0060>, <U+0060>os.system<U+0060>, <U+0060>subprocess<U+0060>, <U+0060>child_process<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "plugins/pm-digital-safety/skills/ransomware-first-response/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/pm-muse/skills/desktop-access-scope/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "package.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "commands/design-review.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "box/setup.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "templates/pm-discovery-agent/skills/assumption-mapper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "training/run-on-gpu.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "box/setup.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/pm-engineering/skills/api-docs-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/pm-engineering/skills/api-docs-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/pm-ai/skills/llm-guardrails-spec/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "box/setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/pm-africa/skills/ke-mpesa-reversal-dispute/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/pm-muse/skills/desktop-access-scope/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "box/setup.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/cs-guardian.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4595,
+   12423
+  ],
+  "fora": {
+   "traduções": [
+    102,
+    [
+     "i18n/es/skills/creator-brand-kit/SKILL.md",
+     "i18n/es/skills/press-release/SKILL.md",
+     "i18n/es/skills/sprint-brief/SKILL.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6633,
+    [
+     "skills/customer-success-plan/SKILL.md",
+     "skills-i18n/zh-TW/user-story-writer/SKILL.md",
+     "plugins/pm-people/skills/team-health-check/SKILL.md"
+    ]
+   ],
+   "testes": [
+    107,
+    [
+     "tests/checks/team-init.mjs",
+     "tests/checks/doclint.mjs",
+     "tests/checks/sync-bundles.mjs"
+    ]
+   ],
+   "documentação": [
+    594,
+    [
+     "docs/print/build-interior.mjs",
+     "docs/syllabus/build-scorm.mjs",
+     "docs/print/build-covers.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "templates/import/notion/okr.csv",
+     "integrations/law-trackers/payment-tracker.csv",
+     "templates/import/notion/weekly-report.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    357,
+    [
+     "icon.svg",
+     "integrations/dify-plugin/_assets/icon.svg",
+     "web/badge/works-with-pm-skills.svg"
+    ]
+   ]
+  }
+ }
+]

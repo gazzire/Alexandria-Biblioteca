@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/op7418/guizang-product-video-skill
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1022
 - Cópias: 81
 - Atualizado em: 2026-12-23

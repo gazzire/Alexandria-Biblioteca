@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "8de819fd0270532d1383676a65eed7d9c00eaed0",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/claude-prompt-hook.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/agent-manager/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/agent-manager/tests/utils/process.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/cli/tests/services/session-compact/session-compact.service.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/crates/devkit-core/src/session_map.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/agent-manager/src/capacity/providers/antigravity.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/agent-groups.e2e.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "rust/crates/devkitd/src/main.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish-devkitd.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/agent-manager/tests/harnesses/antigravity/AntigravityCliAdapter.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

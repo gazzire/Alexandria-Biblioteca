@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "f8849746d85c5ebe8556fdb8f388783ac7483c8b",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/finalize.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "scripts/extractor/security.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/verify-diagram-motion-live.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/benchmark_pipeline.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/extractor/security.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/extractor/security.py"
+   ]
+  ],
+  "cobertura": [
+   230,
+   307
+  ],
+  "fora": {
+   "testes": [
+    54,
+    [
+     "scripts/tests/test-hover-bridge.cjs",
+     "scripts/tests/test_layout_checks.cjs",
+     "scripts/tests/test-visual-motion.cjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    20,
+    [
+     "assets/icon.svg",
+     "examples/method-lab-synthetic.pdf",
+     "assets/showcase/01-onboarding.png"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "templates/locales/en.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "examples/systematic-demo.html",
+     "examples/sequential-systematic-demo.html"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/indranilbanerjee/digital-marketing-pro
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1045
 - Cópias: 173
 - Atualizado em: 2026-12-23

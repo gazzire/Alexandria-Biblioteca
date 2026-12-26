@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/MartinDelophy/ai-video-editor
-- Licença: 
+- Licença: MIT
 - Estrelas: 1086
 - Cópias: 156
 - Atualizado em: 2026-12-23

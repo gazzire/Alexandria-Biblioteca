@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/officecli/officedex
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 1001
 - Cópias: 103
 - Atualizado em: 2026-12-20

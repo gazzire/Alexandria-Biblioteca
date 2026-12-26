@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/polang233/dsh-plugin-index
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 462
 - Cópias: 24
 - Atualizado em: 2026-12-23

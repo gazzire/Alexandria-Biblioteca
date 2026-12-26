@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/agent-ecosystem/skill-validator
-- Licença: 
+- Licença: MIT
 - Estrelas: 283
 - Cópias: 35
 - Atualizado em: 2026-12-22

@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "c8371baa64958daf95972ff32cb4dbe7c2b395d4",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/apps/bookstack/bookstack.go",
+    297,
+    "timeout 2 bash -c 'true > /dev/tcp/127.0.0.1/9000' >/dev/null 2>&1 && upstream=true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/apps/bookstack/bookstack.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/self-host/judge.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dcm/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/research/compose-conventions-and-user-needs.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dcm/src/lib/selfhost.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "docs/assets/readme/hero-command.svg"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "e2e/isolation_fixture_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dcm/src/lib/url-utils.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dcm/scripts/stars.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "internal/release/installsh_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "evals/self-host/tests/fake_claude.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/self-host/bin/guard.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/self-host/tests/fake_claude.py"
+   ]
+  ]
+ }
+]

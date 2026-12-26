@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "bfda194e7d0e32a9d4e8d6ac3124c26d9cc28490",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/cli/src/setup-databases.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/ktx/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/setup-agents.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/package.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/context/connections/drivers.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/context/ingest/work-unit-cache.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/context/daemon/semantic-layer-compute.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs-site/tests/docs-index-route.test.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/cli/src/setup-databases.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/setup-databases.test.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "python/ktx-sl/semantic_layer/graph.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "python/ktx-daemon/tests/test_cli.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/cli/assets/demo/orbit/demo.db"
+   ]
+  ]
+ }
+]

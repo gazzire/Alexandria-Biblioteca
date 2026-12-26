@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/jdubois/boot-ui
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 366
 - Cópias: 41
 - Atualizado em: 2026-12-17

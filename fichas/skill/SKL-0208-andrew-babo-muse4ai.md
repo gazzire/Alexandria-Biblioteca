@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/andrew-babo/muse4ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 2816
 - Cópias: 168
 - Atualizado em: 2026-12-23

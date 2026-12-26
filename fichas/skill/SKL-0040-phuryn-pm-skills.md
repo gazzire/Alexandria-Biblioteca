@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/phuryn/pm-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 28922
 - Cópias: 2897
 - Atualizado em: 2026-12-23

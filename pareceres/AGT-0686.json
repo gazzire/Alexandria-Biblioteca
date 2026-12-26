@@ -1,0 +1,201 @@
+[
+ {
+  "commit": "76f896b606788f752744293f1e3a83e5fb3a0e72",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "frontend/e2e/backend.py",
+    246,
+    "print(json.dumps(dict(os.environ), sort_keys=True))"
+   ],
+   [
+    "Envio de dado para fora",
+    "frontend/src/types/channel.ts",
+    40,
+    "slack_webhook: [\"hooks.slack.com\"],"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "frontend/e2e/backend.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "frontend/src/types/channel.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "frontend/e2e/backend.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "frontend/messages/en/connectors.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/fim_one/core/agent/react.py"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "frontend/public/emojibase/18.0.0/en/data.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/user-owned-module/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/fim_one/core/tool/builtin/shell_exec.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/messages/zh-TW/kb.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "frontend/public/emojibase/18.0.0/en/data.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/fim_one/core/tool/builtin/shell_exec.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontend/src/components/embed/embed-keys-manager.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/contexts/auth-context.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/components/admin/admin-settings.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "example.env"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/conftest.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "evals/harness.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/translate.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "frontend/src/components/artifacts/artifact-rich-preview.tsx"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/loadtest/seed.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/fim_one/core/agent/builtin_guardrails.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "frontend/e2e/backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/fim_one/core/security/mcp.py"
+   ]
+  ],
+  "cobertura": [
+   1442,
+   2417
+  ],
+  "fora": {
+   "testes": [
+    633,
+    [
+     "tests/__init__.py",
+     "tests/audit/__init__.py",
+     "tests/test_database_connector/__init__.py"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "frontend/src/i18n/request.ts",
+     "frontend/src/i18n/messages.ts",
+     "frontend/src/i18n/locales.ts"
+    ]
+   ],
+   "documentação": [
+    322,
+    [
+     "docs/.mintignore",
+     "docs/custom.css",
+     "docs/nav-overrides/de.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "frontend/public/vercel.svg",
+     "frontend/public/window.svg",
+     "frontend/public/file.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "scripts/validate-mdx/pnpm-lock.yaml",
+     "frontend/pnpm-lock.yaml",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

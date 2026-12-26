@@ -1,0 +1,234 @@
+[
+ {
+  "commit": "84af42b16651a63efc2d95f9f401d2c4918bbde5",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".secretlintrc.json",
+    7,
+    "\"hooks.slack.com/services/T01234/B9876/abcdef\","
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/smoke-broker-restart.sh",
+    94,
+    "if ! (exec 3<>/dev/tcp/127.0.0.1/\"$web_port\") 2>/dev/null; then break; fi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/smoke-broker-restart.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".secretlintrc.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/team/learnings.go"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "web/e2e/run-local.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/computer/image.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/desktop-release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "internal/team/notifier_loops.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/desktop-release.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/team/broker_box_signin.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "embed.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/protocol/scripts/demo/core-scenarios.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/protocol/scripts/demo/core-scenarios.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/teammcp/app_tools.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agent/scripts/smoke.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/website-app-shots.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/src/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "web/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/src/toolSandboxWorker.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/agent.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/win-vm/autounattend.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/provider/codex.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/win-vm/setup-ssh.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/teammcp/app_tools.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "runner/cua_common.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/scanner/scanner_patterns.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "runner/cua_exec.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/team/headless_session_turn.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "internal/team/prompts.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/commitlint.yml"
+   ]
+  ],
+  "cobertura": [
+   2196,
+   3484
+  ],
+  "fora": {
+   "testes": [
+    1103,
+    [
+     "web/src/hooks/useWikiPanels.test.ts",
+     "scripts/win-vm/push-and-test.sh",
+     "tests/uat/office-channel-e2e.sh"
+    ]
+   ],
+   "documentação": [
+    107,
+    [
+     "docs/agents/orthogonal-pr-review.md",
+     "docs/agents/INSTRUCTIONS.md",
+     "docs/dogfood/release-checklist.md"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "web/src/vendor/orb-mascot/core.d.ts",
+     "web/src/vendor/orb-mascot/core.js",
+     "web/src/vendor/orb-mascot/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    62,
+    [
+     "brand/png/gawkbot-mark-16.png",
+     "brand/png/gawkbot-mark-inverted-16.png",
+     "brand/png/gawkbot-mark-32.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "web/e2e/bun.lock",
+     "bench/slice-1/queries.jsonl",
+     "agent/bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "website/index.html",
+     "packages/protocol/scripts/ucd/UnicodeData-15.1.0.txt",
+     "gawkbot"
+    ]
+   ]
+  }
+ }
+]

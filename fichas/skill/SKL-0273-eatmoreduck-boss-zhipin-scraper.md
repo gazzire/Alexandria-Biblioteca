@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/eatmoreduck/boss-zhipin-scraper
-- Licença: 
+- Licença: MIT
 - Estrelas: 1905
 - Cópias: 249
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ythx-101/x-tweet-fetcher
-- Licença: 
+- Licença: MIT
 - Estrelas: 1036
 - Cópias: 87
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/abdiraimov-otabek/dashboard-design-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1654
 - Cópias: 131
 - Atualizado em: 2026-12-23

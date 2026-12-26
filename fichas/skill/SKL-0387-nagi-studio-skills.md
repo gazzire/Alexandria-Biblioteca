@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nagi-studio/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1143
 - Cópias: 29
 - Atualizado em: 2026-12-23

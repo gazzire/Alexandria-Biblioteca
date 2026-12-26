@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/doorlessai/stickman-video-director
-- Licença: 
+- Licença: MIT
 - Estrelas: 13290
 - Cópias: 2196
 - Atualizado em: 2026-12-23

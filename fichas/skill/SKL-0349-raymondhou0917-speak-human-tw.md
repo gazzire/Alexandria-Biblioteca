@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Raymondhou0917/speak-human-tw
-- Licença: 
+- Licença: MIT
 - Estrelas: 1297
 - Cópias: 127
 - Atualizado em: 2026-12-23

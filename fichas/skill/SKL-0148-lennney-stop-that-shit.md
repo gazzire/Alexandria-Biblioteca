@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/lennney/stop-that-shit
-- Licença: 
+- Licença: MIT
 - Estrelas: 4277
 - Cópias: 88
 - Atualizado em: 2026-12-22

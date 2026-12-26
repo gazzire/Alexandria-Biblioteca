@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hyperb1iss/unifly
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 290
 - Cópias: 17
 - Atualizado em: 2026-12-22

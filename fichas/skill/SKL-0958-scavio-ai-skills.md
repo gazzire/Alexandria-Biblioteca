@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/scavio-ai/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 255
 - Cópias: 1
 - Atualizado em: 2026-12-23

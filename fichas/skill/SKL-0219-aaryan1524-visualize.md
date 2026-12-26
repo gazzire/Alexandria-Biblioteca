@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Aaryan1524/Visualize
-- Licença: 
+- Licença: MIT
 - Estrelas: 2612
 - Cópias: 299
 - Atualizado em: 2026-12-23

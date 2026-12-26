@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zhuyansen/new-term-radar
-- Licença: 
+- Licença: MIT
 - Estrelas: 2302
 - Cópias: 675
 - Atualizado em: 2026-12-22

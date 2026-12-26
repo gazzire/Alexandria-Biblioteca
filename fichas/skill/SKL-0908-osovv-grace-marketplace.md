@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/osovv/grace-marketplace
-- Licença: 
+- Licença: MIT
 - Estrelas: 279
 - Cópias: 66
 - Atualizado em: 2026-12-21

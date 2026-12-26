@@ -1,0 +1,251 @@
+[
+ {
+  "commit": "5097d7bd2f63e0af539629a9ded44e5959cb14fb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/cli/src/commands/update.ts",
+    99,
+    "<U+0060>Retry with npmjs registry: npm install -g ${PACKAGE_NAME}@latest --registry https://registry.npmjs.org/<U+0060>,"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "apps/runtime-cell/cmd/kody-kit/AGENTS.md",
+    12,
+    "- <U+0060>rootfs<U+0060> needs <U+0060>mkfs.ext4<U+0060> from e2fsprogs 1.47.1 or later and libarchive."
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/runtime/dev-agent37/network-check.sh",
+    118,
+    "if timeout \"$T\" bash -c \"exec 3<>/dev/tcp/$HUB/$HUB_PORT\" 2>/dev/null; then report hub-tcp ok ok \"$HUB:$HUB_PORT\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/runtime/dev-agent37/network-check.sh"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "apps/runtime-cell/cmd/kody-kit/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "libs/common/utils/tool-output/secret-files.ts"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/cli/src/commands/update.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "apps/api/src/controllers/auth.controller.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/cli/src/commands/status.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/kodus-sso-e2e/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/runtime-cell/internal/guestinit/init.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "apps/runtime-cell/cmd/kody-kit/main.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/src/utils/install-instructions.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "libs/common/utils/kody-rules/kody-rule-file-parser.ts"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "scripts/security-benchmark/secret-samples.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/security-benchmark/secret-samples.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/benchmark/benchmark-sweep.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/e2b-proxy/allowlist-git-host.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/cli/src/services/api/auth.api.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/services/trial-extension-notifier.service.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "libs/runtime/protocol/egress-catalog.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/cli/src/services/env.service.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/runtime-cell/internal/agent/alerts.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/security-scan/probe-repro-isolation.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/kodus-sso-e2e/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "libs/common/utils/tool-output/secret-files.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/dev/gh-secret-mirror.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/runtime-cell/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/mcp-manager/src/modules/integrations/managed-auth-header.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/kodus-sso-e2e/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/dev/pre-push-run-tests.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "libs/security-scan/domain/surface/languages/typescript.surface.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "libs/agent-harness/infrastructure/tools/caching-tool.decorator.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5353,
+   12729
+  ],
+  "fora": {
+   "documentação": [
+    815,
+    [
+     "docs/.claude/settings.json",
+     "docs/snippets/feature-badge.jsx",
+     "apps/api/src/docs/docs-guard.ts"
+    ]
+   ],
+   "testes": [
+    4662,
+    [
+     "evals/runtime-test-planner/fixtures/express-route-mounted/base/package.json",
+     "evals/runtime-test-planner/fixtures/express-product-no-description/base/package.json",
+     "libs/runtime/protocol/fixtures/sample-app/Dockerfile"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    21,
+    [
+     "libs/runtime/run/adapters/advisory-lock.ts",
+     "apps/mcp-manager/pnpm-lock.yaml",
+     "apps/runtime-cell/browser-runner/package-lock.json"
+    ]
+   ],
+   "traduções": [
+    34,
+    [
+     "libs/common/utils/translations/translations.ts",
+     "libs/common/utils/translations/dictionaries/zh-CN.json",
+     "libs/common/utils/translations/dictionaries/ms-MY.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1825,
+    [
+     "apps/runtime/src/shared/persistence/executor-registry.ts",
+     "apps/web/src/core/components/runtime/run-coverage.tsx",
+     "apps/cli/hunk-extension/kodus/index.tsx"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "apps/mcp-manager/node_modules/.pnpm-workspace-state-v1.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    18,
+    [
+     "apps/web/public/assets/images/logout-nav.png",
+     "apps/web/src/core/components/ui/backgrounds/background.svg",
+     "apps/web/public/assets/images/kody_speed.png"
+    ]
+   ]
+  }
+ }
+]

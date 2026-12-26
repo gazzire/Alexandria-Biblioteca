@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/gosuda/portal-tunnel
-- Licença: 
+- Licença: MIT
 - Estrelas: 398
 - Cópias: 32
 - Atualizado em: 2026-12-21

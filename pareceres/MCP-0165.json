@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "476591ac058f58cae810cc775e50b51f8d3d757c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "launch/launch_mcp_tunnel.sh",
+    10,
+    "DOMAIN=${MCP_DOMAIN:-\"mazie-nonmodificatory-noncontemporaneously.ngrok-free.app\"}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "launch/launch_mcp_tunnel.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/integration/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/install/clients/chatgpt.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/installation/docker/Dockerfile.uv-source"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ros_mcp/utils/websocket.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ros_mcp/utils/network_utils.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/5_docker_turtlesim/docker/Dockerfile.turtlesim"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/installation/docker/Dockerfile.pip-git"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/5_docker_turtlesim/scripts/launch_linux.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/3_limo_mobile_robot/isaac_sim/usd/limo_example.usd"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/4_unitree_go2/real_robot/go2_ws/src/go2_control/setup.py"
+   ]
+  ]
+ }
+]

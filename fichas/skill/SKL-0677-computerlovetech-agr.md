@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/computerlovetech/agr
-- Licença: 
+- Licença: MIT
 - Estrelas: 454
 - Cópias: 38
 - Atualizado em: 2026-12-17

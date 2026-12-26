@@ -1,0 +1,155 @@
+[
+ {
+  "commit": "ced88773ce65025cf016501b0c35d16c2a281359",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "log-tools/elastic/provision/provision.sh",
+    18,
+    "curl -X POST \"$KIBANA_HOST/api/saved_objects/_import?createNewCopies=false\" -H \"kbn-xsrf: true\" --form file=@/provision/saved_objects.ndjson"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "log-tools/elastic/provision/provision.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "golem-skills/skills/rust/golem-durable-streams-rust/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "golem-skills/skills/common/golem-local-dev-server/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verifying-merged-branches/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "integration-tests/benchmark_suites/with-recovery-xfs.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/moonbit-agent-guide/SKILL.mbt.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "golem-service-base/src/tls/pem.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "golem-skills/skills/go/golem-call-from-external-go/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "builtin-tools/bash/conformance/model.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/main-validation/observer/configure-webhook.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/main-validation/affected.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "sdks/go/golem/secret_other.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "sdks/effect/golem-types/golem_secrets_0_1_0_reveal.d.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "golem-common/src/base_model/login.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "integration-tests/benchmark_suites/with-recovery-xfs.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "golem-worker-executor/scripts/run-integration-batch.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/release-go-sdk.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pr-dashboard/package.json"
+   ]
+  ],
+  "cobertura": [
+   3486,
+   11311
+  ],
+  "fora": {
+   "testes": [
+    2104,
+    [
+     "cli/golem-cli/tests/app/durable_streams_reference/package.json",
+     "golem-service-base/tests/fixtures/http-handlers/package.json",
+     "golem-skills/tests/harness/package.json"
+    ]
+   ],
+   "documentação": [
+    1346,
+    [
+     "docs/package.json",
+     "docs/AGENTS.md",
+     "docs/src/content/next/invoke/cli/_meta.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4173,
+    [
+     "sdks/effect/src/DurableStreams.ts",
+     "test-components/agent-sdk-rust/src/http/agent.rs",
+     "integration-tests/src/oplog_processors.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    94,
+    [
+     "package-lock.json",
+     "cli/golem-cli/test-data/build-plan/current/package-lock.json",
+     "cli/golem-cli/test-data/build-plan/legacy/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    101,
+    [
+     "website/src/assets/logo/docker.svg",
+     "website/src/assets/logo/kubernetes.svg",
+     "website/src/assets/logo/webassembly-white.svg"
+    ]
+   ]
+  }
+ }
+]

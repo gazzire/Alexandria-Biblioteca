@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "c31d0ffeb09ba13160fd5c8cf45d21e4f1f1ad5d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "playground/actionbook-scraper/lib-rs-scraper/lib-rs-data.json",
+    3623,
+    "\"name\": \"ngrok-api\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "playground/actionbook-scraper/lib-rs-scraper/lib-rs-data.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/browser/session/close.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/actionbook-extension/scripts/package.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "playground/article-exporter/TROUBLESHOOTING.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/discord-release-notify.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/actionbook-extension/background.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/dify-plugin/uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/actionbook-extension/scripts/package.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "playground/actionbook-web-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "playground/actionbook-scraper/agents/code-generator.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

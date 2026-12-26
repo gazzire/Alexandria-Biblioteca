@@ -1,0 +1,165 @@
+[
+ {
+  "commit": "63f176504f3fe6acc4487dcaa20909d1de4172de",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/agor-cli/src/commands/login.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/src/config/agor-home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/gemini-live-smoke.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/bump-agent-sdk"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/core/src/unix/environment-command-deny-list.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/agor-daemon/src/mcp/tools/branches.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/agor-ui/src/components/SettingsModal/GatewayChannelsTable.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/agor-daemon/src/utils/mcp-discovered-capabilities.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/agor-daemon/src/auth/launch-auth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/agor-cli/src/lib/agentic-tool-integrations.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/agor-ui/src/components/ArtifactConsentModal/ArtifactConsentModal.tsx"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/agor-daemon/src/mcp/tools/widgets.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/agor-cli/src/commands/login.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "docker-compose.prod.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/agor-daemon/src/services/repos.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/agor-cli/src/lib/sandbox-diagnostics.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/agor-daemon/src/utils/trusted-launcher-environment.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/agor-daemon/src/mcp/tools/gateway-channels.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "apps/agor-daemon/src/ha-support.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/agor-docs/launch-video/composition/assets/sfx/interface/click_002.ogg"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2509,
+   4652
+  ],
+  "fora": {
+   "testes": [
+    1722,
+    [
+     "apps/agor-ui/src/hooks/useFaviconStatus.test.ts",
+     "packages/executor/src/commands/files-git.test.ts",
+     "packages/executor/src/commands/upload.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "apps/agor-daemon/src/utils/session-turn-lock.ts",
+     "apps/agor-docs/demo-videos/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    179,
+    [
+     "apps/agor-docs/public/about/investors/redpoint.svg",
+     "apps/agor-docs/public/preset-logo.svg",
+     "apps/agor-docs/public/tools/opencode.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    236,
+    [
+     "docker/README.postgres.md",
+     "apps/agor-docs/launch-video/composition/assets/sfx/interface/click_003.ogg",
+     "packages/core/drizzle/postgres/0096_strip_stdio_remote_fields.sql"
+    ]
+   ]
+  }
+ }
+]

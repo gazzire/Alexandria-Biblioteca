@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "73a381c0c1c33eda55f2c0ecb1d918bf5ec7561a",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "vagrant/scripts/gui-shell/server.js",
+    11,
+    "const ptyProcess = pty.spawn(shell, [], {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "vagrant/scripts/gui-shell/server.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/terminator-cli/utils/build-cli.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-npm.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/terminator/browser-extension/install_chrome_extension_ui.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-browser-extension.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/workflow/src/__tests__/emit-screenshot.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/terminator-mcp-agent/tests/integration/test_cancellation_mcp.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/terminator-cli/index.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "crates/terminator/src/platforms/windows/action_overlay.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/remote-mcp/skill.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "crates/terminator-mcp-agent/package.json"
+   ]
+  ]
+ }
+]

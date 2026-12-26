@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/seropaski/lets-build
-- Licença: 
+- Licença: MIT
 - Estrelas: 382
 - Cópias: 1
 - Atualizado em: 2026-12-12

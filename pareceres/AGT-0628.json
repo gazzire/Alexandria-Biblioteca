@@ -1,0 +1,239 @@
+[
+ {
+  "commit": "01751eddaec325b05f3d38a2aa6481aae0683229",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    5,
+    "\"Bash(git commit --no-verify:*)\","
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    11,
+    "\"Bash(rm -rf ~/**)\","
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    3,
+    "registry=https://npm.flatt.tech/"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".rulesync/skills/opencode-gpt-review/SKILL.md",
+    20,
+    "- If not installed, tell the user it can be installed with <U+0060>curl -fsSL https://opencode.ai/install | bash<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".rulesync/skills/opencode-gpt-review/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/lib/npm-client.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/constants/maki-paths.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/features/permissions/amp-permissions-plugin.main-candidates.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/features/permissions/amp-permissions-plugin.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".rulesync/rules/github-actions-security.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/actionlint.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/utils/frontmatter.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/lib/apm/apm-install.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".rulesync/skills/draft-issue-to-external-repository/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/lib/github-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".rulesync/skills/security-scan-diff/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".rulesync/skills/security-scan-diff/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/features/permissions/amp-outside-project.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/features/permissions/copilot-permissions.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".rulesync/skills/git-worktree-runner/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/features/hooks/dsh-plugin-generator.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/features/permissions/codexcli-permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".rulesync/skills/babysit-dependabot-pr/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1146,
+   2027
+  ],
+  "fora": {
+   "testes": [
+    848,
+    [
+     "src/features/commands/zoocode-command.test.ts",
+     "src/features/hooks/vibe-plugin-hooks.test.ts",
+     "src/features/hooks/qodercn-hooks.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "src/features/hooks/hooks-ownership-lock.ts",
+     "src/lib/gh/gh-lock.ts",
+     "src/lib/apm/apm-lock.ts"
+    ]
+   ],
+   "documentação": [
+    24,
+    [
+     "docs/.vitepress/config.ts",
+     "docs/public/robots.txt",
+     "docs/guide/official-skills.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "images/logo.jpg",
+     "images/logo.png"
+    ]
+   ]
+  }
+ }
+]

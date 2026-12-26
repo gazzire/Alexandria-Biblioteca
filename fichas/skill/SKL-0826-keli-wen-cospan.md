@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/keli-wen/cospan
-- Licença: 
+- Licença: MIT
 - Estrelas: 328
 - Cópias: 31
 - Atualizado em: 2026-12-23

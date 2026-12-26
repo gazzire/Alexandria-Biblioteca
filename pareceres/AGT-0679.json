@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "fd31c93dbc2f2aa99aac7ab72473fbee65dd1946",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/director/agents/audio_generation.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/director/tools/beatoven.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/director/agents/editing/code_executor.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "backend/requirements.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "setup.sh"
+   ]
+  ]
+ }
+]

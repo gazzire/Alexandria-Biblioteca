@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/microsoft/win-dev-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 540
 - Cópias: 49
 - Atualizado em: 2026-12-22

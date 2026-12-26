@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "4592e1e91d4274a87102d5a6e187f0e81839f664",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/i18n/locales/ar/settings.json",
+    867,
+    "\"telegramSetupStep_getChatId_desc\": \"افتح https://api.telegram.org/bot<token>/getUpdates في المتصفح وانسخ message.chat.id من الاستجابة. للمجموعات، أضف البوت إلى"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/i18n/locales/ar/settings.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src-tauri/src/services/ai.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src-tauri/src/services/ai.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/src/commands/download.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src-tauri/src/utils/security.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src-tauri/src/services/ai.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/i18n/locales/tr/download.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "sdk-js/src/packager.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdk-js/src/runtime.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "extensions/youwee-webext/scripts/package.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src-tauri/src/utils/security.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/components/download/QueueItem.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

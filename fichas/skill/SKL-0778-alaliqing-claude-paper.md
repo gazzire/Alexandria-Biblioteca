@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alaliqing/claude-paper
-- Licença: 
+- Licença: MIT
 - Estrelas: 362
 - Cópias: 29
 - Atualizado em: 2026-12-22

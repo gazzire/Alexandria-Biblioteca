@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alibaba/skill-up
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1590
 - Cópias: 138
 - Atualizado em: 2026-12-23

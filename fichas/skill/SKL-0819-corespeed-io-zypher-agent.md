@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/corespeed-io/zypher-agent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 335
 - Cópias: 24
 - Atualizado em: 2026-12-16

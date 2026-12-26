@@ -154,5 +154,161 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/dsh-cua-macos-signing/scripts/signing_identity.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/start-macos-packaging-runner.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/desktop/scripts/smoke-installer-directories.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/notes/implemented/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/client/ui-schedule/src/client/task-cron.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/scripts/smoke-runtime.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/issue-management/github.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/client/ui-sidebar-documentpreview/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/dsh-cua-macos-signing/scripts/signing_e2e.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/packaging/linux-runner/install-runner.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/gen-cli-help.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/experimental/exec-host-ssh-config/src/index.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/prepare-ci-apt-https.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/review-ownership/test_blame_production.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/subagent/subagent-claude-code/src/index.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/attribute-chunk-bytes.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4877,
+   26526
+  ],
+  "fora": {
+   "testes": [
+    8073,
+    [
+     "snapshots/session/browser-use-chrome-devtools-mcp/workspace/package.json",
+     "snapshots/session/browser-use-playwright-mcp/workspace/package.json",
+     "snapshots/session/host-named-context/workspace/.dsh/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    377,
+    [
+     "vendor/cosmokit/package.json",
+     "vendor/group/package.json",
+     "vendor/AGENTS.md"
+    ]
+   ],
+   "traduções": [
+    2985,
+    [
+     "packages/client/locale/package.json",
+     "packages/client/locale/src/css-modules.d.ts",
+     "packages/client/locale/tsdown.config.ts"
+    ]
+   ],
+   "documentação": [
+    1954,
+    [
+     "docs/AGENTS.md",
+     "packages/experimental/read-aloud-bundle/docs/DETAIL.md",
+     "packages/experimental/read-aloud-bundle/docs/DETAIL.zh.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8138,
+    [
+     "packages/host/directory-picker-browse/src/index.ts",
+     "scripts/persistence-releases.ts",
+     "packages/document/office-kit/src/queue.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    107,
+    [
+     "packages/preset/agent-preset/skills/dsh-doc/templates/decoration/icon.svg",
+     "packages/experimental/terminal-bundle/icon.svg",
+     "packages/client/ui-settings-account/src/client/assets/onboarding-back.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "python/sdk/uv.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

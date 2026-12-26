@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "edb4976de5963457dfbf5d2171355270a4ca1e79",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "server/src/api/routes/world.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "generators/character/src/models/gemini-flash-img.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/src/ui/services/api-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "orchestrator/src/index.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "server/data/behavior-check-2.sqlite"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

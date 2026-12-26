@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "e0331ca57ae320f26d881a2864808753835f7b59",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/utils/kubernetes-manager.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/security/kubectl-flags.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "helm-chart/templates/tests/test-connectivity.yaml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/dns-rebinding.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/security/kubectl-flags.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/security/kubectl-flags.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/cd.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cd.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bun.lockb"
+   ]
+  ]
+ }
+]

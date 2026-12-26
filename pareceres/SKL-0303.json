@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "fa9e31243b6effe0f8c9bf4a784ae9a3661f07f7",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "kit/assets/make_map.py",
+    4,
+    "land-50m.json 来自 npm 包 world-atlas@2(Natural Earth 数据,公有领域):npm pack world-atlas@2 --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "kit/assets/make_map.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/cut_img.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "kit/gallery/make.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "kit/gallery/make.py"
+   ]
+  ]
+ }
+]

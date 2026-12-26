@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/muxuuu/serenity-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 4227
 - Cópias: 642
 - Atualizado em: 2026-12-22

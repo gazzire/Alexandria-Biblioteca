@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/open-gitagent/opengap
-- Licença: 
+- Licença: MIT
 - Estrelas: 3191
 - Cópias: 351
 - Atualizado em: 2026-12-19

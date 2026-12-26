@@ -1,0 +1,144 @@
+[
+ {
+  "commit": "efcd911ee7ec1dc8ca945eb1d34ba5dac75c9cda",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/create-standalone-server-bundle.mjs",
+    257,
+    "\"if(typeof pty.spawn!=='function')throw new Error('node-pty did not expose spawn')\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/create-standalone-server-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/e2e-space-worktree-real-codex.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/release-assets/opencove-install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/contexts/agent/infrastructure/providers/antigravity/AntigravitySessionStartHook.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/e2e-space-worktree-existing-branch.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/smoke-published-standalone-runtime.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-managed-ssh-artifact.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/contexts/settings/presentation/renderer/settingsPanel/SshConfigHostPicker.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-playwright-browsers/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/measure-renderer-bridge.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/contexts/agent/infrastructure/cli/AgentCommandFactory.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2918,
+   6400
+  ],
+  "fora": {
+   "testes": [
+    3285,
+    [
+     "tests/fixtures/dead-code/package.json",
+     "tests/fixtures/windows-argv/npm-native.ps1",
+     "tests/e2e/fixtures/electron-one-byte-core.sh"
+    ]
+   ],
+   "documentação": [
+    120,
+    [
+     "docs/cli/skills/opencove-agent-prompt/SKILL.md",
+     "docs/plugins/examples/hello-clock/main.mjs",
+     "docs/plugins/examples/hello-clock/view.js"
+    ]
+   ],
+   "traduções": [
+    70,
+    [
+     "src/app/renderer/i18n/locales/en.canvasHud.ts",
+     "src/app/renderer/i18n/locales/zh-CN.canvasHud.ts",
+     "src/app/renderer/i18n/locales/en.edgeBeacons.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "scripts/debug-pnpm-dev-stale-worker-lock.mjs",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "assets/images/opencove_header_readme.jpg",
+     "build/icon.ico",
+     "assets/images/opencove_qrcode.png"
+    ]
+   ]
+  }
+ }
+]

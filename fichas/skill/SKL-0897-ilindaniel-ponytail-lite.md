@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ilindaniel/ponytail-lite
-- Licença: 
+- Licença: MIT
 - Estrelas: 285
 - Cópias: 35
 - Atualizado em: 2026-12-22

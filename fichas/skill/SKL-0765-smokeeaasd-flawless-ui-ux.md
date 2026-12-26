@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/smokeeaasd/flawless-ui-ux
-- Licença: 
+- Licença: MIT
 - Estrelas: 373
 - Cópias: 19
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/amontlabs/lcu
-- Licença: 
+- Licença: MIT
 - Estrelas: 2653
 - Cópias: 185
 - Atualizado em: 2026-12-23

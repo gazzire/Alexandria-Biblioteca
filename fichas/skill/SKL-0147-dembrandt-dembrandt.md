@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/dembrandt/dembrandt
-- Licença: 
+- Licença: MIT
 - Estrelas: 4350
 - Cópias: 373
 - Atualizado em: 2026-12-23

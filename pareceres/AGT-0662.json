@@ -1,0 +1,134 @@
+[
+ {
+  "commit": "ee2ae0fde820b7fefc32efc39ccf75afeb7c64aa",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "mcp-agents/calendar_chat_uagent/calendar_chat_proto.py",
+    37,
+    "CAL_MCP_URL = os.getenv(\"CALENDAR_MCP_URL\", \"https://a6aca4fcb00e.ngrok-free.app/sse/\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "mcp-agents/calendar_chat_uagent/calendar_chat_proto.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "gemini-quickstart/03-veo-video-agent/veo_agent.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Browser-based-agents/browser-use/scripts/agent/profile.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/run-example-tests.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "openclaw/fetchai-openclaw-orchestrator/blog/when-llms-hit-a-wall.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "web3/internet-computer/ic/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "google-adk/ai_seo_audit_team/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp-agents/Perplexity MCP Agent/AgentProfile.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Crewai-agents/trip_planner/tests/test_calculator_safety.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "a2a-uAgents-Integration/a2a-Inbound-Communication/Multiagent-Planner/airbnb_agent/airbnb_agent_simple.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "contributors/nano-xno-payment-agent/tests/test_amount_config.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Browser-based-agents/playwright/job-application-agent/orchestrator-agent/agent.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Browser-based-agents/browser-use/scripts/agent/answer_gen.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "pydantic-agent/shipping-label-agent/README.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "mcp-agents/calendar_chat_uagent/env.sample"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "stripe-payment-agents/twitch-growth-agent/.env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Crewai-agents/trip_planner/tests/test_calculator_safety.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "security-scanner-agent/agent.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "mcp-agents/TMDB-Agent/agent.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "gemini-quickstart/01-basic-gemini-agent/basic_gemini_agent.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "av-script-example/.env.example"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp-agents/mcp-booking-main/src/fetch_uagent.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "openai-agent-sdk/Appliance Auto Whisperer/app/services/brightdata/part_price_service.py"
+   ]
+  ]
+ }
+]

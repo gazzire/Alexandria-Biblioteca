@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/xjli360/sealeap-amazon-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 503
 - Cópias: 85
 - Atualizado em: 2026-12-23

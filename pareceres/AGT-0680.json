@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "7727018f0faffe65594765864548b77ac8d7f72b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "data/exclusion-status.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/hf-sync.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/hf-sync.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "data/coverage.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "research/survey/evidence/corpus-statistics.json"
+   ]
+  ],
+  "cobertura": [
+   166,
+   444
+  ],
+  "fora": {
+   "testes": [
+    154,
+    [
+     "tests/awesome-lint/package.json",
+     "tests/test_curated_summaries.py",
+     "tests/test_zh_summaries.py"
+    ]
+   ],
+   "documentação": [
+    94,
+    [
+     "docs/agents.md",
+     "docs/environments.md",
+     "docs/reviews/2026-10-20-interface-evidence-followup.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "data/harvest-failures.jsonl",
+     "data/metadata-updates.jsonl",
+     "data/scan-history.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "web/favicon.svg",
+     "web/badges/featured-by-awesomecua.svg",
+     "web/badges/featured-by-awesomecua-dark.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "data/editorial.json"
+    ]
+   ]
+  }
+ }
+]

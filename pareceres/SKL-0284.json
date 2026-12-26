@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "ba8944588a5bd0fb4d4b3b1d8967d54914ed7334",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/ava-agent/scripts/skill-discovery.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "evals/report-bench/scripts/review.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/BIRD/fetch.js"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "evals/ava-agent/sandbox/Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/sheets.xlsx"
+   ]
+  ],
+  "cobertura": [
+   551,
+   834
+  ],
+  "fora": {
+   "testes": [
+    153,
+    [
+     "__tests__/interpreter/python/sandbox/Dockerfile",
+     "__tests__/util/ssh.test.ts",
+     "__tests__/interpreter/python/sandbox/fixtures.py"
+    ]
+   ],
+   "documentação": [
+    68,
+    [
+     "site/content/docs/zh/visualization/overview.mdx.d.ts",
+     "site/components/docs/CopyCode.tsx",
+     "site/components/docs/AnalysisMethodGrid.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "data/semicolon.csv",
+     "site/public/examples/agent-skill/sales.csv",
+     "data/companies.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "site/public/logos/clickhouse.svg",
+     "site/public/logos/contribute.svg",
+     "site/public/logos/sqlserver.svg"
+    ]
+   ]
+  }
+ }
+]

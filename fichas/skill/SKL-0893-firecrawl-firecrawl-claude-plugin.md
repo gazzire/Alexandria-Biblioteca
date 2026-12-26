@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/firecrawl/firecrawl-claude-plugin
-- Licença: 
+- Licença: MIT
 - Estrelas: 286
 - Cópias: 45
 - Atualizado em: 2026-12-23

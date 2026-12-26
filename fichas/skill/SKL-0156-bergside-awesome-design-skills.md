@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bergside/awesome-design-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 4151
 - Cópias: 395
 - Atualizado em: 2026-12-23

@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "d87f669ba29dd0c1a1a32f5f4b06d4ee51748986",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/bub/core/codemode/runner_child.py",
+    570,
+    "compiled = compile(code, filename, \"exec\", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/skills/telegram/scripts/telegram_edit.py",
+    56,
+    "url = f\"https://api.telegram.org/bot{bot_token}/editMessageText\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/skills/telegram/scripts/telegram_edit.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/bub/core/codemode/runner_child.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "e2e/acp/rusage_hook.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_hooks.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "website/public/install.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "e2e/tests/test_runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/bub/core/codemode/republic_bridge.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/tests/test_proxy.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/src/bub_e2e/__main__.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "website/examples/bub-todo-agent/index.html"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_codemode.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "e2e/src/bub_e2e/__main__.py"
+   ]
+  ]
+ }
+]

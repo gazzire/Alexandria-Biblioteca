@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/realZillionX/InspireSkill
-- Licença: 
+- Licença: MIT
 - Estrelas: 565
 - Cópias: 31
 - Atualizado em: 2026-12-23

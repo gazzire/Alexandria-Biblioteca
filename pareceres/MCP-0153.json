@@ -1,0 +1,27 @@
+[
+ {
+  "commit": "632edcdd23db2825417d4a32f6a4a3b85c448263",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-dashboard.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "stdio.Dockerfile"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "web/dashboard/src/lib/api.ts"
+   ]
+  ]
+ }
+]

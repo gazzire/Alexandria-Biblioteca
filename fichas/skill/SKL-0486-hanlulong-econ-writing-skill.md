@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hanlulong/econ-writing-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 804
 - Cópias: 119
 - Atualizado em: 2026-12-23

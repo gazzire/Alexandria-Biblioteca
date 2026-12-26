@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/deusyu/translate-book
-- Licença: 
+- Licença: MIT
 - Estrelas: 2623
 - Cópias: 300
 - Atualizado em: 2026-12-23

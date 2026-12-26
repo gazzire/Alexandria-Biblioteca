@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "b39bb0e145e7785bcbc29e1b5d123f01d8f04c2c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "aide/interpreter.py",
+    156,
+    "exec(compile(code, self.agent_file_name, \"exec\"), global_scope)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "aide/interpreter.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aide/__init__.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tests/e2e/requirements.txt"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

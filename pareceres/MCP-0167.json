@@ -1,0 +1,34 @@
+[
+ {
+  "commit": "8779c78bfd7d1ec1527e53d9802d625608188ed4",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "kiro-power/skills/setup/SKILL.md",
+    38,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "kiro-power/skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_main.py"
+   ]
+  ]
+ }
+]

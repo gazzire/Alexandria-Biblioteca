@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/leter/zh-tech-writing
-- Licença: 
+- Licença: MIT
 - Estrelas: 456
 - Cópias: 26
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/goul4rt/lgpd-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 400
 - Cópias: 43
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ningzimu/codex-ppt-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 8654
 - Cópias: 421
 - Atualizado em: 2026-12-23

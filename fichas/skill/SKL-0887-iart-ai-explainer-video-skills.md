@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/iart-ai/explainer-video-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 289
 - Cópias: 42
 - Atualizado em: 2026-12-22

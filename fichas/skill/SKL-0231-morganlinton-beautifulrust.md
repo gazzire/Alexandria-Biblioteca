@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/morganlinton/BeautifulRust
-- Licença: 
+- Licença: MIT
 - Estrelas: 2384
 - Cópias: 118
 - Atualizado em: 2026-12-23

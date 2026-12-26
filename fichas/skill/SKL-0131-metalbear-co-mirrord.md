@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/metalbear-co/mirrord
-- Licença: 
+- Licença: MIT
 - Estrelas: 5473
 - Cópias: 230
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/hi-harness/hi-harness
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 654
 - Cópias: 125
 - Atualizado em: 2026-12-23

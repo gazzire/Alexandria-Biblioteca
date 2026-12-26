@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/wuyoscar/GPT-Image2-Skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 6403
 - Cópias: 505
 - Atualizado em: 2026-12-23

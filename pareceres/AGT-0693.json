@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "cfbd7a384adfb9f70546a01e34cd7f78aedba980",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agent_apprenticeship/cli.py",
+    2616,
+    "qa = qa or str(os.environ.get(\"AA_R2_QA_UPLOAD\") or \"\").strip().lower() in {\"1\", \"true\", \"yes\", \"on\"}"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agent_apprenticeship/cli.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/agent_apprenticeship/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/agent-apprenticeship.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/agent-apprenticeship.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent_apprenticeship/cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/agent-apprenticeship.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/agent_apprenticeship/apprentice_adapters.py"
+   ]
+  ]
+ }
+]

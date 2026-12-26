@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/huashu-excel
-- Licença: 
+- Licença: MIT
 - Estrelas: 500
 - Cópias: 74
 - Atualizado em: 2026-12-21

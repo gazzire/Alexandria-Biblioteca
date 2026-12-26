@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/cathrynlavery/diagram-design
-- Licença: 
+- Licença: MIT
 - Estrelas: 83708
 - Cópias: 5659
 - Atualizado em: 2026-12-23

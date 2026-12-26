@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/feynman-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 337
 - Cópias: 83
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kangarooking/director-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 402
 - Cópias: 60
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/MicrosoftDocs/Agent-Skills
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 843
 - Cópias: 135
 - Atualizado em: 2026-12-21

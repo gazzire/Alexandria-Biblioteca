@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/signerlabs/ShipSwift
-- Licença: 
+- Licença: MIT
 - Estrelas: 3312
 - Cópias: 189
 - Atualizado em: 2026-12-23

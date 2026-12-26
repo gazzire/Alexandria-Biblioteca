@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ghostsecurity/skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 487
 - Cópias: 27
 - Atualizado em: 2026-12-21

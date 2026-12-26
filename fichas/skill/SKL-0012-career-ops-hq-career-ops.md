@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/career-ops-hq/career-ops
-- Licença: 
+- Licença: MIT
 - Estrelas: 90176
 - Cópias: 16318
 - Atualizado em: 2026-12-23

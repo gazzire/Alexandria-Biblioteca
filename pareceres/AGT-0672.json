@@ -1,0 +1,185 @@
+[
+ {
+  "commit": "ec928d334892f179b938a9e7acf8d04a4ffdebfb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/electron/terminalHost.cjs",
+    243,
+    "const child = pty.spawn(shell.file, shell.args, {"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "app/scripts/test-application-connection.cjs",
+    329,
+    "<U+0060>fs.writeFileSync(${JSON.stringify(envCapture)}, JSON.stringify(process.env));<U+0060>,"
+   ],
+   [
+    "Envio de dado para fora",
+    "registry/interface/world_slack/slack_wire.py",
+    402,
+    "if parsed.scheme != \"https\" or parsed.hostname not in {\"hooks.slack.com\", \"hooks.slack-gov.com\"}:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/electron/terminalHost.cjs"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "app/scripts/test-application-connection.cjs"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "registry/interface/world_slack/slack_wire.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "app/scripts/test-application-connection.cjs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "registry/interface/world_provider_codex/packages/octopus-provider-codex/opencodex-bridge/src/claude-cli.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/cli/environment.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/electron/applicationConnection.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/release/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/scripts/test-client-context-menu.cjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "registry/worker_environment_kind/container_session/packages/octopus-container-room/src/config.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/cli/client.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/electron/clientDictation.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/cli/client.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "examples/mcp-identity-guard/src/evaluation.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "registry/worker_environment_kind/process_session/packages/octopus-linux-process-authority/install-linux.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/scripts/publication-lib.cjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/mcp-identity-guard/src/evaluation.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/release/install-linux.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "app/electron/terminalHost.cjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "app/package.json"
+   ]
+  ],
+  "cobertura": [
+   1772,
+   3388
+  ],
+  "fora": {
+   "código de terceiros": [
+    28,
+    [
+     "third_party/pagable/src/test.rs",
+     "third_party/pagable/src/storage.rs",
+     "third_party/pagable/src/impls/regex.rs"
+    ]
+   ],
+   "testes": [
+    186,
+    [
+     "registry/interface/system_interface_authoring/packages/octopus-run-authoring/tests/support/property_check.rs",
+     "registry/worker_environment_kind/process_session/packages/octopus-process-session-tool-runtime/tests/support/process_sandbox_mode.rs",
+     "registry/interface/world_provider_codex/packages/octopus-provider-codex/tests/support/transport_shutdown.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "app/scripts/test-client-file-lock.cjs",
+     "registry/worker_environment_kind/container_session/packages/octopus-container-room/helper/Cargo.lock",
+     "examples/mcp-identity-guard/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1255,
+    [
+     "registry/worker_environment_kind/process_session/packages/octopus-network-proxy/src/http_proxy.rs",
+     "registry/interface/system_interface_authoring/packages/octopus-run-authoring/src/session_context.rs",
+     "app/src/components/icon-glyphs/chat.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    102,
+    [
+     "registry/interface/world_provider_vllm/application-logo.svg",
+     "registry/interface/world_operator_chat/application-logo.svg",
+     "registry/interface/world_provider_opencode_go/application-logo-dark.svg"
+    ]
+   ],
+   "documentação": [
+    39,
+    [
+     "docs/contracts/README.md",
+     "docs/README.md",
+     "docs/contracts/REGISTRY_DESCRIPTORS.md"
+    ]
+   ]
+  }
+ }
+]

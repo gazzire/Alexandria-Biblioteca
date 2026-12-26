@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/richnologies/ngx-stripe
-- Licença: 
+- Licença: MIT
 - Estrelas: 242
 - Cópias: 79
 - Atualizado em: 2026-12-21

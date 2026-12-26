@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "53aea8231aff3024352e21839dc08668f7ecc0b9",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/track-harness/build-guardrails.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "assets/site/pages-data.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/graph-analyst.md"
+   ]
+  ]
+ }
+]

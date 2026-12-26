@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/danjdewhurst/story-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 573
 - Cópias: 91
 - Atualizado em: 2026-12-23

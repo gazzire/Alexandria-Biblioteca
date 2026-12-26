@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/62656456/ai-film-skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 268
 - Cópias: 41
 - Atualizado em: 2026-12-23

@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "bca3d63a55458abd0770707cc272b17053778d1e",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "backend/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/src/services/provider/gateway.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "backend/uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/src/services/bgm_service.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "frontend/src/views/GenerationSettings.vue"
+   ]
+  ]
+ }
+]

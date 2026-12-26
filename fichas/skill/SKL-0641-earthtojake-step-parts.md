@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/earthtojake/step.parts
-- Licença: 
+- Licença: MIT
 - Estrelas: 488
 - Cópias: 65
 - Atualizado em: 2026-12-21

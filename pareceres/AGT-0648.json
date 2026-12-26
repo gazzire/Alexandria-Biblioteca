@@ -1,0 +1,139 @@
+[
+ {
+  "commit": "e00236d259188d05e2b11d1dae37d933409f1b94",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/api/src/services/bot-im-control.ts",
+    83,
+    "<U+0060>https://api.telegram.org/bot${encodeURIComponent(botToken)}/${method}<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/api/src/services/bot-im-control.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/daemon/agent-driver/src/adapters/codex/home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/ci/release/verify-desktop-windows.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "src/daemon/agent-driver/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/web/src/lib/tools/agents-md-auditor.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/api/src/services/account-deletion-providers.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/desktop/src-tauri/src/app_origin.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/release/verify-minisign.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/analytics/client-errors-report.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/analytics/funnel-report.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/daemon/agent-driver/scripts/test-bundled-agy.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/daemon/agent-driver/src/adapters/claude/launch.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/web/blog/test-runtime/assets/blog/opengraph-image-fixture"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3161,
+   6839
+  ],
+  "fora": {
+   "testes": [
+    2241,
+    [
+     "tests/utils/package.json",
+     "src/web/src/hooks/use-hydrated-client.dom.test.ts",
+     "src/web/src/hooks/use-mobile.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "src/web/src/components/icons/animateicons/folder-lock.tsx",
+     "src/web/src/components/icons/animateicons/message-square-lock.tsx",
+     "scripts/ci/runners/pnpm-lock.mjs"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "src/web/src/lib/community/doc/doc-tiptap-extensions.ts",
+     "docs/self-host-cloudflare.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    815,
+    [
+     "src/desktop/src-tauri/src/startup_log.rs",
+     "src/web/src/components/community/messages/decision-card.tsx",
+     "src/shared/src/community/bot-webhook.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    603,
+    [
+     "src/web/app-store-capture/creative/noise.svg",
+     "src/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-20x20@1x.png",
+     "src/desktop/src-tauri/icons/ios/AppIcon-20x20@1x.png"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Li-Evan/BloomTutor
-- Licença: 
+- Licença: MIT
 - Estrelas: 389
 - Cópias: 49
 - Atualizado em: 2026-12-23

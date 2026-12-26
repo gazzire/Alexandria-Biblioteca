@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/zenstory-ai/drama-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6158
 - Cópias: 964
 - Atualizado em: 2026-12-23

@@ -1,0 +1,175 @@
+[
+ {
+  "commit": "7a46bf33b00d230b1ec60bf55cbbb5e528184c55",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "sandbox-agent/.claude/commands/post-release-testing.md",
+    46,
+    "curl -fsSL https://releases.rivet.dev/sandbox-agent/0.5.x/install.sh | sh &&"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "sandbox-agent/research/agents/amp.md",
+    26,
+    "amp --print --output-format stream-json --dangerously-skip-permissions \"prompt\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "sandbox-agent/.claude/commands/post-release-testing.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "sandbox-agent/research/wip-agent-support.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "sandbox-agent/research/agents/amp.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "sandbox-agent/docker/release/linux-x86_64.Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "sandbox-agent/foundry/docker/foundry-base.Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "sandbox-agent/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "sandbox-agent/foundry/docker/backend.dev.Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "sandbox-agent/examples/boxlite-python/Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "sandbox-agent/foundry/packages/backend/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/sandbox-adapter/src/freestyle.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sandbox-agent/examples/boxlite-python/client.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "sandbox-agent/foundry/packages/backend/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/sandbox-adapter/src/docker.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "sandbox-agent/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yaml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "sandbox-agent/.agents/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sandbox-agent/scripts/agent-configs/dump.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "sandbox-agent/foundry/packages/desktop/src-tauri/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   771,
+   1448
+  ],
+  "fora": {
+   "testes": [
+    145,
+    [
+     "sandbox-agent/server/packages/sandbox-agent/tests/opencode-compat/package.json",
+     "packages/pi/tests/published-0.5.5/package.json",
+     "sandbox-agent/foundry/packages/backend/test/setup.ts"
+    ]
+   ],
+   "documentação": [
+    423,
+    [
+     "examples/docs/hooks/server.ts",
+     "examples/docs/package.json",
+     "docs/CLAUDE.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    87,
+    [
+     "sandbox-agent/frontend/packages/website/public/logos/sourcegraph.svg",
+     "sandbox-agent/frontend/packages/website/public/logos/vercel.svg",
+     "sandbox-agent/frontend/packages/inspector/public/logos/opencode.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "sandbox-agent/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "sandbox-agent/sdks/gigacode/platforms/darwin-arm64/bin/gigacode",
+     "sandbox-agent/sdks/gigacode/platforms/darwin-x64/bin/gigacode",
+     "sandbox-agent/sdks/gigacode/platforms/linux-x64/bin/gigacode"
+    ]
+   ]
+  }
+ }
+]

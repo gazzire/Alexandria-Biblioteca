@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "71d0e1a9588ef85cf75cf1dfffc6facd7cda4582",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/healthcheck.sh",
+    11,
+    "exec 3<>\"/dev/tcp/$host/$port\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/healthcheck.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/eval_sealqa.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/harness/run.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bench/content-searxng.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "bench/content-rustxng-raw.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/fetch/direct.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "site/src/components/OpenSourceShowcase.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/harness/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/page-renderer/render.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdk/typescript/src/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/harness/run.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "bench/eval-100-127k.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "deploy/systemd/rustxng.service"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/smoke_agent_setup.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bench/results/issue-resolution-2026-11-05/agent-payloads.json.gz"
+   ]
+  ],
+  "cobertura": [
+   600,
+   767
+  ],
+  "fora": {
+   "testes": [
+    79,
+    [
+     "tests/tinysearch_env.rs",
+     "tests/media_response_limits.rs",
+     "tests/mysql.rs"
+    ]
+   ],
+   "documentação": [
+    73,
+    [
+     "docs/audit/2026-11-05/tuning-handoff.md",
+     "docs/engineering/final-audit/BASELINE.md",
+     "docs/engineering/final-audit/KNOWN-ISSUES.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "tools/page-renderer/package-lock.json",
+     "sdk/typescript/package-lock.json",
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "site/public/favicon.ico",
+     "static/favicon.ico",
+     "static/logo.png"
+    ]
+   ]
+  }
+ }
+]

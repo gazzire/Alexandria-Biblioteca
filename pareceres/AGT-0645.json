@@ -1,0 +1,185 @@
+[
+ {
+  "commit": "6ae6e5a19fb8259ba7489e0f45100b62621f3113",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/hearth/adapters/telegram.ts",
+    185,
+    "return <U+0060>https://api.telegram.org/bot${this.token}/${method}<U+0060>;"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/hearth/adapters/telegram.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/hearth/telegram-api.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/bundle-windows.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/bundle.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "mintlify-docs/tools/hooks.mdx"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-installer.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "GETTING_STARTED.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "assets/empryo-demo.vtt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/hearth/redact.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/core/llm/provider-options.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/components/chat/MessageList.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/core/telemetry.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/core/platform/keychain.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/hearth/service.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/core/security/forbidden.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/core/platform/clipboard.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/core/security/approval-gates.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/hearth/daemon.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/core/prompts/modes/index.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build-installer.ps1"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/core/spawn.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/core/prompts/families/claude.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   572,
+   719
+  ],
+  "fora": {
+   "testes": [
+    103,
+    [
+     "tests/provider-status.test.ts",
+     "tests/fixtures/echo-worker.ts",
+     "tests/restart.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    28,
+    [
+     "mintlify-docs/logo/dark.svg",
+     "mintlify-docs/logo/light.svg",
+     "assets/llmg-dark.svg"
+    ]
+   ],
+   "traduções": [
+    15,
+    [
+     "locales/README.md",
+     "locales/en.json",
+     "locales/zh-TW.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
+ }
+]

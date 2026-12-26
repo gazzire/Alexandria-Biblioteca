@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "a0bf3b4e759b1cc60b0605126548309b46d5700f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "editor/src/components/sections/PushScheduleSection.tsx",
+    1926,
+    "placeholder=\"https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXX\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "editor/src/components/sections/PushScheduleSection.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/crawler.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README-EN.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "setup-mac.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_ai_analysis_response.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp_server/tools/article_reader.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docker/manage.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_mcp_stdio.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "output/news/2025-12-21.db"
+   ]
+  ]
+ }
+]
