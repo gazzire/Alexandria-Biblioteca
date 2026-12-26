@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Justin-sky/experience-engine-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 245
 - Cópias: 23
 - Atualizado em: 2026-12-23

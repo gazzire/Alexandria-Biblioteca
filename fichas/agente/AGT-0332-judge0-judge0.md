@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/judge0/judge0
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 4543
 - Cópias: 943
 - Atualizado em: 2026-12-21

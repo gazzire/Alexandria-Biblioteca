@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/a5c-ai/babysitter
-- Licença: 
+- Licença: MIT
 - Estrelas: 1971
 - Cópias: 125
 - Atualizado em: 2026-12-23

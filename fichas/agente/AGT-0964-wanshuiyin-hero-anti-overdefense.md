@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/wanshuiyin/HERO-Anti-OverDefense
-- Licença: 
+- Licença: MIT
 - Estrelas: 987
 - Cópias: 37
 - Atualizado em: 2026-12-23

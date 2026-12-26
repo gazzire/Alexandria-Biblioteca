@@ -1,0 +1,223 @@
+[
+ {
+  "commit": "f15a3cf1b73469f3008aecb5865a98c362576e7c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "server/compute-node.js",
+    145,
+    "const proc = pty.spawn('bash', ['-c', command], {"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/distributed-training/accelerate/references/deepspeed/references/tutorials.md",
+    6485,
+    "Install Intel oneCCL binding for PyTorch python -m pip install oneccl_bind_pt -f https://developer.intel.com/ipex-whl-stable-cpu"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/evaluation/bigcode-evaluation-harness/references/issues.md",
+    17,
+    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/fine-tuning/peft/references/unsloth/references/llms-full.md",
+    1141,
+    "-e \"SSH_KEY=$(cat ~/.ssh/container_key.pub)\" \\"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "src/components/chat/hooks/useChatComposerState.ts",
+    1169,
+    "? 'bypassPermissions'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "server/compute-node.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/evaluation/lm-evaluation-harness/references/nemo-evaluator/references/execution-backends.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/distributed-training/accelerate/references/deepspeed/references/tutorials.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/fine-tuning/peft/references/unsloth/references/llms-full.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/autoresearch/references/predict-workflow.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "src/components/chat/hooks/useChatComposerState.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/evaluation/bigcode-evaluation-harness/references/issues.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent-harness/cli_anything/drclaw/core/chat.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/fine-tuning/peft/references/unsloth/references/llms-full.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/fine-tuning/axolotl/references/other.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/components/news-dashboard/view/SourceSettingsDialog.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/__tests__/local-model-server.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/aris-feishu-notify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "agent-harness/cli_anything/drclaw/tests/test_core.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/claude-sdk.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-harness/cli_anything/drclaw/core/projects.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-harness/cli_anything/drclaw/core/daemon.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/autoresearch/references/predict-workflow.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/infrastructure/skypilot/references/lambda-labs/references/advanced-usage.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/evaluation/lm-evaluation-harness/references/nemo-evaluator/references/execution-backends.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "server/routes/commands.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "server/utils/__tests__/safePath.test.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "server/claude-sdk.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/utils/desktopAuth.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/superpowers/specs/2026-04-09-architecture-perf-multidevice-brainstorm.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent-harness/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/aris-ablation-planner/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-harness/cli_anything/drclaw/core/daemon.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agent-harness/cli_anything/drclaw/drclaw_cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/claude-sdk.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "skills/autoresearch/references/autonomous-loop-protocol.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "server/__tests__/gemini-api.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "agent-harness/setup.py"
+   ]
+  ]
+ }
+]

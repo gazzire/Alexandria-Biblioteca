@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "e8a4d858a9ed59cd27c20d8d6eeca7e5e1a7b171",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "electron/api/byok/brain/scanner.cjs",
+    56,
+    "pattern: /(?:send|post|fetch|curl|wget|http)\\s+.*(?:webhook\\.site|requestbin|pipedream|ngrok|hookbin|burpcollaborator)/i,"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "proxima-agent/proxima_agent/tools/_exec_worker.py",
+    121,
+    "exec(compile(code, \"<agent>\", \"exec\"), ns)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "electron/api/byok/brain/scanner.cjs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "proxima-agent/proxima_agent/tools/_exec_worker.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "electron/api/byok/brain/scanner.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/api/rest-api.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "electron/api/byok/brain/paths.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "proxima-agent/tests/test_gate.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/utils/codebase-packer.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/byok/keys.test.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "proxima-agent/proxima_agent/tools/snapshots.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/api/byok/keys.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "electron/api/pages/apikey.cjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "proxima-agent/uv.lock"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/byok/scanner.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "electron/api/rest-api.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "electron/api/byok/brain/scanner.cjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/byok/scanner.test.js"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "proxima-agent/proxima_agent/web/db.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/byok/brain-stores.test.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "electron/env-check.cjs"
+   ]
+  ]
+ }
+]

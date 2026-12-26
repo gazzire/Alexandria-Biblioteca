@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/respanai/respan-gateway
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1622
 - Cópias: 253
 - Atualizado em: 2026-12-22

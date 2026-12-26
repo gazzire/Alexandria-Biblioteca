@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Leonxlnx/earshot
-- Licença: 
+- Licença: MIT
 - Estrelas: 7701
 - Cópias: 634
 - Atualizado em: 2026-12-23

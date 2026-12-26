@@ -1,0 +1,137 @@
+[
+ {
+  "commit": "584fd06f295bda51712311794e63ee7b7a68f930",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "nanoresearch/agents/experiment/code_gen.py",
+    173,
+    "compile(source, fp, \"exec\")"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "nanoresearch/agents/runtime_env/_discovery.py",
+    136,
+    "if candidate.startswith((\"-f \", \"--find-links \", \"--index-url \", \"--extra-index-url \")):"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "nanoresearch/prompts/experiment/react_system.yaml",
+    108,
+    "Fix: <U+0060>pip install torch --index-url https://download.pytorch.org/whl/cu124<U+0060>"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md",
+    1141,
+    "-e \"SSH_KEY=$(cat ~/.ssh/container_key.pub)\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/vendor-ai-research/skypilot/references/advanced-usage.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "nanoresearch/prompts/experiment/react_system.yaml"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "nanoresearch/agents/experiment/code_gen.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "nanoresearch/agents/runtime_env/_discovery.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "nanoresearch/agents/analysis/_analysis_helpers.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "nanoresearch/agents/cluster_executor_ops.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nanoresearch/agents/figure_gen/ai_figure.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "nanoresearch/pipeline/_multi_model_helpers.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_server/tools/pdf_compile.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/vendor-ai-research/0-autoresearch-skill/templates/findings.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/vendor-ai-research/skypilot/references/advanced-usage.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "nanoresearch/agents/runtime_env/__init__.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "nanoresearch/agents/experiment_tool_handlers.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "nanoresearch/agents/setup.py"
+   ]
+  ]
+ }
+]

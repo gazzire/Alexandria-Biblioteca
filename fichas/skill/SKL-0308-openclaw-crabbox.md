@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/openclaw/crabbox
-- Licença: 
+- Licença: MIT
 - Estrelas: 1581
 - Cópias: 226
 - Atualizado em: 2026-12-23

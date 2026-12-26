@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ariacom/Seal-Report
-- Licença: 
+- Licença: MIT
 - Estrelas: 1668
 - Cópias: 521
 - Atualizado em: 2026-12-19

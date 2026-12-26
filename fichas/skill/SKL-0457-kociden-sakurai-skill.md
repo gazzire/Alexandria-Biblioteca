@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/kociden/sakurai-skill
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 890
 - Cópias: 79
 - Atualizado em: 2026-12-23

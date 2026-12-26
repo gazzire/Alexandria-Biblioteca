@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/stablyai/orca
-- Licença: 
+- Licença: MIT
 - Estrelas: 206457
 - Cópias: 13407
 - Atualizado em: 2026-12-23

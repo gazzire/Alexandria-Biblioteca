@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "3ab628eff0b5119ff6a07cfdea883c0ed36602bb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plan_mode/plugin.py",
+    425,
+    "if str(os.environ.get(\"HERMES_GATEWAY_SESSION\") or \"\").strip().lower() in truthy:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plan_mode/plugin.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plan_mode/plugin.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plan_mode/plugin.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_plan_mode.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_command_failures.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test_no_commit_block.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/tools/gen_notes_043.py"
+   ]
+  ]
+ }
+]

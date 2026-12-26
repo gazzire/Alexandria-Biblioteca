@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hesamsheikh/octogent
-- Licença: 
+- Licença: MIT
 - Estrelas: 1427
 - Cópias: 240
 - Atualizado em: 2026-12-17

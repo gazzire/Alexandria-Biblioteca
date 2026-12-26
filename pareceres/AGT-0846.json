@@ -1,0 +1,288 @@
+[
+ {
+  "commit": "203ceb3622fc490fba0f10355b2ddc01cf80a17f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/smart_approve.py",
+    88,
+    "# This preserves the previous --dangerously-skip-permissions behaviour."
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/cursor-plugin/skills/bernstein-plan/scripts/plan.sh",
+    36,
+    "\" | curl -sf \"${HEADERS[@]}\" -X POST \"$API/plans\" -d @- || echo '{\"error\": \"Failed to submit plan\"}' >&2"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/wait_for_pypi_visibility.py",
+    139,
+    "parser.add_argument(\"--index-url\", default=DEFAULT_INDEX_URL, help=\"Simple-index URL for the project.\")"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/bernstein/adapters/autohand.py",
+    93,
+    "msg = \"autohand not found in PATH. Install: npm install -g autohand-cli (see https://autohand.ai/code/)\""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/bernstein/core/git/agent_worktree.py",
+    372,
+    "child = dict(os.environ if env is None else env)"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/bernstein/core/security/sandbox_escape_detector.py",
+    95,
+    "\"/etc/shadow\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/bernstein/core/git/agent_worktree.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/cursor-plugin/skills/bernstein-plan/scripts/plan.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/bernstein/adapters/autohand.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/bernstein/core/security/sandbox_escape_detector.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/smart_approve.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/wait_for_pypi_visibility.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/bernstein/adapters/claude_mcp_loader.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/bench_orchestrator.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/bernstein/core/git/git_hygiene.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/bernstein/core/security/quarantined_parser.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/bernstein/adapters/cursor.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/bernstein/core/quality/review_pipeline/ast_chunker.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/bernstein/eval/cases/gate_evasion/runtime_config_placeholder_secret/config.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/bernstein/core/fleet/variables.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/demo/demo-cycle.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "docker/demo-ui/demo_supervisor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/publish_autosync.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/bench_orchestrator.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "sdk/python/src/bernstein_sdk/adapters/slack.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "src/bernstein/core/security/post_tool_enforcement.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/plugins/discord_notifier.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/bench_orchestrator.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/bernstein/compliance/owasp_skills.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/bernstein/cli/commands/daemon_cmd.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/gen_agents_md.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/bernstein/sdd/spec_pipeline/requirements.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/bernstein/cli/commands/remote_cmd.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/bernstein/core/routes/agents.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/bernstein/core/security/sensitive_file_detector.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/bernstein/core/skills/lint.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/bernstein/core/tokens/prompt_injection.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/bernstein/core/security/guardrail_pipeline.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build_packages.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/auditor_scoreboard.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/bernstein/cli/commands/artifacts_cmd.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/bernstein/adapters/agy.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   2269,
+   8158
+  ],
+  "fora": {
+   "testes": [
+    3990,
+    [
+     "tests/unit/agents/__init__.py",
+     "tests/unit/agents/test_prompt_segments_wiring.py",
+     "tests/unit/agents/test_spawner_profile_transition.py"
+    ]
+   ],
+   "documentação": [
+    787,
+    [
+     "templates/skills/docs/scripts/check-links.sh",
+     "templates/skills/docs/SKILL.md",
+     "docs/script.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1059,
+    [
+     "src/bernstein/eval/gate_receipt.py",
+     "src/bernstein/core/git/pr_size_governor.py",
+     "src/bernstein/core/routing/hijacker.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "packaging/acp-registry/bernstein/icon.svg",
+     "src/bernstein/gui/static/favicon-16.png",
+     "web/public/favicon-16.png"
+    ]
+   ],
+   "traduções": [
+    9,
+    [
+     "community/recognition/translations/README.md",
+     "community/recognition/translations/zh-Hans.md",
+     "community/recognition/translations/pt.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "sdk/typescript/package-lock.json",
+     "sdk/python/uv.lock",
+     ".github/adapter-clis/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

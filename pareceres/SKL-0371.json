@@ -1,0 +1,203 @@
+[
+ {
+  "commit": "7845014cd2c59f3d89a8ba5c982eb7215b1f9bbf",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/setting-up-relayfile/SKILL.md",
+    200,
+    "rm -rf ~/relayfile-mount"
+   ],
+   [
+    "Envio de dado para fora",
+    "crates/relay-node/src/relay/conductor.rs",
+    253,
+    "let spawned = \"[via Agent Relay — spawned as @w1 (w1@mac-desktop) · from @grokbot · ref 0123456789ab]\\n[report: printf '%s' 'your report' | curl -s 'http://rela"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/setting-up-relayfile/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/relay-node/src/relay/conductor.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/relay-node/src/relay/files/confine.rs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "crates/relay-node/src/relay/codex/app_server/drive.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/relay-node/src/relay/agents.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/relay-node/scripts/test-claude-handoff.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/orchestrating-agent-relay/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/relay-node/src/relay/codex/app_server/watch/tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/adding-swarm-patterns"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/relay-node/src/relay/harness/codex/tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/relay-node/src/relay/credential_lease/tests.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/setting-up-relayfile/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/cli/lib/attachments.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/sync-github-traffic-posthog.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/orchestrating-agent-relay/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/cli/src/cli/lib/observer-url.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/codex-relay-skill/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/relay-node/src/relay/daemon.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/relay-node/src/relay/files/confine.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/relay-node/contract/CoreContract.swift"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/relay-node/src/relay/fleet.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/relay-node/src/relay/cf_access.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "crates/relay-node/src/relay/agents/registration_routes_tests.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/accessibility.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/relay-node/src/relay/claude/hold.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/relay-node/src/relay/claude/inbox.rs"
+   ]
+  ],
+  "cobertura": [
+   1676,
+   3065
+  ],
+  "fora": {
+   "testes": [
+    457,
+    [
+     "packages/cli/src/cli/commands/status.test.ts",
+     "packages/cli/src/cli/commands/cloud-worker-env.test.ts",
+     "packages/cli/src/cli/commands/integration-recipient.test.ts"
+    ]
+   ],
+   "documentação": [
+    35,
+    [
+     "docs/receipts/qa/sender-observer.mjs",
+     "docs/evidence/subscription-wake-provider.json",
+     "docs/receipts/qa/offline-close-proof.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    23,
+    [
+     "plugins/gemini-relay-extension/package-lock.json",
+     "skills-lock.json",
+     "evals/suites/protocol-framing/cases.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    867,
+    [
+     ".agentworkforce/trajectories/completed/2026-08/traj_cz0lg3y3z061/summary.md",
+     ".agentworkforce/trajectories/completed/2026-09/traj_22c5auz1ppxf.trace.json",
+     ".agentworkforce/trajectories/completed/2026-05/traj_1775914133873_35667beb.json"
+    ]
+   ]
+  }
+ }
+]

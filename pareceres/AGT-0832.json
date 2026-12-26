@@ -1,0 +1,153 @@
+[
+ {
+  "commit": "a0ee88508b8066e1378a277de7c5a900168646bb",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/prepare-release.mjs",
+    94,
+    "installCommand: registryPublished ? <U+0060>npm install crucible@npm:${metadata.name}@${metadata.version}<U+0060> : <U+0060>npm install crucible@https://crucibl"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/prepare-release.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/agent-shader-cache.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/reference/render-blender.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/agent-packs.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "assets/looks/sky-clouds.hdr"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/notebooks/crucible-notebook.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/agent-modeling/look.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bin/crucible-ai-transport.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/post/air-distortion.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/docs-media/first-scene-animate.webm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1825,
+   3640
+  ],
+  "fora": {
+   "testes": [
+    1394,
+    [
+     "tests/support/kernel-worker-thread.mjs",
+     "tests/support/load-agent-scene-modules.mjs",
+     "tests/version.test.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/machine-lock.mjs",
+     "src/foot-lock.js",
+     "tools/mesh-kernel-rs/Cargo.lock"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "packages/ktx2-encode/vendor/basis_encoder.cjs",
+     "packages/ktx2-encode/vendor/LICENSE",
+     "packages/ktx2-encode/vendor/basis_encoder.wasm"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    250,
+    [
+     "public/logos/windows.svg",
+     "src/credit-token.svg",
+     "public/logos/npm.svg"
+    ]
+   ],
+   "documentação": [
+    127,
+    [
+     "docs/learn/bake-light.md",
+     "docs/learn/explosions-and-volumes.md",
+     "docs/learn/ocean-and-boat-wake.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    37,
+    [
+     "public/docs-media/cameras-path.webm",
+     "public/showcase/airport/sky.preview.hdr",
+     "public/showcase/hydro/sky.preview.hdr"
+    ]
+   ]
+  }
+ }
+]

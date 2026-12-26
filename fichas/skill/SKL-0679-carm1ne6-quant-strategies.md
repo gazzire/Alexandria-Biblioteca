@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Carm1ne6/quant-strategies
-- Licença: 
+- Licença: MIT
 - Estrelas: 452
 - Cópias: 74
 - Atualizado em: 2026-12-23

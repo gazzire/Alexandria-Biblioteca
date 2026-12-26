@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "f6442e929cb86f56649104d8e6e09949193e32b8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "grc-workspace/rerun-2026-09/nis2-evals/eval-258/with_skill/grading.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "grc-workspace/rerun-2026-09/ism-evals/eval-267/with_skill/response.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bump_version.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "NIS2 - Claude Skill/nis2.skill!nis2/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ],
+  "cobertura": [
+   4032,
+   4071
+  ],
+  "fora": {
+   "testes": [
+    9,
+    [
+     "tests/test_skill_disclaimer.py",
+     "tests/test_skill_freshness.py",
+     "tests/test_ai_catalog.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "assets/Logos/csrd-eu.svg",
+     "assets/Logos/hipaa.png",
+     "assets/Logos/lgpd-brazil.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "grc-skills-eval-results.html"
+    ]
+   ]
+  }
+ }
+]

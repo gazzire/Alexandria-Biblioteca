@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/NVIDIA-Omniverse/usd-brep
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2232
 - Cópias: 341
 - Atualizado em: 2026-12-22

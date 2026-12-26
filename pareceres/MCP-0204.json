@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "f658c5a4011c8b826707a65a3b11ce9301b0626f",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/qa-tester/scripts/qa_bootstrap.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/fixtures/sample_documents/chinese_long_doc.pdf"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/integration/test_mcp_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/libs/embedding/ollama_embedding.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/qa-tester/references/test_patterns.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/e2e/test_data_ingestion.py"
+   ]
+  ]
+ }
+]

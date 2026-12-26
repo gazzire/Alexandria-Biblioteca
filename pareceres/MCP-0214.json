@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "b30919cf83d83c085bef5e99be89222e759ffecf",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/eval-tests/scripts/evalDb.sh",
+    44,
+    "1. In a new terminal, run: \\<U+0060>ngrok tcp 27017\\<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/eval-tests/scripts/evalDb.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/config/configUtils.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/check.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/ui/src/lib/tools/list-databases.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/tools-atlas/src/tools/streams/build.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/cli/src/resources/common/config.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/ui/src/lib/tools/list-databases.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/atlas-api-client/src/apiClient.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/eval-tests/src/scripts/reportCi.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/core/src/logging/loggerBase.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/accuracy-tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/integration-tests/src/helpers/useBinaryServer.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/integration-tests/src/common/apiClient.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

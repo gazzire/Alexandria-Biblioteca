@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/stencil-hq/tern
-- Licença: 
+- Licença: MIT
 - Estrelas: 2933
 - Cópias: 280
 - Atualizado em: 2026-12-23

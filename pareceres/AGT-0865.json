@@ -1,0 +1,227 @@
+[
+ {
+  "commit": "8579b7ca25e9d2552ebfc303d617a583662ced3f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".agents/skills/start-temps-cluster/SKILL.md",
+    120,
+    "command waits on <U+0060>/dev/tcp/127.0.0.1/8080<U+0060> and prints <U+0060>web UI:"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    59,
+    "- **Pass <U+0060>--no-verify<U+0060>** unless the user explicitly asks. If a hook is broken, fix the hook."
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "crates/temps-deployments/src/jobs/npmrc.rs",
+    112,
+    "\"@scope:registry=https://npm.pkg.github.com/\\n//npm.pkg.github.com/:_authToken=TOK\\n\";"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".agents/skills/start-temps-cluster/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "web/src/components/project/revenue/provider-guides.tsx"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/temps/references/commands/dns-provider.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "crates/temps-deployments/src/jobs/npmrc.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/temps-cli/src/commands/mcp/bridge.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/start-temps/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/temps-auth/src/approvals/disclosure/tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/temps-cli/.cursor/rules/use-bun-instead-of-node-vite-npm-pnpm.mdc"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/temps-auth/src/approvals/disclosure/tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/test_outbound_addresses.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/temps-ai-chat/src/sensitive.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/temps-ai-chat/src/providers/repo_common.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/start-temps-cluster/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_sign_release_binaries.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "sdks/node/packages/workflows/src/codec.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/temps-cli/examples/plugin-dev.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "crates/temps-ingress/src/provider.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "crates/temps-notifications/src/services/provider_channel_tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/ci-disk-guard.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/temps-deployments/src/services/sensitive_envelope.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-agent-service.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/source_attribution.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/temps-cli/src/commands/imports/credentials.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "apps/temps-cli/approve-packages.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/temps-shield/src/bypass.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/serve-console-from-source.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/temps-e2e/src/commands/postgres-cross-server-recovery-scenario.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/temps-cli/src/commands/run/agents.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/temps-entities/src/ai_gateway_config.rs"
+   ]
+  ],
+  "cobertura": [
+   4963,
+   11458
+  ],
+  "fora": {
+   "testes": [
+    2127,
+    [
+     "crates/temps-vulnerability-scanner/tests/fixtures/vulnerable-node-project/package.json",
+     "crates/temps-presets/tests/fixtures/sample-vite-custom-outdir/package.json",
+     "crates/temps-deployments/tests/fixtures/simple-nodejs/package.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3765,
+    [
+     "crates/temps-auth/src/handlers/account_approval.rs",
+     "crates/temps-migrations/src/migration/m20251121_000001_create_webhooks.rs",
+     "web/src/components/insights/InsightsHub.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    270,
+    [
+     "examples/nextjs/basic/public/vercel.svg",
+     "web/public/presets/vue.svg",
+     "web/public/presets/dotnet.svg"
+    ]
+   ],
+   "documentação": [
+    310,
+    [
+     "docs/advanced/performance/page.mdx",
+     "docs/migrate/from-netlify/page.mdx",
+     "docs/advanced/custom-buildpacks/page.mdx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    21,
+    [
+     "sdks/node/examples/kv/kv-simple/bun.lock",
+     "examples/temps-playground/bun.lock",
+     "scripts/seed-data/bun.lock"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ryuxdsgn/design-intelligence
-- Licença: 
+- Licença: MIT
 - Estrelas: 270
 - Cópias: 13
 - Atualizado em: 2026-12-23

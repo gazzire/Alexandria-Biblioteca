@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/agentsope/SkillAlchemy
-- Licença: 
+- Licença: MIT
 - Estrelas: 536
 - Cópias: 34
 - Atualizado em: 2026-12-22

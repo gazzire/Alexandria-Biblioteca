@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ayi-ai/nie-grassroots-logic
-- Licença: 
+- Licença: MIT
 - Estrelas: 591
 - Cópias: 68
 - Atualizado em: 2026-12-23

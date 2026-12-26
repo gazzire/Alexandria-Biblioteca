@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "d4d0bc4d9c0519147017a38db41b5e1637caccc8",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md",
+    7,
+    "- <U+0060>package-lock.json<U+0060> 指向官方源 <U+0060>registry.npmjs.org<U+0060>。国内网络慢可以临时换镜像:<U+0060>npm install --registry=https://registry.npmmirror.com<U+0060>("
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md",
+    7,
+    "- <U+0060>package-lock.json<U+0060> 指向官方源 <U+0060>registry.npmjs.org<U+0060>。国内网络慢可以临时换镜像:<U+0060>npm install --registry=https://registry.npmmirror.com<U+0060>("
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "client/shared/design-memory.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "server/routes/skills.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/fetch-drawio.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/sync-ppt-skill.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skill/canvas-skill/skills/ppt-skill/editable/editable_run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/shared/references/to-files.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/ai/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/build.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skill/cad-skill/runtime/assets/cad-widget.bin"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   876,
+   2158
+  ],
+  "fora": {
+   "traduções": [
+    4,
+    [
+     "client/shared/i18n/index.ts",
+     "client/shared/i18n/translator.ts",
+     "client/shared/i18n/language.ts"
+    ]
+   ],
+   "testes": [
+    93,
+    [
+     "tests/support/register.mjs",
+     "tests/summary-concurrency.test.ts",
+     "tests/cad-design-mark.test.ts"
+    ]
+   ],
+   "documentação": [
+    56,
+    [
+     "client/pages/docs/route.ts",
+     "client/pages/docs/nav.ts",
+     "client/pages/docs/diagrams.tsx"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "skill/canvas-skill/skills/diagram-skill/vendor/pako_deflate.min.cjs",
+     "skill/diagram-skill/vendor/pako_deflate.min.cjs",
+     "skill/canvas-skill/skills/ppt-skill/scripts/vendor/pptxgenjs.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1113,
+    [
+     "public/favicon.svg",
+     "desktop/icon.svg",
+     "public/examples/portal/shot-diagram-1-sm.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "skill/cad-skill/designer/scripts/package-lock.json",
+     "skill/canvas-skill/skills/cad-skill/designer/scripts/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "skill/cad-skill/designer/assets/template.html",
+     "skill/canvas-skill/skills/cad-skill/designer/assets/template.html",
+     "skill/canvas-skill/assets/canvas-widget.bin"
+    ]
+   ]
+  }
+ }
+]

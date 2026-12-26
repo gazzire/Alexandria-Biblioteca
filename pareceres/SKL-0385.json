@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "ae5f2a011b7939753d38f7d9a01370093124429d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/workflow/src/redact.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/cli/npm/types/llrt/os.d.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/setup"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/community/cli/install.mdx"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/cli/install/install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "plugins/cgcode/gemini/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/community/cli/install.mdx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/cli/src/self_update/mod.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/cli/install/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/cli/npm/types/llrt/fs/promises.d.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/codemod-docs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/cli/npm/types/llrt/buffer.d.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/cli/npm/type-tests/workflow.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "crates/workflow/tests/fixtures/deps/no-lockfile/apps/web/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Cargo.lock"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/cgcode/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/setup"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "crates/cli/src/templates/ai-native-cli/codemod-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/agents/src/adapters/claude.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "crates/agents/src/adapters/google.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "crates/agents/tests/agents.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

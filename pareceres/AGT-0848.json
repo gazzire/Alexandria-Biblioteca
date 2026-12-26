@@ -1,0 +1,196 @@
+[
+ {
+  "commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "coral/workspace/grader_env.py",
+    16,
+    "git+...<U+0060> path) -> <U+0060>uv pip install git+<url>@<commit_id><U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/hooks/session-start.py",
+    62,
+    "\"curl -fsSL https://raw.githubusercontent.com/Human-Agent-Society/CORAL/main/install.sh | sh\\n\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/hooks/session-start.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "coral/sandbox/srt.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "coral/workspace/grader_env.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "coral/agent/manager.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "coral/agent/manager.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/frontier_swe/lua-native-compiler/seed/candidate.bundle"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/frontier_eng/JobShop/abz/seed/_runtime/requirements.txt"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "coral/cli/start.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/frontier_eng/JobShop/abz/seed/baseline/init.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "coral/sandbox/srt.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "examples/frontier_smith/grader/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/coral-new-task/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "examples/frontier_cs_algo/0/task.yaml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "coral/config.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "coral/template/presets/sandbox.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "coral/cli/_helpers.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "coral/template/agents/deep-researcher.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "coral/cli/start.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "coral/agent/builtin/claude_code.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/ADRS/txn_scheduling/seed/txn_simulator.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/dlomix-pfly/grader/src/dlomix_pfly_grader/data/test_labels.parquet"
+   ]
+  ],
+  "cobertura": [
+   3546,
+   3711
+  ],
+  "fora": {
+   "documentação": [
+    69,
+    [
+     "docs/package.json",
+     "docs/source.config.ts",
+     "docs/postcss.config.mjs"
+    ]
+   ],
+   "testes": [
+    56,
+    [
+     "tests/__init__.py",
+     "tests/test_venv_paths.py",
+     "docs/tests/blog-sync.test.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "examples/spaceship_titanic/seed/data/sample_submission.csv",
+     "examples/spaceship_titanic/seed/data/test.csv",
+     "examples/spaceship_titanic/taskdata/answers/test.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "assets/mit.png",
+     "assets/meta.png",
+     "assets/mit_logo.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "examples/frontier_eng/AdditiveManufacturing/DiffSimThermalControl/seed/references/original/0.k",
+     "examples/dlomix-pfly/seed/data/train.parquet",
+     "examples/stanford_covid_vaccine/seed/data/train.json"
+    ]
+   ]
+  }
+ }
+]

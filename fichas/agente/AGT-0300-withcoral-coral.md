@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/withcoral/coral
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5054
 - Cópias: 236
 - Atualizado em: 2026-12-22

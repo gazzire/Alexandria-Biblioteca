@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "c13c7508feb3529295614afe36f7b68888879151",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "agent-teams/skills/delegation/references/gemini.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agent-harness/skills/agent-instructions/references/working-rules.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "app-stack/skills/mcp-server/references/server.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent-teams/skills/delegation/scripts/agy.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-teams/skills/delegation/scripts/agy.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent-teams/skills/delegation/scripts/claude_agent.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "agent-harness/skills/guardrail-hooks/scripts/test_hooks.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app-stack/skills/embedded-agents/templates/managed/agent.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-harness/skills/guardrail-hooks/scripts/test_hooks.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ai-shipping/skills/static-audit/references/security.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "agent-harness/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent-teams/skills/delegation/references/gemini.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "ai-shipping/skills/static-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-teams/skills/delegation/scripts/agy.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agent-harness/skills/guardrail-hooks/references/hook-contract.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "agent-teams/skills/delegation/scripts/agy.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "agent-teams/skills/delegation/scripts/test_agy.py"
+   ]
+  ]
+ }
+]

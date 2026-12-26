@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/yvgude/lean-ctx
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3995
 - Cópias: 365
 - Atualizado em: 2026-12-23

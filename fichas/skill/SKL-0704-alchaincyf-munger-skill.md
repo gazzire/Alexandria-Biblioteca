@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/alchaincyf/munger-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 425
 - Cópias: 102
 - Atualizado em: 2026-12-22

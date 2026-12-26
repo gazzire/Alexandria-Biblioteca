@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Inverx/Inverx-Lab
-- Licença: 
+- Licença: MIT
 - Estrelas: 434
 - Cópias: 113
 - Atualizado em: 2026-12-23

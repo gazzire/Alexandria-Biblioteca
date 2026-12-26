@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nexu-io/opentv
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2287
 - Cópias: 455
 - Atualizado em: 2026-12-23

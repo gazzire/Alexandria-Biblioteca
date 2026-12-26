@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agno-agi/agno
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 43589
 - Cópias: 6487
 - Atualizado em: 2026-12-23

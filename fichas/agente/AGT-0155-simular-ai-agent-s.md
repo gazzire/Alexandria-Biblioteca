@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/simular-ai/Agent-S
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 13305
 - Cópias: 1563
 - Atualizado em: 2026-12-23

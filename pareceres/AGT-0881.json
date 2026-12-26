@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "dd89873bd4f6151bb2b560d835dc8f2fb2cfe5b1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/deepresearch/src/deepresearch/middleware.py",
+    83,
+    "r\"/etc/shadow\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/harbor/agent.py",
+    582,
+    "uv pip install \"pydantic-deep[{_INSTALL_EXTRAS}] @ git+{_GIT_REPO}@{git_ref}\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pydantic_deep/features/hooks/capability.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/harbor/agent.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/deepresearch/src/deepresearch/middleware.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "pydantic_deep/features/forking/coordinator.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "pydantic_deep/mcp/config.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/acp/__main__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/cli/commands.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/security_gate/main.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/deepresearch/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_hooks.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/deepresearch/workspaces/4c0465fe-1a4c-4b75-ab06-0c49d6ad8eb2/history.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/security_gate/main.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/deepresearch/src/deepresearch/app.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/acp/server.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_harbor_agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/deepresearch/src/deepresearch/access.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/deepresearch/src/deepresearch/app.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/cli/app.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pydantic_deep/features/forking/coordinator.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "pydantic_deep/features/forking/materializer.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_forking_materializer.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "assets/social-preview.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/full_app/audit_middleware.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/full_app/skills/code-review/example_review.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/security_gate/main.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "pydantic_deep/prompts/fragments.py"
+   ]
+  ]
+ }
+]

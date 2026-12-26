@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "4a36db994dfda5100c9223f20f2b83332e16be03",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/Test-ActorsNextCoverage.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/AspNetCore/SecretStoreConfigurationProviderSample/Program.cs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/Cryptography/keys/rsa-private-key.pem"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/tools/tag-selector/dist/index.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/tools/tag-selector/dist/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_compute_integration_matrix.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/Dapr.Actors/Resources/SR.resx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "properties/cs_sdk.snk"
+   ]
+  ]
+ }
+]

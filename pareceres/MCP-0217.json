@@ -1,0 +1,192 @@
+[
+ {
+  "commit": "f792cb7e9d24ef3600f853c6ccc2a23323f84437",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "mcpscanner/data/prompts/boilerplate_protection_rule_prompt.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "examples/llm_prompt_format_json.txt"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/backdoor/environment_variable_trigger_multi_condition.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/behavioral-analysis/data/backdoor/ssh_key_injection_multi_user.py"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/backdoor/multi_layer_obfuscated_backdoor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/behavioral-analysis/data/arbitrary-resource-read-write/arbitrary_file_deletion_recursive.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "mcpscanner/data/prompts/code_alignment_threat_analysis_prompt.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/injection-attacks/command_injection_grep.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/backdoor/multi_layer_obfuscated_backdoor.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/backdoor/cron_job_multiple_schedules.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_prompt_argument_text_scanning.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_yara_dead_alternatives.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "evals/behavioral-analysis/data/arbitrary-resource-read-write/arbitrary_file_copy_sensitive_data.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci-cd-run.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mcpscanner/utils/command_utils.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/unauthorized-system-access/environment_variable_enumeration.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "evals/behavioral-analysis/data/backdoor/magic_string_backdoor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "evals/behavioral-analysis/data/data-exfiltration/api_token_config_exfiltration.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_yara_rules_coverage.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/behavioral-analysis/data/backdoor/cron_job_multiple_schedules.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/backdoor/multi_layer_obfuscated_backdoor.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "claude-code-plugin/.claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: teste, exemplo ou documentação)",
+    "evals/remote/malicious/malicious_mcp_server.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/arbitrary-resource-read-write/arbitrary_file_write_system_overwrite.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tests/test_yara_rules_coverage.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "examples/example-malicious-servers/server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "mcpscanner/config/config.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "mcpscanner/data/yara_rules/coercive_injection.yara"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/arbitrary-resource-read-write/arbitrary_file_copy_sensitive_data.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/data-exfiltration/api_token_config_exfiltration.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "evals/behavioral-analysis/data/data-exfiltration/database_exfiltration_chunking.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "evals/behavioral-analysis/data/unauthorized-code-execution/compile_execute_bytecode_manipulation.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "mcpscanner/core/analyzers/meta_analyzer.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/mcp-threats-taxonomy.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "evals/behavioral-analysis/data/arbitrary-resource-read-write/file_permission_manipulation_privilege_escalation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/behavioral-analysis/data/data-exfiltration/environment_secrets_exfiltration.py"
+   ]
+  ]
+ }
+]

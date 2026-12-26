@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/moorcheh-ai/memanto
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2539
 - Cópias: 731
 - Atualizado em: 2026-12-23

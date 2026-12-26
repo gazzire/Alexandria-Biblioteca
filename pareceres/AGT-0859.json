@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "34139aec65bb70f7062cf7f92667c11ffde4fcb1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "claude-plugins/security/scripts/content-scanner.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/hooks/extract-qa.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/hooks/ensure-pnpm-check.test.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bin/configure_parts/nodejs_setup"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "claude-plugins/security/scripts/content-scanner.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "build.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "claude-plugins/security/scripts/content-scanner.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "claude-plugins/knowledge/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/src/app/modules/chat/conversation/conversation.component.html"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bin/configure_parts/Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/config/secretConfig.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bin/path/aid"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

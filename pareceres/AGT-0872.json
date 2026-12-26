@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "04d9fb240d63a8dae93d0692671cd23cc7ca65f9",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    133,
+    "pip install --index-url $PIP_INDEX_URL \\"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/agent-core/src/agent_core/sandbox_guard/sitecustomize.py",
+    116,
+    "exec(compile(blob, cand, \"exec\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "agents/skills/integration/git-pr-manager.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/agent-core/src/agent_core/sandbox_guard/sitecustomize.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/api/src/api/services/publish.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/agent-core/src/agent_core/sandbox_guard/sitecustomize.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/agent-core/src/agent_core/tools/shell.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_sandbox.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/agent-core/src/agent_core/knowledge/index.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/agent-core/src/agent_core/sandbox.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_code_executor.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_sandbox.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/agent-core/src/agent_core/tools/_auth.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/agent-core/src/agent_core/scripts/agent_script_tools.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/skills/generation/custom-script-writer.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/skills/security/pentest-scope-guard.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_code_executor.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/web/src/components/chat/ChatPanel.vue"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_code_executor.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "agents/skills/integration/pr-review-manager.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/agent-core/src/agent_core/tools/memory_rw.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_pentest_report_pdf_skill.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/agent-core/src/agent_core/knowledge/graph/builder.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/api/src/api/routers/scripts.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/api/src/api/config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/agent-core/tests/test_mcp_client.py"
+   ]
+  ]
+ }
+]

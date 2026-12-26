@@ -143,5 +143,150 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7e4744a7e44ca47492ee78a00e381cfd920ab1e7",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/data-provider/src/channelLink.ts",
+    64,
+    "['hooks.slack.com', 'hooks.slack-gov.com'].includes(url.hostname) &&"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "search/healthcheck.sh",
+    200,
+    "if (exec 3<>\"/dev/tcp/localhost/${FERRETDB_HOST_PORT}\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "search/healthcheck.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/data-provider/src/channelLink.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/mongodb-binary/prewarm.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api/server/routes/files/images.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/hooks/Audio/MediaSourceAppender.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/closed-runs.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "api/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/mongodb-binary/prewarm.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/api/src/agents/handlers.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "config/deployed-update.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "config/jest.swc.cjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5152,
+   12051
+  ],
+  "fora": {
+   "testes": [
+    4976,
+    [
+     "e2e/fixtures/deployment-skills/e2e-removed-file-skill/SKILL.md",
+     "e2e/fixtures/deployment-skills/e2e-deployment-skill/SKILL.md",
+     "packages/api/src/agents/toolDispatchName.spec.ts"
+    ]
+   ],
+   "código de terceiros": [
+    5,
+    [
+     "vendor/code/package.json",
+     "vendor/code/generate.mjs",
+     "vendor/code/browser-enrollment-protocol.js"
+    ]
+   ],
+   "documentação": [
+    13,
+    [
+     "docs/sdk/agents.md",
+     "docs/conversation-metadata-api.md",
+     "docs/workspace-checkouts.md"
+    ]
+   ],
+   "traduções": [
+    79,
+    [
+     "client/src/locales/resolve.ts",
+     "packages/client/src/locales/i18n.ts",
+     "client/src/locales/i18n.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1760,
+    [
+     "client/src/components/Insights/Conversations.tsx",
+     "api/server/services/Files/Code/crud.js",
+     "packages/client/src/components/Composer.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    63,
+    [
+     "client/public/assets/c.svg",
+     "client/public/assets/google.svg",
+     "client/public/assets/favicon-16x16.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "scripts/readme/package-lock.json",
+     "bun.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/plandex-ai/plandex
-- Licença: 
+- Licença: MIT
 - Estrelas: 15937
 - Cópias: 1191
 - Atualizado em: 2026-12-22

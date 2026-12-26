@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/BuilderIO/agent-native
-- Licença: 
+- Licença: MIT
 - Estrelas: 7889
 - Cópias: 746
 - Atualizado em: 2026-12-23

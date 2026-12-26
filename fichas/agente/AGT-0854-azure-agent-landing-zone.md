@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Azure/agent-landing-zone
-- Licença: 
+- Licença: MIT
 - Estrelas: 1204
 - Cópias: 339
 - Atualizado em: 2026-12-20

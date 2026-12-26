@@ -1,0 +1,249 @@
+[
+ {
+  "commit": "3a873fec2b07490714bb107edd8566649909eb37",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/assistant/adminrefused.mjs",
+    178,
+    "'/etc/polkit-1', '/usr/share/polkit-1', '/etc/passwd', '/etc/shadow', '/etc/group', '/etc/gshadow', '/etc/doas.conf',"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/setup/checks.mjs",
+    204,
+    "const p = pty.spawn(process.execPath, ['-e', ''], { cols: 40, rows: 5, env: process.env });"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/wall.mjs",
+    108,
+    "uvx: { values: ['--from', '--with', '--with-editable', '--with-requirements', '-p', '--python', '--index', '--index-url', '--default-index', '--extra-index-url'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/setup/checks.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "install.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/assistant/adminrefused.mjs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "templates/skills/sixpanel/references/faq.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/assistant/prompt.mjs"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/wall.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/hoprig-skill/bin/hoprig-skill.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/shellwords.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "src/chat/engines/served.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/lib/seo.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/codetools/ownsettings.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/chat/mcpask.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/demo/index.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "src/work/runs.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/assistant/adminrefused.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/assistant/adminrefused.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/backup/seal.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "site/scripts/story-shots.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "site/scripts/after-build.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/skillhub/learnscan.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/addons/gatewayservice.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/addons/gatewaystage.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "src/workspace/peer.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/pcsetup/detect.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/assistant/fence.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/router.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/firstrun-look.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/test.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/adopt/apply.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/bypassgate.mjs"
+   ]
+  ],
+  "cobertura": [
+   1551,
+   4244
+  ],
+  "fora": {
+   "testes": [
+    2584,
+    [
+     "test/bench/Dockerfile",
+     "test/bench/tasks/coder-config/check.mjs",
+     "test/bench/tasks/coder-page/check.mjs"
+    ]
+   ],
+   "documentação": [
+    56,
+    [
+     "site/app/(site)/docs/page.tsx",
+     "site/app/(site)/docs/[slug]/page.tsx",
+     "site/content/docs/index.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    50,
+    [
+     "web/icon.svg",
+     "web/icon-maskable.svg",
+     "assets/logo-mark-plain.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "package-lock.json",
+     "src/desk/deps/package-lock.json",
+     "site/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "7f571f71c28369da9b58bd541257443a070053c4",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/websitebench/download.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tasks/1password-web/environment/runtime-locks/debian-snapshot.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "tasks/1password-web/instruction.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tasks/1password-web/environment/mailbox/mailbox.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/websitebench/cli.py"
+   ]
+  ],
+  "cobertura": [
+   1783,
+   6624
+  ],
+  "fora": {
+   "testes": [
+    4690,
+    [
+     "tasks/autoslash/tests/fixtures/cicd/run-observable-check.sh",
+     "tasks/33/tests/fixtures/cicd/run-site33-check.sh",
+     "tasks/dooney-bourke/tests/fixtures/cicd/run-dooney-laws.sh"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "docs/README.md",
+     "docs/cloud.md",
+     "docs/development.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    134,
+    [
+     "tasks/bluemercury/environment/solution-dependencies/vendor.requirements.lock",
+     "tasks/1password-web/environment/runtime-locks/agent.lock",
+     "tasks/33/environment/runtime-locks/agent.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "assets/logo.svg",
+     "assets/badges/paper.svg",
+     "assets/badges/tasks.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hardness1020/learn-agent-architecture
-- Licença: 
+- Licença: MIT
 - Estrelas: 1304
 - Cópias: 137
 - Atualizado em: 2026-12-23

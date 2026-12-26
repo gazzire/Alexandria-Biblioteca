@@ -1,0 +1,180 @@
+[
+ {
+  "commit": "d6122f88d5edb81ffd3ae82e5f35b924c2688a71",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "public/chorus-plugin/skills/chorus/SKILL.md",
+    439,
+    "> - **macOS (launchd):** <U+0060>launchctl setenv ANTHROPIC_API_KEY ...<U+0060> (before load), or add an <U+0060>EnvironmentVariables<U+0060> dict to <U+0060>~/"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev-local.sh",
+    40,
+    "if (echo > /dev/tcp/localhost/${PGLITE_PORT}) 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev-local.sh"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "public/chorus-plugin/skills/chorus/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/app/login/callback/page.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/chorus-hermes/chorus/chorus_hermes/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/cli-session-sync/agy.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "messages/en.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "openspec/changes/add-dsh-chorus-mcp-install/design.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/components/install-guide/AgentInstallGuide.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "public/test-install-codex.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/landing/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/chorus-dsh/skills/code-reviewer-chorus/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/backend-session-identity.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/cli-session-sync.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-npm.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/chorus/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "cli/daemon-service.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/client-args.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/openclaw-plugin/src/wake-error.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "chorus.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "cli/agy-spawner.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/components/ui/agent-avatar.tsx"
+   ]
+  ],
+  "cobertura": [
+   2993,
+   3989
+  ],
+  "fora": {
+   "testes": [
+    809,
+    [
+     "public/chorus-plugin/bin/tests/test-quick-dev-verification-contract.sh",
+     "plugins/chorus/hooks/tests/test-session-start.sh",
+     "public/chorus-plugin/bin/tests/test-resolver-drift.sh"
+    ]
+   ],
+   "documentação": [
+    121,
+    [
+     "packages/openclaw-plugin/skills/docs/SKILL.md",
+     "public/chorus-plugin/skills/docs/SKILL.md",
+     "packages/chorus-pi/skills/docs/SKILL.md"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "src/i18n/config.ts",
+     "src/i18n/request.ts",
+     "packages/landing/src/i18n/utils.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    58,
+    [
+     "public/agy-plugin/assets/logo.svg",
+     "public/sprites/char3-frame1.png",
+     "public/sprites/char3-frame2.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "packages/openclaw-plugin/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

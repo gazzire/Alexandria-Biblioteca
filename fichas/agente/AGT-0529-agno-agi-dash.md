@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agno-agi/dash
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2289
 - Cópias: 256
 - Atualizado em: 2026-12-21

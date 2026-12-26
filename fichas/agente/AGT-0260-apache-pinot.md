@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/apache/pinot
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 6189
 - Cópias: 1547
 - Atualizado em: 2026-12-21

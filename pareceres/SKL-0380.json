@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "dee645426f327fc73a2ec9002ff65c78fcff2dc2",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "config/source/skills/cloudbase-platform/references/protocols/sensitive-runtime-data-protection.md",
+    30,
+    "- Do **not** recommend or deploy <U+0060>httpbin<U+0060>, <U+0060>requestbin<U+0060>, <U+0060>webhook.site<U+0060>-style reflectors, or custom \"print all header"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "mcp/Dockerfile",
+    5,
+    "RUN npm config set registry https://mirrors.cloud.tencent.com/npm/ \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "config/source/skills/cloudbase-platform/references/protocols/sensitive-runtime-data-protection.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "config/source/skills/ops-inspector/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "mcp/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/src/tools/rag.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-zips.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/api-contract-review"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "dsh-plugin/scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp/src/utils/sql-risk.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "config/source/skills/postgresql-development-cloudbase/references/http-api.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/git-workflows/scripts/post-release-apikey-chain.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "config/source/tools/cloudbase-migration/scripts/bundle.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "config/source/skills/cloudbase-wechat-integration/references/native-qr-pay.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "config/source/tools/cloudbase-migration/scripts/run-local-supabase-probe.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/cloudbase-codex/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "config/source/guideline/cloudbase/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "npm-launcher/index.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/packages/framework/src/harnesses.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1547,
+   2742
+  ],
+  "fora": {
+   "testes": [
+    290,
+    [
+     "tests/fixtures/test-func/package.json",
+     "config/source/editor-config/claude/commands/no_spec.md",
+     "tests/fixtures/test-func/index.js"
+    ]
+   ],
+   "documentação": [
+    353,
+    [
+     "doc/components/images.d.ts",
+     "doc/en/components/images.d.ts",
+     "doc/components/prompts.json.d.ts"
+    ]
+   ],
+   "traduções": [
+    42,
+    [
+     "mcp/src/i18n/locales/modules/functionDeployProgress.ts",
+     "mcp/src/i18n/locales/modules/cloudrunConfig.ts",
+     "mcp/src/i18n/locales/types.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    439,
+    [
+     "connectors/cloudbase/skills/references/cloudbase-migration/scripts/cloudbase-migrate.mjs",
+     "plugin/cloudbase-codex/skills/cloudbase-migration/scripts/cloudbase-migrate.mjs",
+     "plugin/cloudbase/skills/cloudbase-migration/scripts/cloudbase-migrate.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    45,
+    [
+     "connectors/cloudbase-intl/icon.svg",
+     "connectors/cloudbase/icon.svg",
+     "scripts/cloudbase-logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "dsh-plugin/package-lock.json",
+     "platform-kit/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

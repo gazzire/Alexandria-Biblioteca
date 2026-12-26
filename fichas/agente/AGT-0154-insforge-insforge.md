@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/InsForge/InsForge
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 13401
 - Cópias: 1258
 - Atualizado em: 2026-12-23

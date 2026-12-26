@@ -1,0 +1,113 @@
+[
+ {
+  "commit": "ecf79f1f686d7773be1ef4104a243ef0d14b8432",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/cache-electron/cache.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/next-cache-components-adoption"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/chat/chatjs/plugins/mcp/database/encrypted-text.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/board/app/api/workspace/board/[...path]/route.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/electron-release.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/dev-service.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/board.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/ai-handoff.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/board/agent/lib/git/git-push.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/site/public/create/samples/launch-budget.xlsx"
+   ]
+  ],
+  "cobertura": [
+   2577,
+   3839
+  ],
+  "fora": {
+   "testes": [
+    676,
+    [
+     "apps/chat/tests/eve-fixture/package.json",
+     "apps/chat/tests/eve-fixture/agent/hooks/billing.ts",
+     "packages/cli/src/commands/create.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    90,
+    [
+     "apps/site/vendor/shadcn-create/hooks/use-mounted.ts",
+     "apps/site/vendor/shadcn-create/hooks/use-design-system.ts",
+     "apps/site/vendor/shadcn-create/hooks/use-shortcuts.ts"
+    ]
+   ],
+   "documentação": [
+    232,
+    [
+     "apps/docs/package.json",
+     "apps/docs/AGENTS.md",
+     "apps/docs/components.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "apps/chat/lib/db/eve-family-lock.ts",
+     "apps/board/lib/workspace/membership-lock.ts",
+     "apps/site/public/create/samples/launch-budget.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    255,
+    [
+     "apps/chat/logo.svg",
+     "apps/videos/public/brand/chatjs-logo.svg",
+     "packages/brand/assets/marks/chatjs-mark-dark.svg"
+    ]
+   ]
+  }
+ }
+]

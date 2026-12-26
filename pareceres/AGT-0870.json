@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "af052ff26479293bf791689682ff7286efbefc2b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "go/deploy/workaf-proto/answer.sh",
+    16,
+    "curl -fsS -H \"X-API-Key: $key\" -H 'Content-Type: application/json' -d @- $api/approval-response"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "swe_af/hitl/credentials_store.py",
+    89,
+    "<U+0060><U+0060>dict(os.environ)<U+0060><U+0060> so the subprocess still inherits everything the"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "swe_af/hitl/credentials_store.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "go/deploy/workaf-proto/answer.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "go/deploy/workaf-proto/swe-node.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "go/deploy/workaf-proto/swe-node.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/delegate-issue/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "swe_af/app.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/pyrust/scripts/validate_daemon_speedup.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/agent-comparison/evaluator/score.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "go/internal/orch/resolve.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "go/bin/furrow-dial-linux-amd64"
+   ]
+  ],
+  "cobertura": [
+   725,
+   1826
+  ],
+  "fora": {
+   "testes": [
+    333,
+    [
+     "examples/llm-rust-python-compiler-sonnet/tests/benchmarks/compare_bench.sh",
+     "examples/diagrams/test_examples/build_and_test.sh",
+     "examples/pyrust/tests/test_daemon_race_condition.sh"
+    ]
+   ],
+   "documentação": [
+    15,
+    [
+     "docs/SKILL.md",
+     "docs/CONTRIBUTING.md",
+     "examples/pyrust/docs/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "examples/agent-comparison/claude-code-haiku/coverage/lcov-report/sort-arrow-sprite.png",
+     "examples/agent-comparison/claude-code-sonnet/coverage/lcov-report/sort-arrow-sprite.png",
+     "examples/agent-comparison/codex/coverage/lcov-report/sort-arrow-sprite.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    709,
+    [
+     "examples/pyrust/.artifacts/logs/synthesizer_daemon-mode-benchmark_iter_cfab5ef3.jsonl",
+     "examples/pyrust/.artifacts/logs/synthesizer_daemon-mode-benchmark_iter_aa5d6cbe.jsonl",
+     "examples/pyrust/.artifacts/logs/synthesizer_daemon-mode-benchmark_iter_9886f71d.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "go/bin/furrow-linux-amd64",
+     "go/swe-planner",
+     "go/bin/swe-pro-linux-arm64"
+    ]
+   ]
+  }
+ }
+]

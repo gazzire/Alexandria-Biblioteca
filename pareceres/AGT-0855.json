@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "9f2070fce9ed19fbc9f0cfe120141743a2ce3a7c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/vs-item-onboarding/SKILL.md",
+    73,
+    "| PUT upload | <U+0060>curl -X PUT --data-binary @<path> \"<FileUrl>\"<U+0060> | Upload the local file to TOS (no auth header needed) |"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/vs-item-onboarding/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/app/platform-commands.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/core/cli-version-check.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install-skills.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-skills.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/vs-item-onboarding/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/core/credential-store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/volc-sign.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/package-binary.mjs"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/rampstackco/claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1207
 - Cópias: 171
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/e2b-dev/E2B
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 15340
 - Cópias: 1231
 - Atualizado em: 2026-12-23

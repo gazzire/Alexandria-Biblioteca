@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bruc3van/awesome-dsh-plugin-pro
-- Licença: 
+- Licença: MIT
 - Estrelas: 547
 - Cópias: 98
 - Atualizado em: 2026-12-23

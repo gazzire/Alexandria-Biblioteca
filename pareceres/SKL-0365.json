@@ -1,0 +1,128 @@
+[
+ {
+  "commit": "03f3339763254e747fed29aa88f1141cddab48a1",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "light-crawl/references/safety.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "light-analysis/evaluations/forward-test/observed/derived/results.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "light-crawl/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "light-diagram/evaluations/2026-11-06-upgrade-native/illustrator/fixture.ai"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "light-diagram/evaluations/2026-11-06-upgrade-native/illustrator/fixture.ai"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "light-chart/skills/light-chart/scripts/r_runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "light-chart/evals/test_v05.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "light-diagram/light-diagram-prompt/scripts/image_service.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "light-crawl/examples/site-packs/login-local/repro/login.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "light-chart/evals/test_acceptance.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "light-software-copyright/scripts/copyright_case.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "light-chart/skills/light-chart/references/library/scipilot/references/journal_specs.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "light-experiment/scripts/experiment.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "light-chart/skills/light-chart/assets/examples/visual-review/01-paired.npz"
+   ]
+  ],
+  "cobertura": [
+   1491,
+   2020
+  ],
+  "fora": {
+   "testes": [
+    117,
+    [
+     "light-crawl/benchmarks/fixtures/electron-demo/package.json",
+     "light-crawl/benchmarks/fixtures/__init__.py",
+     "light-crawl/benchmarks/fixtures/cloudflare_app/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "site/vendor/ScrollTrigger.min.js",
+     "site/vendor/gsap.min.js",
+     "site/vendor/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    72,
+    [
+     "light-software-copyright/evaluations/2026-11-07/exercise-black-headings/project/bad.csv",
+     "light-software-copyright/evaluations/2026-11-07/exercise/project/bad.csv",
+     "light-software-copyright/evaluations/2026-11-07/exercise-black-headings/project/sample.csv"
+    ]
+   ],
+   "documentação": [
+    67,
+    [
+     "docs/showcase/selection.json",
+     "docs/showcase/captions/10.md",
+     "docs/brand/workflow-v4.metadata.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    270,
+    [
+     "light-diagram/evaluations/2026-11-06-upgrade-native/powerpoint/verified-fixture.png",
+     "light-diagram/evaluations/2026-11-06-upgrade-native/illustrator/verified.svg",
+     "light-diagram/evaluations/2026-11-06-upgrade-native/illustrator/verified.png"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HBAI-Ltd/Toonflow-app
-- Licença: 
+- Licença: MIT
 - Estrelas: 25080
 - Cópias: 4592
 - Atualizado em: 2026-12-23

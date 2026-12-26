@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "fedfd4e299f0f0ad9ecd0d3106668f1c4d060576",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mas/release/payload/components/core/adapters/workbuddy/mac-installer/一人成阵安装预览.app/Contents/Resources/install_team.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bundles/bundle1/source/build_bundles.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bundles/bundle1/packages/Solo-to-Team-deepseek-bundle1/tools/team-16/source/web/adapters.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "bundles/bundle1/packages/Solo-to-Team-openmaus-bundle1/BUNDLE.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mas/release/build.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mas/release/archive_layout.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mas/release/payload/components/core/adapters/workbuddy/mac-installer/一人成阵安装预览.app/Contents/MacOS/TeamPreview"
+   ]
+  ],
+  "cobertura": [
+   571,
+   840
+  ],
+  "fora": {
+   "testes": [
+    107,
+    [
+     "bundles/bundle1/packages/Solo-to-Team-deepseek-bundle1/tools/team-16/tests/rule-references.test.mjs",
+     "bundles/bundle1/packages/Solo-to-Team-grok-bundle1/tools/team-16/tests/rule-references.test.mjs",
+     "bundles/bundle1/packages/Solo-to-Team-openmaus-bundle1/tools/team-16/tests/rule-references.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "mas/release/current/overlay/start-with-files/source/vendor/zip-store.js",
+     "mas/release/current/overlay/start-with-files/source/vendor/core.js",
+     "mas/release/current/overlay/start-with-files/source/vendor/adapters.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "mas/release/current/overlay/proof/pottery/inputs/register.csv",
+     "site/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/media/README.md",
+     "bundles/bundle1/packages/Solo-to-Team-deepseek-bundle1/docs/验证范围.md",
+     "bundles/bundle1/packages/Solo-to-Team-workbuddy-bundle1/docs/验证范围.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    118,
+    [
+     "mas/release/payload/artwork/proof-real-handoff-index-4.png",
+     "mas/release/payload/artwork/proof-real-handoff-index-2.png",
+     "bundles/bundle1/packages/Solo-to-Team-deepseek-bundle1/tools/team-16/source/assets/role-icons/seat-implementation-engineer.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10,
+    [
+     "bundles/bundle1/packages/Solo-to-Team-workbuddy-bundle1/tools/team-16/index.html",
+     "mas/release/current/overlay/team-16/index.html",
+     "bundles/bundle1/source/inputs.zip"
+    ]
+   ]
+  }
+ }
+]

@@ -1,10 +1,10 @@
 [
  {
   "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
-  "data": "2026-12-23",
+  "data": "2026-12-26",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 3,
+  "filtro": 4,
   "trechos": [
    [
     "Instala pacote direto de um endereço da internet",
@@ -145,6 +145,39 @@
   "cobertura": [
    2028,
    2780
-  ]
+  ],
+  "fora": {
+   "testes": [
+    371,
+    [
+     "tests/autoskill/conftest.py",
+     "tests/_meta/test_personal_paths.py",
+     "tests/_contract/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "skills/clinical-reports/assets/adverse_event_aggregate_input_template.csv",
+     "skills/peer-review/assets/citation_references_template.csv",
+     "skills/scientific-writing/assets/claim_evidence_template.csv"
+    ]
+   ],
+   "documentação": [
+    362,
+    [
+     "docs/skill-guides/pybamm.md",
+     "docs/skill-guides/anndata.md",
+     "docs/skill-guides/exa-search.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "skills/bids/references/bids_schema.json",
+     "skills/onekgpd/assets/kgpe.json"
+    ]
+   ]
+  }
  }
 ]

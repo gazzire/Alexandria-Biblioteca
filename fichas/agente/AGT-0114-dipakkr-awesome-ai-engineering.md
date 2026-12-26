@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dipakkr/awesome-ai-engineering
-- Licença: 
+- Licença: MIT
 - Estrelas: 22758
 - Cópias: 4919
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/WU-HAOTIAN34/2dimg2motion
-- Licença: 
+- Licença: MIT
 - Estrelas: 298
 - Cópias: 14
 - Atualizado em: 2026-12-22

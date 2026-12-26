@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/sweetcornna/mathodology
-- Licença: 
+- Licença: MIT
 - Estrelas: 363
 - Cópias: 18
 - Atualizado em: 2026-12-20

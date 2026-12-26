@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/docmd-io/docmd
-- Licença: 
+- Licença: MIT
 - Estrelas: 2600
 - Cópias: 156
 - Atualizado em: 2026-12-23

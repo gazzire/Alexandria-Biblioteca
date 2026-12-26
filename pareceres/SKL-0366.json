@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "ba0052855d72cfc4b4496ad3c39ca0767c2ab98b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "services/docs-site/package.json",
+    12,
+    "\"build:ade-archive\": \": \\\"${CTX_DOCS_CONTENT_ROOT:?Set CTX_DOCS_CONTENT_ROOT to the archive content root}\\\" && VITE_CTX_INSTALL_COMMAND='curl -fsSL https://ade."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "services/docs-site/package.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/ctx-task-launcher/src/windows.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/append-semantic-release-metadata.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/ctx-upgrade-engine/src/upgrade/install/marker.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "crates/ctx-upgrade-engine/src/upgrade/install/lock_marker_tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/ctx-history-cli/src/source_index/render/human.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/ctx-terminal/src/ui/components/layout.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/ctx-history-source-discovery/src/provider_sources/selectors/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/release/verify-runtime-signatures.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/append-semantic-release-metadata.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "services/telemetry-worker/scripts/candidate-staging-gate.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/ctx-upgrade-engine/src/upgrade/install/marker.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "crates/ctx-daemon-runtime/src/supervisor/platform/launchd_start_tests.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/release/released-source-continuity.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/real-harness-claude-mcp-e2e.sh"
+   ]
+  ],
+  "cobertura": [
+   2446,
+   4410
+  ],
+  "fora": {
+   "testes": [
+    1078,
+    [
+     "scripts/tests/fixtures/fake-cargo.sh",
+     "scripts/tests/fixtures/fake-build-governor.sh",
+     "scripts/tests/fixtures/fake-df.sh"
+    ]
+   ],
+   "documentação": [
+    49,
+    [
+     "crates/ctx-cli-presentation/src/docs/ui_tests.rs",
+     "docs/managed-companion.md",
+     "docs/privacy-storage.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    784,
+    [
+     "crates/ctx-history-cli/src/provider_sources.rs",
+     "crates/ctx-daemon-cli/src/daemon_service_ports/provider_refresh.rs",
+     "crates/ctx-agent-integrations/src/slash_commands/lifecycle/directory_fence.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    44,
+    [
+     "services/docs-site/public/logo/blank.svg",
+     "docs-content/provider-logos/pi.svg",
+     "services/docs-site/public/provider-logos/pi.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "sdks/typescript/package-lock.json",
+     "crates/ctx-attribution/testdata/schema-22/source.jsonl",
+     "services/install-site/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

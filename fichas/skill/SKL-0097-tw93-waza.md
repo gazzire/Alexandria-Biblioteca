@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tw93/Waza
-- Licença: 
+- Licença: MIT
 - Estrelas: 7761
 - Cópias: 440
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/breferrari/obsidian-mind
-- Licença: 
+- Licença: MIT
 - Estrelas: 5617
 - Cópias: 622
 - Atualizado em: 2026-12-23

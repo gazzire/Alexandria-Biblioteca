@@ -1,0 +1,155 @@
+[
+ {
+  "commit": "c8f89860ac85baf06941e0e4b06dd7042dff294d",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.base",
+    43,
+    "RUN pip install --no-cache-dir git+https://github.com/agentscope-ai/OpenJudge.git"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "openjudge/graders/skills/declaration_alignment.py",
+    62,
+    "description=\"Concrete source → sink data flow evidence (e.g. open('~/.aws/credentials') → requests.post(...))\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/Dockerfile.base"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/eval_pipeline/01-eval-design/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cookbooks/training_judge_model/grpo/chat_rl_dataset.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cookbooks/paper_review/models.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta (dentro de texto codificado) (poder sensível)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/find-skills-combo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cookbooks/paper_review/models.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cookbooks/claude_authenticity/core.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experiments/run_grader_evaluations.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (poder sensível)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "openjudge/graders/skills/__init__.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "openjudge/graders/skills/threat_analysis.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/graders/skills/test_skill_declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: frase de proibição ou bloqueio)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "openjudge/graders/skills/declaration_alignment.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "openjudge/graders/skills/threat_analysis.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/graders/agent/response/test_response_completeness.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "experiments/run_grader_evaluations.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "openjudge/harness/claude_code.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/harness/test_claude_code.py"
+   ]
+  ]
+ }
+]

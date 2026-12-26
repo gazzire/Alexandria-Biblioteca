@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/s2b-dev/smart-second-brain
-- Licença: 
+- Licença: MIT
 - Estrelas: 1369
 - Cópias: 125
 - Atualizado em: 2026-12-22

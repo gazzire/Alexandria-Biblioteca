@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/paperclipai/paperclip
-- Licença: 
+- Licença: MIT
 - Estrelas: 123837
 - Cópias: 20677
 - Atualizado em: 2026-12-23

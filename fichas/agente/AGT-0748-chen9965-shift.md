@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/chen9965/shift
-- Licença: 
+- Licença: MIT
 - Estrelas: 1409
 - Cópias: 200
 - Atualizado em: 2026-12-23

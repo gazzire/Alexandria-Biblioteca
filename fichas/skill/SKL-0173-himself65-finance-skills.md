@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/himself65/finance-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 3721
 - Cópias: 418
 - Atualizado em: 2026-12-23

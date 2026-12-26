@@ -1,0 +1,221 @@
+[
+ {
+  "commit": "d0af34a68472921bd7e1689a67d2e2a1702800aa",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    40,
+    "\"Bash(rm -rf *)\","
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/ccam-analytics/hooks/hooks.json",
+    9,
+    "\"command\": \"jq -r '{session_id: .session_id, stop_reason: .stop_reason, timestamp: now | todate}' | curl -s -X POST http://localhost:4820/api/hooks/event -H 'Co"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/ccam-analytics/hooks/hooks.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "openapi.yaml"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cli/commands/alerts.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README-VN.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "README-VN.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deployments/monitoring/coralogix/alerts.yaml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/lib/push.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/commands/sources.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "client/src/lib/types.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/commands/admin.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/ccam-analytics/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "wiki/i18n-content.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "cli/commands/meta.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "wiki/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "client/src/components/CodexConfigExplorer.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "client/src/components/RemoteSources.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "client/src/lib/api.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "cli/commands/monitor.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/backend-reviewer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "client/src/lib/api.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/assets/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   833,
+   1249
+  ],
+  "fora": {
+   "traduções": [
+    76,
+    [
+     "client/src/i18n/locales/zh/settings.json",
+     "client/src/i18n/locales/en/settings.json",
+     "client/src/i18n/locales/es/settings.json"
+    ]
+   ],
+   "testes": [
+    203,
+    [
+     "server/__tests__/helpers/force-builtin.cjs",
+     "server/__tests__/vscode-base-url.test.js",
+     "client/src/lib/__tests__/baseUrl.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    112,
+    [
+     "desktop/assets/tray-icon-Template.png",
+     "desktop/assets/tray-icon-Template@2x.png",
+     "vscode-extension/favicon-16x16.png"
+    ]
+   ],
+   "documentação": [
+    20,
+    [
+     "docs/superpowers/specs/2026-11-01-typescript-maintainer-documentation-design.md",
+     "docs/superpowers/plans/2026-03-16-remove-native-sqlite-dependency.md",
+     "docs/superpowers/specs/2026-05-22-fix-transcript-cache-leak-design.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "vscode-extension/package-lock.json",
+     "mcp/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

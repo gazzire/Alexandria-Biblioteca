@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oil-oil/oil-motion
-- Licença: 
+- Licença: MIT
 - Estrelas: 3404
 - Cópias: 252
 - Atualizado em: 2026-12-23

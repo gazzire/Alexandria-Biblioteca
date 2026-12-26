@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/HiveForensics-AI/knolo-core
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1361
 - Cópias: 384
 - Atualizado em: 2026-12-23

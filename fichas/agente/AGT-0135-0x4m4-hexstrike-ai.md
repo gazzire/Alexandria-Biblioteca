@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/0x4m4/hexstrike-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 16486
 - Cópias: 3365
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/gptme/gptme
-- Licença: 
+- Licença: MIT
 - Estrelas: 4513
 - Cópias: 527
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/erkamyaman/safe-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 1340
 - Cópias: 186
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cognizant-ai-lab/neuro-san-studio
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1228
 - Cópias: 344
 - Atualizado em: 2026-12-23

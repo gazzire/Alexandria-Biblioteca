@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ciembor/agent-rules-books
-- Licença: 
+- Licença: MIT
 - Estrelas: 3557
 - Cópias: 621
 - Atualizado em: 2026-12-23

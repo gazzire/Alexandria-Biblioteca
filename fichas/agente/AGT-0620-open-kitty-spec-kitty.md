@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/open-kitty/spec-kitty
-- Licença: 
+- Licença: MIT
 - Estrelas: 1795
 - Cópias: 213
 - Atualizado em: 2026-12-22

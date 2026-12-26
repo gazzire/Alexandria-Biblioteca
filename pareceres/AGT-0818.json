@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "66333730bdd934694caa99bc3c42fa0796438bf7",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "playground/studio/server/config.py",
+    256,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "playground/studio/server/config.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "npm/agenui-studio/bin/start.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "npm/agenui-studio/bin/start.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/stability/fixtures/stability_fixtures/extreme_components/unicode_emoji.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release-android.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/cpp/stream/integration/stream_special_chars_integration_test.cpp"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "playground/studio/web/src/api/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/agenui-studio/bin/start.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-android.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-harmony.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/run_tests.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "platforms/android/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

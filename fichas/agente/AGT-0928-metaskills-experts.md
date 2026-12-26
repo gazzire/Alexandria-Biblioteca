@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/metaskills/experts
-- Licença: 
+- Licença: MIT
 - Estrelas: 1062
 - Cópias: 61
 - Atualizado em: 2026-12-21

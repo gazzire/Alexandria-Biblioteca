@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "52654341ed1a48c235562f61a8d17982bf2bc175",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/tests/unit/auth/serviceAccount.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/tests/unit/auth/accountValidation.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/http-with-curl.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/handlers/core/BatchRequestHandler.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/account-manager.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/tests/unit/auth/multi-account.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/calendar-feature-implementer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/tests/integration/claude-mcp-integration.test.ts"
+   ]
+  ]
+ }
+]

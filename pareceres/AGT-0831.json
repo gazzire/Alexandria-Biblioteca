@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/lightmem/factory/pre_compressor/llmlingua_2.py",
+    18,
+    "\"Or for the latest version: pip install git+https://github.com/microsoft/LLMLingua.git\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/lightmem/factory/pre_compressor/llmlingua_2.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/lightmem/memory_toolkits/memories/layers/baselines/mem0/configs/base.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "experiments/locomo/add_locomo.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "experiments/egolife/scripts/1_setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tutorial-notebooks/longmemeval_single.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "experiments/longmemeval/run_lightmem_qwen.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/em2mem/embedding/VLM2Vec/src/model/baseline_backbone/gme/gme_inference.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/lightmem/memory_toolkits/memories/layers/baselines/mem0/client/main.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/em2mem/embedding/VLM2Vec/src/data/utils/vision_utils.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/lightmem/memory_toolkits/memories/layers/baselines/mem0/memory/storage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/em2mem/embedding/VLM2Vec/experiments/public/data/download_data.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/lightmem/factory/memory_manager/openai.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/lightmem/memory_toolkits/memories/layers/baselines/mem0/memory/setup.py"
+   ]
+  ]
+ }
+]

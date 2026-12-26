@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/guanyang/open-agent-hub
-- Licença: 
+- Licença: MIT
 - Estrelas: 1019
 - Cópias: 166
 - Atualizado em: 2026-12-19

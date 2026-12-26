@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/netease-youdao/LobsterAI
-- Licença: 
+- Licença: MIT
 - Estrelas: 6828
 - Cópias: 1079
 - Atualizado em: 2026-12-23

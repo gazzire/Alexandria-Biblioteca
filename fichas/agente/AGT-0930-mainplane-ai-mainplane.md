@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mainplane-ai/mainplane
-- Licença: 
+- Licença: MIT
 - Estrelas: 1061
 - Cópias: 68
 - Atualizado em: 2026-12-23

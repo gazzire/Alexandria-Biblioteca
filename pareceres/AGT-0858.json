@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "3bcb2f9891308fcaa305e2b64027bd0a7dc8251e",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/hooks/lib/__tests__/project-detector.test.cjs",
+    315,
+    "expect(isValidPythonPath('/usr/bin/python; rm -rf /')).toBe(false);"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    ".claude/hooks/lib/usage-limits-cache.cjs",
+    120,
+    "const raw = execSyncImpl('security find-generic-password -s \"Claude Code-credentials\" -w', {"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/vc-setup/SKILL.md",
+    55,
+    "curl -fsSL https://raw.githubusercontent.com/withkynam/vibecode-pro-max-kit/main/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/hooks/lib/__tests__/project-detector.test.cjs"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/vc-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/hooks/lib/privacy-checker.cjs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    ".claude/hooks/lib/usage-limits-cache.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/hooks/lib/__tests__/statusline-integration.test.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/hooks/lib/__tests__/context-builder.test.cjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/vc-web-testing/references/vulnerability-payloads.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/vc-feasibility-test/scripts/fixtures/validate-feasibility-verdict/pass.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/lib/__tests__/project-detector.test.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/vc-risk-evidence-pack/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/agents/vc-code-simplifier.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/agents/vc-execute-agent.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/hooks/lib/privacy-checker.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/hooks/lib/scout-checker.cjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/vc-code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/skills/vc-security/references/vulnerability-patterns.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/agents/vc-git-manager.md"
+   ]
+  ]
+ }
+]

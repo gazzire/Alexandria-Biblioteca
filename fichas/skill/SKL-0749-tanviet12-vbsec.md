@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/tanviet12/vbsec
-- Licença: 
+- Licença: MIT
 - Estrelas: 385
 - Cópias: 137
 - Atualizado em: 2026-12-21

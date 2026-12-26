@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ApodexAI/FrontierAgent
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5081
 - Cópias: 350
 - Atualizado em: 2026-12-22

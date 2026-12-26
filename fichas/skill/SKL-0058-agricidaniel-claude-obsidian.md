@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AgriciDaniel/claude-obsidian
-- Licença: 
+- Licença: MIT
 - Estrelas: 17292
 - Cópias: 1683
 - Atualizado em: 2026-12-23

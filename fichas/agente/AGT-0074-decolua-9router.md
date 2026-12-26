@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/decolua/9router
-- Licença: 
+- Licença: MIT
 - Estrelas: 33630
 - Cópias: 6555
 - Atualizado em: 2026-12-23

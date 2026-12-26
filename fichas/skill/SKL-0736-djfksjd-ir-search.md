@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/djfksjd/ir-search
-- Licença: 
+- Licença: MIT
 - Estrelas: 394
 - Cópias: 89
 - Atualizado em: 2026-12-21

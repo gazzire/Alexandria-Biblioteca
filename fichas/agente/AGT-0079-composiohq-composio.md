@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ComposioHQ/composio
-- Licença: 
+- Licença: MIT
 - Estrelas: 31725
 - Cópias: 5058
 - Atualizado em: 2026-12-23

@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "04d761373ab407a0a2150b6904ba8199cc40d777",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".github/skills/speckit-bug-assess/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/postProvision.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/infra/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "util/release-validation/install-tools.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "config/deployment/ai_gateway_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "config/continuity/tests/test_setup.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".specify/scripts/powershell/markdown_sections.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "config/deployment/mcp.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/issue-triage-label.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".specify/memory/constitution.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/skills/speckit-analyze/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/prepare_release.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "config/aifoundry/setup.py"
+   ]
+  ]
+ }
+]

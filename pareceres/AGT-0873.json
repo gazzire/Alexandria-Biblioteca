@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "a298182df3698557b2a5d9b40ed4a80a333ef2f2",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "package.json",
+    1003,
+    "\"markdownDescription\": \"**Standalone execution for the Mysti agent (Plan 19).** When <U+0060>on<U+0060>, the <U+0060>@mysti<U+0060> coordinator gets its OWN gat"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "package.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/providers/ChatViewProvider.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/validation/check-pb03-gemini-preflight-v2.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/prepare-vscode-fixture.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/providers/ChatViewProvider.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/managers/SafetyClassifier.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/validation/check-pb02-auxiliary-harness.cjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/services/desk/DeskContract.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/validation/clipboard-recovery-marker.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "resources/agents/core/personas/fullstack.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "media/chat/desk.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/docs-reference.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/providers/ChatViewProvider.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/managers/SafetyClassifier.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "src/services/CapabilityManifest.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "media/chat/chat.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/services/CliUpdateService.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/validation/check-pb02-auxiliary-harness.cjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/managers/VisualTestManager.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/canvas/CanvasWorkspace.ts"
+   ]
+  ],
+  "cobertura": [
+   927,
+   1987
+  ],
+  "fora": {
+   "documentação": [
+    142,
+    [
+     "docs/reference/settings.json",
+     "src/canvas/doc/DocNode.ts",
+     "src/canvas/doc/DocEmitter.ts"
+    ]
+   ],
+   "testes": [
+    794,
+    [
+     "tests/setup.ts",
+     "tests/integration/mystiPromptBudgetSource.test.ts",
+     "tests/integration/suggestionPreference.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    73,
+    [
+     "resources/mermaid.min.js",
+     "plans/45-manage-plugins-phase1.md",
+     "plans/31-settings-hub-tab.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    49,
+    [
+     "resources/icons/ollama_color.png",
+     "resources/icons/minimax.svg",
+     "resources/icons/openclaw.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

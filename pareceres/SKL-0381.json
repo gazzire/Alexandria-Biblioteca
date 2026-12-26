@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "387fe831125d0f6313bd5ab2b98d42c81146ed7a",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/phone_privacy.py",
+    66,
+    "exec(compile(self._code, module.__file__, 'exec'), module.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/phone_privacy.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/control_agent.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/update_check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_publish_skill_oss.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/cards.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/phone_privacy.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_environment.py"
+   ]
+  ]
+ }
+]

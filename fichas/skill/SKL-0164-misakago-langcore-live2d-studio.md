@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Misakago/langcore-live2d-studio
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 3953
 - Cópias: 452
 - Atualizado em: 2026-12-23

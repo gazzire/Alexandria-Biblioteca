@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/walkinglabs/awesome-harness-engineering
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 4928
 - Cópias: 603
 - Atualizado em: 2026-12-23

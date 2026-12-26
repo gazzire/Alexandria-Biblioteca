@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/TaskWeaver
-- Licença: 
+- Licença: MIT
 - Estrelas: 6151
 - Cópias: 779
 - Atualizado em: 2026-12-14

@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "efa533947e9b1d6240b9ffd26e429b6ba10980e4",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "app/lib/src/stream/ios/ios_sim_session.dart"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/macos/Runner/SimStream.swift"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/lib/src/update/app_installer.dart"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "app/lib/src/maestro/maestro_runner.dart"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "app/packaging/linux/install.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/simutil_apple/test/services/ios_device_service_test.dart"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/lib/src/stream/ios/ios_sim_session.dart"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-app.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/assets/scrcpy-server"
+   ]
+  ]
+ }
+]

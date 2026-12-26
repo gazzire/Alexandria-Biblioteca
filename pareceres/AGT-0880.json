@@ -1,0 +1,264 @@
+[
+ {
+  "commit": "e025647389ebaaba5cbc0117d2c0a4cc7fc41720",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    89,
+    "| **[Claude Code Permission Modes (snapshot)](./docs-internal/claude_code_permission_modes_reference.md)** | Verbatim [code.claude.com/docs/en/permission-modes]"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "CLAUDE.md",
+    815,
+    "**Package manager and JavaScript runtime: bun** (pinned via <U+0060>packageManager<U+0060> in the root package.json; <U+0060>engines<U+0060> is <U+0060>{\"bun\": "
+   ],
+   [
+    "Envio de dado para fora",
+    "server/core/paths.py",
+    13,
+    "ngrok's <U+0060><U+0060>~/.ngrok2/<U+0060><U+0060>, and claude code's own <U+0060><U+0060>~/.claude/<U+0060><U+0060>."
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "server/nodes/browser/_scripts.py",
+    526,
+    "exec(compile(a[\"code\"], \"<run_python>\", \"exec\"), namespace)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "server/services/temporal/pi_activities.py",
+    197,
+    "env = pi_host_environment(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "server/services/temporal/pi_activities.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "server/core/paths.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/skills/android_agent/android-phone-skill/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "server/nodes/browser/_scripts.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/commands/deploy/_state.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/commands/clean.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs-internal/claude_code_permission_modes_reference.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/terraform/aws/startup.sh.tftpl"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "server/services/settings/profile.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "server/services/credentials/provision.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/nodes/browser/_pin.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/src/components/browser/BrowserTasks.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    ".env"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/runner-retry.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/terraform/aws/startup.sh.tftpl"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "client/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/services/cli_agent/providers/openai_codex.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "client/src/components/credentials/types.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/services/browser_agent_recipe.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/predeploy.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "server/services/cli_agent/types.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/nodes/agent/claude_code_agent/_provider.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs-internal/design-system/.thumbnail"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ],
+  "cobertura": [
+   2365,
+   3618
+  ],
+  "fora": {
+   "testes": [
+    975,
+    [
+     "cli/tests/__init__.py",
+     "server/tests/__init__.py",
+     "server/tests/credentials/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    135,
+    [
+     "server/nodes/whatsapp/icon_whatsappSend.svg",
+     "server/nodes/whatsapp_business/icon_whatsappBusinessSend.svg",
+     "server/nodes/chat/chat_history/icon.svg"
+    ]
+   ],
+   "documentação": [
+    114,
+    [
+     "docs/diagrams/architecture/validation.json",
+     "docs/diagrams/architecture/local-integration.json",
+     "docs/diagrams/architecture/02-local-runtime.edit-01.prompt.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "client/src/features/chat/__fixtures__/reply-insights.patches.jsonl",
+     "client/src/features/chat/__fixtures__/reminders.patches.jsonl",
+     "client/src/features/chat/__fixtures__/saturday-booking.patches.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    21,
+    [
+     "docs-internal/chat_protocol.md",
+     "docs-internal/plugin_system.md",
+     "docs-internal/research/dynamic-workflow/analysis/05-code-execution-and-sandboxes.md"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/ThinkInAIXYZ/deepchat
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 6459
 - Cópias: 858
 - Atualizado em: 2026-12-23

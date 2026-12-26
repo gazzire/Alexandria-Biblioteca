@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/keli-wen/agy-staff
-- Licença: 
+- Licença: MIT
 - Estrelas: 983
 - Cópias: 69
 - Atualizado em: 2026-12-22

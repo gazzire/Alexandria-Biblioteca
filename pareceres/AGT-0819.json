@@ -1,0 +1,148 @@
+[
+ {
+  "commit": "a409135b724f989319e488ede824be57f026922c",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "dc3-web/Dockerfile",
+    42,
+    "|| npm install -g pnpm@12.6.0 --registry=https://registry.npmmirror.com"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "dc3-web/Dockerfile",
+    42,
+    "|| npm install -g pnpm@12.6.0 --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "dc3-web/Dockerfile"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "dc3-cli/src/commands/auth.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "dc3-web/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dc3-web/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mvnw.cmd"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "dc3/dependencies/nginx/certs/ssl-certs.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "dc3-common/dc3-common-mqtt/src/main/resources/certs/client.key"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dc3-cli/src/core/credential-encrypted.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dc3-cli/src/commands/chat.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/brand/gen-banners.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "dc3-common/dc3-common-agentic/src/main/java/io/github/pnoker/common/agentic/service/impl/ModelProviderServiceImpl.java"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dc3-mq/dc3-mq-tck/pom.xml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "dc3-cli/README.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "dc3-web/package.json"
+   ]
+  ],
+  "cobertura": [
+   2829,
+   3578
+  ],
+  "fora": {
+   "testes": [
+    653,
+    [
+     "dc3-cli/test/fixtures/register-ts-resolve.mjs",
+     "dc3-cli/test/fixtures/ts-resolve-hooks.mjs",
+     "dc3-cli/test/fixtures/cli-child.mjs"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "dc3-web/src/config/i18n/index.ts",
+     "dc3-web/src/config/i18n/locales/zh.ts",
+     "dc3-web/src/config/i18n/locales/en.ts"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "dc3/doc/TITLE.md",
+     "dc3/doc/RELEASE-FOOTER.md",
+     "dc3/doc/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    81,
+    [
+     "dc3-web/public/images/common/llm.svg",
+     "dc3-common/dc3-common-web/src/main/resources/static/favicon.ico",
+     "dc3-web/public/favicon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "dc3-cli/pnpm-lock.yaml",
+     "dc3-web/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "dc3-center/dc3-center-single/src/main/resources/META-INF/native-image/io.github.pnoker/dc3-center-single-agent/reachability-metadata.json",
+     "dc3-common/dc3-common-auth/src/main/resources/openapi/openapi-auth.json",
+     "dc3-common/dc3-common-auth/src/main/resources/openapi/openapi-data.json"
+    ]
+   ]
+  }
+ }
+]

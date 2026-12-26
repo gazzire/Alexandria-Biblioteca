@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pguso/ai-agents-from-scratch
-- Licença: 
+- Licença: MIT
 - Estrelas: 4942
 - Cópias: 715
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Zfinix/eleven
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1095
 - Cópias: 163
 - Atualizado em: 2026-12-22

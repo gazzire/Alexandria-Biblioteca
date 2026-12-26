@@ -1,0 +1,130 @@
+[
+ {
+  "commit": "c015c84529021a5728b2f96ef578cfdf9bf741ad",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "useful-stuff/agent-settings/settings.json",
+    15,
+    "\"defaultMode\": \"bypassPermissions\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "useful-stuff/hooks/block-secrets-exposure/hook.json",
+    19,
+    "\"if\": \"Bash(*security find-generic-password*)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "useful-stuff/hooks/block-secrets-exposure/hook.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/fabric-cli/skills/fabric-cli/references/commands.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "useful-stuff/agent-settings/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/fabric-admin/skills/audit-tenant-settings/scripts/audit-tenant-settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/sync-te-cli-skill.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "useful-stuff/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/pbip/skills/pbir-format/examples/visuals/formatted/pivotTable-bullet-kpi.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/fabric-cli/skills/fabric-cli/references/service-principals.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/fabric-cli/skills/fabric-cli/scripts/get_semantic_model_ai_metadata.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/fabric-cli/skills/fabric-cli/scripts/search_across_workspaces.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/databricks-cli/scripts/check-open.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/fabric-admin/skills/audit-tenant-settings/references/tenant-settings-metadata.yaml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/custom-visuals/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    "plugins/paginated-reports/.github/plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/goblin-mode/skills/help-me-get-started/references/reports-and-visuals.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/goblin-mode/skills/help-me-get-started/references/fabric.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/fabric-cli/commands/migrating-fabric-trial-capacities.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
+   ]
+  ]
+ }
+]

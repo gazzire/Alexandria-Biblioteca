@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Mininglamp-OSS/octo-server
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1125
 - Cópias: 177
 - Atualizado em: 2026-12-19

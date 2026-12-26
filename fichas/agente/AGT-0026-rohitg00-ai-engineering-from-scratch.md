@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rohitg00/ai-engineering-from-scratch
-- Licença: 
+- Licença: MIT
 - Estrelas: 83950
 - Cópias: 15176
 - Atualizado em: 2026-12-23

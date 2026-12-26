@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/AustinZ21/cinematic-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 437
 - Cópias: 61
 - Atualizado em: 2026-12-23

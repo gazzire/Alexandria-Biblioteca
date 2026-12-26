@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "54f04ab1ade20b4adc4955cffea0833788307596",
+  "data": "2026-12-26",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "eng/common/pipelines/templates/steps/mashup-doc-index.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "eng/common/scripts/Cosmos-Emulator.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "eng/common/scripts/Helpers/git-helpers.tests.ps1"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eng/common/pipelines/templates/steps/sparse-checkout.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".vscode/cspell.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "eng/common/TestResources/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "eng/common/TestResources/setup-environments.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "eng/common/testproxy/dotnet-devcert.pfx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "eng/npm/wrapper/package.json"
+   ]
+  ]
+ }
+]

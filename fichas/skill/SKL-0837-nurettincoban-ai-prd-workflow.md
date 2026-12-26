@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/nurettincoban/ai-prd-workflow
-- Licença: 
+- Licença: MIT
 - Estrelas: 321
 - Cópias: 35
 - Atualizado em: 2026-12-21

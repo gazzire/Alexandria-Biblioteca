@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/spree/spree
-- Licença: 
+- Licença: BSD-3-Clause
 - Estrelas: 15902
 - Cópias: 5334
 - Atualizado em: 2026-12-23

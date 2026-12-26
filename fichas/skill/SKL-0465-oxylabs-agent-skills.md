@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/oxylabs/agent-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 866
 - Cópias: 2
 - Atualizado em: 2026-12-20

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/bam-bam-2/solo-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 450
 - Cópias: 102
 - Atualizado em: 2026-12-22

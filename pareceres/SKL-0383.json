@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "3ee171adbe5ce02086fec9fde0b437a30958f34f",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/ec2/SKILL.md",
+    181,
+    "systemctl enable nginx"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/ec2/instance-management.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/ec2/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/ec2/instance-management.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/api-gateway/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/cognito/auth-flows.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/generate-update-issues.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/ec2/instance-management.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/ec2/SKILL.md"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentlas-ai/Agentlas-OS
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1420
 - Cópias: 109
 - Atualizado em: 2026-12-21

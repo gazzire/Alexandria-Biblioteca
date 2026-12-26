@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/vxcontrol/pentagi
-- Licença: 
+- Licença: MIT
 - Estrelas: 36767
 - Cópias: 6092
 - Atualizado em: 2026-12-23

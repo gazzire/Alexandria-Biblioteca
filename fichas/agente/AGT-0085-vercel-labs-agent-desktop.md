@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/vercel-labs/agent-desktop
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 29460
 - Cópias: 2213
 - Atualizado em: 2026-12-23

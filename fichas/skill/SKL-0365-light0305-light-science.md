@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/Light0305/Light-Science
-- Licença: 
+- Licença: MIT
 - Estrelas: 1227
 - Cópias: 118
 - Atualizado em: 2026-12-22

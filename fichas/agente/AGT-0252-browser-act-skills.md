@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/browser-act/skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6477
 - Cópias: 363
 - Atualizado em: 2026-12-23

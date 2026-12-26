@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/bladejava/blade
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5868
 - Cópias: 1149
 - Atualizado em: 2026-12-21

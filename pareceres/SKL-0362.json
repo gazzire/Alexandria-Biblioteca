@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "5935e97d93982044a290bad491e56d3f413a879b",
+  "data": "2026-12-26",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/visual/Dockerfile",
+    18,
+    "RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/visual/Dockerfile",
+    18,
+    "RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/visual/Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/visual/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/reverse_image.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/collection_packages.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "legacy/streamlit-v1/stpages/Mememeow.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_visual.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/e2e/app.spec.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/reverse_image.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/gif_compression.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "executor/sqlite_telemetry.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/research-meme-context/references/local-tooling.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/openspec-apply-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "runtime_telemetry.py"
+   ]
+  ]
+ }
+]
