@@ -3,7 +3,7 @@
 - CODEX: SKL-1044
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-26
 - Origem: robô (tema claude-skills)
 - Link: https://github.com/rrezartprebreza/spring-boot-skills
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-24
 
 ## O que faz
+
+Classe de produção Claude Code e Codex para desenvolvedores da Spring Boot
+
+## Descrição original
 
 Production-grade Claude Code and Codex skills for Spring Boot developers
