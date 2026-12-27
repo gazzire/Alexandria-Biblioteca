@@ -3,7 +3,7 @@
 - CODEX: MCP-1144
 - Categoria: MCP
 - Status: SÓ CATÁLOGO
-- Etiquetas: mcp, tradução pendente
+- Etiquetas: mcp, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (lista awesome)
 - Link: https://github.com/scarletkc/vexor
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-10-31
 
 ## O que faz
+
+Um motor de busca semântica por arquivos e código.
+
+## Descrição original
 
 A semantic search engine for files and code.

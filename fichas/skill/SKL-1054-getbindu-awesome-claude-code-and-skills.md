@@ -3,7 +3,7 @@
 - CODEX: SKL-1054
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, tradução pendente
+- Etiquetas: skill, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (tema claude-skills)
 - Link: https://github.com/GetBindu/awesome-claude-code-and-skills
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-26
 
 ## O que faz
+
+Uma coleção de Claude Skills.
+
+## Descrição original
 
 A collection of Claude Skills
