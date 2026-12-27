@@ -326,12 +326,15 @@ def principal():
         return {campo(t, "Link").lower() for t in porteiro.fichas()}
 
     # cada fonte por si: se uma falhar, as outras continuam
-    for fonte, buscar in (("empresas", oficiais), ("em alta", lambda: em_alta(conhecidos())),
-                          ("listas", lambda: das_listas(conhecidos())), ("mais estrelas", novidades)):
-        try:
-            print("%s: %d fichas novas" % (fonte, buscar()))
-        except OSError as e:
-            print("Busca (%s) falhou: %s" % (fonte, e))
+    if os.environ.get("PAUSAR_ENTRADA"):
+        print("entrada pausada (PAUSAR_ENTRADA): catálogo não cresce, só examina o que já tem")
+    else:
+        for fonte, buscar in (("empresas", oficiais), ("em alta", lambda: em_alta(conhecidos())),
+                              ("listas", lambda: das_listas(conhecidos())), ("mais estrelas", novidades)):
+            try:
+                print("%s: %d fichas novas" % (fonte, buscar()))
+            except OSError as e:
+                print("Busca (%s) falhou: %s" % (fonte, e))
     try:
         print("licenças: %d preenchidas" % preencher_licencas())
     except OSError as e:

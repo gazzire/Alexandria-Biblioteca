@@ -24,6 +24,7 @@ jobs:
           REVISOR_MODELO: ${{ vars.REVISOR_MODELO }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
+          PAUSAR_ENTRADA: "sim"  # 2026-12-27 a 2027-01-03: foca em examinar o que já tem, catálogo não cresce
         run: python3 -u robo.py
       - name: Conferir e gravar
         if: ${{ !cancelled() }}  # grava o que já foi examinado, mesmo se o passo anterior falhar
