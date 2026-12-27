@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/useagenthq/useagent
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1021
 - Cópias: 97
 - Atualizado em: 2026-12-23

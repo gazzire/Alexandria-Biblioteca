@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "d55c5290d0876ea758fcf5f5af983105ad67e30b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/isaac-sim/SKILL.md",
+    130,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/isaac-sim/references/install-and-setup.md",
+    24,
+    "| pip Isaac Sim in your env | Editable checkout plus full Isaac Sim | <U+0060>uv pip install \"isaacsim[all,extscache]==6.2.0.0\" --extra-index-url https://pypi.n"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/isaac-sim/references/install-and-setup.md",
+    24,
+    "| pip Isaac Sim in your env | Editable checkout plus full Isaac Sim | <U+0060>uv pip install \"isaacsim[all,extscache]==6.2.0.0\" --extra-index-url https://pypi.n"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/robotics-security/SKILL.md",
+    329,
+    "sudo apt install fail2ban -y && sudo systemctl enable --now fail2ban"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/robotics-security/SKILL.md",
+    464,
+    "RUN rm -f /bin/sh /bin/bash /bin/dash && apt-get purge -y --auto-remove apt"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/robotics-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/isaac-sim/SKILL.md"
+   ],
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "skills/robotics-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/robotics-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/isaac-sim/references/install-and-setup.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/isaac-sim/references/install-and-setup.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "harness/rah/improve.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "harness/tests/test_agent_cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "harness/rah/live/camera.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/robot-bringup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "harness/rah/bench.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/robotics-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/ros1/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/robotics-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "harness/rah/bench.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "evals/with-skills/demo_recorder/setup.py"
+   ]
+  ]
+ }
+]

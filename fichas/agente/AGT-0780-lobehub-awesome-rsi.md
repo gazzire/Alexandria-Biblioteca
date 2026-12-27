@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/lobehub/awesome-rsi
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 1339
 - Cópias: 117
 - Atualizado em: 2026-12-23

@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "ad4a40c660ed8d423b7558509d1593c548213547",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "internal/config/config.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.en.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/server/runtime_logic_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/secrets/store.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "internal/security/commands_test.go"
+   ]
+  ]
+ }
+]

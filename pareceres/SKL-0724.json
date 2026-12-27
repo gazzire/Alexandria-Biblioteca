@@ -1,0 +1,323 @@
+[
+ {
+  "commit": "ce9c22279828161464650122cd1e0d1954e64fa6",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/vendor-check.py",
+    94,
+    "ENV = dict(os.environ,"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/agent-lightning/SKILL.md",
+    21,
+    "pip install --upgrade --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --pre agentlightning"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/agent-lightning/SKILL.md",
+    21,
+    "pip install --upgrade --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --pre agentlightning"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/doc-sync/SKILL.md",
+    28,
+    "| launchd agent | <U+0060>~/Library/LaunchAgents/com.claude.project-sync.<name>.plist<U+0060> | Background scheduler (every 2 hours) |"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "systems/reverse-skill/skills/apk-reverse/SKILL.md",
+    220,
+    "- Magisk/脚本格机特征与远程 curl|sh(AR/AS)→ 特征与 URL 入证,**不执行**破坏命令"
+   ],
+   [
+    "Envio de dado para fora",
+    "systems/reverse-skill/skills/malware-analysis/references/sandbox-orchestration.md",
+    27,
+    "curl -F \"file=@sample.exe\" http://localhost:8000/apiv2/tasks/create/file/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "systems/reverse-skill/skills/apk-reverse/SKILL.md"
+   ],
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "systems/reverse-skill/skills/llm-security/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/vendor-check.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "systems/reverse-skill/skills/malware-analysis/references/sandbox-orchestration.md"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "systems/hyperframes/skills/embedded-captions/scripts/make-theme.cjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/vendor-check.py"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/doc-sync/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/agent-lightning/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agents/PROMPT-DEFENSE.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/agent-lightning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/vscode/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "adapters/aider/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "adapters/vscode/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "systems/reverse-skill/skills/firmware-pentest/references/extraction-methodology.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "systems/hyperframes/skills/media-use/scripts/lib/probe.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills/team-gate/scripts/fixtures/gate_state/artifact-path-symlink/repo/EVIDENCE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "systems/reverse-skill/skills/pentest-tools/references/pentest-ai-agents-matrix.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "bin/coco-bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/coco-diagram/scripts/drawio_extract.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "systems/reverse-skill/skills/api-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/persona-batch-check.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/build-delivery-index.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/skills/improve.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/coco-diagram/scripts/drawio_extract.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/agent-lightning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/coco.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/PROMPT-DEFENSE.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "commands/eng/local-llm.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "adapters/hermes/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/design-taste-frontend/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "adapters/amazon-q/manifest.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "adapters/amazon-q/install.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/openai-agents/rules/openai-agents.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "systems/brain/skills/brain/scripts/brain/brain_cli.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/openai-agents/templates/text-agents/agent-guardrails-input.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "systems/gsd/runtime/bin/lib/security.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/ui-ux-pro-max/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/chaos-engineer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/skills/score.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "commands/team/arch.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "skills/coco-ship/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/coco-ads/assets/sfx/casino/card-place-1.ogg"
+   ]
+  ],
+  "cobertura": [
+   3141,
+   4676
+  ],
+  "fora": {
+   "testes": [
+    447,
+    [
+     "tests/check-suggest-skills.sh",
+     "tests/check-agents-descriptions.sh",
+     "tests/fixtures/skillspector/waiver_a/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    48,
+    [
+     "docs/readme/shoot.mjs",
+     "docs/readme/render-hero.mjs",
+     "docs/delivered-counts.json"
+    ]
+   ],
+   "código de terceiros": [
+    34,
+    [
+     "assets/vendor/gsap/ScrollTrigger.min.js",
+     "systems/hyperframes/skills/talking-head-recut/assets/vendor/gsap.min.js",
+     "assets/vendor/gsap/gsap.min.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    19,
+    [
+     "Cargo.lock",
+     "evals/skills/_selftest/items.jsonl",
+     "evals/skills/api-design-principles/items.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    210,
+    [
+     "assets/favicon-16x16.png",
+     "assets/graphics-system/exports/favicons/favicon-16x16.png",
+     "assets/logo-light.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    775,
+    [
+     "systems/hyperframes/skills/hyperframes-cli/references/lint-validate-inspect.md",
+     "systems/superintelligence/engineering/research/alex-stamos/notes.md",
+     "systems/superintelligence/product-design/research/erika-hall/notes.md"
+    ]
+   ]
+  }
+ }
+]

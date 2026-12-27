@@ -1,0 +1,158 @@
+[
+ {
+  "commit": "cbdd404b610771bfa7a5f6bfa000b0c5355ba333",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "harness-skills/ic-writer/SKILL.md",
+    17,
+    "4. **长文本一律走文件,不要内联进命令行**。Windows 上 <U+0060>cmd.exe<U+0060> 的 <U+0060>%*<U+0060> 会把裸换行当成命令结束,静默截断你传的小说。用 Node 读文件拼 JSON,或 <U+0060>curl --data-binary @body.json<U"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "skills/short-drama-director/scripts/check_package.py",
+    437,
+    "compile(_src_sw, _p_sw, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "harness-skills/ic-writer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "skills/short-drama-director/scripts/check_package.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/agent/external/detect.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "lib/agent/agent-loop.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "lib/agent/agent-loop.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "harness-skills/ic-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/short-drama-director/scripts/test_slice_stability.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/pages/DirectorPage.jsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "lib/agent/external/detect.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "lib/agent/agent-loop.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/story-pipeline-cn/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "lib/agent/external/defs/claude.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "lib/agent/openclaude-agent.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/director-assets/models/quaternius-standard-male.glb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2068,
+   5891
+  ],
+  "fora": {
+   "código de terceiros": [
+    3438,
+    [
+     "vendor/openclaude/src/commands/agents/index.ts",
+     "vendor/openclaude/src/ink/hooks/use-stdin.ts",
+     "vendor/openclaude/vendor/node-domexception-shim/package.json"
+    ]
+   ],
+   "testes": [
+    16,
+    [
+     "app/api/comfyui/test/route.js",
+     "app/api/subtitle/test/route.js",
+     "app/api/agents/test/route.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    283,
+    [
+     "public/github_logo.svg",
+     "skills/lemo-opuscar/core/fonts/f4.woff2",
+     "skills/lemo-opuscar/core/fonts/f2.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "skills/lemo-opuscar/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    81,
+    [
+     "docs/run_demo.md",
+     "docs/agent-architecture.md",
+     "skills/lemo-opuscar/docs/frames/living-screencast.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "skills/lemo-opuscar/core/assets/polyhaven/tea_set_01/tea_set_01.bin",
+     "public/director-assets/models/quaternius-standard-female.glb",
+     "public/samples/news-package-briefing/materials/clip.mov"
+    ]
+   ]
+  }
+ }
+]

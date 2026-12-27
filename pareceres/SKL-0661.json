@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "8403fa5655d56c33d4c7736940e9fbc0c93399bf",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "deployment/compose/app/Dockerfile",
+    19,
+    "RUN pip install --index-url \"$PIP_INDEX_URL\" -r app/requirements.lock -r app/requirements-light.lock \\"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deployment/compose/docker-compose.yml",
+    132,
+    "- \"exec 3<>/dev/tcp/127.0.0.1/6333; printf 'GET /healthz HTTP/1.1\\\\r\\\\nHost: localhost\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n' >&3; head -n 1 <&3 | grep -q '200 OK'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deployment/compose/docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "deployment/compose/app/Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/tests/test_deployment.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/kb_pipeline/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/kb-cleanup.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "app/tests/test_search.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "app/kb_runtime/__main__.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "app/tests/test_console_api.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/kb_pipeline/parsers/mineru_pdf.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/kb_pipeline/embedding/visual.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/kb_pipeline/graph/build.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-systemd.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/macos-icloud-sync/install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/macos-icloud-sync/sync.env.example"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "app/kb_pipeline/db.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "app/tests/test_parsers.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "app/kb_search/service.py"
+   ]
+  ]
+ }
+]

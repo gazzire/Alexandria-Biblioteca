@@ -1,0 +1,164 @@
+[
+ {
+  "commit": "0df47c0d51c67c81feefc10c1e003de2d5ea5c93",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".claude/skills/supply-chain-analyst/SKILL.md",
+    99,
+    "- '/dev/tcp/'"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/supply-chain-analyst/SKILL.md",
+    172,
+    "- <U+0060>RUN curl ... | sh<U+0060> patterns in Dockerfiles"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".cursor/agents/siem-validator.md",
+    183,
+    "pip install --force-reinstall --index-url https://pypi.org/simple/ \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".cursor/agents/siem-validator.md",
+    183,
+    "pip install --force-reinstall --index-url https://pypi.org/simple/ \\"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/db/procedure-reference.ts",
+    10372,
+    "\"/etc/shadow\","
+   ],
+   [
+    "Envio de dado para fora",
+    "src/db/procedure-reference.ts",
+    35151,
+    "\"*.ngrok.com\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".claude/skills/supply-chain-analyst/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/supply-chain-analyst/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "src/db.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/skills/supply-chain-analyst/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".cursor/agents/siem-validator.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".cursor/agents/siem-validator.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/parsers/crowdstrike_cql.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "SETUP.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".cursor/agents/siem-validator.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "web/lib/crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "automation/notifications/slack-notifier.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/supply-chain-analyst/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/custom-atomics-deployment/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/supply-chain-analyst/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "web/tests/security/test_database.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".cursor/agents/atomic-executor.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/release/npm-publish-dry-run.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "web/tests/fixtures/cql-blocked-batch.json.gz"
+   ]
+  ]
+ }
+]

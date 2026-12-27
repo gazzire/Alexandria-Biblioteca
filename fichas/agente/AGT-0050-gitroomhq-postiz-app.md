@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/gitroomhq/postiz-app
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 44370
 - Cópias: 8628
 - Atualizado em: 2026-12-23

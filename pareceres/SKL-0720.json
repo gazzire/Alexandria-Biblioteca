@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "bdfb18047480b79b6a4093aa0c8e671a4281e972",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/pr-evidence/scripts/capture.sh",
+    56,
+    "if ! (exec 3<>\"/dev/tcp/$host/$port\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/pr-evidence/scripts/capture.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/sec-check/scripts/changelog.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/pr-evidence/scripts/capture.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".codex/skills/avoid-feature-creep"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/sec-check/scripts/skills.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/sec-check/references/patterns.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/sec-check/scripts/changelog.cjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ]
+ }
+]

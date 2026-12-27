@@ -1,0 +1,164 @@
+[
+ {
+  "commit": "1445967c7fc4ec3105e22477f8e0dc8fc7b338a0",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/optimize-harness/SKILL.md",
+    92,
+    "- Ultimate check: a second runtime (Claude Code, <U+0060>claude -p --model <model> --effort <effort> --permission-mode bypassPermissions --plugin-dir <local plu"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "agents/IMPLEMENTATION.md",
+    145,
+    "- **<U+0060>curl | sh<U+0060> reclassified to <U+0060>hard-deny<U+0060>**: supply-chain execution is treated as catastrophic, not self-approvable."
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "archive/curiocity/poc/capture-probe.ts",
+    54,
+    "const term = pty.spawn('claude', args, { name: 'xterm-256color', cols: 200, rows: 50, cwd: process.cwd(), env });"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "archive/curiocity/poc/capture-probe.ts"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "agents/IMPLEMENTATION.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/hooks/src/hooks/dangerous-actions/patterns.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/rosetta-copilot-light/commands/ui-aqa-flow-data-collection.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/optimize-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "archive/curiocity/poc/src/smoke.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/run-test-cases.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/hooks/src/hooks/dangerous-actions/patterns.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "instructions/r3/core/skills/reverse-engineering/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/collect-github-stats/scripts/collect_stats.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/actions/codex-setup/files/requirements.toml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "instructions/r3/core/skills/harness/references/hooks/antigravity/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/maintain-repo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "instructions/r3/core/skills/security/assets/security-secret-scan.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "plugins/rosetta-copilot-standalone-light/.github/skills/security/assets/security-secret-scan.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "archive/curiocity/poc/capture-probe.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/curiocity/src/stats/cost-rollup.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/curiocity/package.json"
+   ]
+  ],
+  "cobertura": [
+   4421,
+   7788
+  ],
+  "fora": {
+   "testes": [
+    690,
+    [
+     "src/rosettify-plugins/tests/fixtures/customizations/bad-folder/r3/acme/skills/x/SKILL.md",
+     "src/rosettify-plugins/tests/fixtures/sample-plugins/template-codex/.codex-plugin/plugin.json",
+     "src/rosettify-plugins/tests/fixtures/sample-plugins/template-claude/.claude-plugin/plugin.json"
+    ]
+   ],
+   "documentação": [
+    230,
+    [
+     "docs/hooks/antigravity/hooks.json",
+     "docs/definitions/agents.md",
+     "docs/hooks/windsurf/hooks.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2441,
+    [
+     "plugins/rosetta-antigravity-light/skills/data-collection/references/issue-vendor-binding.md",
+     "plugins/rosetta-antigravity/skills/data-collection/references/issue-vendor-binding.md",
+     "plugins/rosetta-claude-light/skills/data-collection/references/issue-vendor-binding.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "archive/curiocity/poc/package-lock.json",
+     "src/hooks/package-lock.json",
+     "src/rosettify-prompts/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

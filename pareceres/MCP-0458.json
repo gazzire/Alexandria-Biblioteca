@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "f9698059ef79a4e06681b16e7430e175d7f39792",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Agents/jfrog-agent/jfrog_agent/settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Agents/jfrog-agent/scripts/create_bq_tracking_tables.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "doc/howto/QUICKSTART.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "artifactory/.circleci/config.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "artifactory/.github/workflows/build-and-deploy.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "agent-safety-kit/examples/04_drop_into_any_agent.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "mcp-gateway/scripts/generate-rejections.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Agents/jfrog-agent/jfrog_agent/memory/spanner_checkpointer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "artifactory/server.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "Agents/jfrog-agent/jfrog_agent/slack_bot.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Agents/jfrog-agent/.env.example"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "artifactory/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "agent-safety-kit/agent_safety/input_guard/secrets.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "agent-safety-kit/tests/test_input_guard.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "Agents/jfrog-agent/jfrog_agent/tracking/bq_backend.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "artifactory/.github/workflows/build-and-deploy.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcp-gateway/scripts/__pycache__/oauth-client-demo.cpython-314.pyc"
+   ]
+  ]
+ }
+]

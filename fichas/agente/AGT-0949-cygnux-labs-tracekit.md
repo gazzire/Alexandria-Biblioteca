@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Cygnux-Labs/Tracekit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1010
 - Cópias: 181
 - Atualizado em: 2026-12-23

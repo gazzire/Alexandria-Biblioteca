@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/curiousily/AI-Bootcamp
-- Licença: 
+- Licença: MIT
 - Estrelas: 960
 - Cópias: 301
 - Atualizado em: 2026-12-19

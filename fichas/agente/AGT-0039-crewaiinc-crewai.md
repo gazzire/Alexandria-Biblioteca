@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/crewAIInc/crewAI
-- Licença: 
+- Licença: MIT
 - Estrelas: 62159
 - Cópias: 9618
 - Atualizado em: 2026-12-23

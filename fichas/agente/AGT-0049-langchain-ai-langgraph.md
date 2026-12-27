@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/langchain-ai/langgraph
-- Licença: 
+- Licença: MIT
 - Estrelas: 46683
 - Cópias: 8152
 - Atualizado em: 2026-12-23

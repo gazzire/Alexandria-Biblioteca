@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/lucasastorian/llmwiki
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1847
 - Cópias: 254
 - Atualizado em: 2026-12-23

@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "077acd1408160facbe0b2808fe61ef6bb83b4bde",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/remodel/check_status.py",
+    368,
+    "return dict(os.environ, ARCHLANG_CLI=str(path))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/remodel/check_status.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/remodel/check_status.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "e2e/dxf_readback.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/gen-module-map.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/dxf-receiver/window-page-readback.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dataset/model-authoring/batch.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "playground/src/present3d.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/local-gate.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "e2e/requirements-render.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "eval/fidelity-live.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/ast.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/apt-cache-warm.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/arch-author.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/merge-train.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/train-handover.mjs"
+   ]
+  ],
+  "cobertura": [
+   1628,
+   4458
+  ],
+  "fora": {
+   "testes": [
+    2132,
+    [
+     "test/community-canary/package.json",
+     "editors/vscode/test/package.json",
+     "test/hostile-inputs-api-2.test.ts"
+    ]
+   ],
+   "documentação": [
+    247,
+    [
+     "docs/agents/architecture.md",
+     "docs/agents/ci-pins.md",
+     "docs/agents/ids.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "scripts/dist-lock.mjs",
+     "scripts/heavy-lock.mjs",
+     "dataset/convert/sample/floors.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    315,
+    [
+     "brand/archlang-favicon-32.png",
+     "docs-site/public/brand/archlang-favicon-32.png",
+     "playground/public/brand/archlang-favicon-32.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    130,
+    [
+     ".github/actions/arch-render/action.yml",
+     "examples/showcase/studio-office.arch",
+     "docs-site/.vitepress/theme/SameSource.vue"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,196 @@
+[
+ {
+  "commit": "71cb0478549fc9fc85d21637050dcee77f89fde9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/core/engine/context/layers.py",
+    298,
+    "source = dict(os.environ)"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/core/modules/atomic/http/webhook_wait.py",
+    5,
+    "Start a temporary HTTP server, optionally create a public tunnel via ngrok,"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "workflows/pentests/file_misconfig.yaml",
+    24,
+    "- { method: GET, url: \"{{target_url}}/api/download?name=../../../etc/shadow\" }"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/core/engine/context/layers.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/core/modules/atomic/http/webhook_wait.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "workflows/pentests/file_misconfig.yaml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "security/advisories.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "workflows/pentests/llm_injection.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/integrations/flyto_ecosystems/home_assistant.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/core/plugin/loader.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/core/api/test_extensions.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/core/pack/test_pack_manifest.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_step_executor_real.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/integrations/tests/test_wot.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/notify-docs.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/core/safe_env.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/integrations/tests/test_core_host.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/core/capability_host/host.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/demo_video/record.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/core/modules/atomic/notification/send.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/demo_video/record.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/demo_video/render.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "security/advisories.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/core/modules/atomic/verify/report.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/core/modules/atomic/llm/code_fix.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_reported_security_advisories.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/core/modules/atomic/llm/_tools.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/core/modules/atomic/k8s/apply.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/core/modules/atomic/browser/upload.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/core/test_reported_advisories_2026_08_19.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/core/modules/atomic/database/insert.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mcp_drive_demo.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "src/core/pack/supply_chain.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/core/api/test_extensions.py"
+   ]
+  ]
+ }
+]

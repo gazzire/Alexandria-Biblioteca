@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "01cd88bdfb711ad0bda2aa480448d553d370b634",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/pytest-devcontainer-pypi-cli.yml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "cli/uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/tests/integration/conftest.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/post-create.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/tests/integration/test_cli_commands.py"
+   ]
+  ]
+ }
+]

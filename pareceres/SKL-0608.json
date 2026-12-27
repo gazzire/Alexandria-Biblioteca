@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "3ca46b350e3d07fb901049811a71cace1111b5b4",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/agentsop-session-state-hygiene/SKILL.md",
+    358,
+    "<U+0060>memory=True<U+0060>, wipe the store: <U+0060>rm -rf ~/.crewai/storage/<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/agentsop-session-state-hygiene/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/agentsop-cost-tiered-models/references/R1-source-evidence.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/agentsop-session-state-hygiene/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/agentsop-session-state-hygiene/references/R2-tool-commands.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/agentsop-code-execution-decision/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/LEAP/domains/cybersecurity/domain.md"
+   ]
+  ]
+ }
+]

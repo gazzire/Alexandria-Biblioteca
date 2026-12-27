@@ -1,0 +1,249 @@
+[
+ {
+  "commit": "7cb07bbddc0884946f3c990286c3b200a9015c22",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/skillshield/ci.py",
+    630,
+    "sys.exit(run(dict(os.environ)))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/skillshield/ci.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "tests/fixtures/action/risky/skills/notes/SKILL.md"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "tests/fixtures/redteam/malicious/23-unicode-tag-smuggling.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/skillshield/installed.py"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/15-base64-pipe-shell.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_issue_51.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/15-base64-pipe-shell.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/skill-folder/scripts/install"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/23-unicode-tag-smuggling.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_false_positive_fixes.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_issuepilot_110.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_sarif.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_mcp_decoded.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/fp_benchmark.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".pre-commit-hooks.yaml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_sg023_shell_startup_writes.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_domains.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/skillshield/archives.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/06-base64-payload.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/mcp/malicious/tool-poisoning.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_false_positive_fixes.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/06-base64-payload.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/skillshield/cli.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redteam/malicious/32-agent-settings.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/redteam/skill-folder/guide.docx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: padrão de busca)",
+    "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/test_fail_on.py"
+   ]
+  ]
+ }
+]

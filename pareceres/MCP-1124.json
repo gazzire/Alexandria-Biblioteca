@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "8a5f6fee628488135db90cba5b0db54bd4a2d4ab",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "droidmind/devices.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_security.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/installation.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "droidmind/adb.py"
+   ]
+  ]
+ }
+]

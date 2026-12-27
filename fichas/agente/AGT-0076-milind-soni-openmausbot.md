@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/milind-soni/OpenMausBot
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 33157
 - Cópias: 4791
 - Atualizado em: 2026-12-23

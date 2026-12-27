@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "d6cbfc1f5cc102d5babc86985807d5674dff8a01",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/modus/commands/self_update.py",
+    236,
+    "including <U+0060><U+0060>--index-url<U+0060><U+0060>.  This is both safer and more correct than"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/modus/machine/facts/compiler/process.py",
+    83,
+    "source_env = dict(env) if env is not None else dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/modus/machine/facts/compiler/process.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/modus/machine/corpus/source_filters.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/modus/commands/self_update.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integrations/desktop/src-tauri/src/core/tool_adapters.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-macos-wheel.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "integrations/desktop/src-tauri/src/core/path_guard.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/modus/machine/facts/build_resolvers/java_resolver.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "integrations/desktop/scripts/build-icons.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "integrations/desktop/src-tauri/src/core/installer.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/modus/machine/corpus/source_filters.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "integrations/desktop/src-tauri/src/core/git_backup.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "integrations/desktop/src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

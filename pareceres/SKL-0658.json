@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "47036640f38e06095a97fa35ffefb699df76288b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/run_agent_handoff_benchmark.py",
+    21,
+    "ENV = dict(os.environ, PYTHONIOENCODING=\"utf-8\", PYTHONDONTWRITEBYTECODE=\"1\", RIGORPILOT_LESSONS=\"0\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "benchmarks/run_agent_handoff_benchmark.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "benchmarks/run_agent_handoff_benchmark.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmark_outputs/agent_canary/first-live/micrograd/repo/repro_outputs/status.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmark_outputs/real_client/20260920/AUTO/client/COLLECTOR.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "benchmark_outputs/showcases/pytorch-mnist/repo/run_cpp_examples.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "benchmark_outputs/showcases/pytorch-mnist/repo/imagenet/extract_ILSVRC.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "benchmark_outputs/showcases/pytorch-mnist/repo/legacy/snli/README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "shared/scripts/runtime_runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_bootstrap_env.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/ai-research-explore/scripts/lookup/providers/github_provider.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark_outputs/paired_pilot_calibration/implementation/paired_eval.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "benchmark_outputs/showcases/pytorch-mnist/repo/.github/workflows/main_cpp.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmark_outputs/paired_pilot_calibration/implementation/paired_eval.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmark_outputs/real_client/20260913/B/client/COLLECTOR.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "benchmark_outputs/agent_canary/first-live/micrograd/repo/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1450,
+   1630
+  ],
+  "fora": {
+   "documentação": [
+    25,
+    [
+     "benchmark_outputs/showcases/pytorch-mnist/repo/docs/Makefile",
+     "benchmark_outputs/showcases/pytorch-mnist/repo/docs/make.bat",
+     "benchmark_outputs/showcases/pytorch-mnist/repo/docs/source/conf.py"
+    ]
+   ],
+   "testes": [
+    23,
+    [
+     "benchmark_outputs/agent_canary/first-live/micrograd/repo/test/test_engine.py",
+     "benchmark_outputs/agent_canary/second-live/micrograd/repo/test/test_engine.py",
+     "benchmark_outputs/agent_canary/sonnet-live/micrograd/repo/test/test_engine.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    67,
+    [
+     "benchmark_outputs/controller_smoke/missing_asset/repo/data/samples.csv",
+     "benchmark_outputs/controller_smoke/path_denied/repo/data/samples.csv",
+     "benchmark_outputs/controller_smoke/unknown_usage/repo/data/samples.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "benchmark_outputs/agent_canary/first-live/micrograd/repo/gout.svg",
+     "benchmark_outputs/agent_canary/second-live/micrograd/repo/gout.svg",
+     "benchmark_outputs/agent_canary/sonnet-live/micrograd/repo/gout.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "benchmark_outputs/showcases/pytorch-mnist/repo/word_language_model/data/wikitext-2/train.txt"
+    ]
+   ]
+  }
+ }
+]

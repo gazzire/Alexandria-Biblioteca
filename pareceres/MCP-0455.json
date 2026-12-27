@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "0798c51342038e5f30771770afc92720fdc28a67",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/security-integration-tests.md/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "pkg/security/testdata/samples.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/server.key"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/llm_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/e2e_test.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pkg/security/testdata/samples.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "pkg/security/testdata/samples.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "pkg/security/analyzer_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/git-commit-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/e2e_test.py"
+   ]
+  ]
+ }
+]

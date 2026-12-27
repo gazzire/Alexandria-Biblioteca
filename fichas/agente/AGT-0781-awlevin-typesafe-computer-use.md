@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/awlevin/typesafe-computer-use
-- Licença: 
+- Licença: MIT
 - Estrelas: 1338
 - Cópias: 125
 - Atualizado em: 2026-12-22

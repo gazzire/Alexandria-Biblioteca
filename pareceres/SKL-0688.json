@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "209dcd667fe937d23a153c88fd8fff97bdadc242",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "dm/tools/d2rm_pack.py",
+    40,
+    "e = dict(os.environ, DM_ROOT=ROOT, PYTHONUTF8='1', PYTHONPATH=os.pathsep.join(filter(None, [WINLF, os.environ.get('PYTHONPATH')]))); e.update(env or {})   # 子脚本"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "dm/tools/d2rm_pack.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dm/android/tools/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "ci/scripts/java-boundary.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "dm/android/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/d2r-mobile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dm/android/tools/build.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "dm/tools/test_mac_bundle.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dm/tools/astc_pack.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dm/ios/tools/logport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ci/scripts/elf_pages.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/problem.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "setup.sh"
+   ]
+  ],
+  "cobertura": [
+   1066,
+   2557
+  ],
+  "fora": {
+   "código de terceiros": [
+    834,
+    [
+     "dm/third_party/flip/Makefile",
+     "dm/third_party/spirv-tools/source/software_version.cpp",
+     "dm/third_party/spirv-tools/source/opt/instruction_list.cpp"
+    ]
+   ],
+   "testes": [
+    516,
+    [
+     "dm/android/tests/hle_heap_apple_symbol.sh",
+     "dm/gfx/tex/tests/Makefile",
+     "dm/android/tests/nso_cli.sh"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "dm/i18n/scan_literals.py",
+     "dm/i18n/README.zh-CN.md",
+     "dm/i18n/README.md"
+    ]
+   ],
+   "documentação": [
+    121,
+    [
+     "docs/android/check_touch_parity.py",
+     "dm/ios/docs/native_art_v1_geometry.json",
+     "docs/android-notes/2026-10-25-adreno-740-750-rewrites.zh-CN.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "ci/actions.lock",
+     "dm/gfx/tools/dmsh_chain.lock",
+     "dm/harmony/app/entry/oh-package-lock.json5"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     "dm/ios/NativeHUD/touch/close.png",
+     "dm/harmony/app/AppScope/resources/base/media/foreground.png",
+     "dm/harmony/app/entry/src/main/resources/base/media/foreground.png"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/SanMuzZzZz/LuaN1aoAgent
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1530
 - Cópias: 293
 - Atualizado em: 2026-12-23

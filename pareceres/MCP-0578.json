@@ -1,0 +1,121 @@
+[
+ {
+  "commit": "db5614ec2789eeea88aa174f37de3b26bf46515f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/tools/shell/interactive-shell.ts",
+    78,
+    "const terminal = pty.spawn(this.shellPath, interactiveShellArgs(), {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/tools/shell/interactive-shell.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/update/macos-installer.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/update/windows-installer.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "ui/wiki/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/web/web-acquisition.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/external-mcp/oauth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ecosystem.config.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/toolbox/sandbox-runner.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/sessions/recent-work.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   338,
+   504
+  ],
+  "fora": {
+   "código de terceiros": [
+    5,
+    [
+     "scripts/vendor/build-apply-patch.sh",
+     "vendor/apply-patch/NOTICE",
+     "vendor/apply-patch/provenance.json"
+    ]
+   ],
+   "traduções": [
+    7,
+    [
+     "ui/src/i18n/types.ts",
+     "ui/src/i18n/index.tsx",
+     "ui/src/i18n/locales/en.ts"
+    ]
+   ],
+   "testes": [
+    118,
+    [
+     "test/mcp-integration.test.ts",
+     "test/helpers/temp.ts",
+     "test/session-summary.test.ts"
+    ]
+   ],
+   "documentação": [
+    30,
+    [
+     "docs/assets/shellby-mcp-social-preview.svg",
+     "docs/assets/openchatx-mcp-architecture.svg",
+     "docs/assets/shellby-mcp-architecture.html"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "desktop/windows/OpenChatX.ico",
+     "ui/public/openchatx-mcp-icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "ui/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

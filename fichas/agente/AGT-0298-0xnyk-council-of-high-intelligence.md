@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/0xNyk/council-of-high-intelligence
-- Licença: 
+- Licença: MIT
 - Estrelas: 5094
 - Cópias: 477
 - Atualizado em: 2026-12-23

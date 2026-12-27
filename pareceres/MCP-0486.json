@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "bc2c8e272b453656fb5b124bb95dd4a2967d0b47",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/install.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "repomix-output.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "test.Dockerfile"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/usecase/pii_mask_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/run.js"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

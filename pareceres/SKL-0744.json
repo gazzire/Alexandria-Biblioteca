@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "f4b6601fa4e379cdce11ecdcb1ff35d396476d6e",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "integrations/deepseek-harness/scripts/acceptance.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/tests/unit/test_clip_feishu.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "backend/app/omml.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/tests/unit/test_project_archives.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/document_import.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/tests/integration/test_full_flow.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/tests/unit/test_llm_extra_body.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "backend/app/pdf_reading.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/alembic/versions/0002_knowledge_release.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "backend/app/course_language.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/errors.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/data/knowledge/l5-2026.11.json.gz"
+   ]
+  ]
+ }
+]

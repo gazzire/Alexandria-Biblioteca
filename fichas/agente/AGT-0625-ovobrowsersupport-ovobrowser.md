@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ovobrowsersupport/ovobrowser
-- Licença: 
+- Licença: MIT
 - Estrelas: 1779
 - Cópias: 97
 - Atualizado em: 2026-12-23

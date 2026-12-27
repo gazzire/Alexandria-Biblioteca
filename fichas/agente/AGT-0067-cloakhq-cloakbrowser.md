@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/CloakHQ/CloakBrowser
-- Licença: 
+- Licença: MIT
 - Estrelas: 36330
 - Cópias: 3106
 - Atualizado em: 2026-12-23

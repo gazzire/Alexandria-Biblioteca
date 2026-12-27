@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "d36509231747852ab41f93fd6c660d9bf9c9ea55",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "proxy/deploy/aws-eks/main.tf"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcpx/mcpx-e2e-tests/src/aiAgents/claudeDesktop.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcpx/mcpx-e2e-tests/run-all-scenarios.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mcpx/mcpx-e2e-tests/src/aiAgents/cursorCli.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ai-gateway-shared/public/packages/core/src/data/crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ai-gateway-shared/public/packages/core/src/http/fetch.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ai-gateway-shared/public/build-deps.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "proxy/deploy/aws-eks/main.tf"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcpx/packages/mcpx-server/src/services/target-server-connection-factory.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "proxy/Dockerfile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcpx/mcpx-e2e-tests/package.json"
+   ]
+  ]
+ }
+]

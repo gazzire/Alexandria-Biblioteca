@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/StanislavV01/pdfctx
-- Licença: 
+- Licença: MIT
 - Estrelas: 1131
 - Cópias: 11
 - Atualizado em: 2026-12-23

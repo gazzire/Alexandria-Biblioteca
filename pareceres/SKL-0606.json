@@ -1,0 +1,34 @@
+[
+ {
+  "commit": "a90840372baf518a6747217cc8b6b2f9bd75bf6e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/deploy-frontend/SKILL.md",
+    276,
+    "3. <U+0060>curl -X PUT \"{uploadUrl}\" -H \"Content-Type: application/zip\" --data-binary @source.zip<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/deploy-frontend/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/build-app/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/durable-objects/SKILL.md"
+   ]
+  ]
+ }
+]

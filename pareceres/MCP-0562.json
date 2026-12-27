@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "79d4b7f70f90e7c847d3419611407cdb25dcec96",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.local.json",
+    19,
+    "\"defaultMode\": \"bypassPermissions\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.local.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "maa_mcp/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "maa_mcp/download.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "maa_mcp/jsonc.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_vision.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "maa_mcp/agent_supervisor.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "maa_mcp/agent_supervisor.py"
+   ]
+  ]
+ }
+]

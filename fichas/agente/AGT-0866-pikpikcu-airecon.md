@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pikpikcu/airecon
-- Licença: 
+- Licença: MIT
 - Estrelas: 1182
 - Cópias: 197
 - Atualizado em: 2026-12-22

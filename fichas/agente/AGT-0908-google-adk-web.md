@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/google/adk-web
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1092
 - Cópias: 295
 - Atualizado em: 2026-12-22

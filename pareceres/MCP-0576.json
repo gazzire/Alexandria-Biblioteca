@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "d5b307317adaa2c2a755509316fbd7b1f58ab49e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/flutter-mcp-automation-chain/SKILL.md",
+    56,
+    "curl -fsSL https://raw.githubusercontent.com/Arenukvern/mcp_flutter/main/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/flutter-mcp-automation-chain/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".vscode/launch.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".cursor/skills/flutter-mcp-boundary-audit"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".agents/skills/release-changelog-harness/references/binary-release-contract.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp_server_dart/test/claude_plugin_manifest_validate_test.dart"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "jaspr_web_example/web/intentcall_webmcp.generated.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/skill-eval-improve/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/multi-agent-handoff/references/handoff-template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/contract_gates.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/agents/flutter-mcp-toolkit-runtime.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tool/contracts/fixtures/linux_x64_elf_stub"
+   ]
+  ]
+ }
+]

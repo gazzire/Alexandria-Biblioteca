@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "ebc94d8d91ad68268bfeb4ce687b1c99bc89fe1a",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "kimi-webbridge/SKILL.md",
+    63,
+    "curl -s -X POST http://127.0.0.1:10086/command -H 'Content-Type: application/json' --data-binary @/tmp/webbridge-req-<random>.json"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "kimi-webbridge/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "planning-with-files/scripts/attest-plan.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "planning-with-files/scripts/attest-plan.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.de.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "security-audit/validate-coverage-ledger.test.cjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "ax/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "planning-with-files/scripts/gate-stop.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "ax/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agent-browser/SKILL.md"
+   ]
+  ]
+ }
+]

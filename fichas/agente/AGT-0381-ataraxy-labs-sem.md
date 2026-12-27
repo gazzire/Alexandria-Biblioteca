@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Ataraxy-Labs/sem
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3712
 - Cópias: 133
 - Atualizado em: 2026-12-22

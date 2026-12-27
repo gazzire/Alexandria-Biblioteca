@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "85079bfa3073dc712db8d523cfac17692b995c4f",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/app/llm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/ai-tutor/scripts/tutor.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "server/app/pipeline.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,259 @@
+[
+ {
+  "commit": "029a344a872117f3e54ef5ef0f6ee763e47ee840",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "internal/security/scanner/package_fetch.go",
+    238,
+    "\"-i\", \"--index\", \"--index-url\", \"--index-strategy\","
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev-server-edition.sh",
+    102,
+    "port_free() { ! (exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null; }"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/test-api-e2e.sh",
+    1631,
+    "curl -s -X POST \"$AUDIT_MCP_URL\" -H \"Content-Type: application/json\" -D \"$header_file\" -d @\"$payload_file\" > /dev/null 2>&1"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "specs/045-paperclip-cockpit/agent-instructions/release-engineer/AGENTS.md",
+    43,
+    "- Never bypass signing (<U+0060>--no-gpg-sign<U+0060>, <U+0060>--no-verify<U+0060>) without explicit user approval."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev-server-edition.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/test-api-e2e.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cmd/tpa-redteam/main.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "cmd/generate-types/main.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cmd/tpa-redteam/main.go"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "specs/045-paperclip-cockpit/agent-instructions/release-engineer/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "internal/security/scanner/package_fetch.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/logs/paths.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "internal/runtime/config_load_admission_gate.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/tpa-redteam/main.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "internal/security/detect/checks/payload_decoded.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "e2e/stubs/sanitisation/main.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "internal/security/mask.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/security/detect/checks/capability_mismatch.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "cmd/skillsfixture/main.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/web-ui-sweep/profiles-seed.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/security/luhn.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "cmd/skillsfixture/main.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "docker/scanners/proximity/entrypoint.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/web-ui-sweep/surface-snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "cmd/mcpproxy/security_cmd.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/tray/autostart.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/postinstall.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cmd/tpa-redteam/main.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/tpa-redteam/main.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/security/detect/checks/capability_mismatch.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "internal/qapilot/scenarios.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/cliclient/client.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/serveredition/broker/audit.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal/mcplogin/remote_tokens.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "docker/scanners/proximity/entrypoint.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cmd/mcpproxy/doctor_env_snapdocker.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/policy/testdata/invalid/binary-01.yaml"
+   ]
+  ],
+  "cobertura": [
+   2095,
+   7430
+  ],
+  "fora": {
+   "testes": [
+    3340,
+    [
+     "tests/echo-rugpull-server/package.json",
+     "tests/malicious-mcp-server/package.json",
+     "tests/tpa-attack-lab/Dockerfile"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1429,
+    [
+     "native/macos/MCPProxy/MCPProxy/Core/CoreProcessManager.swift",
+     "internal/audit/admindoors.go",
+     "internal/upstream/core/connection_oauth.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     ".specify/memory/.recall.jsonl",
+     "bench/tscg/package-lock.json",
+     "e2e/web-ui-sweep/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    256,
+    [
+     "docs/cli/_category_.json",
+     "docs/web-ui/_category_.json",
+     "docs/api/_category_.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    302,
+    [
+     "assets/status/pause.ico",
+     "assets/status/locked.ico",
+     "internal/tray/icon-mono-44.ico"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "third_party/skillspector/LICENSE"
+    ]
+   ]
+  }
+ }
+]

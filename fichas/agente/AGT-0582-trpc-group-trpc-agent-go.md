@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/trpc-group/trpc-agent-go
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1978
 - Cópias: 353
 - Atualizado em: 2026-12-23

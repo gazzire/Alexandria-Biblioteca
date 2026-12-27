@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/warpdotdev/open-factory-spec
-- Licença: 
+- Licença: MIT
 - Estrelas: 1793
 - Cópias: 137
 - Atualizado em: 2026-12-23

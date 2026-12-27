@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "cc89d9093651e3410f68384f926ceef672b76534",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/Dockerfile.api"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/Dockerfile.api"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/generate/skills/ai_image_skill.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/ocr/mineru_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "services/format/skills/doc_export_skill.py"
+   ]
+  ]
+ }
+]

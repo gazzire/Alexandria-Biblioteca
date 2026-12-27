@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "39eab490446e0225b5dec3c095d7d6a30640b296",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/find-agent-skills/SKILL.md",
+    63,
+    "- **Scripts** in the folder, and commands in the text. Read them. Watch for <U+0060>curl ... | sh<U+0060>, code that is encoded or hard to read, <U+0060>sudo<U+"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/find-agent-skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/api/skills/download/[...id]/route.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/repo-stars.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "lib/skill-bodies.ts"
+   ]
+  ]
+ }
+]

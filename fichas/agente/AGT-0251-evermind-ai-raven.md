@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/EverMind-AI/Raven
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 6480
 - Cópias: 313
 - Atualizado em: 2026-12-22

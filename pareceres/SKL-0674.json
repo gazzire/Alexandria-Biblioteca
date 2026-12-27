@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "b342ef217d4b14276cdb337a823d961df4bbd0ab",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/modules/device-management/routes.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/dashboard/src/components/command-palette/actions.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "extensions/simvyn/__tests__/cli.test.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/adapters/ios.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/ios-adapter.test.ts"
+   ]
+  ]
+ }
+]

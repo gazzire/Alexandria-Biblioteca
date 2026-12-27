@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/CopilotKit/OpenBot
-- Licença: 
+- Licença: MIT
 - Estrelas: 16713
 - Cópias: 2139
 - Atualizado em: 2026-12-23

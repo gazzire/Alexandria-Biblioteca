@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/timescale/pg-aiguide
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1898
 - Cópias: 122
 - Atualizado em: 2026-12-22

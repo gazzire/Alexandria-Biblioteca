@@ -1,0 +1,187 @@
+[
+ {
+  "commit": "26685fdb56687933ff7a236aada1c546e106df78",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "adapters/ale/Dockerfile.sandbox",
+    133,
+    "&& pip3 install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "adapters/ale/Dockerfile.sandbox",
+    133,
+    "&& pip3 install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "adapters/ale/Dockerfile.sandbox"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "adapters/ale/Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "adapters/ale/metis_adapter.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-macos.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "adapters/ale/official_tasks/business_finance/saas_onepager_brand_refresh_instance_1/main.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-windows.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "adapters/ale/official_tasks/demo/tool_smoke/main.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "desktop/renderer/assets/mermaid-HWGCJPDP-BFJ6Of-p.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "adapters/ale/official_tasks/health_medicine/ltmle_targeted_bootstrap_simulation_study/scripts/verify_hidden_smoke.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "adapters/ale/official_tasks/visual_media/inkscape_cultural_poster_design/main.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "adapters/ale/official_tasks/business_finance/bpmn_category_governance_restructuring_l3/scripts/run_tests.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/test-video-cross-platform.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "adapters/ale/official_tasks/computing_math/pcap_enterprise_triage_01/main.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/extensions/sandbox/index.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/core/builtins/skills/metis-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "adapters/ale/official_tasks/agriculture_env/crop_rotation_d02/scripts/score_outputs.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "adapters/ale/metis_adapter.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "adapters/ale/__pycache__/__init__.cpython-313.pyc"
+   ]
+  ],
+  "cobertura": [
+   1452,
+   2579
+  ],
+  "fora": {
+   "testes": [
+    347,
+    [
+     "test/fixtures/skills/root-skill-preferred/SKILL.md",
+     "test/fixtures/skills/root-skill-preferred/nested-child/SKILL.md",
+     "test/fixtures/skills/no-frontmatter/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    597,
+    [
+     "vendor/metis-tui/package.json",
+     "vendor/metis-agent-core/package.json",
+     "vendor/metis-ai/package.json"
+    ]
+   ],
+   "documentação": [
+    75,
+    [
+     "docs/agents.md",
+     "docs/shell-aliases.md",
+     "docs/windows.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "src/modes/interactive/i18n/index.ts",
+     "src/modes/interactive/i18n/settings-labels.ts",
+     "src/modes/interactive/i18n/catalogs.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    70,
+    [
+     "desktop/assets/metis-pixel-mark.svg",
+     "desktop/public/assets/metis-pixel-mark.svg",
+     "desktop/renderer/assets/metis-pixel-mark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "examples/extensions/custom-provider-anthropic/package-lock.json",
+     "examples/extensions/with-deps/package-lock.json",
+     "examples/extensions/sandbox/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "adapters/ale/__pycache__/metis_adapter.cpython-313.pyc",
+     "adapters/ale/official_tasks/business_finance/legal_ma_consistency_audit_01/scripts/__pycache__/score_audit_report.cpython-313.pyc",
+     "desktop/public/assets/bloub-checking.webm"
+    ]
+   ]
+  }
+ }
+]

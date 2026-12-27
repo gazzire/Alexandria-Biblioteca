@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "bf591b526e44b5de2594c8c739bb2c17917ad86b",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "UI/build.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "脚本/ai_先运行仅重命名.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "UI/ai_rename.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "脚本/1.py"
+   ]
+  ],
+  "cobertura": [
+   16,
+   21
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "图片/image.png",
+     "图片/gui.png",
+     "UI/res/pay.JPG"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "脚本/Ghidra-AI-Rename-GUI.exe"
+    ]
+   ]
+  }
+ }
+]

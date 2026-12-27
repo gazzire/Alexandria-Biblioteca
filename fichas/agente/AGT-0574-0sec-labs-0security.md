@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/0sec-labs/0security
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2043
 - Cópias: 314
 - Atualizado em: 2026-12-23

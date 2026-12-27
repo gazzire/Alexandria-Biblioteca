@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "5a6b4175eff7e59eab83f769a64995526e3cb5bb",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-npm-feed.mjs",
+    294,
+    "'npm view awesome-dsh-plugin-feed dist.tarball --registry=https://registry.npmmirror.com',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "data/review/pending.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "catalog/agents-workflows.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-npm-feed.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/host-market/test.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "catalog/agents-workflows-g-m.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "catalog/developer-tools-g-m.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/readme-install.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "catalog/agents-workflows.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/host-market/audit-github.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/await-npm-mirror-sync.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit-description-drift.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "data/review/pending.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/host-market/git.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/apply-mapping-review.mjs"
+   ]
+  ],
+  "cobertura": [
+   264,
+   297
+  ],
+  "fora": {
+   "testes": [
+    14,
+    [
+     "scripts/host-market/quality.test.mjs",
+     "scripts/host-market/candidates.test.mjs",
+     "scripts/host-market/git.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "scripts/host-market/vendor/files.ts",
+     "scripts/host-market/vendor/packages.ts",
+     "scripts/host-market/vendor/metadata.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/host-market/package-lock.json",
+     "data/review/subscription/evidence-2026-10.jsonl",
+     "data/review/subscription/evidence-2026-11.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "reports/2026-11-dsh-ecosystem-report-zh.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "data/approved.json",
+     "data/curated.json",
+     "data/dsh-market-index.report.json"
+    ]
+   ]
+  }
+ }
+]

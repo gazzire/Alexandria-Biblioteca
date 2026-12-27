@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "8a6da6f95bddc03a1753a68db1679c7dceed6a45",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/open_diagram/cli.py",
+    53,
+    "exec(compile(source, source_path, \"exec\"), module.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/open_diagram/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/open_diagram/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "rattle/verify"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_portability.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rattle/diagram.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "rust/crates/open-diagram/src/behavior.rs"
+   ]
+  ]
+ }
+]

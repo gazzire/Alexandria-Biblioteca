@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "9a7da40bc798e4e3fe91b10770cf0fcc13cf0886",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hooks/pre-commit"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "contributing.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "runtime/agent_clients/cursor.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "add-new-tool.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tool_connections/google-drive/gdrive_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hooks/pre-push"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/colleague-distillation/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "hooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "runtime/agent_clients/claude.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "runtime/agent_clients/claude.py"
+   ]
+  ]
+ }
+]

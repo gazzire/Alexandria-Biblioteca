@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "af81d4f75a962d4b1bf99df6dfd2b705486a3aba",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/supercmo_skills/client.py",
+    1386,
+    "for _bad in (\"file:///etc/passwd\", \"/etc/shadow\", \"~/.ssh/id_rsa\", \"../s\"):"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/supercmo_skills/client.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/supercmo_skills/client.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "installer/lib/config.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "installer/install.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/supercmo_skills/client.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/listing_gate.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/supercmo_skills/client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "installer/install.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "installer/install.js"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/secret-scan.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/supercmo_env.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "scripts/supercmo_skills/mcp/tools/setup.py"
+   ]
+  ]
+ }
+]

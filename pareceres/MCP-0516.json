@@ -1,0 +1,207 @@
+[
+ {
+  "commit": "3eac67576c34d01be22b66bc612ed2a03ca8bca4",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "AGENTS.md",
+    173,
+    "<U+0060>python -m venv .scratch/check && .scratch/check/Scripts/python -m pip install --no-cache-dir --index-url https://pypi.org/simple/ mcptoon<U+0060>,"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "AGENTS.md",
+    173,
+    "<U+0060>python -m venv .scratch/check && .scratch/check/Scripts/python -m pip install --no-cache-dir --index-url https://pypi.org/simple/ mcptoon<U+0060>,"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/cleanroom_check.sh",
+    66,
+    "e = dict(os.environ); e.update(env or {})"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/mcptoon/router.py",
+    283,
+    "\"cat ~/.ssh\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/cleanroom_check.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "DEVELOPERS.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude-code-plugin/scripts/session_setup.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "enterprise/src/mcptoon_enterprise/plugin_build.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_router.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_router.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/cleanroom/run_cleanroom.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bench.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/submit_awesome_mcp.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/submit_awesome_mcp.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "claude-code-plugin/scripts/session_setup.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "claude-code-plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/mcptoon/serve.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "claude-code-plugin/skills/mcptoon/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_guard_switch.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_claude_plugin_package.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/mcptoon/router.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcptoon/client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mcptoon/client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_dead_server_diagnostics.py"
+   ]
+  ]
+ }
+]

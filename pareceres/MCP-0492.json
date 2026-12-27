@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "a9e868de832cc44a66b9549572d40abc1416bfc3",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/ida_multi_mcp/ida_mcp/api_python.py",
+    68,
+    "value = eval(compile(expr, \"<py_eval>\", \"eval\"), exec_globals)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/ida_multi_mcp/ida_mcp/api_python.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/ida_multi_mcp/__main__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/ida_multi_mcp/__main__.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_install_codex_toml.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/similarity/harness/neural_cross_instance.py"
+   ]
+  ]
+ }
+]

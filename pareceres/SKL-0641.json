@@ -1,0 +1,63 @@
+[
+ {
+  "commit": "b38799b4a378d24f6ade064073d39565fbc51638",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/add-part.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/export-assets.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/sync-preview-assets.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "next.config.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   16944,
+   16949
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "src/app/favicon.ico",
+     "public/step-parts-social-preview.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "catalog/new-parts-review.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "catalog/parts.sqlite"
+    ]
+   ]
+  }
+ }
+]

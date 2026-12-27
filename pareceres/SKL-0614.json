@@ -1,0 +1,240 @@
+[
+ {
+  "commit": "adfedc1a399c943b3e2e0862c55053babec5051e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/test.sh",
+    67,
+    "X runuser -u axserver -- timeout 10 bash -c 'exec 3<>/dev/tcp/1.1.1.1/443' || fail \"axserver cannot reach 1.1.1.1:443 (no outbound network for this test?)\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/office/doc-kit.sh",
+    92,
+    "--index-url=https://pypi.org/simple --require-hashes --only-binary=:all: --no-deps -r \"$req\" >&2; then"
+   ],
+   [
+    "Envio de dado para fora",
+    "server/src/connectors/remote-mcp/upload-link.ts",
+    41,
+    "'The permissions are checked now and again at upload time. The result has the URL and a command: run curl -T \"<local file>\" \"<url>\". ' +"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/test.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "server/src/connectors/remote-mcp/upload-link.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/image/lightsail-guest.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/src/auth/reauth.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "server/src/chat/history-summary.ts"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "shared/src/status-message.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/office/doc-kit.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "chrome-extension/build.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "chrome-extension/local/src/peers.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/dev-env/srt/install-srt-mac.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "native/cmd/mycel-enroll/disk.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/office/office-install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "desktop/src/common/terminal-guard.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "chrome-extension/src/upload-names.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "shared/src/status-message.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/vm/macos-vm.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src/common/downloads.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/test.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "chrome-extension/src/guard.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "chrome-extension/src/pairing.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "server/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "chrome-extension/local/src/child.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "native/cmd/mycel-enroll/enroll.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/dev-service.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "editions/trina/mac-app-store/entitlements.mas.inherit.plist"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "chrome-extension/src/guard.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/image/ami-chroot.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "desktop/src/common/folder-access.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "server/src/files/pdf-links.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "native/cmd/mycel-ctl/devenv.go"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "resources/doc-skills/docx/scripts/office/soffice.py"
+   ]
+  ],
+  "cobertura": [
+   2570,
+   9771
+  ],
+  "fora": {
+   "documentação": [
+    2652,
+    [
+     "docs/examples/meeting-summary/SKILL.md",
+     "docs/benchmarks/chrome-online-mind2web-20261206/scripts/round.sh",
+     "docs/site/agents/overview.md"
+    ]
+   ],
+   "testes": [
+    3252,
+    [
+     "tests/ai-scenarios/fixture/files/skills/거래처-응대/SKILL.md",
+     "tests/package.json",
+     "tests/ai-scenarios/fixture/files/skills/meeting-tasks/SKILL.md"
+    ]
+   ],
+   "traduções": [
+    10,
+    [
+     "web/src/i18n/bundled.web.ts",
+     "web/src/i18n/bundled.ts",
+     "web/src/i18n/recovery-locale.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "scripts/system/python-lock.ts",
+     "examples/data/expenses.csv",
+     "scripts/dev-env/srt/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1051,
+    [
+     "web/src/components/rooms/PeoplePicker.tsx",
+     "web/src/lib/screenHistory.ts",
+     "server/src/team-files/place.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    227,
+    [
+     "web/public/icons/connectors/vercel.svg",
+     "web/public/icons/connectors/stripe.svg",
+     "web/public/icons/connectors/microsoft365.svg"
+    ]
+   ]
+  }
+ }
+]

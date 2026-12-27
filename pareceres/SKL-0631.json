@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "23c7eebd0b5b8d4ea537b1492a5c4a9c7f304470",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/blender-by-parts/template/farm/box_run.sh",
+    28,
+    "curl -s -o /dev/null -w \"%{http_code}\" -X PUT -H \"Content-Type: application/octet-stream\" --data-binary \"@out_$N.zip\" \"$PUT\" > \"put_$N.code\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/blender-by-parts/template/farm/box_run.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/blender-by-parts/template/tools/bl.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/blender-by-parts/template/farm/box_run.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/blender-by-parts/template/farm/pack.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/infinity-hero/outputs/infinity-sculpture/infinity.blend"
+   ]
+  ]
+ }
+]

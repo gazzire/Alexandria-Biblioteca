@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Yuan-ManX/ai-game-devtools
-- Licença: 
+- Licença: MIT
 - Estrelas: 1454
 - Cópias: 195
 - Atualizado em: 2026-12-22

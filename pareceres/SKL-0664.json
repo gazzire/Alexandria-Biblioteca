@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "cf6891a952c9dff7c6d102fc4fcedac8947bb90c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "agents/roblox-asset-anim.md",
+    90,
+    "python $S/to_roblox.py <specs...> --folder ReplicatedStorage.<Game>.Animations --no-verify > <game>/work/anim/build.lua"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/roblox-3d-model/scripts/kaggle_flux.py",
+    123,
+    "\"--index-url https://download.pytorch.org/whl/cu121\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "agents/roblox-asset-anim.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/roblox-3d-model/scripts/kaggle_flux.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/create-roblox-game/scripts/new_game.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/roblox-3d-model/scripts/kaggle_run.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/roblox-vfx/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/roblox-3d-model/scripts/kaggle_hi3dgen.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/create-roblox-game/scripts/rbxmx_apply.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/roblox-3d-model/scripts/upload_asset.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/create-roblox-game/scripts/gen_config.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/roblox-game-health/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/roblox-asset-anim.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/create-roblox-game/references/pipeline.md"
+   ]
+  ]
+ }
+]

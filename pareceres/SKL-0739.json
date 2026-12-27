@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "e5d716ee487337a59875121469094e8fa0e84fbe",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/snyk-agent-scan-compliance/SKILL.md",
+    80,
+    "- Never use pipe-to-shell patterns (<U+0060>curl ... | sh<U+0060>) in skill bodies."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/snyk-agent-scan-compliance/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/promql-cli/references/installation.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "EVALUATIONS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/snyk-agent-scan-compliance/references/w012-patterns.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skills/snyk-agent-scan-compliance/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/chrome-extension/references/network-csp.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/chrome-extension/references/messaging-rpc.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/site-launch-checklist/references/weekly-seo-agent.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/site-launch-checklist/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/promql-cli/references/installation.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/promql-cli/references/installation.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/chrome-extension/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/site-launch-checklist/references/weekly-seo-agent.md"
+   ]
+  ]
+ }
+]

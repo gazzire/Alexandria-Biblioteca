@@ -1,0 +1,152 @@
+[
+ {
+  "commit": "7a8eaeae83a842a2949080acc5473f65e1569daf",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "mcp_servers/biomcp/src/biomcp/cli/health.py",
+    130,
+    "socket.create_connection((\"8.8.8.8\", 53), timeout=3)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "mcp_servers/biomcp/src/biomcp/cli/health.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "mcp_servers/mcp-nixos/flake.nix"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp_servers/openapi-mcp-server/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp_servers/biomcp/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "mcp_servers/nasa-mcp/README_es.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mcp_servers/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp_servers/openapi-mcp-server/index.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "mcp_servers/biomcp/.github/workflows/validate-codecov-config.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp_servers/biomcp/src/biomcp/workers/worker_entry_stytch.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp_modules/connector.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "mcp_servers/biomcp/.github/workflows/validate-codecov-config.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_modules/connector.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "mcp_servers/wikipedia-mcp/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "mcp_servers/mcp-nixos/flake.nix"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mcp_servers/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "config/config_loader.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcp_servers/medcalc/MedCalcBench/dataset/train_data.csv.zip!__MACOSX/._train_data.csv"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp_servers/hugeicons-mcp-server/package.json"
+   ]
+  ],
+  "cobertura": [
+   705,
+   1066
+  ],
+  "fora": {
+   "testes": [
+    173,
+    [
+     "mcp_servers/paper-search-mcp/tests/__init__.py",
+     "mcp_servers/biomcp/tests/tdd/drugs/__init__.py",
+     "mcp_servers/biomcp/tests/tdd/openfda/__init__.py"
+    ]
+   ],
+   "documentação": [
+    97,
+    [
+     "mcp_servers/biomcp/docs/developer-guides/generate_endpoints.py",
+     "mcp_servers/mcp-nixos/website/app/docs/page.tsx",
+     "mcp_servers/biomcp/docs/CNAME"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    73,
+    [
+     "mcp_servers/weather_mcp/package-lock.json",
+     "mcp_servers/medcalc/MedCalcBench/fastagent.jsonl",
+     "mcp_servers/medcalc/fastagent.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    18,
+    [
+     "mcp_servers/mcp-nixos/website/public/favicon/favicon-16x16.png",
+     "mcp_servers/mcp-nixos/website/public/favicon/favicon-32x32.png",
+     "mcp_servers/mcp-nixos/website/public/favicon/favicon.ico"
+    ]
+   ]
+  }
+ }
+]

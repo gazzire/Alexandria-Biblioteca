@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/furkan/dockerlings
-- Licença: 
+- Licença: MIT
 - Estrelas: 1045
 - Cópias: 73
 - Atualizado em: 2026-12-20

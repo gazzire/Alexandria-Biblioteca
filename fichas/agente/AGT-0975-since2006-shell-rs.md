@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/since2006/shell-rs
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 979
 - Cópias: 115
 - Atualizado em: 2026-12-23

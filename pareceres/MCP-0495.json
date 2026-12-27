@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "cd45b7f57923b9b3985467f5139927575f83141c",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_services/filesystem/filesystem_login_helper.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/aggregators/aggregate_results.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "tasks/insforge"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "src/mcp_services/playwright_webarena/reddit_env_setup.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tasks/github/easy/claude-code/add_terminal_shortcuts_doc/verify.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/agents/mcpmark_agent.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/aggregators/aggregate_results.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tasks/postgres/standard/vectors/dba_vector_analysis/prepare_environment.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp_services/filesystem/filesystem_task_manager.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tasks/postgres/easy/chinook/customer_data_migration_basic/customer_data.pkl"
+   ]
+  ]
+ }
+]

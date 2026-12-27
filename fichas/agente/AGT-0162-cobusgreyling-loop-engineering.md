@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cobusgreyling/loop-engineering
-- Licença: 
+- Licença: MIT
 - Estrelas: 11958
 - Cópias: 1592
 - Atualizado em: 2026-12-23

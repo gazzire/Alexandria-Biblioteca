@@ -1,0 +1,132 @@
+[
+ {
+  "commit": "2a20acbd283a5edf8290fb217eee0ecff86b31f5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/indexer/language-packs.ts",
+    343,
+    "\"npm install --prefix <sdl-cache>/language-packs --legacy-peer-deps tree-sitter-fortran@git+https://github.com/stadelmanma/tree-sitter-fortran.git#v0.6.0\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/code/redact.ts"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/indexer/language-packs.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/memory/file-sync.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-ladybug-openssl-runtime.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mcp/tools/repo.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/cli/commands/init.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdl-mcp-vscode/sdl-mcp-vscode-0.10.0.vsix!extension/src/extension.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "native/src/extract/imports/typescript.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/code/redact.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/explore-sdl.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "sdlbench/src/agents/opencode-runtime.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1090,
+   2241
+  ],
+  "fora": {
+   "testes": [
+    1034,
+    [
+     "tests/fixtures/shell/command-eval.sh",
+     "tests/fixtures/clustered-repo/package.json",
+     "tests/stress/fixtures/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "src/observability/lifetime-lock.ts",
+     "sdlbench/results/scaling-1782571721958.jsonl",
+     "sdlbench/results/scaling-1782572613020.jsonl"
+    ]
+   ],
+   "documentação": [
+    100,
+    [
+     "docs/benchmarks/seed-resolution-corpus-v2.json",
+     "docs/plans/2026-09-01-automatic-louvain-timeout-design.md",
+     "docs/plans/2026-09-01-automatic-louvain-timeout-plan.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "sdlbench/assets/agent-trace.png",
+     "sdlbench/assets/report-card.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "report.json"
+    ]
+   ]
+  }
+ }
+]

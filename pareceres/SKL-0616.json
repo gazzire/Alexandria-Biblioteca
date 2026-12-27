@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "1686317c684808d55fb4a6e3dabe8ddca0edf5d6",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/engineering_bench.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/engineering_bench.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/saturncad/update.py"
+   ]
+  ]
+ }
+]

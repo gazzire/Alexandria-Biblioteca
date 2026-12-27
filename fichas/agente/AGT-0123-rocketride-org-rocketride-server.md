@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rocketride-org/rocketride-server
-- Licença: 
+- Licença: MIT
 - Estrelas: 19810
 - Cópias: 8524
 - Atualizado em: 2026-12-23

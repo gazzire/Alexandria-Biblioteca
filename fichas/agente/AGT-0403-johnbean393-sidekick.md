@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/johnbean393/Sidekick
-- Licença: 
+- Licença: MIT
 - Estrelas: 3325
 - Cópias: 147
 - Atualizado em: 2026-12-19

@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "df5655be17643f3dfa92a2fc69124d63745e1841",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/security/http-auth.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/client-setup.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/security/outside-vault-paths.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcpb/server.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/scorecard-watch.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docs/scripts/adr"
+   ]
+  ]
+ }
+]

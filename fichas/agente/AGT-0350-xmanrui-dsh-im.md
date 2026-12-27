@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/xmanrui/dsh-im
-- Licença: 
+- Licença: MIT
 - Estrelas: 4187
 - Cópias: 458
 - Atualizado em: 2026-12-23

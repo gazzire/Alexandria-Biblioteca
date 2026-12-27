@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/RightNow-AI/openfang
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 18298
 - Cópias: 2274
 - Atualizado em: 2026-12-23

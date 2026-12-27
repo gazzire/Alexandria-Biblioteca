@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "bd3bc03590b8c087314dab5764c7b358ed3ce7a9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/packet_tracer_mcp/domain/rules/hardening_rules.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "EXTENSION/script-engine/main.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/packet_tracer_mcp/infrastructure/persistence/project_repository.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "EXTENSION/script-engine/main.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_device_panel.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/packet_tracer_mcp/domain/rules/hardening_rules.py"
+   ]
+  ]
+ }
+]

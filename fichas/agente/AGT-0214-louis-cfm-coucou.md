@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Louis-CFM/coucou
-- Licença: 
+- Licença: MIT
 - Estrelas: 7741
 - Cópias: 1280
 - Atualizado em: 2026-12-23

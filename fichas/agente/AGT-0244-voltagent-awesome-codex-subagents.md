@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/VoltAgent/awesome-codex-subagents
-- Licença: 
+- Licença: MIT
 - Estrelas: 6699
 - Cópias: 741
 - Atualizado em: 2026-12-23

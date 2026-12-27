@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "64c605f36f27be7d736ccca595aa773c9811c811",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/cad/worker.py",
+    115,
+    "exec(compile(tree, request['script'], 'exec'), namespace)"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/cad/worker.py",
+    192,
+    "sock.connect(('192.0.2.1', 443))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/cad/worker.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/cad/worker.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dist/bambu-native.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dist/3mf_parser.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/counterpart-diagnostics.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/behavior.test.mjs"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/cad-real.test.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/design-app-setup.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dist/bambu-network-bridge.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/slicer/remote-slicer.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dist/bambu-connect.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "dist/design-app-setup.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/design-app-setup.test.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "dist/printers/bambu.js"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/cad-python.test.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dist/blender-mcp-bridge.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/orca-cache/BBL.opc.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

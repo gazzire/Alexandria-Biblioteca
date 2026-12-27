@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fwdai/rowel
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 1110
 - Cópias: 89
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Unclecheng-li/AI_Animation
-- Licença: 
+- Licença: MIT
 - Estrelas: 1984
 - Cópias: 156
 - Atualizado em: 2026-12-23

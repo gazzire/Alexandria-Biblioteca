@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/code-yeongyu/lazycodex
-- Licença: 
+- Licença: MIT
 - Estrelas: 4028
 - Cópias: 258
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/GiovanniPasq/agentic-rag-for-dummies
-- Licença: 
+- Licença: MIT
 - Estrelas: 4429
 - Cópias: 589
 - Atualizado em: 2026-12-22

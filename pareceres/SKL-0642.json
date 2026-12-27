@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "57e9c62bc97c0e941c79811f2a460bcb109bfa72",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "jev-integrate/SKILL.md",
+    129,
+    "export TYPESAFE_API_KEY=\"$(security find-generic-password -s typesafe-api-key -w)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "jev-integrate/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "jev-integrate/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent-eval-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "design-export-repair/scripts/fonts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bookkeeping-close/examples/run_fixtures.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/notify-website.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "design-export-repair/scripts/fonts.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "icp-deep-scanner/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agent-eval-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "design-export-repair/scripts/soffice.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "spreadsheet-qa/tests/fixtures/pipeline.xlsx"
+   ]
+  ]
+ }
+]

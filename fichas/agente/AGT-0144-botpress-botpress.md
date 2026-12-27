@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/botpress/botpress
-- Licença: 
+- Licença: MIT
 - Estrelas: 15036
 - Cópias: 2288
 - Atualizado em: 2026-12-23

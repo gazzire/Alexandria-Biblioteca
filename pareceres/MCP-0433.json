@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "181ad176d09993b10d6aa6073810a30fe12623db",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-mcp.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/e2e/test_http_transport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/e2e/test_http_transport.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/e2e/fixtures/create_test_db.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/e2e/conftest.py"
+   ]
+  ]
+ }
+]

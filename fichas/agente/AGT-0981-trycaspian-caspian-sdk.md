@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/TryCaspian/caspian-sdk
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 967
 - Cópias: 138
 - Atualizado em: 2026-12-22

@@ -1,0 +1,184 @@
+[
+ {
+  "commit": "0f930e07413ae022cd0737c32f6ebb6f6da07cce",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    115,
+    "- Windows 一行安装:<U+0060>irm https://raw.githubusercontent.com/ssesweb/local-mcp/main/scripts/install.ps1 | iex<U+0060>"
+   ],
+   [
+    "Envio de dado para fora",
+    "android/app/src/main/AndroidManifest.xml",
+    87,
+    "<data android:host=\"*.ngrok-free.app\" />"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/agents/availability.js",
+    133,
+    "\"请先安装 Claude Code CLI:npm install -g @anthropic-ai/claude-code(参考官方文档 https://docs.anthropic.com/en/docs/claude-code )。\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/core/config.js"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/agents/availability.js"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/core/reply-ticket-store.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/preview-release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/build/msi-embed-l10n.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "desktop/build/dmg-guide-gen.cjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/cli.ps1"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/client-core/scripts/codegen-ui-assets.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/protocol-handler.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/preview-release.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/main.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/core/config.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/rooms/db.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mobile-rn/src/components/chat/ChatSheets.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mobile-rn/android/app/debug.keystore"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   746,
+   1160
+  ],
+  "fora": {
+   "testes": [
+    250,
+    [
+     "scripts/tests/fixtures/external-bot-bwrap-readonly-probe.sh",
+     "scripts/tests/fixtures/external-bot-sandbox-bootstrap.mjs",
+     "scripts/tests/helpers/playwright-gate.js"
+    ]
+   ],
+   "traduções": [
+    13,
+    [
+     "packages/client-core/src/i18n/copy-bridge.js",
+     "packages/client-core/src/i18n/copy-bridge.d.ts",
+     "packages/client-core/src/i18n/runtime.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "src/ui/public/app.js",
+     "src/ui/public/styles.css"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    120,
+    [
+     "mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+     "mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+     "mobile/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/GUIDE.example.md",
+     "docs/badges/version.svg",
+     "docs/badges/license.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "mobile/pubspec.lock",
+     "mobile-rn/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

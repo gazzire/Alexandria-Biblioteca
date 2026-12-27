@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "83a1a90e9a2a30c9d67c0787681265faa1c12263",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".agents/skills/terraform-module-pr-review/references/plan-runner/egress-probe.sh",
+    23,
+    "tcp() { timeout 5 bash -c \"exec 3<>/dev/tcp/$1/$2\" 2> /dev/null; } # host, port: 0 when it connects"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".agents/skills/terraform-module-pr-review/references/plan-runner/egress-probe.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/terraform-module-maintainer/profiles/terraform-aws-modules/templates/github-workflows-pre-commit.yml.template"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/review-run-test.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".agents/skills/terraform-module-pr-review/references/plan-runner/smoke.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/render-comment-test.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".agents/skills/terraform-module-pr-review/references/plan-runner/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/terraform-docs-pass-test.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/terraform-module-pr-review/references/ladder-pass.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/skills/terraform-module-pr-review/references/verify-pass.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/pr-fix-test.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/findings-check-test.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/terraform-module-maintainer/profiles/terraform-aws-modules/templates/github-workflows-pre-commit.yml.template"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".agents/skills/terraform-module-pr-fix/references/fix-run.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/review-run-test.sh"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/auscaster/frantic-board
-- Licença: 
+- Licença: MIT
 - Estrelas: 1453
 - Cópias: 55
 - Atualizado em: 2026-12-23

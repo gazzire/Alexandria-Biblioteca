@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/KKKKhazix/agent-autoloop
-- Licença: 
+- Licença: MIT
 - Estrelas: 7586
 - Cópias: 1375
 - Atualizado em: 2026-12-23

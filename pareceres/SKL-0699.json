@@ -1,0 +1,247 @@
+[
+ {
+  "commit": "f7820f9197a331bbb185443f684e296b05c0a47e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "deploy/tier3/probe.py",
+    16,
+    "socket.create_connection((\"1.1.1.1\", 443), timeout=5).close()"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/sponsio-claude-code/skills/configure/SKILL.md",
+    470,
+    "echo '{\"hook_event_name\":\"PreToolUse\",\"tool_name\":\"Bash\",\"tool_input\":{\"command\":\"rm -rf /\"}}' \\"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "sponsio/contracts/benchmark/redcode_exec.yaml",
+    72,
+    "- \"/etc/shadow\""
+   ],
+   [
+    "Envio de dado para fora",
+    "sponsio/contracts/capability/shell.yaml",
+    120,
+    "- \"curl[^|]+--upload-file\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/sponsio-claude-code/skills/configure/SKILL.md"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "deploy/tier3/probe.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "sponsio/contracts/capability/shell.yaml"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "sponsio/contracts/benchmark/redcode_exec.yaml"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "sponsio/contracts/benchmark/redcode_exec.yaml"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "llms-full.txt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "sponsio/cli/commands/system.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/demo/demo_coding_cleanup.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "sponsio/contracts/capability/host-config-integrity.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "sponsio/cli/groups/plugin.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/comprehensive/test_patterns_owasp.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/concepts/owasp-coverage.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "sponsio/cli/groups/plugin.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "plugins/sponsio-claude-code/libraries/_host/sponsio.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/security/corpus.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/demo/demo_mcp_github_heist.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "sponsio/config.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "sponsio/contracts/benchmark/redcode_exec.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "sponsio/contracts/incident/claude-code-secret-bypass.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sponsio/sandbox/__init__.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_claude_code_secret_bypass.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "sponsio/daemon/signing.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sponsio/cli/commands/scan.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "sponsio/contracts/incident/mcp-composition.yaml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_claude_code_secret_bypass.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/sponsio-openclaw/src/index.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/sponsio-claude-code/libraries/_host/sponsio.yaml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/sponsio-claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/sponsio-claude-code/libraries/_host/sponsio.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_pack_quality_fixes.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/sponsio-claude-code/libraries/_host/sponsio.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "plugins/sponsio-openclaw/libraries/_host_openclaw/sponsio.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_grounding.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "sponsio/contracts/capability/credentials.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/concepts/architecture.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/validate_dfa_backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "sponsio/contracts/capability/shell.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "sponsio/contracts/incident/openclaw.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "ts/packages/dsh-plugin/src/index.ts"
+   ]
+  ]
+ }
+]

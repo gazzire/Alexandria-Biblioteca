@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "64b52df7ae3bb13cd6e07bebaf36913a1141ac48",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/test_config.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/helpers/mcp_test_client.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp_server_odoo/resources.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/helpers/flaky_proxy.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/helpers/mcp_test_client.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/helpers/server_testing.py"
+   ]
+  ]
+ }
+]

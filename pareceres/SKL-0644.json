@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "25fdf068760723b85b40e0224a3b8533e4aab31f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/ghost/skills/proxy/SKILL.md",
+    18,
+    "curl -sfL https://raw.githubusercontent.com/ghostsecurity/reaper/main/scripts/install.sh | bash"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/ghost/skills/proxy/SKILL.md",
+    81,
+    "verify=False)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/ghost/skills/proxy/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/ghost/skills/proxy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/exo/skills/exo/scripts/exo-skill.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/ghost/skills/scan-deps/agents/init/agent.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/tools/poltergeist.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/ghost/skills/scan-code/criteria/backend.yaml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/ghost/skills/scan-code/criteria/backend.yaml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/ghost/skills/repo-context/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/ghost/skills/scan-code/criteria/backend.yaml"
+   ]
+  ]
+ }
+]

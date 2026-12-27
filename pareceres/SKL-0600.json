@@ -1,0 +1,143 @@
+[
+ {
+  "commit": "7c8b43bf9d5e3b49cd72fa9dc382ad7918b9c5b0",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "internal/harness/coverage_py.py",
+    26,
+    "code = compile(source, path, \"exec\", dont_inherit=True)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "internal/harness/coverage_py.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/lang/python/effects.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/doctor/rust.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "demo/py-textkit/gen_inputs.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "demo/real-world/prettier-go/scripts/synthetic-docs.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "internal/obligations/python/env.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/score.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "demo/real-world/prettier-go/go/format-go/port/yaml/compose.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "demo/real-world/prettier-go/go/app-cases/real-json-server-src-app-test-ts.stdin"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "demo/real-world/eslint-go/linter-go/regexpp/unicode.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "demo/real-world/eslint-go/bench/cli.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/skills/go-anything/new-app.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/laravel-go-latest.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "internal/codegen/node.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demo/real-world/prettier-go/go/format-go/port/testdata/error-cases.jsonl.gz"
+   ]
+  ],
+  "cobertura": [
+   4083,
+   5273
+  ],
+  "fora": {
+   "testes": [
+    1015,
+    [
+     "testdata/fixtures/profile/ts/package.json",
+     "testdata/fixtures/analyze/mini/package.json",
+     "testdata/fixtures/obligations/python/pyproject.toml"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "demo/real-world/eslint-go/node_modules/ms/package.json",
+     "demo/real-world/eslint-go/node_modules/debug/package.json",
+     "demo/real-world/eslint-go/node_modules/debug/src/index.js"
+    ]
+   ],
+   "documentação": [
+    62,
+    [
+     "demo/real-world/prettier-go/go/format-go/port/doc/width.go",
+     "demo/real-world/prettier-go/go/format-go/port/doc/doc.go",
+     "demo/real-world/prettier-go/go/format-go/port/doc/utils.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    103,
+    [
+     "demo/real-world/fuse-go/go/audit.jsonl",
+     "demo/php-xml-util/examples.jsonl",
+     "demo/py-textkit/examples.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "plugin/.claude-plugin/icon.png"
+    ]
+   ]
+  }
+ }
+]

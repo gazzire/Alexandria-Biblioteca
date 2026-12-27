@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "76ec136e0c89c414811a12629eb2903d2dc27357",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/odoo_mcp/odoo_client.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/odoo_multi_instance_smoke.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_tool_helpers.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_attachment.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/odoo_mcp/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/odoo_compose_smoke.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/odoo_mcp/server_core.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/odoo_mcp/prompts.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "run_server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Dockerfile"
+   ]
+  ]
+ }
+]

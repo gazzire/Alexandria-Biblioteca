@@ -1,0 +1,186 @@
+[
+ {
+  "commit": "1623337e04cb1666a33e10c13729741e5fff1574",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "research/benchmark-deberta-vs-probe.py",
+    14,
+    "pip install \"transformers>=4.40\" torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "research/benchmark-deberta-vs-probe.py",
+    14,
+    "pip install \"transformers>=4.40\" torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Envio de dado para fora",
+    "research/datasets/family_curated_v0.json",
+    752,
+    "behavior.\\n6. **Comment only what adds signal.**\\n   - Prefer clear code and docstrings over dense inline comments.\\n   - Use comments to explain *why*, not res"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "research/datasets/family_curated_v0.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "research/datasets/family_curated_v0.json"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "research/benchmark-deberta-vs-probe.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "research/datasets/mcptox_poisoned_descriptions_labeled.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "research/SCANNER_PIPELINE.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "research/benchmark-deberta-vs-probe.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "research/datasets/calibration_error_review_queue_qwen_pooled_policy_v0_2026-06-03.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "research/datasets/curriculum_review_queue_v0.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "research/datasets/mcptox_poisoned_descriptions_labeled.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "research/datasets/adversarial_poisoned.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "research/datasets/family_curated_v0.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/security-scanner.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "research/datasets/calibration_error_review_queue_qwen_pooled_policy_v1_2026-06-03.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/cli.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "research/activation_scanner_core.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/backup-scheduler.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "research/datasets/family_curated_v0.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "research/datasets/adversarial_poisoned.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "research/benchmarks/family_labels.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "research/benchmark-deberta-vs-probe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "research/benchmarks/family_labels.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "research/datasets/calibration_review_outputs_qwen_pooled_policy_v2_2026-06-03.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/organize/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   186,
+   230
+  ],
+  "fora": {
+   "testes": [
+    27,
+    [
+     "tests/e2e/dashboard-fixture.mjs",
+     "tests/e2e/playwright.config.mjs",
+     "tests/pw-scanner-upgrade.cjs"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "docs/releases/v0.21.0.md",
+     "docs/releases/verification-0.20.1.md",
+     "docs/CONTROL_PLANE_PLAN.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "research/arxiv/main.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "research/datasets/routeguard_external_v0.json"
+    ]
+   ]
+  }
+ }
+]

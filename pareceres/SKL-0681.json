@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "fc8a78e0957e3ccd5182be6974969b87c4a87fab",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/daily-brief-bot/SKILL.md",
+    39,
+    "cat > ~/Library/LaunchAgents/com.example.daily-brief.plist <<P"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/naver-mail/scripts/naver_mail.py",
+    37,
+    "values = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/naver-mail/scripts/naver_mail.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/naver-mail/scripts/naver_mail.py"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/daily-brief-bot/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/book-pdf/scripts/named_copies.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/claude-codex-fallback/scripts/llm-with-fallback.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/discord-reminder/scripts/make-reminder.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/naver-mail/scripts/naver_mail.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/book-pdf/scripts/build_book.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/discord-reminder/scripts/make-reminder.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/remote-offload/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "skills/remote-offload/scripts/offload.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/discord-agent-fleet/SKILL.md"
+   ]
+  ]
+ }
+]

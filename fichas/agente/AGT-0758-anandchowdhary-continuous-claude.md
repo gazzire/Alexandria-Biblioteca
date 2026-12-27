@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/AnandChowdhary/continuous-claude
-- Licença: 
+- Licença: MIT
 - Estrelas: 1384
 - Cópias: 89
 - Atualizado em: 2026-12-22

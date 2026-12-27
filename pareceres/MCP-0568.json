@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "b74161f06791a8521f6b3b2276ad8a0e3ee4c48b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/kindly_web_search_mcp_server/scrape/universal_html.py",
+    313,
+    "env = _maybe_add_src_to_pythonpath(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/kindly_web_search_mcp_server/scrape/universal_html.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/kindly_web_search_mcp_server/scrape/universal_html.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/review/scripts/configure_kitty.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/kindly_web_search_mcp_server/scrape/nodriver_worker.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/claude-code-review.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/review/tests/test_review_scripts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/review/tests/test_review_scripts.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/kindly_web_search_mcp_server/search/apifare.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/review/scripts/fetch_conversation.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/claude-code-review.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".system_design/TEST_SUITE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/review/scripts/ci_preflight.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_baseline_failure_ledger.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/claude-code-review.yml"
+   ]
+  ]
+ }
+]

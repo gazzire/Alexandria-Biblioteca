@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "a0a29f6cdbb5f729117db01880788fe6594dd70c",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_config.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_live_sqlserver.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "run_tests.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/mssql_mcp_server/server.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_live_sqlserver.py"
+   ]
+  ]
+ }
+]

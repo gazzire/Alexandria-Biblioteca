@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "dada3d394ad19a9bd009b1d8265fbe6d6640611b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/music-production/scripts/selfchecks/plugins.py",
+    3291,
+    "dict(os.environ),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/music-production/scripts/selfchecks/plugins.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/music-production/scripts/selfchecks/plugins.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/music-production/scripts/musiclib/homepath.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/music-production/scripts/fetch_soundbanks.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/music-production/scripts/selfchecks/banks.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "examples/nettlewing/song.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/music-production/scripts/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "skills/music-production/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/music-production/scripts/musiclib/coderun.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/music-production/scripts/selfchecks/setup.py"
+   ]
+  ],
+  "cobertura": [
+   302,
+   343
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "tests/ci_scope.py",
+     "tests/helpers_reference.py",
+     "tests/test_repository.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    18,
+    [
+     "assets/brand/mark-16.png",
+     "assets/brand/mark-small.svg",
+     "assets/brand/mark-32.png"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/images/pipeline-dark.svg",
+     "docs/images/pipeline.svg",
+     "docs/images/pipeline.zh-CN-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "skills/music-production/references/runtime-lock.json",
+     "skills/music-production/references/soundbank-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "skills/music-production/references/surge-catalog.json"
+    ]
+   ]
+  }
+ }
+]

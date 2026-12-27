@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "8ddba38c304be2c411ce6452285e4fbaab108778",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/one/references/flows.md",
+    586,
+    "\"command\": \"curl -X POST $ENDPOINT -H 'Content-Type: application/json' -d @$PAYLOAD_FILE && echo \\\"$COMPANY\\\"\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/one/references/flows.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "src/lib/memory/sync/approval.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/lib/account-skills.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/one/references/flows.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/commands/login.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/commands/actions.preflight.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/commands/flow.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/run-tests.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/lib/memory/plugins/postgres-core/sql-guard.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/one/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

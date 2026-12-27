@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "1571c76365c02c13d50b943cedd36e3b21865757",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "frontend/scripts/screenshot-wechat-preview.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/cli-smoke.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/trace/REFERENCE-TRACES.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/cli-stress.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/shared/lib/api-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/examples/_lib.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/examples/security-cicd/fixtures/red_team/red_team.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "frontend/src/features/trace/components/detail/output-card/shared/FileChip.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/examples/nvda-decision/fixtures/ingest_price/indicators.parquet"
+   ]
+  ]
+ }
+]

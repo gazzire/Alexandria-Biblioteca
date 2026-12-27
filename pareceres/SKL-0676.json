@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "20427e29d93c68043061946007ad0904003dc63e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/bili_cli/asr/setup.py",
+    141,
+    "_pip(\"torch\", \"--index-url\", TORCH_INDEX)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/bili_cli/asr/setup.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/bili_cli/commands/mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/bili_cli/skills.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/install.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_article.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/bili_cli/asr/engines.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/bili_cli/asr/audio.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "assets/origin.html"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/bili_cli/asr/setup.py"
+   ]
+  ]
+ }
+]

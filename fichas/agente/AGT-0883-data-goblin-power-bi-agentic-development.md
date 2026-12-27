@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/data-goblin/power-bi-agentic-development
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 1142
 - Cópias: 164
 - Atualizado em: 2026-12-23

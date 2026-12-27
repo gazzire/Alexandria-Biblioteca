@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nimbalyst/nimbalyst
-- Licença: 
+- Licença: MIT
 - Estrelas: 2226
 - Cópias: 370
 - Atualizado em: 2026-12-23

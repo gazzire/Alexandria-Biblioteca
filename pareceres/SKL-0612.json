@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "a686bc0ca836c9e613ba5b3a5606e1a9befe16ba",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "shared/scripts/coverage-diff.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_behavior_probe.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eval/regression-suite/2026-11-08/baseline-snapshot-only/tools/eval-baseline.py"
+   ]
+  ]
+ }
+]

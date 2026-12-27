@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "b548a5d5ff26fb04f1f5485d2e2e7c70abae1612",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/check_notebooks.py",
+    68,
+    "compile(code, f\"{nb.name}:cell{i}\", \"exec\", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/check_notebooks.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "5.memory.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "app/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "13.gradio_app.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/docs/query.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/mcp/code_execution.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/sync_skills_branch.sh"
+   ]
+  ]
+ }
+]

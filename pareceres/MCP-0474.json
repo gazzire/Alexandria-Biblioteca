@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "30fd6d15d1933ecd4bd351729fcdd17a82dae2b9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/facebook/auth.ts",
+    16,
+    "'security find-generic-password -w -s \"Chrome Safe Storage\" -a \"Chrome\"',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/facebook/auth.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/facebook/auth.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/capture-queries.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/facebook/client.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/facebook/queries.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/facebook/auth.ts"
+   ]
+  ]
+ }
+]

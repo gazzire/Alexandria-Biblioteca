@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cheaper-inference/OmniRoute
-- Licença: 
+- Licença: MIT
 - Estrelas: 95784
 - Cópias: 15327
 - Atualizado em: 2026-12-23

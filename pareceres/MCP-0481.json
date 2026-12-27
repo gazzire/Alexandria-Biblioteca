@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "25e3f8b9b774f30ca31d9640f6431b5d9fff0f99",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/oci-speech-mcp-server/oracle/oci_speech_mcp_server/prompts/transcription.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/dbtools-mcp-server/test_dbtools_mcp_server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check-common-fastmcp.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check-common-consumer.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/common/oracle_mcp_common/auth.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/dbtools-mcp-server/dbtools-mcp-server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "policy/check.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/oci-api-mcp-server/oracle/oci_api_mcp_server/server.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/oci-api-mcp-server/oracle/oci_api_mcp_server/server.py"
+   ]
+  ],
+  "cobertura": [
+   614,
+   945
+  ],
+  "fora": {
+   "testes": [
+    268,
+    [
+     "tests/pyproject.toml",
+     "src/oracle-data-studio-mcp-server/oracle/data_studio_mcp_server/tests/__init__.py",
+     "src/oci-full-stack-disaster-recovery-mcp-server/tests/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "oracle.svg",
+     "src/oracle-db-mcp-java-toolkit/images/MCPToolkitArchitecture.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    36,
+    [
+     "policy/uv.lock",
+     "src/oci-javascript-mcp-server/package-lock.json",
+     "src/oracle-db-doc-mcp-server/uv.lock"
+    ]
+   ],
+   "documentação": [
+    25,
+    [
+     "docs/code-quality.md",
+     "src/oracle-goldengate-mcp-server/docs/initialLoadToCdc.md",
+     "docs/test-quality.md"
+    ]
+   ]
+  }
+ }
+]

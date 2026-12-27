@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/outsourc-e/hermes-workspace
-- Licença: 
+- Licença: MIT
 - Estrelas: 6901
 - Cópias: 1049
 - Atualizado em: 2026-12-23

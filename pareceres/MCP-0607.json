@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "7e71277e3f49f2f2fa4cd5ed437636103e046cc3",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/integ/test_library_client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/unit/test_sigv4_helper.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_proxy_for_aws/sigv4_helper.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ecr-publish-on-release.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_sigv4_helper.py"
+   ]
+  ]
+ }
+]

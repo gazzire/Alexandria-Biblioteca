@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/croffasia/itsaplan
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 3458
 - Cópias: 466
 - Atualizado em: 2026-12-23

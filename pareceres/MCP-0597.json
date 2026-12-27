@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "b25ec3dd9fe5f547ec31ff9de89b833be1f940f7",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_mikrotik/inventory.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_sensitive.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/smoke_multi_device.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_mikrotik/scope/system/backup.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/unit/test_connection_reuse_local_ssh.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/unit/scope/system/test_scheduler.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/integration/test_mikrotik_user_integration.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "inventory.example.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_inventory.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_pr_demo.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/unit/test_app.py"
+   ]
+  ]
+ }
+]

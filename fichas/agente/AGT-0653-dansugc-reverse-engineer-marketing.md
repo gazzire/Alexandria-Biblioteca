@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dansugc/reverse-engineer-marketing
-- Licença: 
+- Licença: MIT
 - Estrelas: 1682
 - Cópias: 229
 - Atualizado em: 2026-12-23

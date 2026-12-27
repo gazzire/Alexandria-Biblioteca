@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "656e15b77ca7758306f248a6314292a9ddac947a",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "lib/src/capsule_preflight.py",
+    239,
+    "pf = run_preflight(capsule, tools, scan_available_env(dict(os.environ)))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "lib/src/capsule_preflight.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "lib/src/capsule_preflight.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/src/utils/font_utils.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "capsules/life_sim.capsule/assets/life_shaker_opening_renderer.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "lib/src/capsules/dispatch.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/custom_tools/audio_generation/minimax_tts_tool.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/custom_tools/action_animation/wan22_animate3_action_imitate_tool.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "capsules/art_motion.capsule/scripts/run_art_motion.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lib/src/runtime/general_video_crew/video_generator.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "capsules/life_sim.capsule/assets/life_shaker_machine_sfx.wav"
+   ]
+  ]
+ }
+]

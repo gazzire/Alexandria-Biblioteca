@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "7a6fb1bcfda2ef891a22682e460383059803e820",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    ".claude/commands/check-daily.md",
+    23,
+    "- **Linux**: <U+0060>crontab -l | grep daily-brief<U+0060>  (just confirms the entry exists; cron doesn't track per-job last-run)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".claude/commands/check-daily.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/commands/check-daily.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "lib/ai/backends/openai-compat.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bootstrap.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/uninstall.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".env.example"
+   ]
+  ]
+ }
+]

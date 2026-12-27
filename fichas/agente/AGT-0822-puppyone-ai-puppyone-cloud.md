@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/puppyone-ai/puppyone-cloud
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1267
 - Cópias: 77
 - Atualizado em: 2026-12-22

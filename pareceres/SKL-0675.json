@@ -1,0 +1,236 @@
+[
+ {
+  "commit": "9acad2ad781f113c1d4c9b969e89553438db3810",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/skills/setup/SKILL.md",
+    132,
+    "curl -fsSL https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh | sh"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/openbrowser/broker/harnesses.py",
+    274,
+    "self.shell_env.resolved_path(dict(os.environ))"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/openbrowser/code_use/executor.py",
+    268,
+    "compiled = compile(wrapped, execute_filename, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/skills/setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/openbrowser/broker/harnesses.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/openbrowser/broker/native_host.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/openbrowser/code_use/executor.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/openbrowser/agent/message_manager/service.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".opencode/plugins/openbrowser.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".codex/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/crates/openbrowser-broker-core/src/settings_mcp.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/interactive/adapters/base.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/scraping/no_render_compare.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/interactive/webmcp_fixture.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/verify-cohort-0262.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "stress-tests/challenge.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "rust/crates/openbrowser-broker-core/src/git_policy.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/custom-functions/action_filters.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/benchmarks/odysseys2/replay_run.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/ci/mine_sessions.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/features/custom_system_prompt.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/provision-cohort-0262.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/skills/accessibility-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/services/vnc_service.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "rust/crates/openbrowser-broker/src/harnesses.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/benchmarks/odysseys2/build_montage.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "stress-tests/task29-audio.ogg"
+   ]
+  ],
+  "cobertura": [
+   1278,
+   2037
+  ],
+  "fora": {
+   "testes": [
+    515,
+    [
+     "backend/tests/__init__.py",
+     "benchmarks/interactive/fixtures/__init__.py",
+     "tests/test_config_profiles_dir.py"
+    ]
+   ],
+   "documentação": [
+    81,
+    [
+     "docs/scrollspy.js",
+     "docs/snippets/BenchmarkExplorer.jsx",
+     "docs/snippets/benchmark-data.jsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "extension/icons/icon16.png",
+     "extension/icons/icon48.png",
+     "examples/context_atlas/extension/icons/context-atlas-16.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    148,
+    [
+     "benchmarks/interactive/results/results-typing-send-keys-ob154-2026-12-13-n10.jsonl",
+     "benchmarks/interactive/results/results-typing-send-keys-ob189-2026-12-15-n10.jsonl",
+     "benchmarks/interactive/results/results-typing-send-keys-ob119-2026-12-10-n10.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     ".github/ci-baselines/ruff.json",
+     "examples/context_atlas/extension/ort/ort-wasm-simd-threaded.asyncify.wasm"
+    ]
+   ]
+  }
+ }
+]

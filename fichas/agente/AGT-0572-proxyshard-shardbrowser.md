@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ProxyShard/ShardBrowser
-- Licença: 
+- Licença: MIT
 - Estrelas: 2046
 - Cópias: 276
 - Atualizado em: 2026-12-23

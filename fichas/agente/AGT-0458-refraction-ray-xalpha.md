@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/refraction-ray/xalpha
-- Licença: 
+- Licença: MIT
 - Estrelas: 2767
 - Cópias: 497
 - Atualizado em: 2026-12-22

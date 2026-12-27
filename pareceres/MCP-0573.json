@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "7e7f1f6e5314819b3d0928128bb88eaea874b600",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "mcp_gateway/security_scanner/tool_poisoning_analyzer.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp_gateway/plugins/tracing/xetrack.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/simple_pii_example.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "tests/simple_pii_example.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_gateway/security_scanner/tool_poisoning_analyzer.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "mcp_gateway/security_scanner/tool_poisoning_analyzer.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "mcp_gateway/security_scanner/tool_poisoning_analyzer.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "mcp_gateway/security_scanner/tool_poisoning_analyzer.py"
+   ]
+  ]
+ }
+]
