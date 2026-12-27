@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/VoltAgent/awesome-claude-code-subagents
-- Licença: 
+- Licença: MIT
 - Estrelas: 27478
 - Cópias: 3153
 - Atualizado em: 2026-12-23

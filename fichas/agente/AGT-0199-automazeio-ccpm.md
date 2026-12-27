@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/automazeio/ccpm
-- Licença: 
+- Licença: MIT
 - Estrelas: 8519
 - Cópias: 836
 - Atualizado em: 2026-12-22

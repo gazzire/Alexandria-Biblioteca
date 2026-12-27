@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/iwe-org/iwe
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1901
 - Cópias: 100
 - Atualizado em: 2026-12-22

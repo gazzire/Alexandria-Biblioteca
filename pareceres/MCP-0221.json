@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "8a1499cfb3ca9ddeaf624e3bd8a9977bbd920a40",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/EngineWire/Source/EngineWire/Private/MCP/RemoteAccess/OAuth/McpRemoteClientAuth.cpp"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/sync-mcp-plugin.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/native-gates.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/EngineWire/Source/EngineWire/Private/Domains/AssetWorkflow/Audit/McpAssetAuditTests.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/canonical-registry/docs-reference.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3098,
+   5804
+  ],
+  "fora": {
+   "testes": [
+    410,
+    [
+     "tests/AGENTS.md",
+     "tests/unit/plugin/AGENTS.md",
+     "src/tools/catalog/capabilities/records/parent-metadata.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2216,
+    [
+     "plugins/EngineWire/Source/EngineWire/Private/Domains/ControlActor/McpActorTags.cpp",
+     "plugins/EngineWire/Source/EngineWireGameplayAI/Private/Domains/AI/Companion/McpCompanionEvents.cpp",
+     "plugins/EngineWire/Source/EngineWire/Private/Domains/BlueprintGraph/Code/McpGraphCodeWriteForm.cpp"
+    ]
+   ],
+   "código de terceiros": [
+    18,
+    [
+     "plugins/EngineWire/Source/EngineWireClingo/ThirdParty/clingo/third_party/variant/include/mpark/in_place.hpp",
+     "plugins/EngineWire/Source/EngineWireClingo/ThirdParty/clingo/third_party/hopscotch-map/LICENSE",
+     "plugins/EngineWire/Source/EngineWireClingo/ThirdParty/clingo/third_party/ordered-map/LICENSE"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    28,
+    [
+     "Public/readme/key-wiki.svg",
+     "Public/readme/key-fab.svg",
+     "Public/gateway.svg"
+    ]
+   ],
+   "documentação": [
+    33,
+    [
+     "docs/testing-guide.md",
+     "docs/README.md",
+     "docs/mcp-primitives.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

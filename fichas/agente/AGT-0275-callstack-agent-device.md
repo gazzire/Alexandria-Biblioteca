@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/callstack/agent-device
-- Licença: 
+- Licença: MIT
 - Estrelas: 5860
 - Cópias: 481
 - Atualizado em: 2026-12-23

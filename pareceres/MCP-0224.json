@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "fdebf9a8de6e00ed688053dd647cafedc179708b",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/world_intel_mcp/analysis/spikes.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/world_intel_mcp/history.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/world_intel_mcp/tests/test_guide.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "src/world_intel_mcp/tests/test_guide.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/world_intel_mcp/tests/test_sources_cyclone_forecasts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "src/world_intel_mcp/tests/test_cache_isolation.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/world_intel_mcp/analysis/situation.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/world_intel_mcp/tests/test_cache_isolation.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/collector-daemon.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/world_intel_mcp/history.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/world_intel_mcp/fetcher.py"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rustyardorg/rustyard
-- Licença: 
+- Licença: MIT
 - Estrelas: 1258
 - Cópias: 113
 - Atualizado em: 2026-12-23

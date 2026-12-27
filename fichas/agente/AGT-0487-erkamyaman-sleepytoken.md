@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/erkamyaman/sleepytoken
-- Licença: 
+- Licença: MIT
 - Estrelas: 2564
 - Cópias: 241
 - Atualizado em: 2026-12-23

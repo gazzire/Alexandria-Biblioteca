@@ -1,0 +1,176 @@
+[
+ {
+  "commit": "8ba479c32b1f3baf26d8e3bab1bbe2c3b2a9b552",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src-tauri/runtimes/servers/ssh-exec.json",
+    38,
+    "\"example\": \"$(cat ~/.ssh/id_rsa)\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src-tauri/src/mcp/progress.rs",
+    327,
+    "| \"--config\" | \"--index\" | \"--index-url\" | \"--with\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src-tauri/runtimes/servers/ssh-exec.json"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src-tauri/src/mcp/progress.rs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src-tauri/src/services/tool_call_guard.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/e2e/oauth_provider_e2e.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/download-runtimes.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/download-runtimes.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/download-runtimes.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "src-tauri/src/services/tool_call_guard.rs"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "src-tauri/runtimes/servers/descope.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/runtimes/servers/aws-cost-explorer.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/e2e/rmcp_round_r1800.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/utils/fetchInterceptor.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/e2e/rmcp_round_r1200.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src-tauri/src/commands/system.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src-tauri/src/commands/skills.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "src-tauri/src/services/skill_service.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/e2e/rmcp_round_r1100.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   1040,
+   1454
+  ],
+  "fora": {
+   "testes": [
+    160,
+    [
+     "frontend/src/hooks/useSettingsData.test.ts",
+     "frontend/src/hooks/useUserGroupOptions.test.ts",
+     "frontend/src/hooks/useNewTools.test.ts"
+    ]
+   ],
+   "documentação": [
+    184,
+    [
+     "doc/upgrade/1.0.24003.md",
+     "doc/upgrade/1.0.24002.md",
+     "doc/upgrade/1.0.25001.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    57,
+    [
+     "src-tauri/icons/ios/AppIcon-20x20@1x.png",
+     "frontend/src/components/icons/github.svg",
+     "frontend/src/components/icons/sponsor.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "package-lock.json",
+     "frontend/package-lock.json",
+     "src-tauri/Cargo.lock"
+    ]
+   ],
+   "traduções": [
+    10,
+    [
+     "locales/zh.json",
+     "locales/en.json",
+     "locales/tr.json"
+    ]
+   ]
+  }
+ }
+]

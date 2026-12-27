@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/wangrongding/SuperHive
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1089
 - Cópias: 84
 - Atualizado em: 2026-12-22

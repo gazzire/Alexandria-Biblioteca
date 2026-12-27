@@ -1,0 +1,134 @@
+[
+ {
+  "commit": "f7fd071d1f59511a236eb8a78ae835d1f1e79159",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "backend/tracely/services/selfcheck_service.py",
+    133,
+    "return [{\"type\": \"slack\" if \"hooks.slack.com\" in url else \"webhook\", \"url\": url}]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/tracely/services/selfcheck_service.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/tracely/domain/audit/tools.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/tracely/domain/audit/data/petri_dimensions.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/tests/test_audit_judge.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/canvas-generative"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/tests/test_audit_seeds.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/tracely/domain/audit/tools.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/tests/test_audit_sandbox.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/run_all_examples.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/tests/test_introspection.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "backend/tracely/infrastructure/notifications/slack.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_assistant_tools.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/tracely/domain/audit/data/petri_dimensions.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/tracely/domain/audit/tools.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/tests/test_chat_prune.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "demo/shared.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "demo/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/ui-ux-pro-max/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/cast/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/tracely/infrastructure/spans/copy.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "deploy/coolify/setup.py"
+   ]
+  ]
+ }
+]

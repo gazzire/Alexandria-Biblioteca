@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/EverMind-AI/EverOS
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 14141
 - Cópias: 1010
 - Atualizado em: 2026-12-23

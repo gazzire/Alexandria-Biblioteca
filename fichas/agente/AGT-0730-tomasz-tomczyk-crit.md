@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/tomasz-tomczyk/crit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1451
 - Cópias: 153
 - Atualizado em: 2026-12-23

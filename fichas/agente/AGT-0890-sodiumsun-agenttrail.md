@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sodiumsun/agenttrail
-- Licença: 
+- Licença: MIT
 - Estrelas: 1120
 - Cópias: 85
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/SmythOS/sre
-- Licença: 
+- Licença: MIT
 - Estrelas: 1313
 - Cópias: 203
 - Atualizado em: 2026-12-23

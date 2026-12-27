@@ -1,0 +1,96 @@
+[
+ {
+  "commit": "4ce53f08d98d2c997f534f0e8e08c2cdf2729fc9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/commit.md",
+    14,
+    "/commit --no-verify"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/setup.bat",
+    176,
+    "\"%PYTHON_EXE%\" -m pip install -r \"%BACKEND_REQUIREMENTS%\" -i https://mirrors.aliyun.com/pypi/simple/ --trusted-host mirrors.aliyun.com"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup.bat",
+    246,
+    "\"%PYTHON_EXE%\" -m pip install torch==2.1.0+cu121 torchaudio==2.1.0+cu121 torchvision==0.16.0+cu121 --index-url https://download.pytorch.org/whl/cu121"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/setup.bat"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/commands/commit.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup.bat"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/video-podcast-maker/scripts/learn_design.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".claude/commands/commit.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/版本归档/1.6-embedding-openai/embedding-openai-02-原型.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/excalidraw-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/video-podcast-maker/scripts/tts/backends/doubao.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/video-podcast-maker/scripts/tts/backends/doubao.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/video-podcast-maker/scripts/generate_shorts.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/video-podcast-maker/README.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/测试文档/测试数据/test.doc"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "frontend/package.json"
+   ]
+  ]
+ }
+]

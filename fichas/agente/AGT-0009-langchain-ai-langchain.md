@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/langchain-ai/langchain
-- Licença: 
+- Licença: MIT
 - Estrelas: 151124
 - Cópias: 25386
 - Atualizado em: 2026-12-23

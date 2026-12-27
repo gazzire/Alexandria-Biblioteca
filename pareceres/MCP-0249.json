@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "4be160522f3564211092ddc194e1ebafeaf5fa2c",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/Install-AdoBuildTools.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/deploy-gh-pages.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/IssueTriage.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gh-pages/sitegen/sitemap.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/ExcelMcp.CLI/ExcelMcp.CLI.csproj"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/issue-triage.lock.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "samples/world-bank-briefing/WDI_Briefing_2000-2024.pptx"
+   ]
+  ],
+  "cobertura": [
+   869,
+   1806
+  ],
+  "fora": {
+   "documentação": [
+    146,
+    [
+     "docs/agents/issue-tracker.md",
+     "docs/AGENTS.md",
+     "docs/agents/product-guidance.md"
+    ]
+   ],
+   "testes": [
+    732,
+    [
+     "scripts/tests/cli-build-cleanup.tests.ps1",
+     ".github/plugins/marketplace-repo/tests/Test-Plugins.ps1",
+     "scripts/tests/cli-service-stop.tests.ps1"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "videos/agentic-world-bank-briefing/assets/vendor/gsap.min.js",
+     "videos/excel-mcp-intro/assets/vendor/gsap.min.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "videos/excel-mcp-intro/package-lock.json",
+     "videos/excel-mcp-intro/.media/manifest.jsonl",
+     ".github/aw/actions-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    43,
+    [
+     "vscode-extension/icon.svg",
+     "vscode-extension/icon.png",
+     "videos/agentic-world-bank-briefing/assets/substitutes/ppt-b.mp4"
+    ]
+   ]
+  }
+ }
+]

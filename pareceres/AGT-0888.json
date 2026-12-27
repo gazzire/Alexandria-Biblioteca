@@ -1,0 +1,106 @@
+[
+ {
+  "commit": "0c1f0b81052fd5ae232bdb5f0fe183e66dc4c033",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "ci/list-e2e-shard.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".octospec/journal/shared/cardtmpl-reasoning-phase-tools-successor.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "adapters/claude-code-dmwork/dmwork-poll.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dashboard/generate.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "modules/bot_api/obo_api.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".octospec/tasks/oidc-oauth2-provider-abstraction/brief.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "modules/message/api_i18n.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "dashboard/generate.py"
+   ]
+  ],
+  "cobertura": [
+   1901,
+   3174
+  ],
+  "fora": {
+   "testes": [
+    1140,
+    [
+     "tests/run-all.sh",
+     "tests/test-group.sh",
+     "tests/test-messaging.sh"
+    ]
+   ],
+   "traduções": [
+    22,
+    [
+     "pkg/i18n/propagation.go",
+     "pkg/i18n/user_resolver.go",
+     "pkg/i18n/middleware.go"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "docs/ascci logo.md",
+     "docs/l2b-owners.md",
+     "docs/assets/favicon.ico"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    30,
+    [
+     "assets/web/images/bottom_arrow_left.svg",
+     "assets/assets/avatar.png",
+     "assets/web/images/arrow_right.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "pkg/avatarrender/fonts/NotoSansCJKsc-Bold-cjk-subset.otf"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "b6d7572b3f810327c357e0e4d9299a0f49d3db85",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "demo/pptx-template-lab/lib/llm.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/host-channel.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/host/src/mcp-oauth.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/dmg-release.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/host/assets/blank.docx"
+   ]
+  ],
+  "cobertura": [
+   891,
+   1465
+  ],
+  "fora": {
+   "testes": [
+    433,
+    [
+     "apps/desktop/test/fixtures/invalid-host.cjs",
+     "apps/desktop/test/native-transfer-preload.cjs",
+     "packages/ui-shared/test/vitest.config.ts"
+    ]
+   ],
+   "traduções": [
+    24,
+    [
+     "packages/ui-shared/src/renderer/i18n/shellSidebar.ts",
+     "packages/ui-shared/src/renderer/i18n/shellDocumentReview.ts",
+     "packages/ui-shared/src/renderer/i18n/index.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "resources/dmg/background.svg",
+     "resources/dmg/OfficeDex.icon/Assets/logo.svg",
+     "apps/shell/src/shell/assets/titlebar/present.svg"
+    ]
+   ],
+   "documentação": [
+    35,
+    [
+     "docs/pptist-ai-typewriter-edit-verification.md",
+     "docs/pptx-stage-e2e.md",
+     "docs/README.md"
+    ]
+   ],
+   "código de terceiros": [
+    16,
+    [
+     "third_party/license-evidence/OfficeDex-mac-1.1.0.md",
+     "third_party/license-evidence/OfficeDex-mac-fonts-1.1.0.md",
+     "third_party/license-evidence/OfficeDex-mac-1.2.0.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "scripts/v2-packaging/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

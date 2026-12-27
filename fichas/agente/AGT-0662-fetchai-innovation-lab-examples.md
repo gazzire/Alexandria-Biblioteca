@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fetchai/innovation-lab-examples
-- Licença: 
+- Licença: MIT
 - Estrelas: 1665
 - Cópias: 120
 - Atualizado em: 2026-12-23

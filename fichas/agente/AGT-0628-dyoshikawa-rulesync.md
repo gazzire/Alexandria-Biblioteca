@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dyoshikawa/rulesync
-- Licença: 
+- Licença: MIT
 - Estrelas: 1760
 - Cópias: 189
 - Atualizado em: 2026-12-23

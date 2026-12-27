@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/leepokai/Codync
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2781
 - Cópias: 310
 - Atualizado em: 2026-12-23

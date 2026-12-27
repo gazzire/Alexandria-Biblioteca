@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sergebulaev/instagram-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1076
 - Cópias: 203
 - Atualizado em: 2026-12-23

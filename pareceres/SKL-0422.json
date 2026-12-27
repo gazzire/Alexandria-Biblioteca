@@ -1,0 +1,207 @@
+[
+ {
+  "commit": "089cae286446f478eebc7ac1a55e535a271f00fe",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-adduser.md",
+    48,
+    "npm login --scope=@mycorp --registry=https://registry.mycorp.com"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-completion.md",
+    25,
+    "npm completion >> ~/.bashrc"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md",
+    115,
+    "npm install https://github.com/indexzero/forever/tarball/v0.5.6"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/input.py",
+    1179,
+    "ast_code = compile(cond_expr_expanded, \"<string>\", \"eval\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "opt/hatch-image/bin/npm-package/man/man5/npmrc.5"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-completion.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "opt/hatch-image/bin/npm-package/man/man5/npmrc.5"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/input.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-hook.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-adduser.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "opt/hatch-image/bin/npm-package/man/man5/npm-json.5"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-explain.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "opt/hatch-image/bin/npm-package/docs/content/using-npm/removal.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "opt/hatch-image/bin/npm-package/man/man7/removal.7"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "opt/hatch-image/bin/npm"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "opt/hatch-image/bin/npm-package/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "opt/hatch/runtime-cell/ensure-rootfs.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "opt/hatch-image/bin/npm-package/node_modules/iconv-lite/encodings/sbcs-data-generated.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "opt/hatch-image/bin/npm-package/node_modules/iconv-lite/encodings/sbcs-data-generated.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "opt/hatch-image/bin/npm-package/node_modules/read-package-json-fast/lib/index.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/generator/android.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/common_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "opt/hatch-image/bin/npm-package/lib/commands/profile.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "opt/hatch-image/bin/npm-package/lib/commands/deprecate.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "SHA256SUMS"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "opt/hatch-image/bin/npm-package/node_modules/diff/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "opt/hatch-image/bin/npm-package/bin/npm.ps1"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (poder sensível)",
+    "opt/hatch-image/bin/npm-package/node_modules/diff/lib/diff/base.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "opt/hatch-image/bin/npm-package/man/man1/npm-completion.1"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "opt/hatch-image/bin/npm-package/lib/utils/completion.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "opt/hatch/skills/artifacts/references/social-embeds.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "opt/hatch/skills/facebook-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "opt/hatch-image/bin/npm-package/lib/utils/error-message.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "opt/hatch-image/bin/npm-package/node_modules/@npmcli/agent/lib/proxy.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "opt/hatch-image/bin/npm-package/node_modules/make-fetch-happen/lib/options.js"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "opt/hatch-image/bin/npm-package/node_modules/@isaacs/cliui/package.json"
+   ]
+  ]
+ }
+]

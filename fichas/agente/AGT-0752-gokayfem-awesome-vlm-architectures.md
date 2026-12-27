@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/gokayfem/awesome-vlm-architectures
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 1390
 - Cópias: 60
 - Atualizado em: 2026-12-22

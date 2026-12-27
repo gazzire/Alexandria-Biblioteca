@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/withkynam/vibecode-pro-max-kit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1201
 - Cópias: 240
 - Atualizado em: 2026-12-22

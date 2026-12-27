@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/clipy-recorder/clipy
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5191
 - Cópias: 5052
 - Atualizado em: 2026-12-23

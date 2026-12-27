@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/builderz-labs/mission-control
-- Licença: 
+- Licença: MIT
 - Estrelas: 6595
 - Cópias: 157
 - Atualizado em: 2026-12-23

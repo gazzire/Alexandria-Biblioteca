@@ -1,0 +1,134 @@
+[
+ {
+  "commit": "de9200b1231cae419d1a437e410114a9e2fe8eca",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    31,
+    "RUN npm install -g $(curl -s \"https://registry.npmjs.org/-/v1/search?text=keywords:opentabs-plugin&size=250\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "platform/mcp-server/src/mcp-setup.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "marketing/bluesky-outreach.sh.disabled"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "e2e/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-platform.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "plugins/google-docs/src/google-docs-api.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "e2e/browser-tools.e2e.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/build-plugin/__SKILL__.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "platform/browser-extension/src/browser-commands/resource-commands.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/build-plugin/__SKILL__.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-plugins.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "e2e/plugin-review.e2e.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "platform/cli/src/scaffold.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".ralph/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "platform/cli/src/commands/plugin.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "e2e/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/content/docs/contributing/architecture.mdx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".ralph/worker.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".ralph/run-prompt.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".ralph/ralph.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-platform.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

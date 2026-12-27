@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dapr/dotnet-sdk
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1202
 - Cópias: 384
 - Atualizado em: 2026-12-16

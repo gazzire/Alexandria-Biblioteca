@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/WecoAI/aideml
-- Licença: 
+- Licença: MIT
 - Estrelas: 1670
 - Cópias: 242
 - Atualizado em: 2026-12-23

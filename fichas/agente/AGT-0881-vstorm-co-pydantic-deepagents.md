@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/vstorm-co/pydantic-deepagents
-- Licença: 
+- Licença: MIT
 - Estrelas: 1143
 - Cópias: 158
 - Atualizado em: 2026-12-19

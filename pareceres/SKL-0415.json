@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "e1a668d2ae2d19f8c628ad437b7a4223b3c24b94",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/fetch_tweet.py",
+    4,
+    "Prefer: pip install . (or pip install git+https://github.com/ythx-101/x-tweet-fetcher) && xtf --url <URL>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/fetch_tweet.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/xtf/config.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_cli.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/xtf/ledger.py"
+   ]
+  ]
+ }
+]

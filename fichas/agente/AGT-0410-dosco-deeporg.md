@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dosco/deeporg
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3267
 - Cópias: 209
 - Atualizado em: 2026-12-23

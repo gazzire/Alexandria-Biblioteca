@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "cf21b95db5c5cd267e31c2b4bb10c3351ac8a309",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "pkg/apps/continue/skill.md",
+    4,
+    "curl -H \"Authorization: Bearer $MAINPLANE_KEY\" --data-binary @handoff.md $MAINPLANE_URL/apps/continue/   # -> 202"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "pkg/apps/continue/skill.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install/npm/mainplane.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "e2e/main.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "e2e/main.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "e2e/main.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/offnet.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pkg/apps/apps_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "pkg/apps/continue/skill.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "pkg/web/src/dashboard.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pkg/web/src/api.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/catalog.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/main.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "pkg/auth/auth.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ffmpeg.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "install/Mainplane.icns"
+   ]
+  ]
+ }
+]

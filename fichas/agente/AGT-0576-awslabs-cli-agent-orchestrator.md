@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/awslabs/cli-agent-orchestrator
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2015
 - Cópias: 421
 - Atualizado em: 2026-12-23

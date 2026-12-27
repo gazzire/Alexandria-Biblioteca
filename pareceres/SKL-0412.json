@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "e75beca4b75314197cbb9cd2703e54a2bec72f5a",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "licenses/go-licenses/github.com/hashicorp/go-multierror/.circleci/config.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hack/get_entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "make/deps.mk"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/releases/RELEASE_26.10.0_HEADER.md.gotmpl"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/tls.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "licenses/go-licenses/github.com/go-sql-driver/mysql/connection.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "make/mode.mk"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "hack/add_host.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/mariadb-operator-comment/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demos/multi-cluster/slides/mariadb-operator.odp"
+   ]
+  ]
+ }
+]

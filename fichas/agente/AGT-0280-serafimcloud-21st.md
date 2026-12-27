@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/serafimcloud/21st
-- Licença: 
+- Licença: MIT
 - Estrelas: 5697
 - Cópias: 349
 - Atualizado em: 2026-12-23

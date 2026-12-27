@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hex/claude-council
-- Licença: 
+- Licença: MIT
 - Estrelas: 1004
 - Cópias: 114
 - Atualizado em: 2026-12-22

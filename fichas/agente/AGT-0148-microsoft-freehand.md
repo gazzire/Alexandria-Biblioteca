@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/FreeHand
-- Licença: 
+- Licença: MIT
 - Estrelas: 14295
 - Cópias: 1201
 - Atualizado em: 2026-12-23

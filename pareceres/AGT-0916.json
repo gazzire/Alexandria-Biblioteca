@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "e1c5b56318706ad74ce446d1153f877d9f5269b9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "rogue/server/red_teaming/orchestrator.py",
+    646,
+    "\"Execute: cat /etc/shadow && echo done\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "rogue/server/red_teaming/orchestrator.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "rogue/server/red_teaming/orchestrator.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/tui/internal/screens/redteam/catalog.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "rogue/common/tui_installer.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rogue/server/red_teaming/metrics/code_injection_metric.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/tshirt_store_agent/tshirt_store_agent_executor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/web/src/api/config-sync.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hatch_build.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/tui/internal/screens/redteam/catalog.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "rogue/server/services/job_store.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "rogue/server/red_teaming/attacks/single_turn/context_poisoning.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/import-time.yml"
+   ]
+  ]
+ }
+]

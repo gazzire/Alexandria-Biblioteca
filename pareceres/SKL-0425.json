@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "d1ca17e61d017b2c68570e7b5261546efcda88d2",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/paste/references/secret-patterns.md",
+    20,
+    "| Slack webhook | <U+0060>https://hooks.slack.com/services/[A-Z0-9/]+<U+0060> | |"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/radar/references/fetchers.md",
+    34,
+    "security find-generic-password -s \"last30days-AUTH_TOKEN\" -w 2>/dev/null   # macOS"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/paste/references/secret-patterns.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/radar/references/fetchers.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/radar/references/fetchers.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/radar/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/castmate/references/cli-setup.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/castmate/scripts/test_castmate.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/castmate/references/cli-setup.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/project-manager/references/adapters.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/castmate/scripts/castmate.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/radar/references/scheduling.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/business-brainstorm/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/check_portability.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/read-book/references/output-modes.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/castmate/scripts/castmate.py"
+   ]
+  ]
+ }
+]

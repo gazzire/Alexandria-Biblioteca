@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hoangsonww/Claude-Code-Agent-Monitor
-- Licença: 
+- Licença: MIT
 - Estrelas: 1270
 - Cópias: 290
 - Atualizado em: 2026-12-23

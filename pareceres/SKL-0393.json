@@ -1,0 +1,93 @@
+[
+ {
+  "commit": "6f890b33f7e0515370dda30f8016634981bc7aff",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "extensions/learning/skills/ss-learn/scripts/secure-fs.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "demo-pricing/scripts/indexnow.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "demo-pricing/scripts/build-llms.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "engine/.claude/skills/styleseed/workflows/ss-reference/scripts/compile-brief.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "engine/.claude/skills/styleseed/workflows/ss-resolve/WORKFLOW.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "engine/.claude/skills/styleseed/workflows/ss-build/WORKFLOW.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/run-s1-drift.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".styleseed/evidence/site-home/baseline-bf07a56/recordings/hero-motion.webm"
+   ]
+  ],
+  "cobertura": [
+   1059,
+   1261
+  ],
+  "fora": {
+   "testes": [
+    61,
+    [
+     "examples/incident-workbench/app.test.mjs",
+     "scripts/runtime-tests/registry-artifacts.test.mjs",
+     "scripts/runtime-tests/component-tokens.test.mjs"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "engine/docs/Showcase.tsx",
+     "docs/growth/DISTRIBUTION-DRAFTS.md",
+     "docs/evidence/landing-2026-11-10/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    113,
+    [
+     "demo-pricing/public/vercel.svg",
+     "demo-pricing/public/window.svg",
+     "demo-pricing/public/file.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "demo-pricing/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

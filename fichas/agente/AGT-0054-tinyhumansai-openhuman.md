@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/tinyhumansai/openhuman
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 43294
 - Cópias: 4250
 - Atualizado em: 2026-12-23

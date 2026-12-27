@@ -1,0 +1,192 @@
+[
+ {
+  "commit": "d8bf79157c452e002a3bfb91dea5948b26b796c5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "backend/alembic/versions/0071_mcp_connection_catalog_key.py",
+    88,
+    "(\"pipedream\", \"https://remote.mcp.pipedream.net\"),"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deploy/computer/desktop_apps.py",
+    242,
+    "sys.exit(main(sys.argv[1:], dict(os.environ)))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deploy/computer/desktop_apps.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/alembic/versions/0071_mcp_connection_catalog_key.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/app/services/rag/remote_names.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "frontend/src/hooks/use-dropbox-hold.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docker/browser/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install_macos.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/src/lib/csv.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/app/agents/capabilities/browser_use/_endpoint.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontend/src/components/agents/surface-picker.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/build_desktop_widget.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "desktop/runtime/test_kimi_session.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/agents/durable_code.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/app/services/channels/feishu_socket.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/app/agents/capabilities/mirage/_backend.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/app/agents/capabilities/sandbox/_permissions.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/app/services/rag/remote_names.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/alembic/env.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/memory/compare_models.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "backend/app/services/integrations/setup.py"
+   ]
+  ],
+  "cobertura": [
+   5249,
+   13197
+  ],
+  "fora": {
+   "testes": [
+    4561,
+    [
+     "frontend/src/hooks/use-motion-ready.test.ts",
+     "frontend/src/hooks/use-step-direction.test.ts",
+     "frontend/src/hooks/use-capability-guide.test.ts"
+    ]
+   ],
+   "documentação": [
+    1163,
+    [
+     "docs/examples/public-api.sh",
+     "docs/assets/readme/marks.js",
+     "docs/assets/screens/demos/trail-supply-store/build.mjs"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "frontend/src/app/api/users/me/locale/route.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "frontend/src/lib/auth-lock.ts",
+     "frontend/src/components/datasets/import-template.fixture.csv",
+     "desktop/bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1719,
+    [
+     "frontend/src/app/[locale]/(dashboard)/orgs/page.tsx",
+     "frontend/src/components/tables/directives/directive-picker.tsx",
+     "frontend/src/components/triggers/routines-list.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    490,
+    [
+     "evals/parsing/pdf/zero-bytes.raw.pdf",
+     "evals/parsing/pdf/not-a-pdf.raw.pdf",
+     "backend/app/core/catalog/icons/frappe.svg"
+    ]
+   ]
+  }
+ }
+]

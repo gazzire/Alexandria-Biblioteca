@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/wrong-nebula/sculta
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 36436
 - Cópias: 2792
 - Atualizado em: 2026-12-23

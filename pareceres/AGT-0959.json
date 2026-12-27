@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "8e2ea57c9b8e6f0790b1596d98e35632ca48a59c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "commands/uninstall.md",
+    31,
+    "rm -rf ~/.claude/rules/delegator/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "commands/uninstall.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "rules/model-selection.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "commands/uninstall.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "server/gemini/index.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "commands/setup.md"
+   ]
+  ]
+ }
+]

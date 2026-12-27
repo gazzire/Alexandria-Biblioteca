@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/flohoeller/affectui
-- Licença: 
+- Licença: MIT
 - Estrelas: 2161
 - Cópias: 136
 - Atualizado em: 2026-12-23

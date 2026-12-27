@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/avinash201199/free-ai-agents-resources
-- Licença: 
+- Licença: MIT
 - Estrelas: 1100
 - Cópias: 153
 - Atualizado em: 2026-12-21

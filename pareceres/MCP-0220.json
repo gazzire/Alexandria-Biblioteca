@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "b30e749655a91c5d8896f029ba83572aebf2d9a5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "pixelle/cli/setup/service.py",
+    68,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "pixelle/cli/setup/service.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pixelle/cli/utils/command_utils.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "pixelle/utils/os_util.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pixelle/comfyui/base_executor.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pixelle/cli/commands/logs.py"
+   ]
+  ]
+ }
+]

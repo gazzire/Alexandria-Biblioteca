@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/eracle/OpenOutreach
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4113
 - Cópias: 726
 - Atualizado em: 2026-12-23

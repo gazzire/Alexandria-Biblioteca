@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "7df13d190d296eb2a1b13afb1672861bc703f336",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/financebench.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/legalbench.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy/smoke.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_api.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/financebench.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/bench-matrix.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "bench/agent.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ]
+ }
+]

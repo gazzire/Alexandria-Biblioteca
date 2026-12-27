@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "3785d4ea62ca58b9ded853b2e4c3b99f12c02c97",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "test/regressions.test.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/agenttrail.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/agenttrail.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test/leak-scan.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bin/agenttrail.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/agenttrail.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/agenttrail.mjs"
+   ]
+  ]
+ }
+]

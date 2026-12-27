@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/langwatch/better-agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 1562
 - Cópias: 146
 - Atualizado em: 2026-12-18

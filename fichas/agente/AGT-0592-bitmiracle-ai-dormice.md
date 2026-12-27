@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/BitMiracle-AI/Dormice
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1945
 - Cópias: 129
 - Atualizado em: 2026-12-23

@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "e64b2469659b72156ca02a767e38cf73913c40d7",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/bubble-core/src/bubbles/service-bubble/telegram.ts",
+    7,
+    "const TELEGRAM_API_BASE = 'https://api.telegram.org/bot';"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/bubble-core/src/bubbles/service-bubble/telegram.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/docs/intro.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/bubble-shared-schemas/src/credential-schema.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/bubble-studio/src/components/ExportModal.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/bubble-studio/public/typescript-libs/buffer.d.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/bubble-studio/public/typescript-libs/lib.dom.d.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/bubble-studio/src/utils/bubbleParamEditor.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/bubble-core/src/bubbles/service-bubble/capability-pipeline.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".claude/skills/commit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

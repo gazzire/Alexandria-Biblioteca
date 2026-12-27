@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/filipecalegario/awesome-vibe-coding
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 5506
 - Cópias: 999
 - Atualizado em: 2026-12-22

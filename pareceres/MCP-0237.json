@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "63b327575bfd0b331c0fef5c243b3b18180bbeef",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/dom-tests/run.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "chrome-extension/package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/shared/lib/mcpResultSanitizer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "chrome-extension/src/background/firebase-remote-config-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/module-manager/lib/runModuleManager.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/webcodex/start-mcp-webcodex.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "pages/content/src/components/sidebar/Instructions/instructionGenerator.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

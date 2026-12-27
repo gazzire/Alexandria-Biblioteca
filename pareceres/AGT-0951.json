@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "88ce6bb16cfc70cafc618d725a90d9e0bac2dc32",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/app/api/v1/generation.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tlf_frontend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "admin_frontend/src/pages/finance/FinancePage.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/app/utils/allinpay_sign.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/services/azure_image_client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "admin_frontend/src/lib/api/auth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/app/services/tts_service.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/.env.example"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/RustXNG/RustXNG
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1638
 - Cópias: 128
 - Atualizado em: 2026-12-23

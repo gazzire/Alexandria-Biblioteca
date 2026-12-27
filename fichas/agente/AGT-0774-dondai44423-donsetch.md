@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dondai44423/donsetch
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1359
 - Cópias: 86
 - Atualizado em: 2026-12-22

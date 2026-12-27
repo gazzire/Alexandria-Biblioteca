@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/l0ng-ai/tty7
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1620
 - Cópias: 148
 - Atualizado em: 2026-12-23

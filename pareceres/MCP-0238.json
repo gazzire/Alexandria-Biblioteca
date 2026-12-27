@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "6690e05d56d227c9d3a6dfb002e9fc0f61391b4b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "mcp-registry/servers/ssh-exec.json",
+    38,
+    "\"example\": \"$(cat ~/.ssh/id_rsa)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "mcp-registry/servers/m2m-ssh-gateway.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "mcp-registry/servers/ssh-exec.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcpm/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dev.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "mcp-registry/servers/descope.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "mcp-registry/servers/aws-cost-explorer.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_clients/test_vscode.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/get_manifest.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/mcpm/commands/client.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "mcp-registry/servers/m2m-ssh-gateway.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/mcpm/monitor/sqlite.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mcp-registry/servers/pandoc.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcpm/fastmcp_integration/proxy.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,159 @@
+[
+ {
+  "commit": "59438e477ae1563e23326bc7b1a96326fbcf72ec",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    56,
+    "uv from <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060>. <U+0060>npm run setup<U+0060> checks them again and prints the exact"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/mcp-server/src/tools/render.tools.ts",
+    38,
+    "'(for example: curl -X PUT -H \"content-type: image/jpeg\" --data-binary @photo.jpg \"<url>\"), then call contentskills_complete_upload. ' +"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/mcp-server/src/tools/render.tools.ts"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "library/themes/grunge/overlays/catalog.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/daily-maintenance.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/daily-maintenance.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/setup.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/mcp-server/src/tools/render.tools.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "library/_shared/edit-fx/3d/server.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/api-schema/src/modules/api-keys.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/daily-maintenance.yml"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: comentário)",
+    "library/themes/grunge/overlays/pieces/ransom.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/post-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/setup.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/generate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/faceless-ai-voice/voice/chatgpt.wav"
+   ]
+  ],
+  "cobertura": [
+   3024,
+   4325
+  ],
+  "fora": {
+   "testes": [
+    78,
+    [
+     "pipeline/placement.test.mjs",
+     "packages/api/test/public-url.spec.ts",
+     "packages/worker-render/test/run-command.spec.ts"
+    ]
+   ],
+   "código de terceiros": [
+    15,
+    [
+     "packages/engine/vendor/scenes.d.ts",
+     "packages/engine/vendor/sections.d.ts",
+     "packages/engine/vendor/timeline.d.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "library/themes/lines-of-light/overlays/pieces/face-lock.js",
+     "library/themes/futuristic/hud/pieces/face-lock.js",
+     "library/themes/futuristic/lottie/animations/target-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1110,
+    [
+     "library/_shared/lighting/clips/light_silhouette.mp4",
+     "library/_shared/signature/reels/chatgpt_wall_paint.mp4",
+     "library/themes/chalkboard/effects/clips/dust_puff.mp4"
+    ]
+   ],
+   "documentação": [
+    61,
+    [
+     "docs/readme/effects/endcard.jpg",
+     "docs/readme/themes/minimal.jpg",
+     "docs/readme/themes/lines-of-light.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    31,
+    [
+     "examples/faceless-ai-voice/voice/install.wav",
+     "examples/faceless-ai-voice/voice/two.wav",
+     "examples/faceless-ai-voice/voice/skipped.wav"
+    ]
+   ]
+  }
+ }
+]

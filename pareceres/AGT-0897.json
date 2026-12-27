@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "116132359b9deef8fb1d435563ba1691dff94ee4",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "python/src/intelligent_model_router/cli/setup.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "python/src/intelligent_model_router/cli/page.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "python/src/intelligent_model_router/ui/static/app.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "python/src/intelligent_model_router/cli/codex.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "space/requirements.txt"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "python/src/intelligent_model_router/cli/setup.py"
+   ]
+  ],
+  "cobertura": [
+   197,
+   317
+  ],
+  "fora": {
+   "testes": [
+    70,
+    [
+     "training/tests/conftest.py",
+     "training/tests/test_bars.py",
+     "training/tests/test_pages.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "website/assets/icon.svg",
+     "website/assets/fonts/anton.woff2",
+     "website/assets/fonts/work-sans.woff2"
+    ]
+   ],
+   "documentação": [
+    42,
+    [
+     "docs/IDEA.md",
+     "docs/ROADMAP.md",
+     "docs/TYPES.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "gold/gold-ids.csv",
+     "dataset/gold.jsonl",
+     "dataset/labels.jsonl"
+    ]
+   ]
+  }
+ }
+]

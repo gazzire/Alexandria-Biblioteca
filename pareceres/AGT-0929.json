@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "a67d04f102152a67df4228d52da9812aa82ffe50",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "internal/agentembed/init_main.go.in",
+    581,
+    "if _, err := os.Stat(\"/etc/shadow\"); err == nil {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/agentembed/init_main.go.in"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "internal/agentembed/init_main.go.in"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "machine/internal/ext4/internal/compactext4/compact.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "machine/internal/ext4/internal/compactext4/fork_test.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/agentembed/init_main.go.in"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/config/types.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/cli/compose_files.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "internal/cli/compose_files_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-guest-kernel.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/cli/agents.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "internal/cli/compose_mcp_test.go"
+   ]
+  ]
+ }
+]

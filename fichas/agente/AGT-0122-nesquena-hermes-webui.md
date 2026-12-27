@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nesquena/hermes-webui
-- Licença: 
+- Licença: MIT
 - Estrelas: 19890
 - Cópias: 2901
 - Atualizado em: 2026-12-23

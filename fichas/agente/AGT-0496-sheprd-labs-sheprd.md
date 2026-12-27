@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sheprd-labs/sheprd
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2491
 - Cópias: 230
 - Atualizado em: 2026-12-23

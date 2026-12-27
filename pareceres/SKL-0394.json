@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "629492788379f14e70bf14782aabb9c6ac08fc54",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "api/llm.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packaging/windows/build-tree.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "locales/ar/apps.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_request_id.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "api/llm.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/security/crypto.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/agent_tools.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/llm.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "api/security/session.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packaging/linux/postinstall.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "api/routes/recovery.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_recovery.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "alembic/versions/2026_09_08_0912-1f3c7a2b6d40_channel_kinds_wave_2.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-packages.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "api/channels/setup.py"
+   ]
+  ]
+ }
+]

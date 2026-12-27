@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "a38efe980367deefcd3743dbe592d502720d0571",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tutorials/workflow/validate.sh",
+    109,
+    "(exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null && return 0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tutorials/workflow/validate.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/validate_python_quickstarts.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tutorials/workflow/validate.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bindings/javascript/http/batch/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tutorials/workflow/validate.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dapr-mcp-server/python/dapr-agents/agent/app.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bindings/csharp/http/batch/Debug/net6.0/Microsoft.OpenApi.dll"
+   ]
+  ],
+  "cobertura": [
+   1453,
+   1609
+  ],
+  "fora": {
+   "testes": [
+    50,
+    [
+     "tutorials/distributed-calculator/react-calculator/client/src/component/App.test.js",
+     "tutorials/pub-sub/react-form/client/src/App.test.js",
+     "tutorials/workflow/java/fundamentals/src/test/java/io/dapr/springboot/examples/TestBasicApplication.java"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    75,
+    [
+     "conversation/javascript/http/conversation/package-lock.json",
+     "cryptography/javascript/http/crypto-quickstart/package-lock.json",
+     "pub_sub/javascript/http/checkout/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "tutorials/pub-sub/react-form/client/src/logo.svg",
+     "tutorials/distributed-calculator/react-calculator/client/public/favicon.ico",
+     "tutorials/pub-sub/react-form/client/public/favicon.ico"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "state_management/go/http/order-processor/order_processor_example.exe",
+     "samples-diagrams.pptx",
+     "conversation/go/sdk/conversation/conversation"
+    ]
+   ]
+  }
+ }
+]

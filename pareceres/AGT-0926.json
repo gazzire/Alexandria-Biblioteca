@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "706ea6e45ac4486781f566e0473e04d8da30101a",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/release-app.sh",
+    150,
+    "if security find-generic-password -s 'https://sparkle-project.org' -a ed25519 -w >/dev/null 2>&1; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/release-app.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/release-app.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/win/command_line.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/agent-eval.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/sdk.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/icon.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "perf/pill/clips.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/win/login.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/web.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/phone.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/Scrawl.icns"
+   ]
+  ]
+ }
+]

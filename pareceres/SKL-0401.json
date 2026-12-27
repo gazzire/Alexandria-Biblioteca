@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "67d10175df2a093ea9e1674dab80478d37a2c3ee",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/bench/archive.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/bench/archive.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "evals/compete/common.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "xinchuang/local_toolbox.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "xinchuang/local_toolbox.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/bench/machine.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/compete/prep.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/gongwen-profile/evals/files/某医院护理部三季度工作汇报（院长修订稿）.docx"
+   ]
+  ],
+  "cobertura": [
+   4098,
+   6248
+  ],
+  "fora": {
+   "testes": [
+    415,
+    [
+     "tests/__init__.py",
+     "tests/baseline/__init__.py",
+     "tests/bench/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "evals/results/v1.0-runs/gongwen-k12-13-A/交接卡和学生事实表-对照表.csv",
+     "examples/D-中小学评语本地脱敏与还原/对照表-仅本机留存示意.csv",
+     "evals/results/v1.0-runs/gongwen-k12-1-A/某小学三年级二班学生情况-对照表.csv"
+    ]
+   ],
+   "documentação": [
+    61,
+    [
+     "docs/评测/人工盲评打分表.csv",
+     "docs/评测/测试记录表.csv",
+     "docs/评测/跨模型评测记录表.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "site/assets/favicon.svg",
+     "site/assets/apple-touch-icon.png",
+     "site/assets/social-preview.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1647,
+    [
+     "skills/gongwen-polish/references/length.md",
+     "evals/results/v1.0-runs/gongwen-implement-9-A/_过程.md",
+     "evals/results/v1.0-runs/gongwen-brief-5-A/_过程.md"
+    ]
+   ]
+  }
+ }
+]

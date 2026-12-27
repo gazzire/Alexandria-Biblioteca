@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "1e6451efb8ea3b096d2b8a939609402d0a8b4c39",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/agents/toolapproval/commands.go",
+    199,
+    "{\"critical_reverse_shell\", \"Reverse-shell commands are blocked.\", regexp.MustCompile(<U+0060>(?i)(?:\\b(?:nc|ncat|netcat)\\b[^\\n;&|]*(?:\\s-e\\s|\\s--exec\\s)|/dev/(?"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "internal/agents/toolapproval/commands.go",
+    638,
+    "return v == \"/etc/passwd\" || v == \"/etc/shadow\" || v == \"/etc/sudoers\" || strings.HasPrefix(v, \"/etc/sudoers.d/\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/web-research/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent/tool/builtin/tasks_local.go"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "internal/agents/toolapproval/policy_test.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/require-full-ci_test.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/agents/lifecycle/lifecycle_test.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.en.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "internal/agents/toolapproval/policy_test.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web/src/components/Editor/editorDocument.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/agents/toolapproval/commands.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "internal/agents/toolapproval/policy_test.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/scripts/signing.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/test/smoke.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/ci-plan.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "internal/agents/toolapproval/policy_test.go"
+   ]
+  ]
+ }
+]

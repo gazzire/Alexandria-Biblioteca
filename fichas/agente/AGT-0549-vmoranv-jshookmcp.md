@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/vmoranv/jshookmcp
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 2182
 - Cópias: 473
 - Atualizado em: 2026-12-22

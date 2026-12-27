@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/monid-ai/monid
-- Licença: 
+- Licença: MIT
 - Estrelas: 6091
 - Cópias: 839
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/agent-governance-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 6848
 - Cópias: 1112
 - Atualizado em: 2026-12-23

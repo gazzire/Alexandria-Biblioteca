@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/iniwap/AIWriteX
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2477
 - Cópias: 452
 - Atualizado em: 2026-12-23

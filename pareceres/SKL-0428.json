@@ -1,0 +1,222 @@
+[
+ {
+  "commit": "00fce466168b926f9d1a0b8611858a1ef62267b5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "SKILLs/seedance/SKILL.md",
+    32,
+    "echo 'export ARK_API_KEY=\"你的API密钥\"' >> ~/.zshrc"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "SKILLs/youdaonote/SKILL.md",
+    119,
+    "curl -fsSL https://artifact.lx.netease.com/download/youdaonote-cli/install.sh | bash -s -- -f -b ~/.local/bin"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup-windows-env.bat",
+    239,
+    "echo         npm config set registry https://registry.npmmirror.com"
+   ],
+   [
+    "Envio de dado para fora",
+    "src/main/im/imGatewayManager.ts",
+    1403,
+    "<U+0060>https://api.telegram.org/bot${botToken}/getMe<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "SKILLs/youdaonote/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/main/im/imGatewayManager.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "SKILLs/skill-vetter/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "SKILLs/seedance/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/setup-windows-env.bat"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "SKILLs/web-search/IMPLEMENTATION.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "SKILLs/docx/scripts/document.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/superpowers/plans/2026-03-23-enterprise-config-plan.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/skillSecurityPromptAudit.test.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/main/libs/externalAgentCliInstaller.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/skillSecurityPromptAudit.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "SKILLs/remotion/rules/maps.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/renderer/components/agent/EmojiPicker.tsx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "SKILLs/web-search/IMPLEMENTATION.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "SKILLs/develop-web-game/scripts/web_game_playwright_client.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "SKILLs/web-search/scripts/test-search.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/macos-release-recovery.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "SKILLs/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "SKILLs/seedance/scripts/generate_video.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "SKILLs/docx/ooxml.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "SKILLs/skill-vetter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityRules.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/skillSecurityPromptAudit.test.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/main/im/imCoworkHandler.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/renderer/services/i18n.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/main/libs/skillSecurity/skillSecurityPromptAudit.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/shared/cowork/sessionTitle.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/electron-verify.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "SKILLs/skill-creator/scripts/run_eval.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/libs/agentEngine/externalCliRuntimeAdapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/main/libs/agentEngine/externalCliRuntimeAdapter.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icons/mac/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

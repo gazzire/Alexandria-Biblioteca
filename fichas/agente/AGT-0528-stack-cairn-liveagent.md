@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Stack-Cairn/LiveAgent
-- Licença: 
+- Licença: MIT
 - Estrelas: 2289
 - Cópias: 244
 - Atualizado em: 2026-12-23

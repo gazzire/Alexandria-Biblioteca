@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/asheshgoplani/agent-deck
-- Licença: 
+- Licença: MIT
 - Estrelas: 1444
 - Cópias: 270
 - Atualizado em: 2026-12-23

@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "7ba32dd4da7a712ddb8a5dd00bda8b25a4eacefe",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "backend/apps/apitokens/services.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/apps/assets/services.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/apps/ai/styles/base.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/e2e/collab/chaos-support.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "frontend/scripts/templates/designs/saleAnnouncement.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/apps/assets/video.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "deploy/doory-api.service"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "backend/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "licenses/DEPENDENCIES.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/doory-api.service"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/data/audio/music/bright-side.ogg"
+   ]
+  ],
+  "cobertura": [
+   1507,
+   2385
+  ],
+  "fora": {
+   "testes": [
+    601,
+    [
+     "backend/apps/collab/tests/interop/package.json",
+     "frontend/src/editor/hooks/useCanvasIllustrationColors.test.ts",
+     "backend/apps/accounts/tests/__init__.py"
+    ]
+   ],
+   "documentação": [
+    52,
+    [
+     "docs/check-settings.sh",
+     "backend/apps/designs/doc/__init__.py",
+     "backend/apps/designs/doc/kinds.py"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "frontend/src/i18n/LocaleView.tsx",
+     "frontend/src/i18n/useLocale.ts",
+     "frontend/src/i18n/metadata.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    208,
+    [
+     "frontend/src/assets/sso-icons/vercel.svg",
+     "frontend/src/assets/sso-icons/bandcamp.svg",
+     "frontend/src/assets/sso-icons/codesandbox.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "frontend/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

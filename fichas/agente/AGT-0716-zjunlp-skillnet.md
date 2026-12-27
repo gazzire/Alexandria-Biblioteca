@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zjunlp/SkillNet
-- Licença: 
+- Licença: MIT
 - Estrelas: 1489
 - Cópias: 152
 - Atualizado em: 2026-12-21

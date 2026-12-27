@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/apm
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4648
 - Cópias: 492
 - Atualizado em: 2026-12-23

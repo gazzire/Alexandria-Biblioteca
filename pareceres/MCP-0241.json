@@ -1,0 +1,236 @@
+[
+ {
+  "commit": "a7cf286807597da909a9fea0633d59fc1fa68303",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/runpod/Dockerfile",
+    205,
+    "${TORCH_SPEC} --index-url \"${TORCH_INDEX_URL}\" \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/ai-toolkit-trainer/SKILL.md",
+    131,
+    "- **<U+0060>No module named 'torchaudio'<U+0060> when starting a job (AI-Toolkit).** The venv's Torch stack is mismatched. Activate the AI-Toolkit venv (<U+0060"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/skills/local-llm-free/SKILL.md",
+    25,
+    "(macOS/Windows installers, or <U+0060>curl -fsSL https://ollama.com/install.sh | sh<U+0060> on Linux)."
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugin/skills/triton-sageattention/SKILL.md",
+    328,
+    "rm -rf ~/.triton"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugin/skills/triton-sageattention/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/skills/local-llm-free/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugin/skills/ai-toolkit-trainer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/transport/http.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "docker/runpod/Dockerfile"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "docker/runpod/test_image.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin/skills/troubleshooting/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/dmg/make.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/runpod/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/check-blog-packs.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugin/skills/ltxv2-video/SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "src/comfyui/json-guard.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker/runpod/pod_stop.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/scripts/collect.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docker/runpod/idle_page.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/dmg/check.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/orchestrator/panel-tools.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/services/panel-launcher.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/services/agent-identity.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/skills/panel-operations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/orchestrator/index.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/desktop.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/agents/debugger.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/services/calliope.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/orchestrator/ai-proposer.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/smoke-install.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/dmg/background.tiff"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   936,
+   2280
+  ],
+  "fora": {
+   "testes": [
+    896,
+    [
+     "src/__tests__/orchestrator/target-not-answering-note.test.ts",
+     "src/__tests__/orchestrator/vision-fixtures.ts",
+     "src/__tests__/test-mirror-is-complete.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "src/tools/workflow-lock.ts",
+     "src/services/workflow-lock.ts",
+     "desktop/package-lock.json"
+    ]
+   ],
+   "traduções": [
+    14,
+    [
+     "src/i18n/terminal-layout.ts",
+     "src/i18n/index.ts",
+     "locales/en/main.json"
+    ]
+   ],
+   "documentação": [
+    396,
+    [
+     "docs/snippets/panel-install.mdx",
+     "docs/favicon.svg",
+     "docs/logo/dark.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    28,
+    [
+     "desktop/src-tauri/icons/source.svg",
+     "desktop/ui/logo.svg",
+     "desktop/src-tauri/icons/32x32.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "packs/z-image-base/workflow.json",
+     "packs/ernie/workflow.json",
+     "CHANGELOG.md"
+    ]
+   ]
+  }
+ }
+]

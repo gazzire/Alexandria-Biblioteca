@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "419ee9b6d3fdf82136591b5da41b74d7598060bb",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "typescript/src/sandbox.ts",
+    1896,
+    "args: [\"-c\", <U+0060>exec 3<>/dev/tcp/127.0.0.1/${port}<U+0060>],"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "typescript/src/sandbox.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/tensorlake/sandbox/async_sandbox.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "crates/cloud-sdk/src/sandboxes/desktop.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/vendor-private-crates/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/tensorlake/filesystem/exceptions.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "crates/cli/src/commands/sbx/create.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/tensorlake/filesystem/_cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/image/test_builds_native.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/cli/src/commands/sbx/copy.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "Cargo.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/verify_wheel.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/cli/src/commands/sbx/native_ssh.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/cli/src/commands/sbx/ssh_cert.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_usage.py"
+   ]
+  ]
+ }
+]

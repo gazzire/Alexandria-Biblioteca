@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/scenario-labs/blender-plugin
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 2041
 - Cópias: 218
 - Atualizado em: 2026-12-22

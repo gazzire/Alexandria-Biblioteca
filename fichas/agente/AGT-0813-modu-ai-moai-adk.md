@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/modu-ai/moai-adk
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1283
 - Cópias: 226
 - Atualizado em: 2026-12-22

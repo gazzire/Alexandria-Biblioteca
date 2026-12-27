@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cogwheel0/conduit
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 2670
 - Cópias: 307
 - Atualizado em: 2026-12-23

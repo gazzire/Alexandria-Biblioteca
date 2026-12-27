@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nanocoai/nanoclaw
-- Licença: 
+- Licença: MIT
 - Estrelas: 31345
 - Cópias: 12533
 - Atualizado em: 2026-12-23

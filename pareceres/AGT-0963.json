@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "30e9a25c941abe461256e5f6bb636ade4ed5bbc5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "ilink.py",
+    1858,
+    "compile(source, \"<downloaded>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "ilink.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "daemon.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_fix4_security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_driver_lock.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "daemon.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/muse-hook/ilink-daemon.service"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_api_no_redirect.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "f4b7d14b62bdceac011672cc2a33bc226b5b0000",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "plugins/supergateway/skills/supergateway-secure-mcp-endpoint/SKILL.md",
+    71,
+    "## Tunnels (ngrok, Cloudflare Tunnel and the like)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/supergateway/skills/supergateway-secure-mcp-endpoint/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/lib/upstreamFetch.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/helm-chart-proof.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/lib/exactNumbers.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/oauthClientHardening.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/oauthSettings.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docker/deno.Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/supergateway/skills/supergateway-secure-mcp-endpoint/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/lib/connectPage.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/channel-check.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/browserGuard.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-binary.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/lib/inboundAuth.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/jwtVerifier.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

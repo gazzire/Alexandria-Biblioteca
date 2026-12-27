@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/gfydfhcf/wechat-ilink-muse-bridge
-- Licença: 
+- Licença: MIT
 - Estrelas: 987
 - Cópias: 155
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hoangnb24/repository-harness
-- Licença: 
+- Licença: MIT
 - Estrelas: 1293
 - Cópias: 453
 - Atualizado em: 2026-12-21

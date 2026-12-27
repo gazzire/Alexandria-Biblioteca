@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sahibzada-allahyar/Formal-Verification-RSI
-- Licença: 
+- Licença: MIT
 - Estrelas: 2971
 - Cópias: 133
 - Atualizado em: 2026-12-22

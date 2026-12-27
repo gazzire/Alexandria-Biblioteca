@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "b0f53df41cd9d4037df031a912e83ad948cf4d91",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "graph/tests/heavy/background_job_lock_regression.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "release/evidence/engine/2026-08-13-p9-open-type-query/docker-build.log"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "graph/tests/heavy/Dockerfile.pg-matrix"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_run_release.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "release/evidence/engine/2026-08-13-p9-open-type-query/raw/postgres/shortest_path-254.74988"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "graph/tests/heavy/generation_transactions.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "graph/tests/heavy/playground_release_gate.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/run_release.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/test_publication_upgrade.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "graph/fuzz/corpus/traverse_options/basic"
+   ]
+  ]
+ }
+]

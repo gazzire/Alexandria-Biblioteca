@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/MaxHu-xuan/task-state-guard
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 983
 - Cópias: 11
 - Atualizado em: 2026-12-17

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/eli64s/readme-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 3018
 - Cópias: 296
 - Atualizado em: 2026-12-20

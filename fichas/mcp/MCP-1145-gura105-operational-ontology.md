@@ -1,0 +1,17 @@
+# gura105/operational-ontology
+
+- CODEX: MCP-1145
+- Categoria: MCP
+- Status: SÓ CATÁLOGO
+- Etiquetas: mcp, tradução pendente
+- Data de entrada: 2026-12-27
+- Origem: robô (lista awesome)
+- Link: https://github.com/gura105/operational-ontology
+- Licença: MIT
+- Estrelas: 241
+- Cópias: 24
+- Atualizado em: 2026-12-21
+
+## O que faz
+
+A minimal, readable reference implementation of the Operational Ontology pattern. Palantir Foundry is one implementation; this is the concept, minimized.

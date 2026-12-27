@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/goodnight000/api-anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 4639
 - Cópias: 608
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mikeyobrien/ralph-orchestrator
-- Licença: 
+- Licença: MIT
 - Estrelas: 3237
 - Cópias: 308
 - Atualizado em: 2026-12-22

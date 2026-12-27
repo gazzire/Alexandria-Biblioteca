@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "bec65def35c1e5ece4ae9e0261d14420f78f0f58",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Sources/RepoPromptACPProviders/GrokBuildACPAgentProvider.swift",
+    182,
+    "return AIProviderError.invalidConfiguration(detail: \"Grok Build CLI ACP server not found. Install Grok Build (<U+0060>npm i -g @xai-official/grok<U+0060> or htt"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Sources/RepoPromptACPProviders/GrokBuildACPAgentProvider.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Scripts/conductor_job_timings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/rpce-contribution-check/scripts/preflight.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Sources/RepoPrompt/Infrastructure/UI/Agent/AgentApprovalCard.swift"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Scripts/test_tip_history.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "Scripts/test_ci_job_diagnostics.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Scripts/main_tip_release.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Scripts/test_ci_resolve_packages.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Scripts/benchmark_swift_build.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "Sources/RepoPromptFileSystem/FileSystemService+IgnoreRules.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Scripts/doctor.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "Scripts/test_local_production_installer.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Packages/RepoPromptAgentProviders/Sources/RepoPromptClaudeCompatibleProvider/ClaudeCompatibleRuntimeSupport.swift"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Sources/RepoPrompt/Infrastructure/AI/Providers/ClaudeCodeAgentConfig.swift"
+   ]
+  ],
+  "cobertura": [
+   2198,
+   4138
+  ],
+  "fora": {
+   "código de terceiros": [
+    484,
+    [
+     "Vendor/UniversalCharsetDetection/uchardet/script/release.sh",
+     "Vendor/UniversalCharsetDetection/uchardet/script/win32.sh",
+     "Vendor/UniversalCharsetDetection/uchardet/script/debug.sh"
+    ]
+   ],
+   "testes": [
+    799,
+    [
+     "Scripts/publish_public_update_test.sh",
+     "Tests/RepoPromptCodeMapCoreTests/Fixtures/c/smoke.c",
+     "Tests/RepoPromptCodeMapCoreTests/Fixtures/go/smoke.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    584,
+    [
+     "Sources/RepoPromptAgentRuntime/Transcript/AgentSessionTranscriptBuilder.swift",
+     "Sources/RepoPrompt/Infrastructure/MCP/ServerNetworkManager+RoutingPersistenceAndPermits.swift",
+     "Sources/RepoPrompt/Features/AgentMode/Runtime/ProviderBindings/AgentProviderPreferenceSnapshotStore.swift"
+    ]
+   ],
+   "documentação": [
+    62,
+    [
+     "docs/migrations/build-modularization/build-ratchets.json",
+     "docs/migrations/build-modularization/app-shell-reactivity-ratchets.json",
+     "docs/architecture/routing-profile-publication.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "AppResources/Audio/notificationDing.mp3"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/MaxMiksa/Autonomous-Company
-- Licença: 
+- Licença: MIT
 - Estrelas: 3240
 - Cópias: 510
 - Atualizado em: 2026-12-22

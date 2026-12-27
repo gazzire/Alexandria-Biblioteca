@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/shanraisshan/claude-code-best-practice
-- Licença: 
+- Licença: MIT
 - Estrelas: 75286
 - Cópias: 7288
 - Atualizado em: 2026-12-23

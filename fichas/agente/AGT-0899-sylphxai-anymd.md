@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/SylphxAI/anymd
-- Licença: 
+- Licença: MIT
 - Estrelas: 1105
 - Cópias: 98
 - Atualizado em: 2026-12-22

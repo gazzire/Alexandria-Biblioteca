@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/synchopate/llama-modchip
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1499
 - Cópias: 146
 - Atualizado em: 2026-12-23

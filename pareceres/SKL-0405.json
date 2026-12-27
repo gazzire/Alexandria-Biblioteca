@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "2be7befdf5ea20a916ee0db729d290cdf2f9ae1c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".antigravity/skills/ops-safety/SKILL.md",
+    38,
+    "1. sudo rm -f /etc/sysctl.d/99-xxx.conf"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".antigravity/skills/ops-safety/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".antigravity/skills/external-system-debugging/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".antigravity/skills/bash-style/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/guides/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/sync-config.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "tools/install-codex.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".antigravity/skills/bash-style/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/templates/ruanzhu/generate_docx.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".codex/global/rules/cc-dangerous-ops.rules"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".antigravity/skills/external-system-debugging/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".antigravity/skills/bash-style/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/fix.md"
+   ]
+  ]
+ }
+]

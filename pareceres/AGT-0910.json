@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "335466ddef701a01eea363b039a2aa4cbec87dee",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/react-ui/public/locales/en/translation.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/server/shared/src/lib/system/system.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/blocks/terraform/test/hcledit-cli.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/ISSUE_TEMPLATE/bug.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/docker-compose/nginx.gateway.tls.conf"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/blocks/anodot/src/lib/api-filters/list-filter-property.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/blocks/anodot/src/lib/api-filters/tags-property.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/openops/test/aws/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/stale.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/blocks/github/src/lib/actions/get-file-action.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/blocks/cloudfix/test/actions/create-change-requests-action.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "packages/server/api/test/integration/cloud/slack-integration/slack-interaction.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/frontend-build-timing-audit/scripts/bundle-diff.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/codespaces.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/review-code.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/server/worker/src/lib/engine/engine-pool.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/blocks/common/src/lib/http/axios/axios-http-client.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

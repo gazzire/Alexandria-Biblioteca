@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "4255bc2ae4b8412cd2d7fac4bb5768895628f383",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "src/skills/validation.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli_agent/launch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "config/settings.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/core/workspace_guard.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/skills/validation.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/terminal/pty_child.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/execution_subprocess_executor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/plugin_system/registry.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/cli_agent/bridge_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/scripts/build_backend.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-all.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/skills/validation.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/session_index/maintenance.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/skills/validation.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/skills/validation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "desktop/scripts/smoke_cli_sessions.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/scripts/fake_claude_cli.py"
+   ]
+  ]
+ }
+]

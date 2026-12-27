@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/unclecode/crawl4ai
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 89330
 - Cópias: 9362
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/study8677/awesome-architecture
-- Licença: 
+- Licença: MIT
 - Estrelas: 2638
 - Cópias: 332
 - Atualizado em: 2026-12-23

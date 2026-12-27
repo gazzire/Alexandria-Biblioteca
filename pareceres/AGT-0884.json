@@ -1,0 +1,320 @@
+[
+ {
+  "commit": "7eb0f5aff1e7783acb3ee63e008bbbeaae15b768",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    7,
+    "claude --dangerously-skip-permissions   # then invoke \"Loki Mode\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "autonomy/docker-run.sh",
+    49,
+    "if security find-generic-password -s \"Claude Code-credentials\" -w >/dev/null 2>&1; then"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "autonomy/docker-run.sh",
+    320,
+    "! (exec 3<>\"/dev/tcp/127.0.0.1/${port}\") >/dev/null 2>&1"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "autonomy/hooks/validate-bash.sh",
+    1061,
+    "\"rm -rf /\""
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "autonomy/hooks/validate-bash.sh",
+    1160,
+    "# (a pattern that only matches across segments, like <U+0060>curl x | sh<U+0060>, is unsafe)."
+   ],
+   [
+    "Envio de dado para fora",
+    "autonomy/trigger-server.py",
+    1115,
+    "SLACK_REPLY_PREFIX = \"https://hooks.slack.com/\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "loki-ts/src/runner/org_scan.ts",
+    67,
+    "add(found(t, /^\\s*(?:--index-url|-i|index-url\\s*=)[ =]*(\\S+)/gm), true);"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "loki-ts/src/util/stack_tools.ts",
+    30,
+    "const LINT_INSTALL: Record<string, string> = { tsc: \"npm install --save-dev typescript\", eslint: \"npm install --save-dev eslint\", ruff: \"uv tool install ruff\", "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "autonomy/docker-run.sh"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "autonomy/hooks/validate-bash.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "autonomy/hooks/validate-bash.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "autonomy/trigger-server.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "autonomy/hooks/validate-bash.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "loki-ts/src/util/stack_tools.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "autonomy/docker-run.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "loki-ts/src/commands/verify_pr.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "loki-ts/src/supply/scanner_conformance.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "loki-ts/src/runner/org_scan.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agents/custom_agents.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/commands/loki-grill.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "autonomy/lib/bun-entry.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/policies/engine.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "autonomy/lib/secure-scan.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "benchmarks/seeded-defects/cases/SD-0081/check.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "autonomy/telemetry.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agents/hub_install.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "autonomy/hooks/validate-bash.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "autonomy/sandbox.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/hub_install.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "autonomy/telemetry.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/loki-seal/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "loki-ts/src/commands/control.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "autonomy/lib/engine10-push.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "loki-ts/src/commands/doctor.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "autonomy/hooks/validate-bash.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "loki-ts/scripts/conformance.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "loki-ts/src/integrations/adapter.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/control-plane/src/db/schema.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "packages/control-plane/ui/src/api.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "loki-ts/src/commands/proof.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/loki-mode/commands/handoff.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "autonomy/trigger-server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "autonomy/grill.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "autonomy/lib/secure-scan.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "autonomy/lib/claude-flags.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "loki-ts/package.json"
+   ]
+  ],
+  "cobertura": [
+   1652,
+   3035
+  ],
+  "fora": {
+   "testes": [
+    499,
+    [
+     "tests/min/fixtures/context/ts-invoice/repo/package.json",
+     "tests/min/fixtures/holes/unread/package.json",
+     "tests/min/fixtures/fn-steps-smoke/base/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "vendor/autonomi-verify/embed.js",
+     "vendor/autonomi-verify/LICENSE",
+     "vendor/autonomi-verify/README.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    753,
+    [
+     "loki-ts/src/engine10/stages/verify.ts",
+     "loki-ts/src/cli/registry.ts",
+     "loki-ts/src/engine10/proof_rerun.ts"
+    ]
+   ],
+   "documentação": [
+    88,
+    [
+     "docs/.nojekyll",
+     "docs/images/autonomi-dark.svg",
+     "docs/images/autonomi.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    28,
+    [
+     "sdk/typescript/dist/types.js.map",
+     "sdk/typescript/dist/audit.js.map",
+     "sdk/typescript/dist/runs.js.map"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     "packages/control-plane/ui/public/icons/icon.svg",
+     "packages/control-plane/ui/public/icons/icon-180.png",
+     "packages/control-plane/ui/public/icons/icon-192.png"
+    ]
+   ]
+  }
+ }
+]

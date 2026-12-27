@@ -1,0 +1,83 @@
+[
+ {
+  "commit": "f5aff38dc5bea939c2e2a9aedc198f6b576df669",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_skill_bundle.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/real-data-cases/projects/_shared/safe_external_io.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/verify_portfolio_reproducibility.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/real-data-cases/projects/bank-marketing-response/data/raw/uci-bank-marketing.zip!bank-additional.zip!__MACOSX/._bank-additional"
+   ]
+  ],
+  "cobertura": [
+   830,
+   1348
+  ],
+  "fora": {
+   "testes": [
+    172,
+    [
+     "tests/test_security_hygiene.py",
+     "transfer/shared.test.cjs",
+     "tests/test_review_capacity.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    60,
+    [
+     "examples/real-data-cases/projects/sec-nport-filing-review/data/raw/sec-nport-2025q4-fund-risk.source-lock.json",
+     "examples/real-data-cases/projects/social-norm-field-experiment/data/raw/external-source-lock.json",
+     "examples/real-data-cases/projects/social-norm-field-experiment/data/processed/analysis.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    277,
+    [
+     "demo/favicon.svg",
+     "examples/real-data-cases/projects/transit-timetable-repair/outputs/figures/slice.svg",
+     "examples/real-data-cases/projects/wearable-heart-rate-abstention/outputs/figures/sensitivity.svg"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/README.md",
+     "docs/repository-layout.md",
+     "docs/getting-started.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "examples/real-data-cases/projects/census-income-ai/data/raw/acs2023-ri-person-pums.zip",
+     "examples/real-data-cases/projects/spatial-equity-planning/data/raw/2023_Gaz_tracts_national.zip",
+     "examples/real-data-cases/projects/marketplace-delivery-intervention/data/raw/observations.csv.gz"
+    ]
+   ]
+  }
+ }
+]

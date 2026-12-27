@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dagucloud/dagu
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 4904
 - Cópias: 498
 - Atualizado em: 2026-12-23

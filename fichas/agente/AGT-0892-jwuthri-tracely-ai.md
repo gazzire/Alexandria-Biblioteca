@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Jwuthri/Tracely-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 1116
 - Cópias: 99
 - Atualizado em: 2026-12-22

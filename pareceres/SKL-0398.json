@@ -1,0 +1,182 @@
+[
+ {
+  "commit": "7c31c979252e1785298dad4fd2ec5bad72d12b67",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "ai-admin-front/scripts/check-python-sdk-snippet.py",
+    37,
+    "exec(compile(snippet, \"python-wizard-snippet\", \"exec\"), scope)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dev.sh",
+    87,
+    "port_open() { (exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null; }"
+   ],
+   [
+    "Envio de dado para fora",
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding/SKILL.md",
+    48,
+    "curl.exe -X POST $url -H \"X-ReachAI-AiCoding-Key: $AI_CODING_KEY\" -H \"Content-Type: application/json; charset=utf-8\" --data-binary \"@request.json\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dev.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "ai-admin-front/scripts/check-python-sdk-snippet.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "services/reachai-runtime-service/src/main/java/com/enterprise/ai/runtime/supervisor/ReachAiCompactionMiddleware.java"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/database/apply-memory-migrations.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/docker/40-publish-embed-versions.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "services/reachai-control-service/src/main/java/com/enterprise/ai/control/mcp/application/usage/AiAuditExportService.java"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "ai-admin-front/scripts/check-go-sdk-snippet.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ai-admin-front/src/documents/office/binary.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ai-admin-front/scripts/check-node-sdk-snippet.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ai-admin-front/scripts/check-go-sdk-snippet.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "services/reachai-runtime-service/src/main/java/com/enterprise/ai/runtime/supervisor/SupervisorProjectCapabilityToolbox.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "services/reachai-control-service/src/main/java/com/enterprise/ai/control/platform/sso/EmployeeBusinessTokens.java"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/database/generate-dm-schema.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "services/reachai-control-service/src/main/java/com/enterprise/ai/control/runtime/WorkflowExternalApiController.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/sdk/backup-csharp-e2e-source.py"
+   ]
+  ],
+  "cobertura": [
+   3138,
+   5783
+  ],
+  "fora": {
+   "testes": [
+    1564,
+    [
+     "scripts/fixtures/express4/package.json",
+     "scripts/fixtures/express5/package.json",
+     "sdks/java/reachai-spring-boot2-starter/src/test/java/io/swagger/v3/oas/annotations/tags/Tag.java"
+    ]
+   ],
+   "documentação": [
+    153,
+    [
+     "scripts/docs/manual-screenshots/shots.mjs",
+     "scripts/docs/manual-screenshots/shots-admin.mjs",
+     "scripts/docs/manual-screenshots/helpers.mjs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    854,
+    [
+     "services/reachai-runtime-service/src/main/java/com/enterprise/ai/runtime/workflow/RuntimeWorkflowDebugService.java",
+     "services/reachai-control-service/src/main/java/com/enterprise/ai/control/mcp/application/platform/McpPlatformIntegrationCodingTools.java",
+     "services/reachai-control-service/src/main/java/com/enterprise/ai/control/mcp/application/platform/McpPlatformGovernanceHubTools.java"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "examples/skills/sales-growth-input.csv",
+     "deploy/quickstart/yudao/toolchain/package-lock.json",
+     "sdks/plugins/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    65,
+    [
+     "ai-admin-front/src/assets/ai-coding-providers/opencode.svg",
+     "ai-admin-front/src/assets/model-providers/siliconflow.png",
+     "ai-admin-front/src/assets/ai-coding-providers/trae.svg"
+    ]
+   ]
+  }
+ }
+]

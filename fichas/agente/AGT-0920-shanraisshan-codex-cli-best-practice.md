@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/shanraisshan/codex-cli-best-practice
-- Licença: 
+- Licença: MIT
 - Estrelas: 1073
 - Cópias: 71
 - Atualizado em: 2026-12-22

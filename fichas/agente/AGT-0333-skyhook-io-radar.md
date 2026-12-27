@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/skyhook-io/radar
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4536
 - Cópias: 303
 - Atualizado em: 2026-12-23
