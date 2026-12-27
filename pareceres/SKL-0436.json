@@ -1,0 +1,169 @@
+[
+ {
+  "commit": "166915af63c9d3eb7e966c810845cb14e599eb3b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/aws-transform/skills/aws-transform/SKILL.md",
+    64,
+    "- If the shell reports <U+0060>atx: command not found<U+0060>, install the AWS Transform CLI: <U+0060>curl -fsSL https://transform-cli.awsstatic.com/install.sh "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/aws-transform/skills/aws-transform/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/aws-amplify/skills/aws-amplify/references/firewall.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/security-scanners.yml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/evals/databases-on-aws/dsql/scripts/run_functional_evals.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/aws-serverless/skills/aws-lambda-managed-instances/references/migration-patterns.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/aws-amplify/skills/aws-amplify/references/gen2-hosting.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "plugins/aws-transform/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/aws-transform/skills/aws-transform/references/continuous-modernization-security-agent.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-codebuild.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tools/evals/databases-on-aws/dsql/scripts/test_run_functional_evals.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/deploy-on-aws/scripts/lib/post_process_drawio.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/security-scanners.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/aws-transform/skills/aws-transform/scripts/ataa_progress_dashboard.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/aws-amplify/skills/aws-amplify/references/backend-sdk-server.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/deploy-on-aws/scripts/lib/drawio_url.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/aws-amplify/skills/aws-amplify/references/firewall.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/aws-serverless/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/sagemaker-ai/skills/hyperpod-node-debugger/references/node-diagnostics-detail.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/aws-amplify/skills/aws-amplify/references/access-control.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/aws-amplify/skills/aws-amplify/references/cli-json-output.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "plugins/aws-transform/skills/aws-transform/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "tools/validate-urls.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tools/evals/databases-on-aws/dsql/scripts/test_run_functional_evals.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/security-scanners.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/deploy-on-aws/skills/aws-architecture-diagram/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/evals/databases-on-aws/dsql/scripts/run_functional_evals.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tools/evals/databases-on-aws/dsql/scripts/run_query_explainability_evals.py"
+   ]
+  ]
+ }
+]

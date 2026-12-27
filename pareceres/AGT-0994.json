@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "75439a116ad28ad1e46cfde75be9cc586b0ea070",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".dockerignore.security"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "test_cli_agentic.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "setup-build-optimization.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/CLEAN_INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "setup-build-optimization.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/benchmarks/indexing-speed.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/test_cli_runner.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/codegraph-vector/src/lmstudio_embedding_provider.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/benchmarks/indexing-speed.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".dockerignore.security"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/benchmark.yml"
+   ]
+  ]
+ }
+]

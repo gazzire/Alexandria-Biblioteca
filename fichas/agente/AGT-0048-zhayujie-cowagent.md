@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zhayujie/CowAgent
-- Licença: 
+- Licença: MIT
 - Estrelas: 48468
 - Cópias: 10488
 - Atualizado em: 2026-12-23

@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "1d49750a07ebbe6404d26d71d650820c042778b5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "09.deploy-llm.ipynb",
+    2126,
+    "\"\\u001b[1m\\u001b[32m  Downloaded\\u001b[0m ngrok v0.13.1\\n\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "23.quantize-your-llm-for-llama-cpp.ipynb",
+    5367,
+    "\"!pip install --quiet https://github.com/abetlen/llama-cpp-python/releases/download/v0.2.90-cu122/llama_cpp_python-0.2.90-cp310-cp310-linux_x86_64.whl\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "23.quantize-your-llm-for-llama-cpp.ipynb"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (poder sensível)",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "05.llms-101.ipynb"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "rag-contextual-retrieval.ipynb"
+   ],
+   [
+    "medio",
+    "Código embaralhado (dentro de texto codificado) (poder sensível)",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "06.build-rag.ipynb"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (poder sensível)",
+    "09.deploy-llm.ipynb"
+   ]
+  ],
+  "cobertura": [
+   51,
+   96
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    22,
+    [
+     "assets/chart-price.png",
+     "assets/me/linked-2.png",
+     "assets/financial/nvidia-q3-2025-press-release.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    22,
+    [
+     "llama-4.ipynb",
+     "gemma-3.ipynb",
+     "internlm3-8b.ipynb"
+    ]
+   ]
+  }
+ }
+]

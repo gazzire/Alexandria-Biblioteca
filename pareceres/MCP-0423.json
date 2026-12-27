@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "e596f7ff17c16fe5174c1c165c28e41d9dcd933f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/sentry/SKILL.md",
+    18,
+    "1. Install the Sentry CLI: <U+0060>curl https://cli.sentry.dev/install -fsS | bash<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/sentry/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/build-mcpb/references/local-security.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".agents/skills/build-mcpb/references/local-security.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/build-mcp-server"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "openapi-spec.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".agents/skills/build-mcpb/references/local-security.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/testing/cli-safe-validation.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/worker/src/worker-oauth.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/src/tools/routines.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/build-mcpb/references/local-security.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/integration/worker-http.integration.test.ts"
+   ]
+  ]
+ }
+]

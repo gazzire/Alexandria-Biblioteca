@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "11631cc31a3ff9f39e0db661c8e08eb480489803",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/figcopy_runner/claude.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docs/assets/_gen_figures.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/figcopy_static/trajectory.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/figcopy_run.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/agents/figmirror-reviewer.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/figmirror-drawer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/figcopy_runner/claude.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/figcopy_runner/claude.py"
+   ]
+  ]
+ }
+]

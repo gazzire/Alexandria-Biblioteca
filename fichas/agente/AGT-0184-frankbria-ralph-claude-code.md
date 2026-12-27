@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/frankbria/ralph-claude-code
-- Licença: 
+- Licença: MIT
 - Estrelas: 9751
 - Cópias: 725
 - Atualizado em: 2026-12-22

@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "68534afdae4a670e23ec2c217cd855991e2697fd",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/ahrefs-research/SKILL.md",
+    24,
+    "pip3 install git+https://github.com/ahrefs/ahrefs-python.git"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/discord-bot/SKILL.md",
+    37,
+    "echo \"  DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN\""
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/task-banner/SKILL.md",
+    54,
+    "rm -f ~/.claude/banner.off   # unmute"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/telegram-bot/SKILL.md",
+    524,
+    "crontab -l 2>/dev/null > /tmp/crontab_backup"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/task-banner/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/discord-bot/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/telegram-bot/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/ahrefs-research/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/podcast-edit/video_cut.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/ai-citations-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/podcast-edit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/gsc-portfolio-audit/scripts/audit_gsc.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/slack-bot/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/index.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/pricing-strategy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/ai-image-gen/SKILL.md"
+   ]
+  ]
+ }
+]

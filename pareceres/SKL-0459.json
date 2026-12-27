@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "aef06920755264927775ebe3524e5d40d3454223",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/validate-plugin.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-release.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/gen-resource-index.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/run-router-evals.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "library/skill-output-samples/discover-interview-synthesis/sample_discover-interview-synthesis_storevine_sms-optin.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/pm-changelog-curator.md"
+   ]
+  ]
+ }
+]

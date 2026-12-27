@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/img2threejs/img2threejs
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 23594
 - Cópias: 2010
 - Atualizado em: 2026-12-23

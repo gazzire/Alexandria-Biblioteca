@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "0df6c42717f2a618d34f5b271efd05be462b9e4d",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mcpuniverse/benchmark/task.py",
+    79,
+    "params = dict(os.environ)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "mcpuniverse/mcp/servers/research_primitives/runner.py",
+    131,
+    "exec(compile(wrapper, \"<research_program>\", \"exec\"), g)  # noqa: S102"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mcpuniverse/benchmark/task.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "mcpuniverse/mcp/servers/research_primitives/runner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcpuniverse/dashboard/manager.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "blender_addon.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/blender-setup.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/mcp/servers/test_research_primitives_runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mcpuniverse/extensions/mcpplus/tools/proxy_server.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcpuniverse/benchmark/configs/deepresearch/data_utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "blender_addon.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/agent/test_openai_agent.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "blender_addon.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mcpuniverse/callbacks/handlers/sqlite.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcpuniverse/mcp/env_pool/docker.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mcpuniverse/agent/claude_code.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/mcp/env_pool/Dockerfile.blender"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcpuniverse/evaluator/mcpmark/postgres/chinook/customer_data_migration/customer_data.pkl"
+   ]
+  ]
+ }
+]

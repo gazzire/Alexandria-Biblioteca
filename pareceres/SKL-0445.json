@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "a4da4841cc10a78a7594666219266d47c809a7dc",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/skill-translator/SKILL.md",
+    53,
+    "| 供应链与破坏性命令 | <U+0060>curl ... \\| sh<U+0060>、裸 <U+0060>npx<U+0060> 拉取未锁定远端包、<U+0060>rm -rf<U+0060>、<U+0060>git push --force<U+0060>、未经确认修改全局配置 | 🔴 高危 |"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/skill-translator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/skill-translator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/post_to_juejin.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/post_to_juejin.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/c/dev/index.html"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test_sync_readme_to_site.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/post_to_juejin.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit_promotional_entries.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/api-tester/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test_sync_readme_to_site.py"
+   ]
+  ]
+ }
+]

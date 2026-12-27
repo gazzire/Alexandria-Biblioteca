@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/jacklandrin/OnlySwitch
-- Licença: 
+- Licença: MIT
 - Estrelas: 6125
 - Cópias: 254
 - Atualizado em: 2026-12-23

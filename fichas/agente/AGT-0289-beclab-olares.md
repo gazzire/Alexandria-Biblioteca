@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/beclab/Olares
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 5431
 - Cópias: 341
 - Atualizado em: 2026-12-23

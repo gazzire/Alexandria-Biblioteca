@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/opentabs-dev/opentabs
-- Licença: 
+- Licença: MIT
 - Estrelas: 1056
 - Cópias: 114
 - Atualizado em: 2026-12-22

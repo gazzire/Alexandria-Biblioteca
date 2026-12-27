@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/yjh051108/dsh-routing-suite
-- Licença: 
+- Licença: MIT
 - Estrelas: 6989
 - Cópias: 202
 - Atualizado em: 2026-12-22

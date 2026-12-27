@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/alirezadir/AIMLInterviews
-- Licença: 
+- Licença: MIT
 - Estrelas: 10814
 - Cópias: 1886
 - Atualizado em: 2026-12-23

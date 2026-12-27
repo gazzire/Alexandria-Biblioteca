@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "ba18b31703542d9d7eda5f9ba94f0df65a59dddf",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "generated-skills/CLAUDE.md",
+    368,
+    "- Destructive command detection (rm -rf, chmod 777, sudo rm, etc.)"
+   ],
+   [
+    "Envio de dado para fora",
+    "generated-skills/scrum-master-agent.zip!scrum-master-agent/SKILL.md",
+    364,
+    "export SLACK_WEBHOOK_URL=https://hooks.slack.com/services/YOUR/WEBHOOK/URL"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "generated-skills/scrum-master-agent.zip!scrum-master-agent/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "generated-skills/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "generated-skills/codex-cli-bridge/claude_parser.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "generated-skills/codex-cli-bridge/package.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "documentation/templates/HOOKS_FACTORY_PROMPT.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "documentation/wiki/Home.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "generated-skills/hook-factory/examples/security-scan/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "documentation/references/vercel-auto-deploy-hook-example-code.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "generated-skills/scrum-master-agent.zip!scrum-master-agent/config.example.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/commands/codex-exec.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "generated-skills/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/hooks-guide.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "generated-skills/hook-factory/hook_factory.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "generated-skills/hook-factory/validator.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "generated-skills/aws-solution-architect.zip!aws-solution-architect/__pycache__/architecture_designer.cpython-313.pyc"
+   ]
+  ]
+ }
+]

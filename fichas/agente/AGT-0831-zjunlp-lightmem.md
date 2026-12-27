@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zjunlp/LightMem
-- Licença: 
+- Licença: MIT
 - Estrelas: 1240
 - Cópias: 118
 - Atualizado em: 2026-12-20

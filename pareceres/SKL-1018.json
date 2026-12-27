@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "5f8e9cf1eb3a51bd7d4728b27a1ea09a6016d99f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/docs-validation-orchestrator.md",
+    10,
+    "permissionMode: bypassPermissions"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/elixir-phoenix/skills/permissions/SKILL.md",
+    26,
+    "1. **NEVER auto-allow RED** — <U+0060>rm<U+0060>, <U+0060>sudo<U+0060>, <U+0060>kill<U+0060>, <U+0060>curl|sh<U+0060>, <U+0060>mix ecto.reset<U+0060>, <U+0060>g"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/elixir-phoenix/skills/permissions/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/agents/docs-validation-orchestrator.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/elixir-phoenix/skills/permissions/references/extraction-script.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/elixir-phoenix/skills/mix-compression/references/install.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/elixir-phoenix/skills/permissions/references/risk-classification.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "lab/deps-audit/smoke-test/sarif-round-trip.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/rewrite/skills/verify/scripts/evidence.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/test_rewrite_evidence.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/promote/references/templates.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/elixir-phoenix/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/elixir-phoenix/skills/codex-loop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/amp_watch_pr_harness.mts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/lint.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/docs-validation-orchestrator.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/rewrite/skills/analyze/scripts/inventory.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/skills/cc-changelog/references/analysis-rules.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "lab/eval/agent_matchers.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

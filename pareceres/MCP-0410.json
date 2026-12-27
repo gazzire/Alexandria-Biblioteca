@@ -1,0 +1,45 @@
+[
+ {
+  "commit": "4a8caadbaa117c603bfb7a83e884fd939f87c6df",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/WeReadApi.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   13,
+   15
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     ".cache/weread-cache.json"
+    ]
+   ]
+  }
+ }
+]

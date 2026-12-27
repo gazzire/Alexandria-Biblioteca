@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "6b3e336dbe0825cefdca222c8a3b857b393bd1ad",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "opencode-skills/agy-researcher/SKILL.md",
+    37,
+    "- <U+0060>--restricted<U+0060> / <U+0060>--unrestricted<U+0060> — permission profile. research defaults to unrestricted, so it works out of the box with no setu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "opencode-skills/agy-researcher/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/harbor_agents/agy_auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/harbor_agents/agy_auth.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bench/harbor_agents/agy_auth.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/scripts/run-batch.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "opencode-skills/agy-ask/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "companion/agy-companion.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/ask/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "companion/agy-companion.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/brain.test.mjs"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "6e5292718a35926dc0b5778fc65d3667d863c544",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/hooks/common.rs",
+    87,
+    "/// prefix match alone would approve <U+0060>hcom send @x -- hi; rm -rf ~<U+0060>."
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/hooks/copilot.rs",
+    1701,
+    "\"hcom send @luna -- $(cat ~/.ssh/id_rsa)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/hooks/common.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/hooks/copilot.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/hooks/copilot.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/commands/config.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/hermes_plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/typecheck.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/commands/config.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "plugin/hcom/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/commands/launch.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/hermes_plugin.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/commands/resume.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/pty/screen.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/integration_spec.rs"
+   ]
+  ]
+ }
+]

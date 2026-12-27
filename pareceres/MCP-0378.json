@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "488feb7092c2d2c67f96200f1f4a5a6c01e51631",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/lib/coolify-client.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "evals/src/fixture/data.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/__tests__/audit.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "site/src/pages/api/contact.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/lib/coolify-client.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "evals/src/tasks/score.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/redteam.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "docs/coolify-openapi.yaml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/lib/coolify-client.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "evals/redteam.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/__tests__/elicitation.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/smoke-test.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

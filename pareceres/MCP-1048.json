@@ -1,0 +1,224 @@
+[
+ {
+  "commit": "1896a8b993ed1ebac9ffb0f01f9663575c3b998d",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "deploy/ee/file-extractor/test.sh",
+    72,
+    "curl -sf -H \"X-Extractor-Token: $TOKEN\" -F \"file=@$WORK/preise.xlsx\" -F \"filename=preise.xlsx\" \\"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "deploy/ee/file-extractor/test.sh",
+    113,
+    "socket.create_connection(('1.1.1.1', 443), timeout=3)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "setup.sh",
+    102,
+    "if (echo > /dev/tcp/\"$host\"/\"$port\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "setup.sh"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "deploy/ee/file-extractor/test.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "deploy/ee/file-extractor/test.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/backend/src/adapters/intl/agent-skills.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/backend/src/adapters/de/checkmk.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/demo-video/director/lib/browser.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/catalog-badges.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/deploy-cloud.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "content/guides/de/sorare-now-on-anythingmcp.mdx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/frontend/src/lib/pending-authorization.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/frontend/src/app/connectors/new/file-search/page.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "packages/backend/src/connectors/engines/client-assertion.util.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/docker-publish.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "deploy/ee/file-extractor/test.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/backend/src/adapters/odoo-database-hint.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/backend/src/adapters/ng/paystack.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/backend/src/auth/oauth-url-rewrite.interceptor.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "packages/backend/src/common/secret-literals.util.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/catalog-badges.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/deploy-cloud.yml"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "deploy/ee/file-extractor/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/backend/src/adapters/connector-setup.service.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/deploy-cloud.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/backend/src/connectors/engines/email.engine.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/backend/src/common/secret-literals.util.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/backend/src/memory/memory.service.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/catalog-badges.yml"
+   ]
+  ],
+  "cobertura": [
+   1895,
+   5962
+  ],
+  "fora": {
+   "documentação": [
+    817,
+    [
+     "docs/integrations/claude.md",
+     "docs/assets/icons/clients/cursor.svg",
+     "docs/ADOPTERS.md"
+    ]
+   ],
+   "testes": [
+    1662,
+    [
+     "deploy/cloud/release.test.sh",
+     "deploy/cloud/stuck-users-report.test.sh",
+     "deploy/ee/file-extractor/tests/__init__.py"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "packages/frontend/src/i18n/request.ts",
+     "packages/frontend/src/i18n/config.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1043,
+    [
+     "packages/frontend/public/logos/connectors/dchub.svg",
+     "packages/frontend/public/logos/connectors/vercel-analytics.svg",
+     "packages/frontend/public/logos/connectors/vercel.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "scripts/demo-video/director/package-lock.json",
+     "scripts/demo-video/mock-api/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    540,
+    [
+     "packages/backend/src/adapters/intl/egnyte.json",
+     "packages/backend/src/adapters/intl/exa.json",
+     "packages/backend/src/adapters/intl/grafana.json"
+    ]
+   ]
+  }
+ }
+]

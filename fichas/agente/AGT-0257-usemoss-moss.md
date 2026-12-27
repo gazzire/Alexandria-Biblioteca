@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/usemoss/moss
-- Licença: 
+- Licença: BSD-2-Clause
 - Estrelas: 6407
 - Cópias: 2646
 - Atualizado em: 2026-12-23

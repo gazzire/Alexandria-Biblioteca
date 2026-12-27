@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "088b0228df4fbb613d00d70823a325677f4970c2",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deepscient/desktop/source.lock.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deepscient/desktop/build-desktop.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/desktop-install-macos.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deepscient/desktop/build-desktop.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "deepscient/scripts/verify-deepscient.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "deepscient/host/relay.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "deepscient/client/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deepscient/scripts/e2e-paper-run.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deepscient/desktop/build-desktop.ps1"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "deepscient/bin/deepscient"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ]
+  ]
+ }
+]

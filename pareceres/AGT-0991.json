@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "3da35278f28269191e735406a40dd39987dfc4fb",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "audit.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/dsh-acceptance/fixture.test.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api_relay_audit/_transport.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "api_relay_audit/error_leakage.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_error_leakage.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_process_submission.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/experiments/verify_signature_schema.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/dsh-acceptance/fixture.test.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/distribution/dsh-root-cause/manifest.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api_relay_audit/client.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "api_relay_audit/error_leakage.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "api_relay_audit/web3/injection_probes.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "audit.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test_tool_substitution.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/verify-npm-package.mjs"
+   ]
+  ]
+ }
+]

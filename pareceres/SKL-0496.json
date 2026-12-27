@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "b1be346ea73497f01bd0f4e61114d9da4ee6ab13",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/computer-repair-skill/SKILL.md",
+    85,
+    "- 导入配置或上游脚本前先做版本/硬件兼容检查、当前值 diff、来源和哈希核验;禁止把远程脚本直接管道到 Shell(如 <U+0060>irm | iex<U+0060>、<U+0060>curl | bash<U+0060> 或 <U+0060>wget | sh<U+0060>),也不运行未知二进制和未审计的一"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/computer-repair-skill/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/computer-repair-skill/references/safety-policy.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/llms.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/computer-repair-skill/references/playbook-windows-configuration-review.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/validate_skill.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_git_storage_audit.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/computer-repair-skill/scripts/git_storage_audit.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/computer-repair-skill/references/playbook-setup-cuda.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/computer-repair-skill/references/playbook-windows-persistence-audit.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/computer-repair-skill/references/playbook-browser-security-audit.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/validate_skill.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/computer-repair-skill/references/playbook-mac-tune-up.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/computer-repair-skill/scripts/git_storage_audit.py"
+   ]
+  ]
+ }
+]

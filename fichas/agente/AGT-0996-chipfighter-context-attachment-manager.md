@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/chipfighter/context-attachment-manager
-- Licença: 
+- Licença: MIT
 - Estrelas: 936
 - Cópias: 87
 - Atualizado em: 2026-12-23

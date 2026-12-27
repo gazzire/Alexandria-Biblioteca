@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Zipstack/unstract
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 7519
 - Cópias: 765
 - Atualizado em: 2026-12-22

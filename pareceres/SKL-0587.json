@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "d70411b3e13f263aa567f176b79aee5d1a9d31c3",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/nmem/import_to_b4a.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/install-codewhale-plugin.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/guard_attribution_probe.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/guard_attribution_probe.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "integrations/codewhale/brain4agent/plugin.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test.yml"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ghostwright/ghost-os
-- Licença: 
+- Licença: MIT
 - Estrelas: 1690
 - Cópias: 159
 - Atualizado em: 2026-12-23

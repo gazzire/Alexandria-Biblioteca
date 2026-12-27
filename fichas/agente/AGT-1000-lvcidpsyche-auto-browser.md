@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/LvcidPsyche/auto-browser
-- Licença: 
+- Licença: MIT
 - Estrelas: 930
 - Cópias: 157
 - Atualizado em: 2026-12-22

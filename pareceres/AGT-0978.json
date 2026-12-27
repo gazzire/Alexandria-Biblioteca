@@ -1,0 +1,147 @@
+[
+ {
+  "commit": "52552eef4bb680a5d81ba0fc1d78ab3fbdd9972f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "web/extensions/juggler-core/strategies/auto-approve-reviewer.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cmd/juggler/ops/shell_command_parse.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "web/js/components/onboarding/setup-wizard.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "web/js-tests/utilities/pdf-fixture.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cmd/juggler/server/preview-shim.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "web/extensions/juggler-core/context-items/system-prompt/preset-browser.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "web/extensions/juggler-core/strategies/auto-approve-reviewer.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "web/extensions/juggler-core/strategies/auto-approve-reviewer.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "cmd/juggler/providers/openaibase/register.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "cmd/juggler/machineserver/devices.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cmd/juggler/gitops/rewrite_ops.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "cmd/juggler/gitops/commit.go"
+   ]
+  ],
+  "cobertura": [
+   2138,
+   4283
+  ],
+  "fora": {
+   "testes": [
+    1738,
+    [
+     "tests/benchmarks/fixtures/unit-test-ai-files-fixture/CLAUDE.md",
+     "tests/benchmarks/fixtures/ci-tree-fixture/config/settings.json",
+     "tests/benchmarks/fixtures/error-handling-fixture/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    83,
+    [
+     "web/js/vendor/prism-properties.js",
+     "web/js/vendor/prism-json.js",
+     "web/js/vendor/prism-diff.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    211,
+    [
+     "web/js/app.js",
+     "web/js/components/review-panel.js",
+     "web/extensions/juggler-core/context-items/execute-context-item.js"
+    ]
+   ],
+   "traduções": [
+    65,
+    [
+     "examples/extensions/hello-tool/i18n/en.json",
+     "examples/extensions/hello-tool/i18n/en-XA.json",
+     "web/extensions/chat/i18n/zh-Hans.json"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "docs/y-crdt-fork.md",
+     "docs/genai-fork.md",
+     "docs/compatibility.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "assets/icons/juggler-logo.svg",
+     "cmd/juggler/worker/testdata/fit-2000x1000.webp",
+     "assets/icons/juggler.icon/Assets/logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "tooling/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

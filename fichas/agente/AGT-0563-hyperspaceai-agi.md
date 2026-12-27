@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hyperspaceai/agi
-- Licença: 
+- Licença: MIT
 - Estrelas: 2103
 - Cópias: 247
 - Atualizado em: 2026-12-22

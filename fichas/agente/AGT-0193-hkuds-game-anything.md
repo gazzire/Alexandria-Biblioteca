@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HKUDS/Game-Anything
-- Licença: 
+- Licença: MIT
 - Estrelas: 9092
 - Cópias: 876
 - Atualizado em: 2026-12-23

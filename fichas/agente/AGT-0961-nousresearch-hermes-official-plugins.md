@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/NousResearch/hermes-official-plugins
-- Licença: 
+- Licença: MIT
 - Estrelas: 989
 - Cópias: 343
 - Atualizado em: 2026-12-23

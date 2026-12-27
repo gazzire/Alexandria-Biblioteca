@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "011980aee5b5b648b31ca5dcb9b9511fd23ad622",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".air.toml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/ollama.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/aws-eks-cluster-management.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ui/src/store/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ui/src/components/Amis/custom/FileExplorer/components/FileOperations.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ui/src/pages/MenuEditor/Preview.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deploy/k8m-ms.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "pkg/comm/utils/kube_client.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HKUDS/nanobot
-- Licença: 
+- Licença: MIT
 - Estrelas: 50941
 - Cópias: 8843
 - Atualizado em: 2026-12-23

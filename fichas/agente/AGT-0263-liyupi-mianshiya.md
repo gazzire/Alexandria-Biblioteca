@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/liyupi/mianshiya
-- Licença: 
+- Licença: MIT
 - Estrelas: 6144
 - Cópias: 1228
 - Atualizado em: 2026-12-23

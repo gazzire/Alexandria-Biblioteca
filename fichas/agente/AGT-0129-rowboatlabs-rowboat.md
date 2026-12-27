@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rowboatlabs/rowboat
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 18407
 - Cópias: 1849
 - Atualizado em: 2026-12-23

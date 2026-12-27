@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ShaikhWarsi/free-ai-tools
-- Licença: 
+- Licença: MIT
 - Estrelas: 1155
 - Cópias: 192
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ai-timon/timon
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1033
 - Cópias: 131
 - Atualizado em: 2026-12-23

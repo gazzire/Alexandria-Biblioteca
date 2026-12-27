@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/triggerdotdev/trigger.dev
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 17007
 - Cópias: 1581
 - Atualizado em: 2026-12-23

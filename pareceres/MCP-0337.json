@@ -1,0 +1,152 @@
+[
+ {
+  "commit": "67969dd4739803c1769985eec9d72c86a75e324c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/internal/init/app/template.json",
+    116,
+    "\"init_script\": \"# npm mirror (Aliyun):\\n# npm config set registry https://registry.npmmirror.com\\n\\nsource $HOME/.nvm/nvm.sh\\nnvm install 20\\nnvm use 20\\ncd /ap"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deploy/scripts/install-k3s.sh"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "backend/internal/init/app/template.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/scripts/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "deploy/scripts/install-helm.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/scripts/create_test_model.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/scripts/create_test_model.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/pages/login/user-center.vue"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/scripts/verify_headers.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "frontend/vite.config.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/scripts/install-docker.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/src/layouts/BaseSide/add-dropdown.vue"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "deploy/scripts/install-k3s.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/scripts/bash.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/bin/protoc-gen-go"
+   ]
+  ],
+  "cobertura": [
+   593,
+   751
+  ],
+  "fora": {
+   "testes": [
+    15,
+    [
+     "deploy/docker-compose/test/test-mcp-debug.sh",
+     "backend/internal/market/biz/mcp_manager_test.go",
+     "backend/internal/market/biz/instance_tokens_test.go"
+    ]
+   ],
+   "traduções": [
+    20,
+    [
+     "backend/pkg/i18n/messages.go",
+     "backend/pkg/i18n/locale.go",
+     "backend/pkg/i18n/response.go"
+    ]
+   ],
+   "documentação": [
+    60,
+    [
+     "docs/en/guide/community.md",
+     "docs/zh/guide/support.md",
+     "docs/zh/guide/community.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    57,
+    [
+     "frontend/src/assets/images/dify-logo.svg",
+     "backend/init-data/static/images/1760582354866687000.png",
+     "backend/init-data/static/images/1760582529423915000.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "backend/api/buf.lock",
+     "frontend/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "backend/bin/protoc-gen-go-grpc",
+     "backend/bin/protoc-gen-grpc-gateway",
+     "backend/bin/protoc-gen-openapiv2"
+    ]
+   ]
+  }
+ }
+]

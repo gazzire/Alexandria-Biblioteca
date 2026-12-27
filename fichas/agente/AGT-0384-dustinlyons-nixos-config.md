@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dustinlyons/nixos-config
-- Licença: 
+- Licença: BSD-3-Clause
 - Estrelas: 3663
 - Cópias: 194
 - Atualizado em: 2026-12-22

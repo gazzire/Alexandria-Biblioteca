@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/poco-ai/Agentero
-- Licença: 
+- Licença: MIT
 - Estrelas: 3341
 - Cópias: 251
 - Atualizado em: 2026-12-23

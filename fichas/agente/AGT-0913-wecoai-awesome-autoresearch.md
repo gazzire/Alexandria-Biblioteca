@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/WecoAI/awesome-autoresearch
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 1087
 - Cópias: 82
 - Atualizado em: 2026-12-22

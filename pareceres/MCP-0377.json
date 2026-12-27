@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "fba680249913fb493934c0fc7402b9a9dd21adbb",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/dbt_mcp/config/credentials.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Taskfile.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/run-checks-pr.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/actions/setup-task/action.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/config/test_config.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/dbt_mcp/discovery/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/aws_strands_agent/dbt_data_scientist/tools/dbt_compile.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/google_adk_agent/main.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/aws_strands_agent/.DS_Store"
+   ]
+  ]
+ }
+]

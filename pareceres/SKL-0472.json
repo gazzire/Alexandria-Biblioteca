@@ -1,0 +1,101 @@
+[
+ {
+  "commit": "b513d3b236fff9af1524e6044e3d7f858bde373c",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "v2/cli/scripts/qa-verify.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "v2/a2ui/demos/support-center/shared/live-gemini.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "v2/a2ui/catalog/scripts/check-codegen.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "v2/playbooks/onboarding/PROMPT-3-FRAMEWORKS-V2.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/fix-github-issue/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "v2/lib/src/components/Button/spec.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4641,
+   8818
+  ],
+  "fora": {
+   "código de terceiros": [
+    3217,
+    [
+     "v2/theme-registry/node_modules/foreground-child/dist/esm/package.json",
+     "v2/theme-registry/node_modules/glob/dist/esm/package.json",
+     "v2/theme-registry/node_modules/jackspeak/dist/esm/package.json"
+    ]
+   ],
+   "documentação": [
+    365,
+    [
+     "v2/site/docs/examples/index.ts",
+     "v2/site/docs/examples/LoaderReactExamples.jsx",
+     "v2/site/docs/examples/SpinnerReactExamples.jsx"
+    ]
+   ],
+   "testes": [
+    249,
+    [
+     "v2/lib/tests/uirig/harness/source-main.ts",
+     "v2/lib/tests/visual/preview/registry.ts",
+     "v2/lib/tests/uirig/harness/dist-main.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    303,
+    [
+     "v2/examples/vue-test/src/assets/vue.svg",
+     "v2/playbooks/blog/vue-example/src/assets/vue.svg",
+     "v2/playbooks/dashboard/vue-example/src/assets/vue.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    40,
+    [
+     "v2/playbooks/form-association/lit-example/package-lock.json",
+     "v2/playbooks/form-association/vue-example/package-lock.json",
+     "v2/playbooks/login/lit-example-v2/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "v2/lib/custom-elements.json",
+     "v2/examples/lit-test/agnosticui-local.tar.gz",
+     "v2/graphics/AgnosticUI-2.fig"
+    ]
+   ]
+  }
+ }
+]

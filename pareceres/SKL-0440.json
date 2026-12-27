@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "8b2b601cf5b786c513e18c95afe3d19cf08fdb1b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "lib/runtime-install.js",
+    289,
+    "const indexArgs = ['--index-url', indexUrl];"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "lib/runtime-install.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/upstream.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/paths.spec.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "vendor/agent-vision-toolkit/tests/test_vision_client.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/html-screenshot-guard.spec.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "lib/plugin-update.js"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "lib/tools.js"
+   ]
+  ]
+ }
+]

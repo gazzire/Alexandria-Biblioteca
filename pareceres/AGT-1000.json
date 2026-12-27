@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "a30057f2a0b04c249535c33d79ee62153c869579",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/mcp_stdio_bridge.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "controller/app/readiness.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "client/auto_browser_client/client.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "browser-node/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "browser-node/sandbox.test.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "controller/tests/test_round5_sandbox.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "controller/tests/test_artifacts_traversal_ownership.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "client/tests/test_client_contract.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "controller/app/mesh/peers.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/webarena/run_stage0.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "browser-node/sandbox.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "controller/app/config.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "controller/tests/test_agent_eval_script_token.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "controller/tests/test_playwright_export_pipeline.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "controller/tests/test_agent_jobs.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "client/tests/test_mcp_bridge_stdio_encoding.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "controller/tests/test_skill_provenance.py"
+   ]
+  ]
+ }
+]

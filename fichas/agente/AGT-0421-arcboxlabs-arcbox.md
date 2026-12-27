@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/arcboxlabs/arcbox
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3105
 - Cópias: 152
 - Atualizado em: 2026-12-23

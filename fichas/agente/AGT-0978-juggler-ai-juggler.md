@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/juggler-ai/juggler
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 977
 - Cópias: 65
 - Atualizado em: 2026-12-22

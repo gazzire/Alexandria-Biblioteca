@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "c825c2b261ca0e05a0ad226ef2b348881cc40a9a",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "kubernetes-skills/claude/k8s-helm/SKILL.md",
+    291,
+    "curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "kubernetes-skills/claude/k8s-helm/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "kubectl_mcp_tool/prompts/prompts.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "kubectl_mcp_tool/config/loader.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "kubectl_mcp_tool/tools/helm.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-to-agentregistry.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/cli.js"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "kubectl_mcp_tool/k8s_config.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "kubernetes-skills/claude/k8s-kind/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "fb5278eba9962da0c0ce492465dd7816cd027ca2",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "applications/electron/scripts/notarize.sh",
+    25,
+    "RESPONSE=$(ssh -q genie.theia@projects-storage.eclipse.org curl -X POST -F file=@\"\\\"${REMOTE_NAME}\\\"\" -F \"'options={\\\"primaryBundleId\\\": \\\"${APP_ID}\\\", \\\"staple"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "applications/electron/scripts/notarize.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "applications/electron-next/scripts/theia-electron-main.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "applications/browser/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "releng/preview/Jenkinsfile.upload"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "TheiaIDE logo/TheiaIDE.pdf"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "applications/electron/scripts/notarize.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "theia-extensions/launcher/src/browser/desktopfile-service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "applications/electron/scripts/after-pack.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/generate-next-icons.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "TheiaIDE logo/TheiaIDE.eps"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

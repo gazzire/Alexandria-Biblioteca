@@ -1,0 +1,83 @@
+[
+ {
+  "commit": "b3ba82ac44323fe9089308e21ce271db7a02c72d",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "reports/benchmarks/stage0.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skill/adult-tension/runtime/adult_tension/application/context.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tools/fuzz.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/check_all.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skill/adult-tension/runtime/adult_tension/application/transfer.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/_runtime.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/_runtime.py"
+   ]
+  ],
+  "cobertura": [
+   643,
+   1623
+  ],
+  "fora": {
+   "testes": [
+    567,
+    [
+     "tests/helpers/__init__.py",
+     "tests/content/_bootstrap.py",
+     "tests/core/_bootstrap.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "reports/host/stage0/opencode-transcript.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     ".github/readme-lofi/inventory.svg",
+     ".github/readme-lofi/architecture.svg",
+     ".github/readme-lofi/section-why.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    399,
+    [
+     "content-src/worlds/millennium_netcafe.json",
+     "content-src/worlds/last_issue.json",
+     "content-src/worlds/mending_market.json"
+    ]
+   ]
+  }
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/win4r/ClawTeam-OpenClaw
-- Licença: 
+- Licença: MIT
 - Estrelas: 1487
 - Cópias: 314
 - Atualizado em: 2026-12-23

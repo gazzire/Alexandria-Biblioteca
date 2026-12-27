@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/AGenUI/AGenUI
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1277
 - Cópias: 181
 - Atualizado em: 2026-12-23

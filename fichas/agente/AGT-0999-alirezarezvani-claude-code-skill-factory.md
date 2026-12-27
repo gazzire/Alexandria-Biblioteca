@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/alirezarezvani/claude-code-skill-factory
-- Licença: 
+- Licença: MIT
 - Estrelas: 931
 - Cópias: 182
 - Atualizado em: 2026-12-21

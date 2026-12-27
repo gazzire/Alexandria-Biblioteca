@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "23398332f1b4b85dd99a222cc75e494c4d5f2330",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cep-plugin/agent-host.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "after-effects-cep-plugin/bridge-directory-security.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-signed-cep.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/bridge/file-bridge.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".buildkite/pipeline.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/fly-deploy.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "cep-plugin/extension-actions.cjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/cep-updater.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/bridge/uxp-websocket-bridge.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "after-effects-cep-plugin/main.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/supported-actions.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/bridge/cep-extension-actions.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/uninstall-cep.sh"
+   ]
+  ]
+ }
+]

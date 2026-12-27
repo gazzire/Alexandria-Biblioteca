@@ -1,0 +1,55 @@
+[
+ {
+  "commit": "e4f42d095af02efd65d19e81931f949e5a75a152",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/config.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/llm-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/llm-client.ts"
+   ]
+  ],
+  "cobertura": [
+   24,
+   7853
+  ],
+  "fora": {
+   "código de terceiros": [
+    7819,
+    [
+     "node_modules/html-escaper/cjs/package.json",
+     "node_modules/html-escaper/test/package.json",
+     "node_modules/resolve/test/list-exports/packages/tests/fixtures/flatted-3/project/cjs/package.json"
+    ]
+   ],
+   "testes": [
+    9,
+    [
+     "tests/mcp/brave.test.ts",
+     "tests/mcp/filesystem.test.ts",
+     "tests/mcp/memory.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

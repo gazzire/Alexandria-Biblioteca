@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/XiaomiMiMo/MiMo-Code
-- Licença: 
+- Licença: MIT
 - Estrelas: 13809
 - Cópias: 1484
 - Atualizado em: 2026-12-23

@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "61a1a79ccd6b946ad5f812721c919d43fe72e7d1",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/spritecast/scripts/charlib.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/spritecast/scripts/compose.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/spritecast/scripts/chardepth.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/spritecast/scripts/lightedit.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "skills/spritecast/effects/pvfx/ambient/fog-bank/manifest.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/spritecast/scripts/charpipe.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/spritecast/scripts/doctor.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/spritecast/ground/realistic/clover.glb"
+   ]
+  ],
+  "cobertura": [
+   513,
+   1876
+  ],
+  "fora": {
+   "código de terceiros": [
+    9,
+    [
+     "skills/spritecast/scripts/vendor/three/addons/curves/NURBSCurve.js",
+     "skills/spritecast/scripts/vendor/three/addons/loaders/BVHLoader.js",
+     "skills/spritecast/scripts/vendor/three/addons/curves/NURBSUtils.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1181,
+    [
+     "examples/rain_chibi/pixel32/snowball.png",
+     "examples/forest_tree/out-pixel/cover-0.55-270.png",
+     "examples/forest_tree/out-pixel/cover-0.55-90.png"
+    ]
+   ],
+   "documentação": [
+    145,
+    [
+     "docs/guide/rain-girl.md",
+     "docs/guide/engines.md",
+     "docs/guide/props.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    28,
+    [
+     "skills/spritecast/mannequins/child.glb",
+     "skills/spritecast/mannequins/chibi.glb",
+     "examples/reading_armchair_tripo/tripo.glb"
+    ]
+   ]
+  }
+ }
+]

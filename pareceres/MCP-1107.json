@@ -1,0 +1,164 @@
+[
+ {
+  "commit": "daf3fc14d14d06330452a71d08782a68122bb2eb",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "crates/server/src/file_handoff.rs",
+    23,
+    "exec(compile(_sources[_name],sys.modules[_name].__file__,'exec'),sys.modules[_name].__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "crates/server/src/file_handoff.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/server/src/login.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/ios/IPhoneUseRemote/Sources/BrowserLibraryViews.swift"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-binaries.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/server/src/http.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/server/src/main.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "deploy/glama/build-spec.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/control/tests/outcomes.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/server/src/lockdown.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "crates/server/src/setup/asc.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/ios/IPhoneUseRemoteTests/BrowserTests.swift"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/test-simulator-smoke.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/diagnose-simulator-platform.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/simulator-smoke.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/server/src/file_handoff.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/ios/IPhoneUseRemote/Resources/PhoneSiteCatalog.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/candidate-native-oracle.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/ios/Tools/build_single_app.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "crates/mcp/src/client.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "docs/measurements/agent-loop-ab-2026-10-07/ab.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/website.en.html"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/ios/ScreenShareShared/ShareProtocol.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "apps/ios/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/server/src/setup/flow.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "experiments/usb-file-bridge/mac/common.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/daily-maintenance.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/AppIcon.icns"
+   ]
+  ]
+ }
+]

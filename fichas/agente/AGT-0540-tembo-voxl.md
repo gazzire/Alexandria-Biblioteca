@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/tembo/voxl
-- Licença: 
+- Licença: MIT
 - Estrelas: 2236
 - Cópias: 129
 - Atualizado em: 2026-12-22

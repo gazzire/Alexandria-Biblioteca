@@ -1,0 +1,146 @@
+[
+ {
+  "commit": "6eb79083095c48178fd5b8d357da984bf5f0c67f",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "horosa-skill/src/horosa_skill/agent_skill/horosa-agent/SKILL.md",
+    442,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "horosa-skill/src/horosa_skill/fileperm.py",
+    16,
+    "return os.name != \"nt\" and str(os.environ.get(\"HOROSA_DATA_PRIVATE\", \"1\")).strip().lower() not in _OFF"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "horosa-skill/src/horosa_skill/agent_skill/horosa-agent/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "horosa-skill/src/horosa_skill/fileperm.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-runtime.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "horosa-skill/src/horosa_skill/surfaces/doctor.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "horosa-skill/src/horosa_skill/reports/pdf_tagging.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "horosa-skill/scripts/build_runtime_release_linux.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "horosa-skill/src/horosa_skill/engine/client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "horosa-skill/scripts/surface_audit.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "horosa-skill/src/horosa_skill/memory/manage.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "horosa-skill/scripts/build_runtime_release_linux.py"
+   ]
+  ],
+  "cobertura": [
+   636,
+   1945
+  ],
+  "fora": {
+   "documentação": [
+    47,
+    [
+     "docs/assets/src/render.sh",
+     "docs/runtime-manifest.example.json",
+     "docs/runtime-payload-manifest.example.json"
+    ]
+   ],
+   "código de terceiros": [
+    554,
+    [
+     "horosa-skill/horosa-core-js/src/vendor/constants/ZWText.js",
+     "horosa-skill/horosa-core-js/src/vendor/utils/zhiShengxiao.js",
+     "horosa-skill/horosa-core-js/src/vendor/guolao/moiraWheelDefs.js"
+    ]
+   ],
+   "testes": [
+    556,
+    [
+     "horosa-skill/tests/fixtures/sync314_knowledge_upstream/components/help/techniqueHelpRegistry.js",
+     "horosa-skill/tests/fixtures/sync314_knowledge_upstream/components/xq-ui/index.js",
+     "horosa-skill/tests/fixtures/js/guazhan_entry.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    146,
+    [
+     "horosa-skill/src/horosa_skill/data/tarot-art/wirth/the_hermit.jpg",
+     "horosa-skill/src/horosa_skill/data/tarot-art/rws/cu05.jpg",
+     "horosa-skill/src/horosa_skill/data/tarot-art/wirth/death.jpg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "horosa-skill/contracts/jev_eval/zhancat.jsonl",
+     "horosa-skill/contracts/jev_eval/extract.jsonl",
+     "horosa-skill/contracts/jev_eval/routing.jsonl"
+    ]
+   ]
+  }
+ }
+]

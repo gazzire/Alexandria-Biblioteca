@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "b6e9573bae1eaf36361a122b80730a6170477b9c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/index.ts",
+    582,
+    "'For more information, visit: https://postiz.com\\n\\nAuthentication:\\n  OAuth2: postiz auth:login\\n  API Key: export POSTIZ_API_KEY=your_api_key\\n\\n📽️  Recommend"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/index.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/commands/auth.ts"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "684c17db9cf8479e36c4b26095fb8b74ac34ac1e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/octocode-get-started/SKILL.md",
+    21,
+    "The reply should hold the README’s first line; local reads work before sign-in. For a global CLI, <U+0060>npm install -g octocode-mcp<U+0060>, then drop <U+0060"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/octocode-native/crates/runtime-base/src/policy/discovery.rs"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/octocode-get-started/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/octocode-native/crates/engine/src/security/patterns.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/octocode-config/src/home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/mcp-to-cli/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/octocode-native/crates/engine/src/text/case_fold/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/octocode-native/crates/engine/src/lsp/clangd_database/mirror/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/octocode-native/crates/runtime-base/src/security/input/saved_state_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/octocode-native/crates/github/src/content/payload/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/octocode-graph/src/browser/offline.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/octocode-graph/scripts/e2e.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/mcp-to-cli/build.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/octocode-config/scripts/config-contract/declaration/sections.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/octocode-native/crates/tool-packages/src/artifact/npmrc.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/octocode-native/crates/runtime/src/tools/withheld_disclosure_tests.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/octocode-agents-communication/src/runtime/workspace.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/octocode-agents-communication/src/catalog/record-types.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/octocode-native/fuzz/seeds/utf8_offsets/bom-runs-tree-sitter"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/octocode-mcp/package.json"
+   ]
+  ],
+  "cobertura": [
+   3070,
+   6242
+  ],
+  "fora": {
+   "testes": [
+    1611,
+    [
+     "test-utils/fixtures/lsp/cjs-jsconfig/package.json",
+     "test-utils/fixtures/lsp/cjs-noconfig/package.json",
+     "test-utils/fixtures/lsp/esm-noconfig/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "skills-dev/octocode-dev/scripts/lsp-lock.mjs",
+     "packages/octocode-agents-communication/src/runtime/owner-lock.ts",
+     "packages/octocode-native/fuzz/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1480,
+    [
+     "packages/octocode-native/crates/tool-github/src/gh_structure/listing.rs",
+     "packages/octocode-native/crates/tool-local/src/local_search/verify/guard.rs",
+     "packages/octocode-native/crates/runtime-base/src/test_support.rs"
+    ]
+   ],
+   "documentação": [
+    62,
+    [
+     "skills-dev/octocode-dev/docs/PROFILING.md",
+     "skills-dev/octocode-dev/docs/CONFIG_ENVIRONMENT.md",
+     "docs/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "packages/octocode-browser-tools/extension/icons/icon-16.png",
+     "packages/octocode-browser-tools/extension/icons/icon-32.png",
+     "packages/octocode-browser-tools/extension/icons/icon-48.png"
+    ]
+   ]
+  }
+ }
+]

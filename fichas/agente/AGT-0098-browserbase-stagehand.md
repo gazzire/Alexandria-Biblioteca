@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/browserbase/stagehand
-- Licença: 
+- Licença: MIT
 - Estrelas: 26395
 - Cópias: 1888
 - Atualizado em: 2026-12-23

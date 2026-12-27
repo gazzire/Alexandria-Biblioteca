@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "7acac061940d9b3d6bbfc7dd26b1e9c2ee17b15c",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "servers/amazon-qbusiness-anonymous/server.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/security-review-changes.yaml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/security-reviewer/prompt-template.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agents/security-reviewer/reviewer/claude.go"
+   ]
+  ]
+ }
+]

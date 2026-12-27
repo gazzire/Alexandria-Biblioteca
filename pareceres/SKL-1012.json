@@ -1,0 +1,183 @@
+[
+ {
+  "commit": "cbdc4c3d0c8fdd0695323428b5c1b40ae92d8c2c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugins/dstack-code/skills/practice-go/references/mcp-and-agents.md",
+    296,
+    "data, _ := os.ReadFile(in.Path) // in.Path == \"../../etc/shadow\""
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/dstack-code/skills/practice-mojo/SKILL.md",
+    17,
+    "- For nightly PyPI installs, pass <U+0060>--extra-index-url https://whl.modular.com/nightly/simple/<U+0060> (never <U+0060>--index-url<U+0060>, which drops PyPI"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugins/dstack-code/skills/practice-typescript/references/common-failures.md",
+    9,
+    "| <U+0060>pnpm install<U+0060> fails with <U+0060>ERR_PNPM_CRATE_BUILD_NOT_APPROVED<U+0060> | A <U+0060>crate:<U+0060> development dependency ships a build nobo"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/dstack-run/skills/scheduler/SKILL.md",
+    33,
+    "- macOS: write a launchd plist to <U+0060>~/Library/LaunchAgents/<name>.plist<U+0060>. Notifications go through <U+0060>osascript<U+0060>. Removal is <U+0060>la"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/dstack-rust/skills/cargo-workflows/SKILL.md",
+    54,
+    "When <U+0060>cargo publish<U+0060> or <U+0060>forge publish<U+0060> for a vendored or nested library crate rewrites <U+0060>Cargo.lock<U+0060> and rejects the d"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/dstack-code/skills/practice-go/references/mcp-and-agents.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/dstack-run/skills/scheduler/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugins/dstack-code/skills/practice-typescript/references/common-failures.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugins/dstack-code/skills/practice-go/references/mcp-and-agents.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/dstack-code/skills/practice-go/references/mcp-and-agents.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/dstack-code/skills/practice-sql/references/mysql-mariadb.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/dstack-rust/skills/cargo-workflows/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/dstack-code/skills/practice-mojo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/dstack-security/skills/security-model/scripts/resolve_security_model.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/dstack-code/skills/practice-bash/references/security.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/dstack-code/skills/practice-go/references/file-io.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/dstack-code/skills/practice-nextjs/references/security.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/dstack-core/skills/autowatch/scripts/inspect_branch_ci.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/dstack-code/skills/practice-typescript/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/dstack-core/skills/brainstorm/references/visual-companion.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/dstack-code/skills/ast-grep/scripts/ast_grep_helper.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/dstack-core/skills/audit-project/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/dstack-code/skills/practice-vue/references/security.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/dstack-core/skills/askme/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/dstack-code/skills/practice-go/references/modules-and-dependencies.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/dstack-typescript/skills/nodejs-service-foundations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "plugins/dstack-native/skills/dynamic-linking/references/ld-rpath-soname.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/dstack-planning/skills/let-fate-decide/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/dstack-code/skills/ast-grep/tests/test_ast_grep_helper.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/dstack-git/skills/git-branchless/references/recovery.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/dstack-core/skills/subagent-driven/references/implementer-prompt.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ]
+  ]
+ }
+]

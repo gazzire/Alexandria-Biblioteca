@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/markfulton/ai-employees
-- Licença: 
+- Licença: MIT
 - Estrelas: 978
 - Cópias: 268
 - Atualizado em: 2026-12-22

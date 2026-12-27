@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/handbook-academy/engineering-handbook
-- Licença: 
+- Licença: CC-BY-SA-4.0
 - Estrelas: 999
 - Cópias: 111
 - Atualizado em: 2026-12-22

@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "ac4cf88aa4c530e8742ed976d74b6d7b5ca3f4bf",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "agents/policy-enforcer.md",
+    60,
+    "- **P-004 (no --no-verify)**: Does the action pass <U+0060>--no-verify<U+0060> to any git command?"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/MetaMask__metamask-mobile-17294.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "agents/policy-enforcer.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/gsd-build__get-shit-done-2186.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/optimizer-proof/actual-runs/actual-runs.jsonl"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/RocketChat__Rocket.Chat.ReactNative-6382.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test-security.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/adoption/contracts.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/TanStack__router-4611.json"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/citadel-banner.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/public-holdout-pilot/attempts/calibration/claude-sonnet/QwenLM__qwen-code-349.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/local-schedule.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/archon/__benchmarks__/active-campaign-resume.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/MetaMask__metamask-mobile-17294.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/test-session-safety.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/RocketChat__Rocket.Chat.ReactNative-6382.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/arbiter.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmarks/public-holdout-pilot/attempts/evaluation/claude-sonnet/gsd-build__get-shit-done-2186.json"
+   ]
+  ]
+ }
+]

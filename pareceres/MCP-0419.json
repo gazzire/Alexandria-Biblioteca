@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "66f63139e2efaf5a36d42d0b281fe06a4e518fc9",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    9,
+    "- **Never weaken a check to pass it.** Don't skip, delete or loosen tests, edit lint, type or test config to get green, or use <U+0060>--no-verify<U+0060>. If a"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/build-feature"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/utils/description-preview.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/http-app.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/scripts/lib/git.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/utils/concurrency.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/scripts/lib/push-check.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

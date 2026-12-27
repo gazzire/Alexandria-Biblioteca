@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "b3192165fb901164be3ae0841bc33a44966a5f63",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "CLAUDE.md",
+    71,
+    "├── services/ngrok.service.ts # Optional ngrok subprocess for HTTP-mode public tunneling"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "package.json",
+    50,
+    "\"mcpb:clean\": \"rm -f *.mcpb\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "package.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "llms-full.txt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mcp/primitives/essential/tools/__tests__/delete-media-file.tool.spec.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/e2e-inspector-latest.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/mcp/clients/__tests__/anki-connect.client.spec.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/http/guards/origin-validation.guard.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src/__tests__/cli.spec.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/services/__tests__/ngrok.service.spec.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/mcp/primitives/essential/tools/__tests__/store-media-file.tool.spec.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/MCP Reviewer Demo.apkg"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

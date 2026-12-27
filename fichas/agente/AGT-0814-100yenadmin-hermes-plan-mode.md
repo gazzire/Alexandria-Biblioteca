@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/100yenadmin/hermes-plan-mode
-- Licença: 
+- Licença: MIT
 - Estrelas: 1282
 - Cópias: 14
 - Atualizado em: 2026-12-23

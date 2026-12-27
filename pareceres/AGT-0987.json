@@ -1,0 +1,162 @@
+[
+ {
+  "commit": "35c3a426e6f81ac23fb604bdf62f6ae1c434b4cd",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "api/.claude/skills/postman-bundle/SKILL.md",
+    109,
+    "**Postman push (default mode) always uses the <U+0060>{{callback_url}}<U+0060> collection variable** — never a baked-in URL. The pushed body is <U+0060>\"callbac"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "pipelex/core/method_trees/requirements_file.py",
+    66,
+    "return None, \"an option line, such as -r, -e, -c or --index-url, is refused; write each package as a PEP 508 requirement\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "api/.claude/skills/postman-bundle/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pipelex/methods/fetch_git.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "pipelex/core/method_trees/requirements_file.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pipelex/cli/installed_methods.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "pipelex/core/method_trees/requirements_file.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pipelex/core/bundle_resources/bundle_resource.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/dependency-canary.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "pipelex/system/environment.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/pipelex_api/bundle.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/dependency-canary.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/docs-audit/scripts/docs_audit.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pipelex/methods/fetching.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pipelex/methods/fetch_git.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "pipelex/methods/fetch_git.py"
+   ]
+  ],
+  "cobertura": [
+   2232,
+   5245
+  ],
+  "fora": {
+   "testes": [
+    2712,
+    [
+     "tests/unit/pipelex/cli/agent_cli/commands/test_agent_init_routing.py",
+     "tests/unit/pipelex/cli/agent_cli/commands/test_plxt_passthrough.py",
+     "tests/unit/pipelex/cli/agent_cli/commands/test_bundle_path_resolver.py"
+    ]
+   ],
+   "documentação": [
+    290,
+    [
+     "docs/agents/debugging-hanging-pytest-runs.md",
+     "docs/CLAUDE.md",
+     "docs/CNAME"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     ".github/assets/logo.png",
+     "pipelex/providers/reportlab/fonts/roboto-mono/RobotoMono-Regular.ttf",
+     ".github/assets/sample_code.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     ".test_durations"
+    ]
+   ]
+  }
+ }
+]

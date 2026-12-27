@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "66e02d23642f0c63ccb07b46a88104eade402d44",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/Geek-skills-mineru-pdf-parser/references/best_practices.md",
+    135,
+    "python -m pip install paddlepaddle-gpu==3.0.0b1 -i https://www.paddlepaddle.org.cn/packages/stable/cu118/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/Geek-skills-security-audit/references/server_hardening.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/Geek-skills-mineru-pdf-parser/references/best_practices.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/Geek-skills-product-manager/references/GRILL-ME-TO-DOC.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/install_skill.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install_skill.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/Geek-skills-wechat-article-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: padrão de busca)",
+    "skills/Geek-skills-security-audit/scripts/secrets_scan.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/Geek-skills-security-audit/references/server_hardening.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lab/Geek-skills-seedream-imagegen/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/Geek-skills-mineru-pdf-parser/scripts/mineru_parse.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/Geek-skills-security-audit/references/remediation_guide.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/Geek-skills-security-audit/references/server_hardening.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/Geek-skills-security-audit/references/detection_rules.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/Geek-skills-security-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/task_b/run_contract_tests.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "68b4877377be5242636b52c0cfb5d3bec60e6e6b",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/artifact_smoke.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/restart_reconciliation_demo.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/artifact_smoke.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/restart_reconciliation_demo.py"
+   ]
+  ]
+ }
+]

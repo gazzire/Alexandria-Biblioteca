@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentjido/jido
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1959
 - Cópias: 124
 - Atualizado em: 2026-12-22

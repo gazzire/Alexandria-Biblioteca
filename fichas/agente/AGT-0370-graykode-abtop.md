@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/graykode/abtop
-- Licença: 
+- Licença: MIT
 - Estrelas: 3923
 - Cópias: 354
 - Atualizado em: 2026-12-23

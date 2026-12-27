@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/ai-agents-for-beginners
-- Licença: 
+- Licença: MIT
 - Estrelas: 83958
 - Cópias: 27485
 - Atualizado em: 2026-12-23

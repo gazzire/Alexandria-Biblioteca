@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/2FastLabs/agent-squad
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 7821
 - Cópias: 750
 - Atualizado em: 2026-12-22

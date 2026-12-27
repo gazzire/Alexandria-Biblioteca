@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "d0b4a334a6a3d8d600c5aa75ec60d9de272af3c4",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/adapterConfig.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "npm/cli/scripts/prepare-package.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/test/rubyInspection.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "src/test/secretRedaction.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/debuggingExecutor.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/routingDebuggingHandler.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/cli/scripts/prepare-package.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/utils/secretRedaction.ts"
+   ]
+  ]
+ }
+]

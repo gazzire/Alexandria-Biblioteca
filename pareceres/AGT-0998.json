@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "938a672d95c50d5d69f1a69cfb36b58fbb249736",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/hooks/useConnection.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/another-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/updater_json.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   144,
+   203
+  ],
+  "fora": {
+   "testes": [
+    1,
+    [
+     "src/lib/pinch.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    54,
+    [
+     "src/assets/agents/opencode.svg",
+     "src/assets/agents/amp.svg",
+     "src/assets/agents/trae.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "bun.lock",
+     "src-tauri/Cargo.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src-tauri/resources/adb"
+    ]
+   ]
+  }
+ }
+]

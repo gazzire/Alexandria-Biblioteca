@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "98f57ce1626dff22b9ab5dfe3d135745ff911511",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "framework-skills/orchestrations/SKILL.md",
+    56,
+    "3. **No <U+0060>--no-verify<U+0060>, no <U+0060>--no-gpg-sign<U+0060>, no bypassing commit hooks.** If a hook fails, investigate the underlying issue."
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "package.json",
+    47,
+    "\"publish-mcp\": \"mcp-publisher login github -token \\\"$(security find-generic-password -a \\\"$USER\\\" -s mcp-publisher-github-pat -w)\\\" && mcp-publisher publish\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "framework-skills/release-and-publish/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "package.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "framework-skills/orchestrations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/tools/_shared/replace-match.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/config/server-config.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "framework-skills/field-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/file-samples.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/services/obsidian/obsidian-service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "framework-skills/security-pass/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "changelog/template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/mcp-server/tools/definitions/obsidian-delete-note.tool.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "framework-skills/release-and-publish/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/services/obsidian/obsidian-service.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "framework-skills/git-wrapup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/services/obsidian-service-tls.test.ts"
+   ]
+  ]
+ }
+]

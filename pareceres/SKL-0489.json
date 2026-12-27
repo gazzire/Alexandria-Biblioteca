@@ -1,0 +1,161 @@
+[
+ {
+  "commit": "36e047d89a98c1b7662f72b56711cfe0b97be7d8",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "backend/modules/multiuser/notifications.py",
+    175,
+    "url = f\"https://api.telegram.org/bot{config['bot_token']}/sendMessage\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "backend/utils/network.py",
+    25,
+    "s.connect(('8.8.8.8', 80))"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "workspace/skills/cron-manager/scripts/cron_manager.py",
+    25,
+    "value = str(os.environ.get(name) or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "backend/utils/network.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "workspace/skills/cron-manager/scripts/cron_manager.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/modules/multiuser/notifications.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "workspace/skills/cron-manager/scripts/cron_manager.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/modules/agent/skills.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/modules/agent/skills.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "workspace/skills/agent-browser/安装与配置手册.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "workspace/skills/agent-browser/安装与配置手册.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "backend/modules/tools/command_guard.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "frontend/dist/assets/js/cytoscape.esm-B9APGmYY.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "frontend/dist/assets/js/katex-BXQ9zn2C.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/modules/tools/command_guard.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/modules/tools/command_guard.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/modules/auth/utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/modules/channels/feishu.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/modules/external_agents/adapters/cli.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "workspace/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "backend/modules/system/tray.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/src/modules/tools/FileOperations.vue"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "workspace/skills/agent-browser/安装与配置手册.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "workspace/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/modules/tools/shell.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/modules/tools/web.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "resources/countbot.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "backend/modules/tools/setup.py"
+   ]
+  ]
+ }
+]

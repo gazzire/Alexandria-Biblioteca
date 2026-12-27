@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "57cc3aea1a57e3d6d2d22ee47a934788b208f8b1",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude-cleanup/scripts/claude_cleanup.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "claude-cleanup/scripts/claude_cleanup.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "claude-cleanup/tests/test_claude_cleanup.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "claude-cleanup/tests/sim/make_home.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "claude-cleanup/tests/test_claude_cleanup.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "get-biji/scripts/api.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "claude-cleanup/scripts/claude_cleanup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "claude-cleanup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "claude-cleanup/scripts/claude_cleanup.py"
+   ]
+  ]
+ }
+]

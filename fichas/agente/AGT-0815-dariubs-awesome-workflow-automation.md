@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dariubs/awesome-workflow-automation
-- Licença: 
+- Licença: MIT
 - Estrelas: 1281
 - Cópias: 293
 - Atualizado em: 2026-12-22

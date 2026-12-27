@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "b49f47a69e60d8e68b3464d3fed8cacc2058db6a",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/proxmox_mcp/core/ssh_tunnel.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/test_audit_regressions.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_node_ssh_command.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_code_mode.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_issue135.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/proxmox_mcp/openapi_proxy.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/scripts/run_openrouter_llm_smoke.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "requirements/runtime.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/proxmox_mcp/core/process.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/assets/proxmoxmcp-nature-architecture.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "proxmox-config/config.example.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/scripts/run_real_e2e.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/proxmox_mcp/mcp_oauth_store.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/wiki/Operator Guide.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/proxmox_mcp/openapi_proxy.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

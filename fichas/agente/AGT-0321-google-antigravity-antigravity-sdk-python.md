@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/google-antigravity/antigravity-sdk-python
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4716
 - Cópias: 1807
 - Atualizado em: 2026-12-23

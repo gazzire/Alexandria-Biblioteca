@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "86d30a42a6f6fe6956f6c4728b3bf1477a967769",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_site.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_check_new_links.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check_submission.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build_site.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ]
+  ]
+ }
+]

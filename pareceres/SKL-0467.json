@@ -1,0 +1,55 @@
+[
+ {
+  "commit": "921b972640dc369ff04d9b2cfa09618ea411f834",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "data/skills/clawhub/moltguard.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/daily.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "data/skills/clawhub/moltguard.json"
+   ]
+  ],
+  "cobertura": [
+   1022,
+   3559
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    2528,
+    [
+     "data/2026-08-19/raw/x-posts.csv",
+     "data/2026-11-22/raw/x-posts.csv",
+     "data/2026-11-23/raw/x-posts.csv"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     "data/skills/mattpocock/skills/to-spec.json"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/README.zh-CN.md",
+     "docs/methodology.md",
+     "docs/README.es.md"
+    ]
+   ]
+  }
+ }
+]

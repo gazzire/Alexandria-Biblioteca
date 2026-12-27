@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dair-ai/Prompt-Engineering-Guide
-- Licença: 
+- Licença: MIT
 - Estrelas: 80982
 - Cópias: 8844
 - Atualizado em: 2026-12-23

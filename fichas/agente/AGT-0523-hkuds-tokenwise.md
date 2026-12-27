@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HKUDS/TokenWise
-- Licença: 
+- Licença: MIT
 - Estrelas: 2310
 - Cópias: 273
 - Atualizado em: 2026-12-22

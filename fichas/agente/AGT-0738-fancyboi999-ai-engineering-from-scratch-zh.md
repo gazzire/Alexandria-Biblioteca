@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fancyboi999/ai-engineering-from-scratch-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 1433
 - Cópias: 212
 - Atualizado em: 2026-12-23

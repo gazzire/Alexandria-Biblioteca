@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/OpenPetsHQ/openpets
-- Licença: 
+- Licença: MIT
 - Estrelas: 1466
 - Cópias: 145
 - Atualizado em: 2026-12-23

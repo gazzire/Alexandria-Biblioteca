@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "4a9aa4e73e0f9c39faf8398cb8cf91e2a5b0e774",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/integration-test-guard"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/integration/touchDesignerClientAndWebServer.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/integration/httpTransport.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/integration-test-guard.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/release-manager.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "td/mcp_webserver_base.tox"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/juspay/xyne-spaces
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 948
 - Cópias: 579
 - Atualizado em: 2026-12-21

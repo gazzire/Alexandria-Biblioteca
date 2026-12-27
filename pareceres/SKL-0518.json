@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "caac7cda5621e289591e4e74b400e66ac72ad25b",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/hackernews-intel/SKILL.md",
+    92,
+    "crontab -e"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/kill-the-standup/SKILL.md",
+    161,
+    "curl -s -X POST \"$SLACK_WEBHOOK_URL\" -H \"Content-Type: application/json\" -d @/tmp/standup-payload.json"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/kill-the-standup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/tweet-thread-from-blog/references/output-template.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/hackernews-intel/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/fs-adapters.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/package.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/claude-md-generator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/newsletter-digest/scripts/ghost-publish.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/cold-email-verifier/scripts/email_verifier.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "skills/meta-tribeV2-skill/server/requirements.txt"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "skills/hackernews-intel/.env.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/e2e.test.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "skills/hackernews-intel/README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/graphic-ebook/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/tweet-thread-from-blog/references/output-template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/hyperframes-product-launch-video/README.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/google-trends-api-skills/seo-keyword-research/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/oss-launch-kit/scripts/__pycache__/build_product_brief.cpython-313.pyc"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

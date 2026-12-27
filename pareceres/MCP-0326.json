@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "ba9ebfcd79bef6e5615ea5f6ea5f2492dc318075",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    8,
+    "RUN npm install -g pnpm --registry=https://registry.npmmirror.com"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    8,
+    "RUN npm install -g pnpm --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/utils/auth/tokenCacheManager.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/utils/auth/legacyCacheMigration.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "doc/feishu-handler.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/services/feishu/FeishuScopeValidator.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/run-tests.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

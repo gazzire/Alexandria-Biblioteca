@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "2eabdbe551741734e0172dcc998e9e42715912fe",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "Makefile",
+    31,
+    "@echo \"  15. serve-http - Start HTTP server for ChatGPT integration (use with ngrok)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "chat_cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/schemas.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/engine.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/mem_agent_cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/engine.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent/engine.py"
+   ]
+  ]
+ }
+]

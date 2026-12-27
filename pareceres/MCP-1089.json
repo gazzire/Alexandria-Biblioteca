@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "2ab193957e53d05203293d6e82ac6e850aa18ca5",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "test/heredoc.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/commands/files.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/heredoc.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/commands/gzip-node.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/commands/sysinfo.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

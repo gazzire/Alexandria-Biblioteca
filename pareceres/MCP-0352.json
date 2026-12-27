@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "cade782501e611373844696edc2ceef31eb7e1f7",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/configure_semgrep_mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/test_safe_join.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/configure_semgrep_mcp.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/semgrep_mcp/semgrep.py"
+   ]
+  ]
+ }
+]

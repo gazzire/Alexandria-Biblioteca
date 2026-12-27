@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "991bad4e5a533e573892e37e0ef6301d74c9e2c0",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/ax/edit_corpus.py",
+    84,
+    "code = subprocess.run([sys.executable, \"-u\", gate, kelvin, project, json.dumps({\"edits\": edits, \"seed\": seed})], stdout=sink, stderr=subprocess.STDOUT, timeout="
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/ax/edit_corpus.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/api/python/pcbnew/_paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/api/python/pcbnew/_drill.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "xtask/src/sch_scene_raster.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/weird/malformed.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/ax/src/cli/sim_netlist_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/test-times.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/plugins/src/export/blender.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "site/functions/usage.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "crates/engine/src/import/geda/sch_builtin_a.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/board-diff/board_diff.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "site/scripts/manual.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/engine/src/vcs/preferences.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/ax/idle_memory.py"
+   ]
+  ],
+  "cobertura": [
+   3305,
+   8293
+  ],
+  "fora": {
+   "documentação": [
+    1622,
+    [
+     "docs/formal/update-launch/trace.sh",
+     "docs/formal/incremental-drc/simulate-all.sh",
+     "docs/formal/update-launch/run-one.sh"
+    ]
+   ],
+   "testes": [
+    589,
+    [
+     "xtask/fixtures/bench/run-bench.sh",
+     "xtask/fixtures/pcbnew/save_board_project.py",
+     "crates/engine/src/sim/tests/mod.rs"
+    ]
+   ],
+   "código de terceiros": [
+    1259,
+    [
+     "vendor/rune/src/platform/x11.rs",
+     "vendor/skrifa/src/font.rs",
+     "vendor/rune/src/tooling/window_tests.rs"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "crates/engine/src/i18n/mod.rs",
+     "crates/engine/src/i18n/kelvin_messages.rs",
+     "crates/engine/src/i18n/tests.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1301,
+    [
+     "crates/render/src/sch/build.rs",
+     "crates/api/src/utils.rs",
+     "crates/engine/src/vcs/diff/brief/board.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    206,
+    [
+     "crates/app/assets/cursors/wire.png",
+     "crates/app/assets/cursors/bus.png",
+     "crates/app/assets/cursors/line.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "crates/engine/src/fab/jlc_rotations.csv",
+     "tools/clipper-oracle/Cargo.lock",
+     "tools/glu-oracle/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

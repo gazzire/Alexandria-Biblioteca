@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pguso/rag-from-scratch
-- Licença: 
+- Licença: MIT
 - Estrelas: 1678
 - Cópias: 199
 - Atualizado em: 2026-12-23

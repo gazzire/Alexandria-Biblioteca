@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "4ea1259de329aa6965d9fdb806db64a7cdeeb683",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/joinly_client/client.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "joinly/services/tts/resemble.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "joinly/providers/browser/browser_session.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "joinly/providers/browser/browser_session.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/data/speech_audio/OSR_us_000_0034_8k.wav"
+   ]
+  ]
+ }
+]

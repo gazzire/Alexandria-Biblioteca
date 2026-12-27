@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "e5865dc631ef3933c9d3aebbf6cfe5550c76bd56",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "CLAUDE.md",
+    7,
+    "rustunnel is a self-hosted secure tunnel server written in Rust (similar to ngrok). It exposes local services through a public server via encrypted WebSocket co"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/claude-code/skills/rustunnel/SKILL.md",
+    200,
+    "curl -fsSL https://raw.githubusercontent.com/joaoh82/rustunnel/main/integrations/install.sh | bash"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/claude-code/skills/rustunnel/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/update-homebrew-formula.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/rustunnel-server/src/dashboard/assets/_next/static/chunks/polyfills-42372ed130431b0a.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/rustunnel-server/src/control/session.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "crates/rustunnel-client/src/inspect/server.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/integration/webhook_fidelity.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dashboard-ui/tsconfig.tsbuildinfo"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/rustunnel-server/src/auth.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/client-guide.md"
+   ]
+  ]
+ }
+]

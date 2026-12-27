@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/langchain4j/langchain4j
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 13547
 - Cópias: 2778
 - Atualizado em: 2026-12-23

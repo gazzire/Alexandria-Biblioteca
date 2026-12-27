@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentscope-ai/QwenPaw
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 38679
 - Cópias: 3382
 - Atualizado em: 2026-12-23

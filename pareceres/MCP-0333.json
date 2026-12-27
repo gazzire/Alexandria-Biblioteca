@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "90ad441a6525efcd1b47c9ca46cbd1b04763a5c2",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/skills-conformance.sh",
+    27,
+    "if (: > \"/dev/tcp/localhost/${PORT}\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/skills-conformance.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/mcp-nest-auth/src/services/redirect-uri.spec.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/mcp-nest-auth/src/services/redirect-uri.spec.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/custom-controllers/src/main.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/built-in-authorization-server-cimd.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/harness.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

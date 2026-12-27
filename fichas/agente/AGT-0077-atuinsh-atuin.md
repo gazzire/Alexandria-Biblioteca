@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/atuinsh/atuin
-- Licença: 
+- Licença: MIT
 - Estrelas: 33086
 - Cópias: 1106
 - Atualizado em: 2026-12-23

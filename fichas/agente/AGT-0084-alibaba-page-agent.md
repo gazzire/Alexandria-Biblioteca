@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/alibaba/page-agent
-- Licença: 
+- Licença: MIT
 - Estrelas: 29809
 - Cópias: 2638
 - Atualizado em: 2026-12-23

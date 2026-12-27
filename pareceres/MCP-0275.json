@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "df1dcc58cac7bf2a4ead5f5630eb970f42999c57",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mcp_bridge/mcp_clients/StdioClient.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp_bridge/openai_clients/chatCompletion.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp_bridge/config/env_subst.py"
+   ]
+  ]
+ }
+]

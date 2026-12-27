@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "d0b392960b8e413ef9794cb9457a280b1bf43fa7",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/dingo-verify/scripts/fact_check.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/mcp/config_api_llm.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dingo/utils/image_loader.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dingo/model/llm/agent/tools/mineru_ocr_tool.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".cursor/rules/project-architecture.mdc"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/dataset/sql_xinghe.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/dingo-verify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   339,
+   581
+  ],
+  "fora": {
+   "documentação": [
+    82,
+    [
+     "docs/zh/Makefile",
+     "docs/zh/make.bat",
+     "docs/zh/conf.py"
+    ]
+   ],
+   "testes": [
+    156,
+    [
+     "test/scripts/skills/__init__.py",
+     "test/scripts/model/llm/__init__.py",
+     "test/scripts/model/rule/utils/test_rule_utils.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "examples/custom/llm_custom_metric_data.jsonl",
+     "examples/open_eval/sample_queries.jsonl",
+     "dingo/model/rule/scibase/assets/journal_name_mapping_execute_20260512.csv"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,88 @@
+[
+ {
+  "commit": "0de9b10dc1e6d440741f41df6c8b05978553aaca",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/vue-cli-host-acceptance.mjs",
+    1950,
+    "\"# This file exists to force pnpm install deps here, regardless of upper workspaces\\n# https://pnpm.io/settings\\n\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/vue-cli-host-acceptance.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/portable-runtime/runtime-performance/interactions/run.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4600,
+   5998
+  ],
+  "fora": {
+   "testes": [
+    1265,
+    [
+     "packages/cli/tests/commands/docs.test.ts",
+     "packages/cli/tests/commands/setup.integration.test.ts",
+     "packages/cli/tests/commands/add.process.test.ts"
+    ]
+   ],
+   "documentação": [
+    126,
+    [
+     "docs/agents/svelte-verification.md",
+     "scripts/portable-runtime/docs/layered-docs/primitives/select/manifest.ts",
+     "scripts/portable-runtime/docs/layered-docs/generator/live-demo.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/runtime/src/internal/scroll-lock.ts",
+     "scripts/portable-runtime/runtime-performance/interactions/dependencies/pnpm-lock.yaml",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "apps/demo/public/favicon.svg",
+     "apps/demo/src/assets/images/pricing-9.jpg",
+     "apps/demo/src/assets/videos/starwind-pro_nav-3-responsive.mp4"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "packages/cli/src/registry/primitive-vendoring-artifacts.json"
+    ]
+   ]
+  }
+ }
+]

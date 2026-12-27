@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/AltanS/collie
-- Licença: 
+- Licença: MIT
 - Estrelas: 1784
 - Cópias: 233
 - Atualizado em: 2026-12-22

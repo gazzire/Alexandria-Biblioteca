@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "39e5f94b5e19d041a9175407ac0ea41c101d100e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "SKILL.md",
+    36,
+    "python -m pip install \"optim-agent @ git+https://github.com/Optim-Agent/optim-agent.git\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/verify_classification_cumulative_error.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/cifar10.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_optim_agent.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/cifar10.py"
+   ]
+  ]
+ }
+]

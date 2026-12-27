@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Blazity/next-enterprise
-- Licença: 
+- Licença: MIT
 - Estrelas: 7469
 - Cópias: 1928
 - Atualizado em: 2026-12-22

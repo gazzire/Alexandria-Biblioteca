@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "835374e1dea8d984d1cae697c287f72dbca45fd7",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/generator/cloudflare-worker.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/pet-store-sse/public/mcp-client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/auth.test.ts"
+   ]
+  ]
+ }
+]

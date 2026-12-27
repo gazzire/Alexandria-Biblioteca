@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "7543a2b2e2e92a709340e768d39fe6495c0898ea",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/coding-agents/gemini-local-master-hub.json",
+    6,
+    "\"description\": \"Cross-platform (Windows/macOS/Linux) all-in-one local MCP & OpenAPI 3.1 hub (v2.11.2, 53 tools across 9 groups + ask-gemini-mcp reverse bridge):"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/knowledge-memory/claimidx.json",
+    4,
+    "\"description\": \"Prior-art failure index for coding agents. Install: pip install -U \\\"claimidx[server]>=0.7.22\\\". MCP command: claimidx-mcp. Site: https://claimi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/coding-agents/gemini-local-master-hub.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/finance-fintech/base-mcp.json"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/knowledge-memory/claimidx.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/batch-registry-prs.node-test.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/catalog.node-test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/official-registry/processors/remote.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/other-tools-and-integrations/mcp-server-calculator.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/finance-fintech/base-mcp.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/py-test-mcp-clients.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/search-data-extraction/kevinwatt-mcp-server-searxng.json"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

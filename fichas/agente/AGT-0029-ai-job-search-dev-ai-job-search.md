@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ai-job-search-dev/ai-job-search
-- Licença: 
+- Licença: MIT
 - Estrelas: 76878
 - Cópias: 24176
 - Atualizado em: 2026-12-23

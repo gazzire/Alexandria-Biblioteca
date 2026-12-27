@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/K-Dense-AI/claude-scientific-writer
-- Licença: 
+- Licença: MIT
 - Estrelas: 2673
 - Cópias: 307
 - Atualizado em: 2026-12-23

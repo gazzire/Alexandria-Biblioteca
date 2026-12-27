@@ -1,0 +1,180 @@
+[
+ {
+  "commit": "94c47ca488d4ba4117d20272e66d49b9877e68cf",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "SkillBank/Common/AwesomeClaudeSkills/langsmith-fetch/SKILL.md",
+    394,
+    "echo 'export LANGSMITH_API_KEY=\"your_key\"' >> ~/.bashrc"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "SkillBank/Common/baoyu-skills/baoyu-post-to-wechat/SKILL.md",
+    97,
+    "| Bun runtime | <U+0060>curl -fsSL https://bun.sh/install \\| bash<U+0060> |"
+   ],
+   [
+    "Envio de dado para fora",
+    "SkillBank/Common/vercel-labs-agent-skills/vercel-deploy-claimable/scripts/deploy.sh",
+    222,
+    "RESPONSE=$(curl -s -X POST \"$DEPLOY_ENDPOINT\" -F \"file=@$TARBALL\" -F \"framework=$FRAMEWORK\")"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "SkillBank/ConvSkill/Russian/инструкция-по-шифрованию-ubuntu-luks-с-отдельным-boot/SKILL.md",
+    38,
+    "- Форматирование зашифрованных разделов (<U+0060>mkfs.ext4<U+0060>, <U+0060>mkswap<U+0060>)."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "SkillBank/ConvSkill/Russian/инструкция-по-шифрованию-ubuntu-luks-с-отдельным-boot/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "SkillBank/Common/baoyu-skills/baoyu-post-to-wechat/SKILL.md"
+   ],
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "SkillBank/ConvSkill/Persian/ایجاد-دستور-مدیریت-جنگو-برای-وارد-کردن-داده-های-سلسله-مراتبی/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "SkillBank/Common/vercel-labs-agent-skills/vercel-deploy-claimable/scripts/deploy.sh"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "SkillBank/Common/AwesomeClaudeSkills/langsmith-fetch/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "SkillBank/ConvSkill/chinese_gpt3.5_8/dan_dual_response_persona/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AutoSkill4Doc/core/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AutoSkill4OpenClaw/scripts/verify_sidecar.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "SkillBank/Common/baoyu-skills/baoyu-post-to-wechat/scripts/check-permissions.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "SkillBank/ConvSkill/Persian/ایجاد-دستور-مدیریت-جنگو-برای-وارد-کردن-داده-های-سلسله-مراتبی/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "SkillBank/Common/vercel-labs-agent-skills/vercel-deploy-claimable/scripts/deploy.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "autoskill/offline/conversation/codex_cli_llm.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "SkillBank/Common/baoyu-skills/baoyu-image-gen/scripts/providers/dashscope.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "SkillBank/Common/baoyu-skills/baoyu-danger-gemini-web/scripts/gemini-webapi/utils/rotate-1psidts.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AutoSkill4Doc/document/file_loader.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "SkillBank/Common/anthropics-skill/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "SkillBank/Common/anthropics-skill/algorithmic-art/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SkillBank/Common/baoyu-skills/baoyu-post-to-x/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "SkillBank/ConvSkill/english_gpt4_8/opensuse-checkinstall-packaging-workflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SkillBank/Common/vercel-labs-browser-skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "SkillBank/Common/anthropics-skill/docx/scripts/office/soffice.py"
+   ]
+  ],
+  "cobertura": [
+   5895,
+   10048
+  ],
+  "fora": {
+   "testes": [
+    24,
+    [
+     "tests/test_offline_provider_config.py",
+     "tests/test_agent_skill_format.py",
+     "tests/test_document_provider_config.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4058,
+    [
+     "SkillEvo/run_one_skill_with_llm.py",
+     "SkillBank/Common/anthropics-skill/skill-creator/scripts/run_eval.py",
+     "autoskill/offline/conversation/provenance_store.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "SkillBank/Common/baoyu-skills/baoyu-post-to-x/scripts/bun.lock",
+     "SkillBank/Common/baoyu-skills/baoyu-format-markdown/scripts/bun.lock",
+     "SkillBank/Common/baoyu-skills/baoyu-format-markdown/scripts/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    65,
+    [
+     "SkillBank/Common/anthropics-skill/canvas-design/canvas-fonts/EricaOne-Regular.ttf",
+     "SkillBank/Common/anthropics-skill/canvas-design/canvas-fonts/Italiana-Regular.ttf",
+     "SkillBank/Common/anthropics-skill/canvas-design/canvas-fonts/Silkscreen-Regular.ttf"
+    ]
+   ]
+  }
+ }
+]

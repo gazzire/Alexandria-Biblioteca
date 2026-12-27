@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "4d74872f18322059cb294e20f3207b0acd3d5051",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/security-input-validation.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/gateway/auth.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/gateway/upstream.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "test/data-source-routing.test.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "test/cache-gateway.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

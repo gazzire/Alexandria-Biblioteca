@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "a99eab42b855d617ffd9211f6937ae303a7eb429",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "lib/rails-mcp-server/utilities/path_validator.rb"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "test/utilities/path_validator_test.rb"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/RESOURCES.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/utilities/path_validator_test.rb"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/utilities/path_validator_test.rb"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "lib/rails-mcp-server/utilities/path_validator.rb"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/utilities/path_validator_test.rb"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "exe/rails-mcp-config"
+   ]
+  ]
+ }
+]

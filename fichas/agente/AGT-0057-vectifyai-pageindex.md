@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/VectifyAI/PageIndex
-- Licença: 
+- Licença: MIT
 - Estrelas: 41416
 - Cópias: 3559
 - Atualizado em: 2026-12-23

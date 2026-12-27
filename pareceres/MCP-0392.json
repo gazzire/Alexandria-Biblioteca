@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "60bc2ec95cafa741aefeca5743c70407ba34ad7d",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/ucr/study-fixtures.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/compression/alt-a/sweep-chunks.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/compression/alt-a/sweep-chunks.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bench/thol/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/analysis/project-analyzer.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "packages/core/src/compress/structural.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/thol/campaigns/610-codex-board/review/installed-versions.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "bench/thol/local-tasks/test_explain_unknown.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/thol/qualification/audit_command.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/compression/clock-proxy.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/accuracy/info-retention-eval.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "bench/ledger/competitors/claude-token-optimizer/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/hooks-core/agent-brief.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/ucr/federation.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/hooks-core/advise.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/compression/known-answer/scorer.check.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/ledger/executor.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "bench/thol/Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bench/field/report.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2074,
+   5796
+  ],
+  "fora": {
+   "testes": [
+    720,
+    [
+     "src/evals/fixtures/cross-project/target/package.json",
+     "src/evals/fixtures/system-project/package.json",
+     "src/evals/fixtures/mistake-transfer/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    99,
+    [
+     "src/scripts/recover-profile-lock.mjs",
+     "src/evals/ucr/results/superseded/full-study-qualification-claude-to-codex-v1-attempts.jsonl",
+     "src/evals/ucr/results/superseded/full-study-qualification-claude-to-codex-v3-attempts.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2851,
+    [
+     "src/integrations/cline/hooks/token-optimizer/lib/rewrite.mjs",
+     "src/integrations/codex/hooks/lib/rewrite.mjs",
+     "src/integrations/codex/plugin/hooks/lib/rewrite.mjs"
+    ]
+   ],
+   "documentação": [
+    52,
+    [
+     "bench/ledger/competitors/claude-token-optimizer/scaffold/docs/INDEX.md",
+     "bench/ledger/competitors/cto-patched/scaffold/docs/INDEX.md",
+     "docs/assets/logo-32.png"
+    ]
+   ]
+  }
+ }
+]

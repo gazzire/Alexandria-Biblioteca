@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "29c92af18c5ad0b670aca01e241db2db9533494c",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dockers/docker-compose.memory.yml",
+    14,
+    "test: [\"CMD-SHELL\", \"bash -c '</dev/tcp/localhost/6333' 2>/dev/null || exit 1\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dockers/docker-compose.memory.yml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mindmemos_sdk/mindmemos_sdk/config/manager.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/mindmemos_eval/mindmemos_eval/memory/envs/memoryarena/projects.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/develop/pre-commit.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/components/test_image_loader.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/mm_embed_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/api/test_memory_search_image_url.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/deepseek-harness-plugin/src/mindmemos-cli.ts"
+   ]
+  ]
+ }
+]

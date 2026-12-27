@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "df7da491cf31f276824e3920f886c3352278ce69",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp_clickhouse/chdb_prompt.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_middleware.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_security_boundary.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_auth_config.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mcp_clickhouse/metadata.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/behavior-prober.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp_clickhouse/auth.py"
+   ]
+  ]
+ }
+]

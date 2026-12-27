@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/toby-bridges/api-relay-audit
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 943
 - Cópias: 89
 - Atualizado em: 2026-12-22

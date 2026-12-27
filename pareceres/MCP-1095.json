@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "75b9bf1c65084df9f0189002ebfffb02dea9878f",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "script/bootstrap"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/cmdutil/browser_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/cmd/completion.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/cmd/completion.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/planetscale/client.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "internal/import/d1/convert_test.go"
+   ]
+  ]
+ }
+]

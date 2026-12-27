@@ -1,0 +1,161 @@
+[
+ {
+  "commit": "48ecdbe8cebed9e8ce781849ff0c9b8c1406b5b4",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/contracts/src/im-destinations.ts",
+    47,
+    "slack: [\"hooks.slack.com\"],"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/contracts/src/im-destinations.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/daemon/src/features/runs/workflow-isolated-executor.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/chrome-extension/src/popup.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/localization/scripts/catalog-utils.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/daemon/experiments/vm-isolation/ling-init.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/chrome-extension/scripts/build.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/main/browser/daemon-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/chrome-extension/scripts/build.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/cli/src/local/services.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/daemon/src/features/runs/workflow-isolated-executor.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/daemon/src/features/channels/terminal-report-prompt.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/daemon/src/features/workspaces/worktree-initialization.ts"
+   ]
+  ],
+  "cobertura": [
+   3744,
+   7926
+  ],
+  "fora": {
+   "testes": [
+    2566,
+    [
+     "apps/desktop/tests/windows-provider-target/package.json",
+     "fixtures/framework-assurance/sdk-consumer/package.json",
+     "apps/desktop/tests/screenshot-app/package.json"
+    ]
+   ],
+   "documentação": [
+    621,
+    [
+     "docs/design/agents/README.md",
+     "docs/design/agents/skill-library-height-and-ai-evolution-lifecycle.md",
+     "docs/design/agents/skill-import-productization.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "apps/web/src/i18n/SupportedLocaleOptions.tsx",
+     "apps/web/src/i18n/locales/en-US.ts",
+     "apps/web/src/i18n/locales/zh-CN.ts"
+    ]
+   ],
+   "código de terceiros": [
+    25,
+    [
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/lib.rs",
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/arch/mod.rs",
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/error.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "apps/desktop/main/cua-driver/artifact-lock.ts",
+     "scripts/gstack/upstream-lock.json",
+     "packages/browser-host/native/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    910,
+    [
+     "apps/web/src/features/workspace/useChannelConversationBlockInteractions.tsx",
+     "packages/daemon/src/features/channels/context-processing/context-segmentation-policy.ts",
+     "packages/core/src/storage/sqlite/teammate-direct-message-runtime-store.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    49,
+    [
+     "apps/chrome-extension/assets/icon-16.png",
+     "apps/chrome-extension/assets/icon-32.png",
+     "apps/web/public/icons/ling-mark-compact.svg"
+    ]
+   ]
+  }
+ }
+]

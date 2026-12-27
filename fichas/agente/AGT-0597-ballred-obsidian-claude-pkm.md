@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ballred/obsidian-claude-pkm
-- Licença: 
+- Licença: MIT
 - Estrelas: 1912
 - Cópias: 131
 - Atualizado em: 2026-12-21

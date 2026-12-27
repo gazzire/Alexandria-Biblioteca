@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/tonhowtf/omniget
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 15065
 - Cópias: 1313
 - Atualizado em: 2026-12-23

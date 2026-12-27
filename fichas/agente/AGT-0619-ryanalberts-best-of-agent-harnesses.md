@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/RyanAlberts/best-of-Agent-Harnesses
-- Licença: 
+- Licença: CC-BY-SA-4.0
 - Estrelas: 1806
 - Cópias: 125
 - Atualizado em: 2026-12-23

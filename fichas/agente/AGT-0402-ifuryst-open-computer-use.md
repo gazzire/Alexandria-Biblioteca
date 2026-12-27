@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/iFurySt/open-computer-use
-- Licença: 
+- Licença: MIT
 - Estrelas: 3335
 - Cópias: 310
 - Atualizado em: 2026-12-23

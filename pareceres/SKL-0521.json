@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "c26d24dc8dfcd2f188e52b63019d523dbd5386e2",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skillcorpus/core/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/skillhub_demo.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skillcorpus/evaluate/gdpval/gdpval_grader/meta_prompts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skillcorpus/tests/test_safety.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skillcorpus_plugin/engine-python/tests/test_provenance.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skillcorpus/evaluate/gdpval/gdpval_grader/evaluator.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skillcorpus_plugin/engine-typescript/tests/bundle.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skillcorpus_plugin/plugin-openclaw/src/model.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "skillcorpus_plugin/engine-python/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "skillcorpus_plugin/plugin-workbuddy/dist/hook.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_file_sizes.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skillcorpus/curate/quality.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "skillcorpus_plugin/plugin-workbuddy/.codebuddy-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skillcorpus/core/store.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skillcorpus/curate/quality.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "skillcorpus_plugin/plugin-workbuddy/src/workbuddy-types.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skillcorpus_plugin/plugin-workbuddy/test/hook.test.ts"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentuniverse-ai/agentUniverse
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2444
 - Cópias: 501
 - Atualizado em: 2026-12-22

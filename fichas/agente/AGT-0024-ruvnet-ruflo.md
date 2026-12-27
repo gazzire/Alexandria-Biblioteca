@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ruvnet/ruflo
-- Licença: 
+- Licença: MIT
 - Estrelas: 85003
 - Cópias: 9991
 - Atualizado em: 2026-12-23

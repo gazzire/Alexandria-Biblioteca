@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "a4845527b3ad58ec48f0486218c34b167a261ee6",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "cli/inspire/cli/commands/notebook/connectivity.py",
+    68,
+    "f'  if timeout {timeout_s} bash -c \"</dev/tcp/${{host}}/${{port}}\" >/dev/null 2>&1; then',"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "cli/inspire/cli/commands/notebook/install_deps.py",
+    196,
+    "'--index-url \"$_chosen_index\" '"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "cli/inspire/cli/commands/notebook/connectivity.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "cli/inspire/cli/commands/notebook/notebook_ssh_flow.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "cli/inspire/cli/commands/notebook/install_deps.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test_notebook_install_deps.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/inspire/accounts/state_inventory.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/inspire/accounts/storage.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test_uninstall_command.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cli/tests/test_log_output_preserves_paths.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "cli/inspire/cli/commands/serving/serving_api.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/inspire/sdk/notebook_transfer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/inspire/platform/web/pty_socket.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/inspire/accounts/normalize.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/inspire/cli/commands/uninstall.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test_uninstall_command.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cli/inspire/cli/commands/init/discover.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test_notebook_ssh_redesign.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "cli/inspire/services/catalog/resource_index.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/inspire/bridge/tunnel/ssh.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cli/inspire/cli/commands/notebook/connection.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "cli/tests/test_installer_script.py"
+   ]
+  ]
+ }
+]

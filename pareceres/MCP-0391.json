@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "f989d0e77a4bae68c0dfc92bbcaf24ceefd06efb",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "Source/UnrealMCP/Private/MCPCommandHandlers.cpp",
+    468,
+    "PythonCode + TEXT(\"'''\\n\") TEXT(\"    try:\\n\") TEXT(\"        code_obj = compile(user_code, '<string>', 'exec')\\n\") TEXT(\"        # Execute the compiled code\\n\") "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "Source/UnrealMCP/Private/MCPCommandHandlers.cpp"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "MCP/TestScripts/1_basic_connection.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "MCP/TestScripts/1_basic_connection.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "MCP/Commands/__pycache__/__init__.cpython-312.pyc"
+   ]
+  ]
+ }
+]

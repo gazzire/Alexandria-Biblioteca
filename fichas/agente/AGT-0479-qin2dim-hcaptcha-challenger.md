@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/QIN2DIM/hcaptcha-challenger
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 2618
 - Cópias: 453
 - Atualizado em: 2026-12-23

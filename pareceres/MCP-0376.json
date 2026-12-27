@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "51dd537f5829470ebe508afd33186bd1a0459256",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "assetfinder-mcp/build/index.js",
+    22,
+    "const assetfinder = pty.spawn(args[0], assetfinderArgs, {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "assetfinder-mcp/build/index.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mobsf-mcp/build/mobsf.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "alterx-mcp/build/index.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ]
+ }
+]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/edenfunf/reelmimic
-- Licença: 
+- Licença: MIT
 - Estrelas: 2126
 - Cópias: 145
 - Atualizado em: 2026-12-23

@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "1a8c3415a83bfdbfd491211fb30ffc43b16c291e",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "doctor.py",
+    556,
+    "saved = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "doctor.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/autocad-mcp-premium/references/foreign-drawing.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backends/journal_store.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backends/atomic_write.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_cad_batch.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/perf_com.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_doctor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/correctness_suite.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/assets/autocad-mcp-benchmark.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backends/dwg_read.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/assets/autocad-mcp-benchmark.svg"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "tests/test_tool_profiles.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "docs/analysis/spikes-1.8.0.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backends/journal_store.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/correctness_suite.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "templates/ansi_b_mech.dwt"
+   ]
+  ]
+ }
+]

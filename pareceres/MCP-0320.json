@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "1ae03be80f01be61e39fe73c2a5302db35249d15",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/audio_studio_mcp/song_cuda.py",
+    75,
+    "\"env\": dict(os.environ, PATH=os.pathsep.join([str(windows / \"System32\"), str(windows)])),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/audio_studio_mcp/song_cuda.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/audio_studio_mcp/song_cuda.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/audio_studio_mcp/runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_chat_player.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_web.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/audio_studio_mcp/backends/__init__.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/audio_studio_mcp/song_setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "62c4464f688c8f269419924b1a19c996de75f175",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "MCPServer.m",
+    1528,
+    "[self sendErrorResponse:clientSocket status:415 message:@\"multipart/form-data is not supported; upload raw file bytes with curl --data-binary @file\" requestLogI"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "MCPServer.m"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "third_party/ldid/Makefile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "MCPServer.m"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/ocr_ios13_device_test.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/ocr_ui_device_test.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_paddle_binaries.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AppManager.m"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "third_party/procursus-sdk/iphoneos-arm64/usr/lib/libcrypto.a"
+   ]
+  ]
+ }
+]

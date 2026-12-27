@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/thedaviddias/Front-End-Checklist
-- Licença: 
+- Licença: MIT
 - Estrelas: 75071
 - Cópias: 6773
 - Atualizado em: 2026-12-23

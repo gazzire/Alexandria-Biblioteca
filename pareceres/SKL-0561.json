@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "cbb4f89c91d2adb054706d7a0702557ba864a0f5",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md",
+    112,
+    "- Install: <U+0060>curl -fsSL https://static.heygen.ai/cli/install.sh | bash<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "setup"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate-skills.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "heygen-avatar/SKILL.md"
+   ]
+  ]
+ }
+]

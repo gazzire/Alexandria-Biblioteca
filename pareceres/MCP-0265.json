@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "45fd4046b2d0fa9931098015f0abf47c55d3be16",
+  "data": "2026-12-27",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "sample-servers/mcp-proxy/src/main.py",
+    56,
+    "\"env\": dict(os.environ),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "sample-servers/mcp-proxy/src/main.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "sample-servers/mcp-proxy/src/main.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deployment/Deploy-McpGateway.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "NOTICE"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "deployment/e2e/test-mcp.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deployment/e2e/test-mcp.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "sample-servers/mcp-proxy/requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dotnet/Microsoft.McpGateway.Service/src/Microsoft.McpGateway.Service.csproj"
+   ]
+  ]
+ }
+]

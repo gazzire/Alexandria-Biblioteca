@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "af7d9607849c553185c60864718ae4191ca928f5",
+  "data": "2026-12-27",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/capacitor/scripts/sync-web.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/exported-names.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "originals/dino/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/rea-games.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/capacitor/android/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ],
+  "cobertura": [
+   558,
+   777
+  ],
+  "fora": {
+   "testes": [
+    54,
+    [
+     "apps/capacitor/android/app/src/test/java/com/getcapacitor/myapp/ExampleUnitTest.java",
+     "test/rng.test.mjs",
+     "test/canvas-bird-logic.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "games/mines/vendor/jquery-1.8.3.min.js"
+    ]
+   ],
+   "documentação": [
+    39,
+    [
+     "docs/.nojekyll",
+     "docs/releases/v1.0.0.md",
+     "docs/releases/v1.1.0.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    101,
+    [
+     "originals/snake/src/css/images/deadblock_border.png",
+     "originals/snake/src/css/images/snakeblock.png",
+     "originals/snake/src/css/tuicss/images/bg-cyan-white.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "games/2048/ports/unity/Packages/packages-lock.json",
+     "apps/capacitor/package-lock.json",
+     "games/canvas-bird/ports/bevy/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    18,
+    [
+     "games/paddles/cases/demo-stalls.json.gz",
+     "games/paddles/cases/one-player-sloppy.json.gz",
+     "games/paddles/cases/one-player-spin.json.gz"
+    ]
+   ]
+  }
+ }
+]
