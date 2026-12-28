@@ -1,0 +1,210 @@
+[
+ {
+  "commit": "dfe9ecd060547034c0c5353281e1887adccb88de",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "fuzz/corpus/validators/2d91b49ec63fcee2d7973f48da1e56dc8fa3ff8d",
+    1,
+    "!/etc/shadow"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packaging/sysknife-action-steps",
+    761,
+    "os.execve(argv[0], argv, dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packaging/sysknife-action-steps"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "fuzz/corpus/validators/2d91b49ec63fcee2d7973f48da1e56dc8fa3ff8d"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/sysknife-shell/src-tauri/src/commands.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/setup/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/sysknife-brain/src/cassette.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "fuzz/corpus/validators/46302d6c9b87ba8c3567e66c368e4dd7065c43a1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/cassettes/ubuntu-noble-gpt-oss-120b.json"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/images/social-preview.png"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "HACKING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/setup/node-preflight.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/sysknife-daemon/src/actions/validate.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/sysknife-brain/src/prefs.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "scripts/check_no_secrets.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/release/no-secrets.test.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/sysknife-brain/src/prefs.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/release/release-rehearsal.test.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/mcp-unattended/drive.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/release/release-rehearsal.test.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "assets/demo/audit-tamper-agent.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/sysknife-daemon/src/preview.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/setup/install-daemon.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "packages/setup/tests/setup-contract.test.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tools/ci-python/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tests/release/public-claims.test.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/sysknife-brain/src/sanitize.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/sysknife-daemon-test/src/main.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/sysknife-daemon/src/actions/pam.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/sysknife-brain/src/sanitize.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/release/public-claims.test.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/release/release-rehearsal.test.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/action_spec/05fa5ddfd903d581a41b54d9e01d25d385c83d3c"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "6e6d4b425fe9082d469493d64a5b8e12b15dc9da",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/autonomous-discovery/SKILL.md",
+    379,
+    "(echo >/dev/tcp/localhost/$port) 2>/dev/null && echo \"Port $port: OPEN\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/autonomous-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "skills/autonomous-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/visual-exploration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/analyzer.md"
+   ]
+  ]
+ }
+]

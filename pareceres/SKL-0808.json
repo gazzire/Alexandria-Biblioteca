@@ -1,0 +1,117 @@
+[
+ {
+  "commit": "c30bf48ed4c4c1380ab7d090146a1a2cfef2dcf1",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/protocol/rules/skill-behaviors.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/skilld-native/tests/install_copy.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "evals/review-skill-planted-defects/graders/criteria.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "contracts/fixtures/skill-behaviors/cases.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/skilld-core/src/behavior.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "packages/protocol/src/behaviors.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "contracts/fixtures/skill-behaviors/cases.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/skilld-ui/src/text.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/harness/src/internal/source/npm.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/protocol/rules/skill-behaviors.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/skilld.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/protocol/rules/skill-behaviors.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/skilld-core/src/behavior.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "contracts/fixtures/skill-behaviors/cases.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "contracts/fixtures/skill-behaviors/cases.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "crates/skilld-command/tests/remote.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ]
+  ]
+ }
+]

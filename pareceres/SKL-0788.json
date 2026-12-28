@@ -1,0 +1,204 @@
+[
+ {
+  "commit": "c6a0fe0a205efd419d449c167b506a9d46bed445",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/rules/src/reliability/broken-forms.ts",
+    318,
+    "\"ngrok.io\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/rules/src/reliability/broken-forms.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/rules/src/integrity/fake-auth-overlay.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/test-install.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "benchmarks/harness/stages.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cli/src/self/attestation.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-install.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/report/src/editor-summary.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/rules/src/security/leaked-secrets.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/utils/src/client-redirects.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/skills-install-fixture-check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-install.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/page-classifier/src/model-format.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cli/src/controllers/auth/login.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/rules/src/content/dev-leakage.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/test-install.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/rules/src/security/platform-cookies.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/rules/src/security/secrets/sources.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/verify-installed-squirrel/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/cli/scripts/check-compiled-autoload.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-install.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/utils/geoip-db/country.bin.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   1461,
+   3925
+  ],
+  "fora": {
+   "documentação": [
+    677,
+    [
+     "docs/Makefile",
+     "docs/package.json",
+     "docs/components/agent-pill.ts"
+    ]
+   ],
+   "testes": [
+    1776,
+    [
+     "apps/cli/tests/commands/credit-nudge.test.ts",
+     "apps/cli/tests/commands/page-limit-hint.test.ts",
+     "apps/cli/tests/commands/stack-configs-695.test.ts"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "packages/rules/src/i18n/index.ts",
+     "packages/rules/src/i18n/hreflang-signal.ts",
+     "packages/rules/src/i18n/lang-attribute.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "assets/icon-1024.png",
+     "assets/icon-512.png",
+     "assets/readme-demo.gif"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "packages/page-classifier/assets/classifier-v2.json"
+    ]
+   ]
+  }
+ }
+]

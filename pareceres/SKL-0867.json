@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "53094876cf2a5d2ecfd66fe6d8676809267302e7",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/playground/agents.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "catalog/ruby.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/playground/agents.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/workflows/ci_lint.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/purge-cache.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".github/readme/assets/agents/hermes.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".hermes-plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/playground/probe.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/playground/agents.sh"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "5735b1afa5c72d1d08cce08268c308d07b27e181",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/check_cli_workflow_contract.py",
+    24,
+    "ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE=\"1\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/check_cli_workflow_contract.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/research-toolkit/scripts/research_workflow.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check_contract_v4.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check_research_workflow.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/research-toolkit/scripts/agent_session.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/check_material_calculation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/research-toolkit/scripts/cli_agent_session.py"
+   ]
+  ]
+ }
+]

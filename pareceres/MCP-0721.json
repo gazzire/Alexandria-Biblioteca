@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "83bd2f0190471a903b821e27ca606ed849572c0f",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/browser.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".dockerignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.local.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "test/fixtures/serp-live-ads.html"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/extract.dns.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/research/store/catalog.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/smoke-source-network.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/benchmark-research-e2e.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/browser.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/repair-pipeline.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/exp/run-variant.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

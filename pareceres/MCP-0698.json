@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "c1fdbf0a9b3b66c5251b94351943031e3132d97a",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deploy/build_python_materials.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/build_fstdumper.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/test_viewer.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "wave_mcp/convert.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/viewer_demos/common.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "wave_mcp/viewer/web/shell.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/build_python_materials.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "tests/fieldkit/run_fieldkit.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "wave_mcp/convert.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/sample/dump.fst"
+   ]
+  ]
+ }
+]

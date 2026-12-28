@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "92c479484bc78dbb25bdf2f30e41477eb316232e",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/nix/install.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/mcp-apps-sync-docs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/source/guides/auth-auth0.mdx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/telemetry/run.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "e2e/conformance/run.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-bins.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/mcp-apps-sync-docs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "e2e/conformance/run.mjs"
+   ]
+  ]
+ }
+]

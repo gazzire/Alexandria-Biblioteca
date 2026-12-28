@@ -1,0 +1,217 @@
+[
+ {
+  "commit": "2efdb115bec3c8024b766dd93044619cd7ee00f7",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/showtime/lib/st/audio/music.py",
+    515,
+    "v = str(os.environ.get(\"SHOWTIME_MUSIC_ROTATION\", \"\")).strip().lower()"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/showtime/lib/st/cli_release.py",
+    36,
+    "\"  showtime release-video notes.md -o rv --install 'pip install -U acme' --url https://acme.dev\"))"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/showtime/lib/st/footage/crisper.py",
+    125,
+    "cmd += [\"--index-url\", \"https://download.pytorch.org/whl/cpu\", \"--extra-index-url\", \"https://pypi.org/simple\","
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/showtime/setup/setup.py",
+    1851,
+    "how = ('    powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"\\n'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/showtime/setup/setup.py"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/showtime/lib/st/audio/music.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/showtime/lib/st/audio/music.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/showtime/lib/st/cli_release.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/showtime/lib/st/footage/crisper.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/showtime-video/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/showtime-video/run.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/github-action.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "benchmarks/arms/arms.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/test_mcp.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/showtime/bin/showtime.cmd"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/test_brand_first.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/showtime/scripts/lib/audiocache.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/fixtures/pr/acme-482.diff"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/showtime/scripts/lib/pathguard.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/harness/round.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/actions/showtime-video/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/scoring/html_record.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/showtime/runtime/review/review.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/readme/diagrams/pipeline-dark.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/showtime-video/run.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/test_release_video.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/guides/edit-your-footage.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/showtime/references/capture.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/showtime/lib/st/cli_core.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/test_studio.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/showtime-video/action.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/brand-designer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/build_packages.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "benchmarks/harness/arms.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/showtime/tests/test_downloads.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "benchmarks/plugin-eval/oneliner-xray/media/clip.webm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/showtime/setup/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "skills/showtime/setup/requirements-whisper.in"
+   ]
+  ]
+ }
+]

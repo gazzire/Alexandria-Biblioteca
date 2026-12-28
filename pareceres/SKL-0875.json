@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "cdc291c4296e30488a5922860dc596763704ede4",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "wikiskill/backends/claude.py",
+    54,
+    "e = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "wikiskill/backends/claude.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "wikiskill/backends/claude.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "wikiskill/backends/hermes.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_backends.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

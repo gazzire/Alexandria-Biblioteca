@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "b37b38882767105a730c34dbcbdf43ebbe94ed5d",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agentbridge/paths.py",
+    124,
+    "environ = env if env is not None else dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agentbridge/paths.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/agentbridge/paths.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/verify_trial_credentials.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_account_monitor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_agent_host.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "assets/dsh-deepseek/convert.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_main_startup.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "videos/mcpet-reel/public/audio/worry-voice-source.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "videos/mcpet-reel/package.json"
+   ]
+  ]
+ }
+]

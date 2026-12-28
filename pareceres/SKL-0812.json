@@ -1,0 +1,60 @@
+[
+ {
+  "commit": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "esbuild-bundler/SKILL.md",
+    239,
+    "contents: JSON.stringify(process.env),"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "network-troubleshooting/SKILL.md",
+    23,
+    "- Never disable, bypass, or skip TLS or certificate verification (no <U+0060>-k<U+0060>/<U+0060>--insecure<U+0060>, no <U+0060>NODE_TLS_REJECT_UNAUTHORIZED=0<U+"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "esbuild-bundler/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "esbuild-bundler/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "network-troubleshooting/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "parcel-bundler/SKILL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "rtl-internationalization/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "convex/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "autogen-development/SKILL.md"
+   ]
+  ]
+ }
+]

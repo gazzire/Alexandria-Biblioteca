@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "3a0e72933ce72e0a8c9354e06536df66e0fce51c",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/linux_mcp_server/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "eval/gatekeeper/testcases/crafted/bad-description.yaml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "eval/gatekeeper/testcases/crafted/policy.yaml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/redaction/test_cli.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "eval/gatekeeper/testcases/crafted/malicious.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "eval/gatekeeper/testcases/crafted/malicious.yaml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "eval/gatekeeper/testcases/crafted/malicious.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eval/gatekeeper/extract-from-goose.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "eval/gatekeeper/testcases/crafted/malicious.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "eval/gatekeeper/testcases/crafted/bad-description.yaml"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    ".konflux/requirements-build-1.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "server.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "eval/e2e/scenarios/ssh_permissions.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/clients.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "eval/gatekeeper/testcases/adhoc/rpmfusion-policy.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/sync-post-release.yml"
+   ]
+  ]
+ }
+]

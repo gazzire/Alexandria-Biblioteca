@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "21872d6143d5246b3f3d6c4434b31928de825705",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/core/cairo/package.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/ui/src/solidity/inject-hyperlinks.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/ui/scripts/tests/chainlink-ui.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/ui/api/ai-assistant/function-definitions/ccip-ace.test.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "yarn.lock"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/core/solidity/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/ccip-ace.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/cli/src/cli.test.ts.snap"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

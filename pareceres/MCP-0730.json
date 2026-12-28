@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "97868fde845d751219be1f3a27b84e1fb8f1d5bc",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mnemos/cli.py",
+    1244,
+    "environ: dict[str, str] = dict(os.environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mnemos/cli.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "mnemos/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mnemos/authorship.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/continuity_eval.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_hermes_backup_names_only_mnemos_memories.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_the_log.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_hours_online.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mnemos/companion/page/log/log.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mnemos/authorship.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "mnemos/companion/export.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_authorship.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "templates/MEMORY.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_hermes_backup_names_only_mnemos_memories.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mnemos/backup.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mnemos/config/loader.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_first_hour.py"
+   ]
+  ]
+ }
+]

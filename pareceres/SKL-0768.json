@@ -1,0 +1,265 @@
+[
+ {
+  "commit": "e412fb0bd3f85a52a2e614b3d5b23d52398ad20b",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".pi/flows/agents/dashboard-update-resolver.md",
+    16,
+    "- \"rm -rf *\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/lib-ports.sh",
+    25,
+    "is_free() { ! (exec 3<>\"/dev/tcp/127.0.0.1/$1\") 2>/dev/null; }"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/client/src/lib/gateway/AGENTS.md",
+    12,
+    "| <U+0060>gateway-providers.ts<U+0060> | Client provider matrix metadata. Exports <U+0060>GatewayProviderId<U+0060>, <U+0060>GATEWAY_PROVIDERS<U+0060> (zrok/ngr"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/document-converter/engine/Dockerfile",
+    67,
+    "RUN pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/document-converter/engine/Dockerfile",
+    67,
+    "RUN pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker/lib-ports.sh"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".pi/flows/agents/dashboard-update-resolver.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/client/src/lib/gateway/AGENTS.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/extension/.pi/skills/project-access/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/document-converter/engine/Dockerfile"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/agent-teams-plugin/src/server/openspec/apply-briefing.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "packages/document-converter/engine/Dockerfile"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "packages/server/scripts/fix-pty-permissions.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "openspec/changes/add-ticket-boardui/mockups/_board/build-jng-fixture.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".pi/flows/agents/dashboard-update-resolver.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "openspec/changes/automate-windows-remote-qa/spike/remote-clean.draft.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/document-converter/engine/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/automation-plugin/src/shared/cron.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/server/src/access/verified-read.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/claude-plugin/skills/pi-dashboard-control/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/blender/src/pin.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".pi/skills/implement/scripts/full-rebuild.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/server/src/auth/passkey/rp-context.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".pi/flows/flows/dashboard/update/_deferred-restart.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/client-utils/src/identity/dpop.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/obs-studio-plugin/src/core/wake-hook.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".pi/agents/Explore.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/craft-web-plugin/.pi/skills/craft-live-edit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/extension/.pi/skills/project-access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/server/src/access/ancestor-ladder.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/shared/src/live-server.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/dashboard-plugin-runtime/src/server/config-redact.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/client/src/lib/live-preview/mint-response.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "openspec/changes/archive/2026-12-26-centralize-notification-center/mockups/2026-12-22-notification-center/data.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "packages/extension/.pi/skills/browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/extension/src/bridge-tls-checks.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5258,
+   32754
+  ],
+  "fora": {
+   "testes": [
+    7505,
+    [
+     "packages/docs-site/capture/fixtures/sample-git-src/.pi/settings.json",
+     "packages/dashboard-plugin-runtime/src/__tests__/fixtures/ws-route-plugins/packages/shallow/package.json",
+     "packages/dashboard-plugin-runtime/src/__tests__/fixtures/ws-route-plugins/packages/dup-scope/package.json"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "packages/team-app/src/i18n/AGENTS.md",
+     "packages/welcome/src/i18n/AGENTS.md",
+     "packages/client/src/lib/i18n/AGENTS.md"
+    ]
+   ],
+   "documentação": [
+    506,
+    [
+     "docs/pipeline-map/AGENTS.md",
+     "docs/plans/AGENTS.md",
+     "docs/models/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    18,
+    [
+     "packages/browser-plugin/src/server/relay/vendor/AGENTS.md",
+     "packages/browser-plugin/src/server/relay/vendor/playwright-core/src/tools/mcp/log.ts",
+     "packages/browser-plugin/src/server/relay/vendor/playwright-core/src/server/registry/index.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    37,
+    [
+     "packages/server/src/lib/file-write-lock.ts",
+     "packages/server/src/pi/settings-write-lock.ts",
+     "packages/server/src/git-worktree/repo-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    17575,
+    [
+     "packages/client/src/components/session/LaneHeader.tsx",
+     "packages/team-app/src/team/TeamGrid.tsx",
+     "packages/server/src/routes/acme-routes.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1838,
+    [
+     "packages/docs-site/frames/assets/0f1d5219934e96e8.ttf",
+     "packages/docs-site/frames/assets/fonts/inter-latin-400-normal.woff2",
+     "packages/docs-site/frames/assets/fonts/inter-latin-500-normal.woff2"
+    ]
+   ]
+  }
+ }
+]

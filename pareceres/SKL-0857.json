@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "0d959f3bfbe39ac42e2533b0dab17287eb5f165f",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "canopy/network/invite.py",
+    315,
+    "s.connect(('8.8.8.8', 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "canopy/network/invite.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "canopy/api/agent_instructions_data.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "canopy/core/device.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "canopy/core/files.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "canopy/ui/routes.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "canopy/core/meshspaces.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_registration_quarantine.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "canopy/api/routes.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "canopy/ui/static/js/canopy-main.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "canopy/network/invite.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_frontend_regressions.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "canopy/core/meshspaces.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "canopy/api/agent_instructions_data.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "canopy_tray/app.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-mcp.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "canopy/core/app.py"
+   ]
+  ]
+ }
+]

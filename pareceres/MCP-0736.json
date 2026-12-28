@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "fd179e0a93eeb297e2697da9932389414aed1f4f",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/watchers.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "monitoring/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "monitoring/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/nexus/ui/lib/api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bench-scan.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "monitoring/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".planning/milestones/v1.0-phases/02-coordinator-daemon-mode/02-02-PLAN.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "build.sh"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "commit": "4e721ad04b6dae1e39d038171e8f0d1eb46d4283",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/setup-bun-workspace/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/setup-bun-workspace/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/patch-electrobun-release-compat.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/setup-bun-workspace/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/homepage/src/generated/release-data.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-packages.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".gitleaks.toml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/agent-fix-ci.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/app/scripts/android-local-mode-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/agent-release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/workflows/agent-review.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/agent-review-apply-greptile-suggestions.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-electrobun.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agent-review-greptile-weighted.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/normalize-snapd-root/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/patch-coding-agent-adapters-tools-flag.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/app/public/brand/desktop/appIcon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

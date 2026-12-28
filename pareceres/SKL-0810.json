@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "96d6fc850661227338012fc6df68fe98183ca43b",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/bambu_studio_ai/render/bambu_studio.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/bambu_studio_ai/slicing/runner.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_generation_task.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/bambu_studio_ai/slicing/discovery.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_generation_meshy.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/bambu_studio_ai/search/transport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/bambu_studio_ai/render/bambu_studio.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_bambu_map.py"
+   ]
+  ]
+ }
+]

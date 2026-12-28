@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "64bcd9fbef88ff1136dba822cb0c8dc0ba98c04e",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "rules/mujoco_asset_standards.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/blender-creation/scripts/asset_build_utils.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/sim2real-gauntlet/src/robosim_gauntlet/proxy.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sidecars/mujoco_studio/main.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/blender-creation/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/sim2real-gauntlet/src/robosim_gauntlet/cli.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "commit": "19e80157949d14827aa4ca579a51a890ff0b9e21",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/agent_trace/installed_packages.py",
+    4,
+    "--index-url URL<U+0060><U+0060> where it came from. :func:<U+0060>install_targets<U+0060> reads both from"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agent_trace/process_identity.py",
+    79,
+    "return dict(os.environ, LC_ALL=\"C\", LANG=\"C\", TZ=\"UTC0\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/agent_trace/process_identity.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/agent_trace/http_post.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/agent_trace/installed_packages.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/demo/render_svg.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/demo/record-session.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/commands.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_action_install.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_hash_chain.py"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redact/secret-patterns.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "fuzz/corpus/redact/pem"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/tls/server.key"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/agent_trace/mcp_scan.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test_audit.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/demo/render_svg.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/_concurrency.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent_trace/otlp_proto.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_proxy.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_audit.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/amp/agent-trace/probe.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/agent_trace/mcp_scan.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_installed_packages.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/agent_trace/disclosure_check.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/agent_trace/global_scope.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/agent_trace/mcp_scan.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/redact/secret-patterns.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_http_post.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/agent_trace/mcp_scan.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/security.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test_capture_config.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/amp/agent-trace/probe.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/agent_trace/skills_eval.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/capture_matrix/codex-0.163.0-alpha.11.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/trace/complete-current"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/test_dependency_changes.py"
+   ]
+  ]
+ }
+]

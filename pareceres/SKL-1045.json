@@ -1,0 +1,268 @@
+[
+ {
+  "commit": "cdae31a6af2724287138c62b110970c4ea043498",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/night-market-build-and-env/SKILL.md",
+    115,
+    "<U+0060>--no-verify<U+0060>; CONSTITUTION.md forbids that."
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/abstract/skills/hook-authoring/SKILL.md",
+    98,
+    "if \"rm -rf /\" in command:"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/attune/commands/project-init.md",
+    199,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/egregore/skills/install-watchdog-playbook/SKILL.md",
+    54,
+    "<U+0060>~/Library/LaunchAgents/com.egregore.watchdog.plist<U+0060>"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "plugins/hookify/scripts/rule_suggester.py",
+    60,
+    "pattern: 'pip install.*--trusted-host|pip install.*http://'"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/imbue/hooks/shared/package_guard.py",
+    95,
+    "\"--index-url\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "plugins/pensive/skills/harden-playbook/modules/python-checks.md",
+    20,
+    "| PY03 | Code injection via <U+0060>eval<U+0060>/<U+0060>exec<U+0060>/<U+0060>compile(...,'exec')<U+0060> | CWE-94 | PW.5.1 | <U+0060><eval-family>(<U+0060> wit"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/abstract/skills/hook-authoring/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/attune/commands/project-init.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/conserve/hooks/permission_request.py"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/egregore/skills/install-watchdog-playbook/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "plugins/hookify/scripts/rule_suggester.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "plugins/pensive/skills/harden-playbook/modules/python-checks.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/conjure/skills/delegation-core/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/night-market-build-and-env/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugins/imbue/hooks/shared/package_guard.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/abstract/agents/skill-improver.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/cross-framework-publish.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "plugins/hookify/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/abstract/skills/hook-authoring/modules/hook-version-notes.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/abstract/config/make/common.mk"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/imbue/skills/proof-of-work/modules/acceptance-criteria.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/egregore/scripts/claude_babysitter.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/activation/labels/leyline.yaml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/leyline/skills/supply-chain-advisory/modules/incident-response.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugins/egregore/scripts/install_systemd.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "plugins/egregore/scripts/install_launchd.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/attune/templates/decision_journal/lessons.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/abstract/skills/skill-authoring/modules/error-handling.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/conserve/hooks/permission_request.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "plugins/leyline/skills/authentication-patterns/README.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/abstract/commands/create-hook.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugins/pensive/skills/architecture-review-playbook/modules/principle-checks.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "plugins/memory-palace/hooks/shared/safety_checks.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ecosystem-tests.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/code-review-mode.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/conjure/scripts/delegation_services.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/abstract/src/abstract/frontmatter.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/imbue/skills/vow-enforcement/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/activation/labels/imbue.yaml"
+   ]
+  ],
+  "cobertura": [
+   2138,
+   3553
+  ],
+  "fora": {
+   "testes": [
+    1288,
+    [
+     "plugins/sanctum/tests/hooks/__init__.py",
+     "plugins/imbue/tests/unit/hooks/__init__.py",
+     "plugins/leyline/tests/hooks/__init__.py"
+    ]
+   ],
+   "documentação": [
+    102,
+    [
+     "docs/performance/README.md",
+     "plugins/abstract/docs/adr/template.md",
+     "docs/examples/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "assets/architecture-light.svg",
+     "assets/architecture-dark.svg",
+     "assets/gifs/skills-showcase.gif"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "benchmarks/superpowers_replication/data/scores.csv",
+     "plugins/archetypes/uv.lock",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

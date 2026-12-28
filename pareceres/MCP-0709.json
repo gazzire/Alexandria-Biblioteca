@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "10c78c9d8aaf10d26ba550edbcdb822e87147bf8",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_logging_early_init.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_cli_arguments.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcp_server_tree_sitter/config.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "c8fb3c9da22e4d2fc415824dd76a6cd1a16b26f5",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/synaplan-core/src/platform/confinement.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "_extras/planning/20261017-research-quality/04_prompting.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "_extras/testing/20260916-release-use-cases/windows-evening-debug.log"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/sign-macos.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "_extras/planning/20260829-desktop-agent-client/03_phase_a3_jobs_and_checkin.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/sign-windows.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/setup-linux.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/synaplan-core/src/projects/notes.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "_extras/planning/20260917-desktop-use-case-test-plan/STATUS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/synaplan-core/src/platform/confinement.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/confinement/cases.toml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

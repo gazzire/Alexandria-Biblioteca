@@ -1,0 +1,133 @@
+[
+ {
+  "commit": "f0d69bc22e7786c3f17908cbf857d120a4a4fb00",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/en/skill-engineering/skill-security-review/prompts/skill-security-review.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check_skills_cli_compatibility.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-skills-windows.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/project-quality.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/en/skill-engineering/skill-security-review/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/codex_eval_shim.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "evidence/skill-quality/2026-12-20-v22-business-batches/codex-semantic/fixed/en-regression-test-selection/run-manifest.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evidence/skill-distribution/2026-12-19-baseline/reproduce_sparse_buffer.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/en/testing-types/agent-untrusted-context-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/en/testing-types/evaluation-failure-taxonomy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "skills/en/testing-types/agent-untrusted-context-testing/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/en/testing-types/agent-untrusted-context-testing/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/zh/testing-types/performance-testing/quick-start.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/en/testing-types/test-case-reviewer-plus/examples/testcase-sample.review.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/en/testing-workflows/tdd-quality-workflow/evals/graders/setup.py"
+   ]
+  ],
+  "cobertura": [
+   9144,
+   10280
+  ],
+  "fora": {
+   "testes": [
+    663,
+    [
+     "skills/en/testing-types/acceptance-criteria-review/evals/fixtures/check-domain-decisions.sh",
+     "skills/en/testing-types/accessibility-testing/evals/fixtures/check-domain-decisions.sh",
+     "skills/en/testing-types/agent-failure-recovery-testing/evals/fixtures/check-domain-decisions.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    217,
+    [
+     "skills/en/testing-types/automation-testing/examples/cart.csv",
+     "skills/zh/testing-types/automation-testing/examples/cart.csv",
+     "skills/en/testing-types/requirements-analysis/output-templates/template-csv.csv"
+    ]
+   ],
+   "documentação": [
+    192,
+    [
+     "docs/examples/skill-eval.prompts.csv",
+     "docs/skill-quality-engineering/WORKED_EXAMPLE.md",
+     "docs/skill-quality-engineering/WORKED_EXAMPLE_EN.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "get-started-button.png",
+     "apply-faster-banner.png",
+     "social-preview.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    61,
+    [
+     "evidence/skill-quality/2026-12-20-v22-business-batches/historical-sol/model-runs/r3/zh-prompt-testing.json",
+     "evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/runs/business/r1/batch-2/zh-ai-feature-testing.json",
+     "evidence/skill-quality/2026-12-20-v22-business-batches/luna-max/runs/business/r1/batch-4/en-flaky-test-analysis.json"
+    ]
+   ]
+  }
+ }
+]

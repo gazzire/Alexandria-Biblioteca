@@ -1,0 +1,126 @@
+[
+ {
+  "commit": "ef07270d0d069e88ce0cead28e132aaa45a7cd79",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "aisns_backend/runtime/apps/sns/adapter/agent_adapter.py",
+    99,
+    "v = str(os.environ.get('SNS_USE_ISOLATED_AGENT_INSTANCE', '')).strip().lower()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "aisns_backend/runtime/apps/sns/adapter/agent_adapter.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "aisns_backend/runtime/apps/sns/adapter/agent_adapter.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "aisns_backend/runtime/apps/sns/service_async.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "aisns_backend/runtime/apps/sns/mixin/ui_display_mixin.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "aisns_backend/runtime/modules/chat/router.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "adapters/hermes/skill_example/ai-sns/draw-image/scripts/draw.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "aisns_backend/api_server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aisns_backend/api_server.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "aisns_frontend/renderer/js/modules/sns/SNSProfessionDialog.js"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "aisns_backend/db/_export_prompts_seed.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "aisns_backend/runtime/apps/sns/ai_service.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "aisns_backend/api_server.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "aisns_backend/runtime/apps/sns/memory/index/memory_index.sqlite"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "aisns_frontend/package.json"
+   ]
+  ],
+  "cobertura": [
+   325,
+   487
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    72,
+    [
+     "aisns_backend/runtime/apps/sns/memory/files/sessions/7a6e58a2-43fa-476b-8b0e-4ac6f8f21e93.jsonl",
+     "aisns_backend/runtime/apps/sns/memory/files/sessions/018eb6c0-43dc-4bdc-9173-71dd047f93fd.jsonl",
+     "aisns_backend/runtime/apps/sns/memory/files/sessions/0290c30a-857f-4a06-a630-74f4901c63a8.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "aisns_backend/static/assets/down.png",
+     "aisns_backend/static/assets/m1.png",
+     "aisns_backend/static/assets/m2.png"
+    ]
+   ],
+   "testes": [
+    2,
+    [
+     "aisns_backend/static/map_test.html",
+     "aisns_backend/static/googlemap3d_test.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    32,
+    [
+     "aisns_backend/static/avatar3d/ctyoumanblue_0_0_0_0_1_0.glb",
+     "aisns_backend/static/assets/playergirl.glb",
+     "aisns_backend/static/avatar3d/lobster_0_0_0_0_1_0.glb"
+    ]
+   ]
+  }
+ }
+]

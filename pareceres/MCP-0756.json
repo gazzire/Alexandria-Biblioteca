@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "e65a87855811963725a9dcbea4ba17c90cdeaec4",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".claude/hooks/telegram_notify.sh",
+    36,
+    "local url=\"https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".claude/hooks/telegram_notify.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/image-loader.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/hooks/telegram_notify.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/eyes/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/tools/eyes/utils/gemini-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "inspector-wrapper.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/unit/image-loader.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/git-manager.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

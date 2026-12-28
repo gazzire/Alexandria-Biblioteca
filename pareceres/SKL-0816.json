@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "09a4654782e4d7167f0fa03c5385e05640d81264",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/chat/private-paths.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/chat/codex-native-media.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "receipt/test/run.test.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/probe.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/build-review.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/document-worker/document_worker/security.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/chat-course-claude-boundary-probe.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "receipt/src/git.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/fleet/monitors/corpus.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/chat/private-paths.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/chat-workspace.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "receipt/test/lab.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/demo.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/fleet/options.mjs"
+   ]
+  ]
+ }
+]

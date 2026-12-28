@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "ae431013398b115cef593c37ec4d109a02784461",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "great_docs/_build/repo_hosts/gitlab_preview.py",
+    58,
+    "values.append(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "great_docs/_build/repo_hosts/gitlab_preview.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "great_docs/_build/repo_hosts/gitlab_preview.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "great_docs/_build/preview_artifacts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/checks.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/recipes/22-use-version-fences-and-badges.qmd"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_network_guard.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "great_docs/_mcpref/reference.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_build_log.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "great_docs/_build/repo_hosts/github_ci.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "great_docs/_api_evolution/snapshot.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "test-packages/synthetic/specs/gdtest_docstring_warnings.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "docs/user_guide/01-installation.qmd"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: padrão de busca)",
+    "great_docs/_cli/checks.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "docs/recipes/12-github-pages-ci.qmd"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "great_docs/assets/_extensions/color-swatch/color-swatch.lua"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_prepared_export.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docs/user_guide/01-installation.qmd"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "great_docs/_build/quarto.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/assets/data/employees.feather"
+   ]
+  ]
+ }
+]

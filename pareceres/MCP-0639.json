@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "0ae4727196dbcd8ab5fdb3a6c39613ebfb3c9fb9",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/utils/local-files.ts"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "desktop/renderer/src/tools-data.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/servicenow/instances.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/serve.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/package-lock.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/schedule/schedule.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/csp/conformance/cases/data-model/schema.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/csp/conformance/cases/data-model/schema.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/servicenow/attachment-source-url.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/main/config-store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/main/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/agents/nowaikit-reviewer.agent.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/generate-sample-reports.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/schedule/index.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/TOOLS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/utils/local-files.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/utils/local-files.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/servicenow/client.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/cli/setup.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/utils/env-file.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/cli/launch-env.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/fonts/arabic-400.ttf.br"
+   ]
+  ]
+ }
+]

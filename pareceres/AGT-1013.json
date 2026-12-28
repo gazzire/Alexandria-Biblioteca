@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "7588fc7d24dddc5f8da38e51beb6c0d4eb30d061",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "integrations/mcp-server/src/python_sandbox.py",
+    25,
+    "exec(compile(tree, filename=\"<ast>\", mode=\"exec\"), local_env)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "integrations/mcp-server/src/python_sandbox.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/python-adapter-release.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/capsule-core/src/wasm/execution_policy.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integrations/python-adapter/src/python_sandbox/serialization.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/capsule-core/src/wasm/state.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/capsule-cli/npm/bin/capsule.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ]
+  ]
+ }
+]

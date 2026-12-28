@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "bd80e180c03feb6ab4b6c2f5240a3d2c6f6f6e9a",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/app/src/web/components/SettingsCopyPage.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "monitor/tests/test-distribution.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/mcp/src/hf-fs-contract.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "monitor/tests/test-distribution.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/app/src/server/events/events.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/app/src/web/components/DefinitionTagsCard.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "monitor/distribution/bin/monitor.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/app/test/server/mcp-proxy-policy.test.ts"
+   ]
+  ]
+ }
+]

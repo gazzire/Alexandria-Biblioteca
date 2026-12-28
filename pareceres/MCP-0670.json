@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "e067ef815f4fcc6837e78fd4364cb9ec3badfcca",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/mcpb-pack.yaml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/synced-paths-guard.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/src/clients/postman.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/release.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/tests/integration/direct.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "dist/package.json"
+   ]
+  ]
+ }
+]

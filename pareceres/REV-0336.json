@@ -1,0 +1,103 @@
+[
+ {
+  "commit": "33ad2fcacb2d1b96957fc874de4d5810bb6a2808",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".claude/skills/re-ai-model/SKILL.md",
+    46,
+    "- Linux/Windows: <U+0060>pip install torch<U+0060>(默认 PyPI 轮子为带 CUDA 全量包,数 GB;仅 CPU 分析用 <U+0060>pip install torch --index-url https://download.pytorch.org/whl/c"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".claude/skills/re-ai-model/SKILL.md",
+    46,
+    "- Linux/Windows: <U+0060>pip install torch<U+0060>(默认 PyPI 轮子为带 CUDA 全量包,数 GB;仅 CPU 分析用 <U+0060>pip install torch --index-url https://download.pytorch.org/whl/c"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    ".claude/skills/re-behavior/SKILL.md",
+    58,
+    "- Linux: <U+0060>ps -ef --forest<U+0060>、<U+0060>ss -tnp<U+0060>、<U+0060>cat /etc/crontab<U+0060>、<U+0060>systemctl list-unit-files --state=enabled<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/re-blockchain/SKILL.md",
+    30,
+    "- 官方安装器(全平台,装到 <U+0060>~/.foundry/bin<U+0060>,含 forge/cast/anvil/chisel): <U+0060>curl -L https://foundry.paradigm.xyz | bash && foundryup<U+0060>"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/re-mips/SKILL.md",
+    88,
+    "- **配置与密码哈希提取**:/etc/passwd、/etc/shadow、/etc/config 配置目录(开源路由系统常见)与 web 备份配置;密码哈希常见 <U+0060>$1$<U+0060>(MD5-crypt)、<U+0060>$5$<U+0060> / <U+0060>$6$<U+0060>(SHA"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/re-blockchain/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".claude/skills/re-fw-rootfs/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".claude/skills/re-behavior/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".claude/skills/re-ai-model/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/re-mips/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".claude/skills/re-ai-model/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dsh.patch.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/re-mips/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/re-python/references/examples.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/re-angr/references/commands.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/re-fw-rootfs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/re-automotive/SKILL.md"
+   ]
+  ]
+ }
+]

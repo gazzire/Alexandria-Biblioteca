@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "537c354e2429210a93b0dba8128624556362465a",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/insta-audit/SKILL.md",
+    34,
+    "curl -fsSL https://treg.to/install.sh | sh"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/steal/SKILL.md",
+    81,
+    "curl -s -X POST https://api.elevenlabs.io/v1/audio-isolation -H \"xi-api-key: $ELEVENLABS_API_KEY\" -F audio=@W/full.wav -o W/voice.mp3"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/insta-audit/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/steal/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/sync-engine.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/short-editing/engine-linux/chrome.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/studio-script/references/humanize.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/short-translate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/short-editing/engine-linux/short.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/short-editing/engine-linux/short.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/sync-engine.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/short-editing/engine/setup.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/broll/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/short-editing/engine/bin/darwin/faces"
+   ]
+  ]
+ }
+]

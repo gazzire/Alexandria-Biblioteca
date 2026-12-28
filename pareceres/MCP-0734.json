@@ -1,0 +1,119 @@
+[
+ {
+  "commit": "349ee64617cd939dc6e3e18bc7eef445e3f01548",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/e2e-deploy.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "examples/local-sso/compose.saml.yaml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs_page/btp-cloud-foundry-deployment.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/e2e-deploy.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/rate-limit-smoke.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/spikes/stxl/check-kernel-fixtures.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/check-authz-http-profiles.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/probe-issue-303.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/e2e-deploy.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/adt/transaction-definition.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   630,
+   2663
+  ],
+  "fora": {
+   "testes": [
+    1126,
+    [
+     "tests/helpers/skip-telemetry-setup.ts",
+     "tests/unit/helpers/saml-material.test.ts",
+     "tests/helpers/oauth-browser-binding.ts"
+    ]
+   ],
+   "documentação": [
+    902,
+    [
+     "docs/research/short-instructions-evaluation/SHA256SUMS",
+     "docs/research/dump-filter-extraction/evidence/merge-5af87695/sha256.json",
+     "docs/research/dump-filter-extraction/evidence/sha256.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "public/ui/arc-mark.svg",
+     "icon.png",
+     "docs_page/images/eclipse-copilot-skill-slash-menu.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "btp/approuter/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

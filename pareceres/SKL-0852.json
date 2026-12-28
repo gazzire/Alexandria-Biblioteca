@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "2fc9af73ac7a814824f48f43ffdfd4dd305efba9",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/codexqa-code-analyzer/references/cli.md",
+    10,
+    "npm install -g @openqa-cn/codexqa --registry https://registry.npmjs.org/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/codexqa-code-reviewer/scripts/lib/install-sast-tools.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/codexqa-code-analyzer/references/cli.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/codexqa-testdata-generator/CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/codexqa-code-reviewer/scripts/lib/sast-tool-path.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/codexqa-code-reviewer/scripts/collect-adhoc-evidence.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/codexqa-defect-analyzer/scripts/ensure_tools.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docs/assets/previews/screenshot.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/codexqa-jev-browser/src/jev.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/assets/previews/rebuild_previews.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "skills/codexqa-defect-analyzer/scripts/codexqa_client.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "skills/codexqa-change-analysis/README.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/codexqa-code-reviewer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "skills/codexqa-code-reviewer/scripts/lib/codexqa-preflight.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/repo-check.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/codexqa-defect-analyzer/scripts/lib.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/codexqa-code-reviewer/scripts/lib/_sast_body.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/assets/previews/__pycache__/rebuild_previews.cpython-311.pyc"
+   ]
+  ]
+ }
+]

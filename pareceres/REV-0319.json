@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "8c61da913b8a0d905f365d7766c970eee37628c1",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "engine/launcher/linux/launcher_linux.py",
+    138,
+    "base = dict(os.environ if environ is None else environ)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "engine/launcher/linux/launcher_linux.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "engine/launcher/linux/launcher_linux.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "engine/launcher/linux/launcher_linux.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "pipeline/build.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/builder/gui/test_preflight.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "engine/runtime/totk_load_laps.cpp"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "engine/runtime/nvn/maxwell/translate.c"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "engine/launcher/linux/launcher_linux.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "pipeline/build.py"
+   ]
+  ],
+  "cobertura": [
+   452,
+   1047
+  ],
+  "fora": {
+   "testes": [
+    26,
+    [
+     "games/totk/tests/__init__.py",
+     "games/totk/tests/common.py",
+     "games/totk/tests/verify_grab_stick.py"
+    ]
+   ],
+   "código de terceiros": [
+    74,
+    [
+     "engine/third_party/zstd/common/debug.c",
+     "engine/third_party/zstd/common/zstd_common.c",
+     "engine/third_party/zstd/common/error_private.c"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    495,
+    [
+     "games/totk/glyphs/kenney/PlayStation Series/Vector/playstation4_touchpad.svg",
+     "games/totk/glyphs/kenney/Keyboard & Mouse/Vector/keyboard_i.svg",
+     "games/totk/glyphs/kenney/Keyboard & Mouse/Vector/keyboard_minus.svg"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "5841d1e146d205e7fc6ab22bf297cb1b7f4b4c5b",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals-v2/heldout-v5/base-app.tar.gz!scripts/composekit/check-locale-parity.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/validate-skill.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals-v2/method/tools/v5-grade.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals-v2/results-v5/grades/T3-muse-by-gpt/grades.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/validate-skill.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "evals-v2/method/tools/smoke-load.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "evals-v2/heldout-v5/base-app.tar.gz!gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

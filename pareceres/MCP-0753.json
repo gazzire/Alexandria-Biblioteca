@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "fe115726933d90db10f3fd94823bdfc5afabf872",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/modules/test_guardian.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/modules/test_agentworks.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "falcon_mcp/resources/detections.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "falcon_mcp/resources/correlation_rules.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/deployment/google-cloud.md"
+   ]
+  ]
+ }
+]

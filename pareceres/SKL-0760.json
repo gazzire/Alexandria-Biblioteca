@@ -1,0 +1,139 @@
+[
+ {
+  "commit": "ac9e3c1ee06af1ec980948924264044f0e1919a5",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "apps/lightcode/src/lib/dev.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "platforms/phone/tts-bench/bench.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "distribution/abuild-in-alpine.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "platforms/phone/install.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/solitaire/public/cards/classic"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "system/backend/src/me.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/audio/src/lib/repo.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/gallery/bundle/module-0-YZWUL4J4.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/check-sizes.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/lightcode/src/lib/dev.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "system/backend/src/auth.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "packages/carlos-pair/qr.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "platforms/phone/bench/keyboard.mjs"
+   ]
+  ],
+  "cobertura": [
+   1993,
+   4573
+  ],
+  "fora": {
+   "testes": [
+    648,
+    [
+     "apps/streaming/tools/test/package.json",
+     "distribution/scripts/release.test.sh",
+     "distribution/scripts/publish-packages.test.sh"
+    ]
+   ],
+   "traduções": [
+    90,
+    [
+     "packages/carlos-ui/locales/en.js",
+     "packages/carlos-ui/locales/pt.js",
+     "system/shell/src/locales/en/selection.js"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "packages/carlos-studio/vendor/mediabunny.js",
+     "packages/carlos-studio/vendor/lottie-web.js",
+     "packages/carlos-studio/vendor/ffmpeg.js"
+    ]
+   ],
+   "documentação": [
+    131,
+    [
+     "docs/measurements/shell-light-steps.js",
+     "packages/carlos-studio/controllers/doc/shared.js",
+     "packages/carlos-studio/controllers/doc/history.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    38,
+    [
+     "system/shell/src/views/carlos-settings-lock.js",
+     "system/shell/src/views/carlos-lock.js",
+     "packages/carlos-games/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1214,
+    [
+     "system/shell/public/apps/gallery/module-0-PO5CSO5E.js",
+     "apps/solitaire/bundle/module-0-VWP3QG6E.js",
+     "system/shell/public/apps/solitaire/module-0-AF7F3YDY.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    449,
+    [
+     "apps/video/bundle/seed/demo/assets/photo.png",
+     "apps/video/public/seed/demo/assets/photo.png",
+     "system/shell/public/apps/video/seed/demo/assets/photo.png"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "4caa79ba207865b65bbde31a6f5ef8814e3b1a5e",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "policy-service/src/main/java/dev/forgescope/policy/GitHub.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "policy-service/demo/verify.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/main/resources/i18n.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/main/resources/i18n.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/sample/traces/empty.pcap"
+   ]
+  ]
+ }
+]

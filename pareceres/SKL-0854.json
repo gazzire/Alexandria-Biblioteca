@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "8c9cfa016ea55b14a47764c5d93b54db4dd362cf",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/real/deepseek/analyze.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/fixtures/c/app/Makefile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "bench/fixtures/c/app/tests/visible.c"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/fixtures/py/app/notesvc/validation.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/fixtures/ts/app/test/visible.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/real/deepseek/grade_ds.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "bench/fixtures/py/hidden/support.py"
+   ]
+  ]
+ }
+]

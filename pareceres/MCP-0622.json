@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "a21b9b690b997247a7ccdf455bb1a74716e344a9",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcp_server_everything_search/search_interface.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/fixtures/server.schema.2025-12-11.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/server.schema.2025-12-11.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".maid/plan-locks/007-apply-mac-linux-params.lock.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".maid/plan-locks/012-start-without-locate.lock.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_search_interface.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_server_source.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".maid/plan-locks/012-start-without-locate.lock.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/maid-implementation-reviewer.md"
+   ]
+  ]
+ }
+]

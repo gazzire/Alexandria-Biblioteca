@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "3bce7aff824ffe88e05fd1b4dce09ad496066cfc",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md",
+    47,
+    "curl -fsSL \"https://greptile.com/cli/install\" | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/selfupdate/selfupdate_test.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".goreleaser.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "internal/selfupdate/selfupdate_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "internal/selfupdate/selfupdate.go"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/cli-review/SKILL.md"
+   ]
+  ]
+ }
+]

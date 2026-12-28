@@ -1,0 +1,138 @@
+[
+ {
+  "commit": "4976f420e03a44b309ae72d39db15e704b569ad6",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "server/mcp_server_ccapi/src/mcp_server_ccapi/impl/tools/security_scanning.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentkit-review-87cbc0b25f7434875ccc3fbf.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "server/mcp_server_aisearch/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/mcp_server_tls/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "server/mcp_server_vod/README_zh.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "server/mcp_server_vod/README.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentkit-review-87cbc0b25f7434875ccc3fbf.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/agentkit-review-87cbc0b25f7434875ccc3fbf.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentkit-review-87cbc0b25f7434875ccc3fbf.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/mcp_server_askecho/src/mcp_server_askecho/api/api_key_auth.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "app/general_client/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/changed_python_packages.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador (dentro de texto codificado) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/agentkit-review-87cbc0b25f7434875ccc3fbf.yml"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "server/mcp_server_sec_agent/requirements.txt"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "server/mcp_server_bytehouse/mcp_bytehouse/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "server/mcp_server_openviking_controlplane/src/mcp_server_openviking_controlplane/server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "server/mcp_server_vortexip_webscraper/src/mcp_server_vortexip_webscraper/server.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "server/mcp_server_vefaas_function/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1311,
+   1477
+  ],
+  "fora": {
+   "testes": [
+    75,
+    [
+     "server/mcp_server_emr/src/mcp_server_emr/test/__init__.py",
+     "server/mcp_server_flink/tests/__init__.py",
+     "server/mcp_server_flink/tests/resources/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "server/mcp_server_metrics/logo.svg",
+     "server/mcp_server_sms/ui/dev/sample-proof.png",
+     "server/mcp_server_las/las-logo.svg"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "server/mcp_server_sms/docs/ai/DECISIONS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    82,
+    [
+     "server/mcp_server_vortexip/uv.lock",
+     "server/mcp_server_vefaas_sandbox/uv.lock",
+     "server/mcp_server_vortexip_webscraper/uv.lock"
+    ]
+   ]
+  }
+ }
+]

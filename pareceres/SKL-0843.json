@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "55ea783d1818457e21ed12138309d8da7e58ceb8",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "examples/recommend_skills/shellgames/SKILL.md",
+    83,
+    "- **ngrok (testing):** <U+0060>ngrok http 18789<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "integration/skills/skills-vote/SKILL.md",
+    36,
+    "- If curl is available, <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "integration/skills/skills-vote/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "examples/recommend_skills/shellgames/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/recommend_skills/xlsx/scripts/recalc.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/run_tb_pro_search_offline_then_tb2_gpt_5_4_mini.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "integration/skills/skills-vote/scripts/utils.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/recommend_skills/media-downloader/scripts/download.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "examples/recommend_skills/xlsx/scripts/office/soffice.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/skills_vote/evolve/claude_code.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "e4150a6f1078b21922b5309e378ea493fe9429dc",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/libmwemu/src/api/windows/environment_store.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "crates/pymwemu/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/libmwemu/src/sandbox.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "crates/pymwemu/run_tests.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/libmwemu/src/tests/os/linux_exec_tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/pymwemu/examples/raccoon_strings.ipynb"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "crates/pymwemu/run_tests.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/libmwemu/data/apiset_w11.zlib"
+   ]
+  ]
+ }
+]

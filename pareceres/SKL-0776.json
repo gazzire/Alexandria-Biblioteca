@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "0828ac25ee50b7d05c2fe69fc9605ead82008c7c",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/studio/src/shared/agents.ts",
+    39,
+    "install: { cmd: 'npm install -g @anthropic-ai/claude-code', url: 'https://docs.claude.com/en/docs/claude-code/overview' },"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/studio/src/shared/agents.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/mathodology-award-gates/scripts/make_contact_sheet.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/studio/src/shared/agents.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".claude/skills/mathodology-workbench/scripts/workbench/latex.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/mathodology-workbench/scripts/test_mtd.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/mathodology-workbench/scripts/test_mtd.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/mathodology-award-gates/scripts/make_contact_sheet.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/skills/mathodology-workbench/scripts/test_mtd.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/studio/src/main/agents/agy.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "apps/studio/tests/agents.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/studio/build/icon.icns"
+   ]
+  ]
+ }
+]

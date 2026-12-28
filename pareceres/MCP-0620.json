@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "d3d40297c478d2680d315399b6aaf317e5aa15b8",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "research/techniques/SAF-T1401/traceability-ledger.yml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "techniques/SAF-T1001/test-logs.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "mitigations/SAF-M-63/embedding_sanitization.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/SAF-T1802/fixtures.jsonl"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "research/source-manifest.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".agents/skills/author-saf-technique/references/impact-classification-examples.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mitigations/SAF-M-36/README.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "research/techniques/SAF-T1401/traceability-ledger.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/SAF-T1802/fixtures.jsonl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/SAF-T1701/test-cases.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "mitigations/SAF-M-50/README.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "research/source-manifest.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "techniques/SAF-T1111/test_detection_rule.py"
+   ]
+  ]
+ }
+]

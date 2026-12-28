@@ -1,0 +1,106 @@
+[
+ {
+  "commit": "de3cd16324ca8ec5bdd9328754089382b6579ca6",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/page_production.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/workbuddy_delivery.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release_needed.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/editable_backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/editable_backend.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "showcase/competition-portfolio/decks/junction.pptx"
+   ]
+  ],
+  "cobertura": [
+   124,
+   352
+  ],
+  "fora": {
+   "código de terceiros": [
+    98,
+    [
+     "vendor/image-to-editable/skills/image-to-editable-ppt/cli/pyproject.toml",
+     "vendor/codex-ppt/skills/codex-ppt/SKILL.md",
+     "vendor/image-to-editable/skills/image-to-editable-ppt/SKILL.md"
+    ]
+   ],
+   "testes": [
+    52,
+    [
+     "tests/conftest.py",
+     "tests/test_branding.py",
+     "tests/test_generate_atlas_retries.py"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "docs/fyai-quickstart.md",
+     "docs/fyai-quickstart.en.md",
+     "docs/style-showcase.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    40,
+    [
+     "social-preview.jpg",
+     "showcase/preview/red-gold-competition-03.webp",
+     "showcase/preview/red-gold-competition-02.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "showcase/editable/three-styles.pptx"
+    ]
+   ]
+  }
+ }
+]

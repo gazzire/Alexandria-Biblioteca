@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "d0859a2f9a81c86d2d71dc5c9ad98a2a915cf525",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/download-release-notes.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/app/api/ai/codex/auth/refresh/route.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/generate-release-notes.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex/hooks.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/components/settings/models/models-edit.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/lib/ai/agent/orchestrator-prompt.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/manual/04-cluster-management/img/system-ddl-distributed-queue.webm"
+   ]
+  ]
+ }
+]

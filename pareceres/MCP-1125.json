@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "a82b1dd4182488aec72fc7ffd3014242dbfd19ae",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/mcp/src/remote.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/setup.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/mcp/src/remote.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "meeting-runtime/test_call_core.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "meeting-runtime/runtime_config.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "meeting-runtime/test_meeting_exposure.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "control-panel/context-store.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "control-panel/app.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "control-panel/daemon-client.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "meeting-runtime/meeting_supervisor.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "joinly/joinly/providers/browser/browser_session.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cli/src/smitline.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/cli/test/setup.test.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "meeting-runtime/hold_models/cmvn.ark"
+   ]
+  ]
+ }
+]

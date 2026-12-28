@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "638e05a2451a6fb6e5e619e9f49a3052e0e99985",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/duckdb_importer.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "start.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "app/services/health/clickhouse.py"
+   ]
+  ]
+ }
+]

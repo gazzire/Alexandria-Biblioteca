@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "fc12a4925f9a2462a094c16d1c7655a4e830b074",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tauri/src-tauri/src/project.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/recurse-eval/tests/unit.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/recurse-agent/src/agent.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/recurse-agent/src/verify.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/recurse-agent/src/oauth/mod.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/recurse-static/tests/fixtures/inline_text_i386.elf"
+   ]
+  ]
+ }
+]

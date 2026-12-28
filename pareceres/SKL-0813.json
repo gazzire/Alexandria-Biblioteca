@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "c5cd6cc190754da13398a6e974ed3cb5eedc1987",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "ai/skills/testdriver-mcp-workflow/SKILL.md",
+    47,
+    "apiRoot: \"https://your-ngrok-url.ngrok.io\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "ai/skills/testdriver-mcp-workflow/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/index.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "agent/lib/provision-commands.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/_drafts/self-hosting.mdx"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "ai/skills/testdriver-bring-your-own-machine/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/lib/sdk.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/index.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "lib/core/Dashcam.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/lib/commands.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "ai/agents/testdriver.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent/lib/provision-commands.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent/lib/censorship.js"
+   ]
+  ]
+ }
+]

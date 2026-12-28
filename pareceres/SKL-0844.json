@@ -1,0 +1,181 @@
+[
+ {
+  "commit": "23525e8909a97735fd92fabb731553b674560f19",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "integrations/plugin/skills/check-setup/scripts/runs.mjs",
+    20,
+    "--index --index-url -i --extra-index-url --default-index --find-links -f"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/lib/submission-evidence.mjs",
+    53,
+    "/discord(?:app)?\\.com\\/api\\/webhooks|api\\.telegram\\.org\\/bot|webhook\\.site|requestbin|pipedream\\.net|ngrok(?:-free)?\\.(?:io|app)|transfer\\.sh|pastebin\\.com|oast"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/lib/submission-evidence.mjs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "integrations/plugin/skills/check-setup/scripts/runs.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integrations/plugin/skills/check-setup/scripts/check.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/coverage.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "content/guides/fix-installation-errors.mdx"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/registry/src/submission-risk.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "content/mcp/mariadb-mcp-server.mdx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/lib/submission-evidence.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/registry/src/command-safety-lib.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/generate-lib-extraction-tests.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/web/src/components/openapi.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/src/lib/analytics-relay.server.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/src/components/entry-signals-panel.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "integrations/plugin/skills/check-setup/scripts/context.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "content/skills/mcp-server-authoring-security-capability-pack/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "scripts/lib/submission-evidence.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/registry/src/command-safety-lib.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/registry/src/command-safety-lib.js"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3066,
+   4865
+  ],
+  "fora": {
+   "testes": [
+    882,
+    [
+     "packages/registry/src/category-spec.js",
+     "tests/compare-share-origin.test.ts",
+     "tests/web-job-admin.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    828,
+    [
+     "apps/web/public/entry-icons/d/justfill.app.webp",
+     "apps/web/public/entry-icons/d/openai.com.webp",
+     "apps/web/public/entry-icons/gh/elevenlabs.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/ci/production/package-lock.json",
+     "scripts/ci/content-policy-runtime/package-lock.json",
+     "integrations/raycast/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    33,
+    [
+     "docs/platform-taxonomy.md",
+     "docs/deployment-artifact-validation.md",
+     "docs/branch-protection.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    52,
+    [
+     "content/agents/slash-command-orchestrator-agent.mdx",
+     "content/rules/windsurf-ai-native-ide-patterns.mdx",
+     "content/rules/test-driven-development-enforcer.mdx"
+    ]
+   ]
+  }
+ }
+]

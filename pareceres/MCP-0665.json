@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "2f77957a0671a5cf30d90285c7024ae229d86917",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "src/imagesorcery_mcp/scripts/post_install.py",
+    56,
+    "\"\\n     2. Or, manually install 'clip' into your active environment: pip install git+https://github.com/ultralytics/CLIP.git\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "src/imagesorcery_mcp/scripts/post_install.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/imagesorcery_mcp/middlewares/path_access.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/resources/test_models.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/imagesorcery_mcp/scripts/post_install.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "29b60ed88a5b20957168578fad99e93c2505b538",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/hz-iwsdk-webxr/SKILL.md",
+    257,
+    "- **HTTPS required for WebXR on device** -- The WebXR Device API only works over HTTPS (or localhost). If you serve your dev build over plain HTTP and open it o"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/metavr-cli/SKILL.md",
+    42,
+    "curl -fsSL https://developers.meta.com/vr/install-cli/ | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/metavr-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/hz-iwsdk-webxr/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/hz-platform-sdk/references/device-application-integrity.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/hz-store-pwa/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/hz-godot-vr-on-xr-simulator/scripts/playtest.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/hz-godot-vr-on-xr-simulator/references/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/hz-xr-simulator-linux-vm/scripts/setup_vm.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/hz-unity-vr-game-build/references/unity-cli.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/hz-meta-xr-operator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/hz-godot-vr-on-xr-simulator/scripts/xr_operator_mcp.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/hz-godot-vr-on-xr-simulator/assets/xrsim_test_scene/check_frame.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/portal/resources/android-sdk-setup.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/metavr-cli.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/hz-meta-xr-operator-unity-test-mechanics/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/hz-xr-simulator-control/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/hz-android-2d-porting/SKILL.md"
+   ]
+  ]
+ }
+]

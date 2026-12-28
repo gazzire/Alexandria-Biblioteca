@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "92d7f7971ca40442f95d552e167d214939a0390d",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "src/foreman/hooks/assets/commit_on_stop.sh",
+    10,
+    "commit -m \"wip: foreman stop-hook checkpoint\" --no-verify >/dev/null 2>&1 || true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "src/foreman/hooks/assets/commit_on_stop.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dogfood/harness/flywheel.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dogfood/harness/run_campaign.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/foreman/notify.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_hooks.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dogfood/harness/campaign_config.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dogfood/harness/campaign_config.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dogfood/harness/campaign_config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/foreman/config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "config.sample.yaml"
+   ]
+  ]
+ }
+]

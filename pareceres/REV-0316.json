@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "5d8da3a893f1483469f25978d53717a87f0f01f9",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "app/src/main/java/com/agy/backup/BackupManager.java"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "env/overlay/libexec/agy-daemon.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build/lib/prereqs.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/craft-anything/install-plugin.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "patches/groups/gates/signatures.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/src/main/java/com/agy/bridge/ShellBridge.java"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "web/marketplace_catalog.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/src/main/res/values/colors.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "app/src/main/java/com/agy/backup/BackupManager.java"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "env/rust/agy-box/build_android.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "patches/groups/auth/module.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/glibc/ld-linux-aarch64.so.1"
+   ]
+  ],
+  "cobertura": [
+   417,
+   840
+  ],
+  "fora": {
+   "traduções": [
+    31,
+    [
+     "app/src/main/java/com/agy/i18n/AppLanguageManager.java",
+     "web/i18n/en.json",
+     "web/i18n/id.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "web/main.js",
+     "env/overlay/bin/agy-box",
+     "tools/r8.jar"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    360,
+    [
+     "web/symbols-icons/icons/files/abap.svg",
+     "web/symbols-icons/icons/files/vercel.svg",
+     "web/symbols-icons/icons/files/jsonnet.svg"
+    ]
+   ],
+   "testes": [
+    3,
+    [
+     "web/symbols-icons/icons/files/react-test.svg",
+     "web/symbols-icons/icons/files/ts-test.svg",
+     "web/symbols-icons/icons/files/js-test.svg"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "docs/CUSTOMIZATIONS.md",
+     "docs/DOCUMENTS_PROVIDER.md",
+     "docs/BUS_AND_ENV.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "env/rust/agy-box/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

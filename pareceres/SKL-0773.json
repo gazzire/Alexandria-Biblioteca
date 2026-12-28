@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "4862c172432a041a7003640298c561c82942ba9b",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile",
+    3,
+    "RUN npm install -g pnpm@9 --registry=https://registry.npmmirror.com"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    3,
+    "RUN npm install -g pnpm@9 --registry=https://registry.npmmirror.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/lib/generate-route-utils.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/config-manager.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/pack-tools.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/lib/generate-route.test.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "docker-compose.override.example.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "artifacts/tools-expansion-plan.xlsx"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "62a2a3eb23d8108d2e0b18d5f71fdd3ad89aeb85",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/submit-app.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "node_modules/.bin/prebuild-install"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/src/handlers/analytics.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dist/src/handlers/xcode.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ],
+  "cobertura": [
+   61,
+   2034
+  ],
+  "fora": {
+   "código de terceiros": [
+    1964,
+    [
+     "node_modules/resolve/test/resolver/dot_main/package.json",
+     "node_modules/resolve/test/resolver/dot_slash_main/package.json",
+     "node_modules/resolve/test/module_dir/zmodules/bbb/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

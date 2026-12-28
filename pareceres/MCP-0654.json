@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "27d23b8e2c7666c442708d02dbe4e838e9a63038",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "mcp_server_code_execution_mode.py",
+    1455,
+    "compiled = compile(code, \"<sandbox>\", \"exec\", flags=flags)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "mcp_server_code_execution_mode.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp_server_code_execution_mode.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_server_code_execution_mode.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_integration.py"
+   ]
+  ]
+ }
+]

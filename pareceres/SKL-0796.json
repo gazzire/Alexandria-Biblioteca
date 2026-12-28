@@ -1,0 +1,50 @@
+[
+ {
+  "commit": "32a68816736567804e4278d67732e6c42d109564",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/validate_repo.py",
+    224,
+    "compile(source, relative, \"exec\")"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "youtube-transcribe/SKILL.md",
+    182,
+    "echo 'export PATH=\"/tmp/miniforge/bin:$(python3 -m site --user-base)/bin:$PATH\"' >> ~/.zshrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "youtube-transcribe/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/validate_repo.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "youtube-game-keywords/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "html5-game-radar/tests/test_reddit_monitor.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backlink-discovery/scripts/discovery_engine.py"
+   ]
+  ]
+ }
+]

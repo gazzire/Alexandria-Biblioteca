@@ -1,0 +1,123 @@
+[
+ {
+  "commit": "5883a6485deab37f98da17010dc45821693e47df",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/consumer-smoke-tests.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/maven-build-cache/stage.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/bootui/prepare-cli.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/bootui/skills/bootui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/ci-example-acceptance.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/ci_healer.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/bootui/docker-app.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "bootui-quarkus/src/main/java/io/github/jdubois/bootui/quarkus/web/LiveActivityResource.java"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "bootui-quarkus/src/main/java/io/github/jdubois/bootui/quarkus/config/QuarkusConfigProvider.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "bootui-cli/src/main/java/io/github/jdubois/bootui/client/BootUiClientOptions.java"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/bootui/com.github.copilot/agents/bootui-database.agent.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/actions/bootui/docker-app.py"
+   ]
+  ],
+  "cobertura": [
+   3134,
+   6261
+  ],
+  "fora": {
+   "documentação": [
+    224,
+    [
+     "docs/.vuepress/public/install.sh",
+     "docs/.vuepress/public/install.ps1",
+     "docs/.vuepress/doc-links.js"
+    ]
+   ],
+   "testes": [
+    2526,
+    [
+     "bootui-spring-boot-starter/src/test/java/com/example/txabsence/SampleApplicationEvent.java",
+     "bootui-engine/src/test/java/org/hibernate/annotations/NotFoundAction.java",
+     "bootui-engine/src/test/java/org/reflections/Store.java"
+    ]
+   ],
+   "passou do limite de leitura": [
+    352,
+    [
+     ".github/scripts/test_release_integrity.py",
+     "bootui-agent-bridge/src/main/java/io/github/jdubois/bootui/agent/bridge/RequestValues.java",
+     "bootui-spring-boot-starter/src/main/java/io/github/jdubois/bootui/autoconfigure/spring/SpringRules.java"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     ".github/aw/actions-lock.json",
+     "bootui-quarkus-sample-app/e2e/package-lock.json",
+     "bootui-spring-sample-app/e2e/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    20,
+    [
+     "bootui-quarkus-4-sample-app/src/main/resources/META-INF/resources/favicon.ico",
+     "bootui-quarkus-sample-app/src/main/resources/META-INF/resources/favicon.ico",
+     "bootui-spring-sample-app/src/main/resources/static/favicon.ico"
+    ]
+   ]
+  }
+ }
+]

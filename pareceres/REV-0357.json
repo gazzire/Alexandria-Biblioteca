@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "8f0494e164823635a8bed285fe943645853ab417",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bazaar/static/vendors/bootstrap-4.0.0/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bazaar/core/management/commands/list_reports.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bazaar/core/fingerprinting.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bazaar/core/api_view.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "bazaar/static/fonts/font-awesome/js/all.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bazaar/static/js/d3.v4.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "config/settings/base.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bazaar/static/fonts/font-awesome/webfonts/fa-brands-400.eot"
+   ]
+  ],
+  "cobertura": [
+   839,
+   3008
+  ],
+  "fora": {
+   "documentação": [
+    362,
+    [
+     "docs/Makefile",
+     "docs/make.bat",
+     "compose/local/docs/Dockerfile"
+    ]
+   ],
+   "testes": [
+    55,
+    [
+     "tests/__init__.py",
+     "tests/modules/__init__.py",
+     "tests/services/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "bazaar/static/vendors/bootstrap-4.0.0/site/docs/4.5/assets/js/vendor/bs-custom-file-input.min.js",
+     "bazaar/static/vendors/bootstrap-4.0.0/assets/js/vendor/anchor.min.js",
+     "bazaar/static/vendors/bootstrap-4.0.0/site/docs/4.5/assets/js/vendor/anchor.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1735,
+    [
+     "bazaar/static/fonts/font-awesome/svgs/solid/square-full.svg",
+     "bazaar/static/fonts/font-awesome/svgs/brands/houzz.svg",
+     "bazaar/static/fonts/font-awesome/svgs/solid/egg.svg"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "locale/README.rst"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "bazaar/static/vendors/bootstrap-4.0.0/Gemfile.lock",
+     "bazaar/static/vendors/bootstrap-4.0.0/assets/css/docs.min.css.map",
+     "bazaar/static/vendors/bootstrap-4.0.0/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

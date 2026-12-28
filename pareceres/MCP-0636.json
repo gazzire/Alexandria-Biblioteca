@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "f8b493627fa90cc8e05de33bb1ba73d61f5d9f0d",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/CLAUDE.md",
+    580,
+    "const input = 'test; rm -rf /';"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/security.spec.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/security.spec.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/edit-send.spec.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/security.spec.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/cli-commands.spec.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/handlers/cli.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/edit-send.spec.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

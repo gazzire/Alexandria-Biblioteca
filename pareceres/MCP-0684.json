@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "893fa137d90ec0c67f6f9b43490d4275577517bb",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/pypi-publish.yaml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docker-compose-elasticsearch.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/unit/clients/test_exceptions.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/e2e/containers/conftest.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/e2e/containers/conftest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mcp_client/spring-ai/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

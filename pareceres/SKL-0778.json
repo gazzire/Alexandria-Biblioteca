@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "0af55d0daeae8e86571700fd1839feb6be9440a6",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/install-agent-adapters.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/claude-paper-webui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "plugin/src/web/node_modules/.bin/esbuild"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/claude-paper.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/claude-paper-study/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   53,
+   3088
+  ],
+  "fora": {
+   "código de terceiros": [
+    3024,
+    [
+     "plugin/src/web/node_modules/estree-walker/dist/esm/package.json",
+     "plugin/src/web/node_modules/oniguruma-to-es/dist/esm/package.json",
+     "plugin/src/web/node_modules/regex/dist/esm/package.json"
+    ]
+   ],
+   "testes": [
+    2,
+    [
+     "tests/parse-pdf.test.mjs",
+     "tests/agent-adapters.test.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "plugin/src/web/public/favicon.svg",
+     "assets/screenshot2.png",
+     "assets/screenshot1.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "plugin/src/web/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

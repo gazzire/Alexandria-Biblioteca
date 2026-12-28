@@ -1,0 +1,55 @@
+[
+ {
+  "commit": "1aeda163ccae9be7b01dd6172513c28878f758b6",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/xrefer/core/settings.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/xrefer/__init__.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   43,
+   66
+  ],
+  "fora": {
+   "documentação": [
+    3,
+    [
+     "docs/contributing.md",
+     "docs/code-of-conduct.md",
+     "docs/usage.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "plugins/xrefer/data/xrefer_logo.png",
+     "images/xrefs.png",
+     "images/int_nodes.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "test_samples/4bef733c2a02c1776591d77fe320016616ea10dd3f32c45fd786adbe7d014e1f.zip"
+    ]
+   ]
+  }
+ }
+]

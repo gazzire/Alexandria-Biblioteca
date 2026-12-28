@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "bbdca130b99297827c20fd49bea78223f8782f78",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "libdebug/commlink/libterminal.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test_virtual_machine.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cmake/prepare_for_wheel_distrib.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/bof_detection/bof"
+   ]
+  ],
+  "cobertura": [
+   202,
+   579
+  ],
+  "fora": {
+   "testes": [
+    296,
+    [
+     "test/run_containerized_tests.sh",
+     "test/dockerfiles/run_tests.sh",
+     "libdebug/snapshots/__init__.py"
+    ]
+   ],
+   "documentação": [
+    73,
+    [
+     "docs/javascripts/mathjax.js",
+     "docs/scrape_code.py",
+     "docs/blog/index.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "media/syscall_hijacking_loop_detection.png",
+     "media/syscall_hook_override_warning.png",
+     "media/pprint_syscalls.png"
+    ]
+   ]
+  }
+ }
+]
