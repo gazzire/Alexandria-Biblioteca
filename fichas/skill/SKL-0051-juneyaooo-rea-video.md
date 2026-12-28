@@ -3,7 +3,7 @@
 - CODEX: SKL-0051
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill
+- Etiquetas: skill, engenharia-reversa
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/JuneYaooo/rea-video

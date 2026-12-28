@@ -3,7 +3,7 @@
 - CODEX: MCP-0041
 - Categoria: MCP
 - Status: SÓ CATÁLOGO
-- Etiquetas: mcp
+- Etiquetas: mcp, engenharia-reversa
 - Data de entrada: 2026-12-23
 - Origem: planilha MCP
 - Link: https://github.com/bethington/ghidra-mcp

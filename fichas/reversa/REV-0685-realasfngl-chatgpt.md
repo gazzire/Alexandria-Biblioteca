@@ -1,0 +1,17 @@
+# realasfngl/ChatGPT
+
+- CODEX: REV-0685
+- Categoria: Engenharia Reversa
+- Status: SÓ CATÁLOGO
+- Etiquetas: engenharia reversa, tradução pendente
+- Data de entrada: 2026-12-27
+- Origem: robô (análise do DUOPro)
+- Link: https://github.com/realasfngl/ChatGPT
+- Licença: 
+- Estrelas: 112
+- Cópias: 19
+- Atualizado em: 2025-10-02
+
+## O que faz
+
+My API wrapper for ChatGPT making it possible to use ChatGPT via API for free instead of paying for their API.

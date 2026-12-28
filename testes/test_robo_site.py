@@ -21,3 +21,14 @@ class Falhas(unittest.TestCase):
                 self.assertEqual(sorted(robo.falhas_recentes()), ["A", "B"])
             finally:
                 robo.FALHAS = antes
+
+
+class EngenhariaReversa(unittest.TestCase):
+    def test_crack_e_trapaca_nao_entram(self):
+        import robo
+
+        def repo(texto):
+            return {"full_name": "a/b", "description": texto, "topics": []}
+        self.assertTrue(robo.permitido(repo("A disassembler"), "Engenharia Reversa"))
+        self.assertFalse(robo.permitido(repo("Game cheat and license crack"), "Engenharia Reversa"))
+        self.assertTrue(robo.permitido(repo("Game cheat"), "Skill"))

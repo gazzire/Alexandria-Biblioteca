@@ -1,0 +1,17 @@
+# P1sec/hermes-dec
+
+- CODEX: REV-0107
+- Categoria: Engenharia Reversa
+- Status: SÓ CATÁLOGO
+- Etiquetas: engenharia reversa, tradução pendente
+- Data de entrada: 2026-12-27
+- Origem: robô (análise do DUOPro)
+- Link: https://github.com/P1sec/hermes-dec
+- Licença: AGPL-3.0
+- Estrelas: 1276
+- Cópias: 102
+- Atualizado em: 2026-10-15
+
+## O que faz
+
+A reverse engineering tool for decompiling and disassembling the React Native Hermes bytecode
