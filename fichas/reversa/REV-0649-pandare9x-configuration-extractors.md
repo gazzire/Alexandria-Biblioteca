@@ -3,7 +3,7 @@
 - CODEX: REV-0649
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/pandare9x/Configuration_extractors
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-10-22
 
 ## O que faz
+
+Extratores de configuração para Malware
+
+## Descrição original
 
 Configuration Extractors for Malware

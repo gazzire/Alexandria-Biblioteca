@@ -3,7 +3,7 @@
 - CODEX: REV-0109
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/amruth-sn/kong
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-04-03
 
 ## O que faz
+
+O primeiro engenheiro reverso agente do mundo.
+
+## Descrição original
 
 The world's first agentic reverse engineer.

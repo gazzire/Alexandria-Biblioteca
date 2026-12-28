@@ -3,7 +3,7 @@
 - CODEX: REV-0119
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/GJDuck/e9patch
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-06-28
 
 ## O que faz
+
+Uma poderosa ferramenta de reescrita binária estática.
+
+## Descrição original
 
 A powerful static binary rewriting tool

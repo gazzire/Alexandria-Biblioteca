@@ -3,7 +3,7 @@
 - CODEX: REV-0019
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/dwisiswant0/apkleaks
@@ -13,5 +13,9 @@
 - Atualizado em: 2025-08-20
 
 ## O que faz
+
+Analisando o arquivo APK para URIs, terminais e segredos.
+
+## Descrição original
 
 Scanning APK file for URIs, endpoints & secrets.

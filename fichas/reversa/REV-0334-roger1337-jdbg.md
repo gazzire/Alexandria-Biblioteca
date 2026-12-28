@@ -3,7 +3,7 @@
 - CODEX: REV-0334
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/roger1337/JDBG
@@ -13,5 +13,9 @@
 - Atualizado em: 2025-02-23
 
 ## O que faz
+
+Java Dynamic Reverse Engineering and Debugging Tool
+
+## Descrição original
 
 Java Dynamic Reverse Engineering and Debugging Tool

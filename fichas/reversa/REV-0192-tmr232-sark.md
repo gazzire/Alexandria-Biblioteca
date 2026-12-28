@@ -3,7 +3,7 @@
 - CODEX: REV-0192
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/tmr232/Sark
@@ -13,5 +13,9 @@
 - Atualizado em: 2025-02-22
 
 ## O que faz
+
+IDAPython Facilitado
+
+## Descrição original
 
 IDAPython Made Easy

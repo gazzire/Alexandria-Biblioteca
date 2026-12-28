@@ -3,7 +3,7 @@
 - CODEX: REV-0702
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/nextgal/pfs_upk
@@ -13,5 +13,9 @@
 - Atualizado em: 2023-06-29
 
 ## O que faz
+
+Um simples arquivo Artemis Engine (un)packer
+
+## Descrição original
 
 An simple Artemis Engine archive (un)packer

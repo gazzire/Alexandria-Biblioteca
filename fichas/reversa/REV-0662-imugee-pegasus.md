@@ -3,7 +3,7 @@
 - CODEX: REV-0662
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/imugee/pegasus
@@ -13,5 +13,9 @@
 - Atualizado em: 2019-09-30
 
 ## O que faz
+
+Plug-in de extensão de engenharia reversa para Windbg
+
+## Descrição original
 
 reverse engineering extension plugin for windbg

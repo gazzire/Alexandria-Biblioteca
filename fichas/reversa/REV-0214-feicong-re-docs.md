@@ -3,7 +3,7 @@
 - CODEX: REV-0214
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/feicong/re-docs
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-26
 
 ## O que faz
+
+Doutores de engenharia reversa.
+
+## Descrição original
 
 reverse engineering docs.

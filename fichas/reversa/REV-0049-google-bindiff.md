@@ -3,7 +3,7 @@
 - CODEX: REV-0049
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/google/bindiff
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-16
 
 ## O que faz
+
+Encontre rapidamente diferenças e semelhanças em código desmontado.
+
+## Descrição original
 
 Quickly find differences and similarities in disassembled code

@@ -3,7 +3,7 @@
 - CODEX: REV-0293
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/Adubbz/Ghidra-Switch-Loader
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-21
 
 ## O que faz
+
+Carregador Nintendo Switch para Ghidra
+
+## Descrição original
 
 Nintendo Switch loader for Ghidra

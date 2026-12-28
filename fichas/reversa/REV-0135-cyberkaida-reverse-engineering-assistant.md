@@ -3,7 +3,7 @@
 - CODEX: REV-0135
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/cyberkaida/reverse-engineering-assistant
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-22
 
 ## O que faz
+
+Servidor MCP para tarefas de engenharia reversa em Ghidra
+
+## Descrição original
 
 MCP server for reverse engineering tasks in Ghidra 👩‍💻

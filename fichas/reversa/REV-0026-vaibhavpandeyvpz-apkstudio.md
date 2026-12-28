@@ -3,7 +3,7 @@
 - CODEX: REV-0026
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/vaibhavpandeyvpz/apkstudio
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-23
 
 ## O que faz
+
+APK Studio é um IDE de desktop de código aberto para inspecionar, editar e reconstruir aplicativos Android.
+
+## Descrição original
 
 APK Studio is an open-source desktop IDE for inspecting, editing and rebuilding Android apps.

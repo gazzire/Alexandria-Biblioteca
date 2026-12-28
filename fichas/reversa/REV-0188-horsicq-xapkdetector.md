@@ -3,7 +3,7 @@
 - CODEX: REV-0188
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/horsicq/XAPKDetector
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-12-27
 
 ## O que faz
+
+Detector APK/DEX para Windows, Linux e MacOS.
+
+## Descrição original
 
 APK/DEX detector for Windows, Linux and MacOS.

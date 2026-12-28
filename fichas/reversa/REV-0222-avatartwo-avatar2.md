@@ -3,7 +3,7 @@
 - CODEX: REV-0222
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/avatartwo/avatar2
@@ -13,5 +13,9 @@
 - Atualizado em: 2025-03-31
 
 ## O que faz
+
+Núcleo Python do avatar2
+
+## Descrição original
 
 Python core of avatar²

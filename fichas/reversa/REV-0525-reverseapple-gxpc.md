@@ -3,7 +3,7 @@
 - CODEX: REV-0525
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/ReverseApple/gxpc
@@ -13,5 +13,9 @@
 - Atualizado em: 2026-02-10
 
 ## O que faz
+
+Sniff comunicação XPC usando Frida e Go
+
+## Descrição original
 
 Sniff XPC communication using Frida and Go

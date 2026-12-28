@@ -3,7 +3,7 @@
 - CODEX: REV-0097
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/hteso/iaito
@@ -13,5 +13,9 @@
 - Atualizado em: 2021-04-07
 
 ## O que faz
+
+Este projeto foi transferido para:
+
+## Descrição original
 
 This project has been moved to:

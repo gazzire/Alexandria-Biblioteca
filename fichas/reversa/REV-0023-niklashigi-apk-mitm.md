@@ -3,7 +3,7 @@
 - CODEX: REV-0023
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/niklashigi/apk-mitm
@@ -13,5 +13,9 @@
 - Atualizado em: 2024-07-24
 
 ## O que faz
+
+Um aplicativo CLI que prepara automaticamente arquivos APK Android para inspeção HTTPS
+
+## Descrição original
 
 🤖 A CLI application that automatically prepares Android APK files for HTTPS inspection

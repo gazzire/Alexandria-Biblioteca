@@ -3,7 +3,7 @@
 - CODEX: REV-0233
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/LittleBigBug/QuickBMS
@@ -13,5 +13,9 @@
 - Atualizado em: 2023-12-19
 
 ## O que faz
+
+QuickBMS by aluigi - Github Espelho
+
+## Descrição original
 
 QuickBMS by aluigi - Github Mirror

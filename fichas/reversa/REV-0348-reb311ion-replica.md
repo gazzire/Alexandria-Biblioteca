@@ -3,7 +3,7 @@
 - CODEX: REV-0348
 - Categoria: Engenharia Reversa
 - Status: SÓ CATÁLOGO
-- Etiquetas: engenharia reversa, tradução pendente
+- Etiquetas: engenharia reversa, tradução automática
 - Data de entrada: 2026-12-27
 - Origem: robô (análise do DUOPro)
 - Link: https://github.com/reb311ion/replica
@@ -13,5 +13,9 @@
 - Atualizado em: 2020-05-30
 
 ## O que faz
+
+Ghidra Analysis Enhancer
+
+## Descrição original
 
 Ghidra Analysis Enhancer 🐉
