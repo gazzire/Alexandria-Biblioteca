@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "8dc687df5fe2507a76600999e46a823b2198fcc7",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/mobile-testing/SKILL.md",
+    123,
+    "curl -Ls \"https://get.maestro.mobile.dev\" | bash"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/payment-testing/references/webhooks-and-clocks.md",
+    9,
+    "Do **not** expose your endpoint publicly with ngrok and do **not** poll the API for"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/mobile-testing/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/payment-testing/references/webhooks-and-clocks.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/ai-system-testing/scripts/detect_injection.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/ai-system-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/ai-system-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/evidence/real-project-runs-2026-11-16/survey.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/mobile-testing/references/detox-and-maestro.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/security-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_run_evals.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs/evidence/qa-orchestration-2026-10-21/matrix-interference.json"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/stress-test-2026-10-20/evidence/request-responses.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "skills/payment-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "docs/evidence/qa-orchestration-2026-10-21/static-content.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/evidence/advisory-delay-2026-12-23/measure.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "evals/ai-system-testing-evals.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tests/test_detect_injection.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/ai-system-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "skills/ai-system-testing/scripts/detect_injection.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "evals/ai-system-testing-evals.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/V3-DESIGN.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_environment_examples.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/workflows/generated/baseline-todo/initial-failure-evidence/trace.zip!resources/28ef8eb34ab216e982658c985c2884d5eb19f1c8"
+   ]
+  ]
+ }
+]

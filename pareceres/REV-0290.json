@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "5774f4b1d733a3a2e1193ada184a96bdf90adfdd",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile",
+    42,
+    "pip install git+https://github.com/OEvortex/LLM4Free.git#egg=llm4free[api]; \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "llm4free/browser_requests/_http/netconfig.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "llm4free/browser_requests/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "llm4free/TTI/image_hosting.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "llm4free/llm/gptfree.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "llm4free/llm/gptme.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/content_pipeline.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "llm4free/AISEARCH/Perplexity.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "llm4free/Extra/YTToolkit/YTdownloader.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "llm4free/browser_requests/_http/netconfig.py"
+   ]
+  ]
+ }
+]

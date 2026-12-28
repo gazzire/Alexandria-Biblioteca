@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "2e796663e1fedb93dca51060797ebf3327b3fedb",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "hbc-decompiler"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/hermes_dec/parsers/regexp_bytecode_parser.py"
+   ]
+  ],
+  "cobertura": [
+   175,
+   201
+  ],
+  "fora": {
+   "testes": [
+    22,
+    [
+     "tests/build.sh",
+     "tests/test_regexp_bytecode_parser.py",
+     "tests/version-94/sample.js"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/opcodes_table.html"
+    ]
+   ]
+  }
+ }
+]

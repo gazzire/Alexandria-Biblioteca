@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "68376fbb4494a6bbad4c70081ecdcb99814a74c9",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/deploy-polyfill.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "vm-rust/.travis.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "extension/src/background.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-xtras.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "public/index.html"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/views/LoadMovie/index.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/icon.icns"
+   ]
+  ]
+ }
+]

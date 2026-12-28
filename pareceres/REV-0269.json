@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "9b76ff003081d6ece8b838453fb8310743a972c7",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/fdiff.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "include/prodg/pwd.h"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/research/kit/tree.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "configure.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/link_rel.py"
+   ]
+  ],
+  "cobertura": [
+   1872,
+   2132
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "tools/research/kit/reloc_test.py",
+     "src/t_movie/snd_test.cpp",
+     "include/snd_test.h"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/research/README.md",
+     "docs/overview.md",
+     "docs/naming.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    245,
+    [
+     "include/em2d.h",
+     "config/G4BE08/modules/wep13/symbols.txt",
+     "include/em31.h"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,34 @@
+[
+ {
+  "commit": "9aeec9cbab1a056ade7dc1f1625aacc41b0f8511",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    36,
+    "Integration tests utilize snapshots with the <U+0060>insta<U+0060> crate; run <U+0060>curl -LsSf https://insta.rs/install.sh | sh<U+0060> if needed."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "objdiff-core/protos/proto_descriptor.bin"
+   ]
+  ]
+ }
+]

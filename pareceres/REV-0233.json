@@ -1,0 +1,107 @@
+[
+ {
+  "commit": "5315ffe664b88dc09ae783ad17d9dfd252b1c927",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/libs/capstone/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/libs/capstone/bindings/ocaml/Makefile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/libs/liblzf/bench.c"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/compression/unterse.c"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/libs/capstone/bindings/python/setup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/libs/TurboRLE/java/jtrlebench.java"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/libs/libdeflate/scripts/gzip_tests.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/libs/libdeflate/scripts/afl-fuzz/deflate_compress/inputs/0"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/libs/capstone/bindings/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2048,
+   4333
+  ],
+  "fora": {
+   "testes": [
+    39,
+    [
+     "src/libs/libdeflate/scripts/msc_test.bat",
+     "src/libs/capstone/tests/Makefile",
+     "src/libs/zlib/contrib/iostream2/zstream_test.cpp"
+    ]
+   ],
+   "documentação": [
+    102,
+    [
+     "src/libs/liblzg/doc/APIReference/search/files_0.js",
+     "src/libs/liblzg/doc/APIReference/search/classes_0.js",
+     "src/libs/liblzg/doc/APIReference/search/all_0.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2138,
+    [
+     "src/libs/brotli/enc/dictionary_hash.c",
+     "src/utils.c",
+     "src/libs/zstd_aluigi/legacy/zstd_v05.c"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "src/libs/lzma/Util/SfxSetup/setup.ico",
+     "src/res/quickbms.ico",
+     "src/libs/zlib/zlib.3.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "src/libs/zlib/zlib.map"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "src/libs/grzip/po/fr.po"
+    ]
+   ]
+  }
+ }
+]

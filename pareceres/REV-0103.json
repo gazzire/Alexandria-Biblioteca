@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "122d83fe92f66b06afe4ab51a0788c6873738283",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "python/examples/triage/files.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "api-docs/Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "arch/powerpc/test_lift.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "arch/armv7/arch_armv7.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api-docs/.atom-build.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "python/downloadprovider.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "python/scriptingprovider.py"
+   ]
+  ],
+  "cobertura": [
+   971,
+   1833
+  ],
+  "fora": {
+   "testes": [
+    90,
+    [
+     "rust/tests/fuzzy_match.rs",
+     "rust/tests/file_accessor.rs",
+     "rust/tests/main_thread.rs"
+    ]
+   ],
+   "documentação": [
+    349,
+    [
+     "docs/tabsync.js",
+     "docs/iframe-worker-shim.js",
+     "docs/juxtapose.min.js"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "vendor/dtl/CONTRIBUTORS",
+     "vendor/dtl/COPYING",
+     "vendor/dtl/dtl/dtl.hpp"
+    ]
+   ],
+   "traduções": [
+    31,
+    [
+     "sphinx_rtd/locale/en/LC_MESSAGES/sphinx.mo",
+     "sphinx_rtd/locale/nl/LC_MESSAGES/sphinx.mo",
+     "sphinx_rtd/locale/de/LC_MESSAGES/sphinx.mo"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "scripts/support-icons/Success.svg",
+     "scripts/support-icons/Danger.svg",
+     "scripts/support-icons/Notification.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "arch/arm64/Cargo.lock",
+     "arch/msp430/Cargo.lock",
+     "arch/riscv/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    365,
+    [
+     "arch/riscv/README.md",
+     "plugins/bntl_utils/Cargo.toml",
+     "ui/compiledialog.h"
+    ]
+   ]
+  }
+ }
+]

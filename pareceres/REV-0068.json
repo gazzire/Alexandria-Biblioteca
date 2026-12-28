@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "6b89ce2bcc960508c0ac405f67a685f762e4d3de",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/tests-imah1.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "amba_ubifs.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "dji_imah_fwsig.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dji_xv4_fwcon.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "comm_dissector/res/phantom_3_pro_body_det1.dae"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "comm_dissector/helpers/lua52.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests-imah1.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "amba_sys2elf_template.elf"
+   ]
+  ],
+  "cobertura": [
+   78,
+   153
+  ],
+  "fora": {
+   "testes": [
+    33,
+    [
+     "tests/filediff.py",
+     "tests/conftest.py",
+     "tests/test_comm_dissector_osd_general.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "comm_dissector/res/one_px_transparent.png",
+     "comm_dissector/res/virtual_control_stick.svg",
+     "comm_dissector/res/virtual_control_stick_knob.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "symbols/P3X_FW_V01.04.0005_m0900.map",
+     "symbols/P3X_FW_V01.11.0030_m0900.map",
+     "symbols/P3X_FW_V01.07.0060_m0900.map"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10,
+    [
+     "symbols/wm230_0801_v10.00.07.12_20180126-recovery.img.TZOS.idc",
+     "symbols/C1_FW_V01.06.0000_m1300-usbclient.idc",
+     "symbols/P3X_FW_V01.07.0060_m0306.idc"
+    ]
+   ]
+  }
+ }
+]

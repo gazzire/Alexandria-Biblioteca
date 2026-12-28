@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "b1e2e8e74224cbdbce88a65249938acf97cea264",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "experiments/J-phone-without-wsl/mk.py",
+    12,
+    "ENV = dict(os.environ, PATH=';'.join(PATHS + [os.environ['PATH']]), VPHONE_RESTORE_TIMEOUT_SCALE='10', VPHONE_RESTORE_EXE=H + '/restore.exe', USBMUXD_SOCKET_ADD"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "experiments/J-phone-without-wsl/mk.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/phone-ssh.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/vphone-make.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/vphone-ctl.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "app/tests/bad-vm-argument.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "vphone-linux/setup/setup.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "vphone-linux/setup/create-vm.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/smoke.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "vphone-linux/setup/test/display-density.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/vphoned.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/vphoned.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/tests/shell-controls.ps1"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/vphone-make.ps1"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "maker/vphone_make.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/qemu.profdata.xz"
+   ]
+  ]
+ }
+]

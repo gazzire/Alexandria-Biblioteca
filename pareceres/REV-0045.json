@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "2a14883e4515d317daf94a3390a08f52a6a64294",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/notary_ci_state.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "translations/die_fa.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/tests/test_notary_upload_capture.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/tests/test_codesign_retry.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/sign_macos.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/notary_ci_state.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/builder.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/sign_macos.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/builder.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".github/scripts/__pycache__/release_notes.cpython-314.pyc"
+   ]
+  ]
+ }
+]

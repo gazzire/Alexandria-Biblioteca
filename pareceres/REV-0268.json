@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "f77825d6bc9be3f795ead9d140b410fb9c9c22c1",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Libraries/include/SDL2/SDL_filesystem.h"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packaging/linux/build-portable.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Libraries/include/imgui/imgui_demo.cpp"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packaging/linux/build-portable.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Libraries/ffmpeg/ffmpeg-master-latest-win64-lgpl-shared/lib/avcodec.lib"
+   ]
+  ],
+  "cobertura": [
+   1390,
+   1823
+  ],
+  "fora": {
+   "testes": [
+    346,
+    [
+     "Libraries/include/stb/tests/Makefile",
+     "Libraries/include/stb/tests/ossfuzz.sh",
+     "Libraries/include/stb/tests/caveview/main.c"
+    ]
+   ],
+   "documentação": [
+    39,
+    [
+     "Libraries/include/stb/docs/other_libs.md",
+     "Libraries/ffmpeg/ffmpeg-master-latest-win64-lgpl-shared/doc/default.css",
+     "Libraries/ffmpeg/ffmpeg-master-latest-win64-lgpl-shared/doc/libavdevice.html"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    33,
+    [
+     "Libraries/include/stb/data/easy_font_raw.png",
+     "Libraries/include/stb/data/atari_8bit_font_revised.png",
+     "Libraries/include/stb/data/map_02.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "Libraries/include/stb/stb_image_resize2.h",
+     "Libraries/ffmpeg/ffmpeg-master-latest-win64-lgpl-shared/lib/avutil.lib",
+     "Sly1-Release/basic.h"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,112 @@
+[
+ {
+  "commit": "cf8c754135a4269d8e6b1438271685dc6ca113b4",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "packages/baileys/package.json",
+    60,
+    "\"test:bun-e2e\": \"NODE_TLS_REJECT_UNAUTHORIZED=0 bun test --isolate --timeout 60000 ./src/__tests__/e2e/*.test-e2e.ts\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "packages/baileys/package.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/voip-release.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/proto/data/binary.d.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/baileys/scripts/migration/check-rollback.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/baileys/Example/benchmark.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/baileys/benchmarks/client.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/benchmarks.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/proto/scripts/generate.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/baileys/Example/benchmark.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   447,
+   2247
+  ],
+  "fora": {
+   "documentação": [
+    807,
+    [
+     "docs/CLAUDE.md",
+     "docs/AGENTS.md",
+     "docs/advent-banner.js"
+    ]
+   ],
+   "testes": [
+    975,
+    [
+     "packages/baileys/src/__tests__/Utils/messages-request-location.test.ts",
+     "packages/baileys/src/__tests__/WAProto/protococktail.test.ts",
+     "packages/core/test/module-formats.test.cjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "packages/core/assets/static.webp",
+     "packages/baileys/Media/cat.jpeg",
+     "packages/core/assets/animated.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/voip/rust/Cargo.lock",
+     "packages/core/Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

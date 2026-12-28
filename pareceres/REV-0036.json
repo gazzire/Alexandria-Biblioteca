@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "df358f7dabf63c4b8739c5d610579deb5f6c907a",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "miasm/core/sembuilder.py",
+    323,
+    "codeobj = compile(fixed, '<string>', 'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "miasm/core/sembuilder.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "example/symbol_exec/dse_crackme.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "example/disasm/dis_x86_string.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "test/arch/x86/arch.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "example/expression/expr_translate.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "example/samples/box_upx.exe"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

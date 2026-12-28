@@ -1,0 +1,36 @@
+[
+ {
+  "commit": "60cbfee4d43cedaff622d72c27d87e418a111413",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android_unpinner/__main__.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "httptoolkit-pinning-demo.apk"
+   ]
+  ],
+  "cobertura": [
+   10,
+   44
+  ],
+  "fora": {
+   "código de terceiros": [
+    34,
+    [
+     "android_unpinner/vendor/build_tools/win32/apksigner.bat",
+     "android_unpinner/vendor/frida_tools/__init__.py",
+     "android_unpinner/vendor/__init__.py"
+    ]
+   ]
+  }
+ }
+]

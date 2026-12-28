@@ -1,0 +1,27 @@
+[
+ {
+  "commit": "e0a0be54aa1e11ccfd6854e4f19e9476f328fd84",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "yara/ransomware/ByteCode.MSIL.Ransomware.ChupaCabra.yara"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "yara/infostealer/Win64.Infostealer.WeaselStore.yara"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "yara/backdoor/Win64.Backdoor.BackConnect.yara"
+   ]
+  ]
+ }
+]

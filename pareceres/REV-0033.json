@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "c1e57f0132d78e0ed5fc6b1aeb059baf7b7f7986",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/scripts/docker/build-wheel-linux.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/codecov.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/examples/python/ctf-writeups/alexctf-2017-re2-cpp-is-awesome/solve.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/examples/python/symbolic_emulation_1.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-triton-deps/linux/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/examples/python/ctf-writeups/NorthSec-2018-MarsAnalytica/MarsAnalytica"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   451,
+   504
+  ],
+  "fora": {
+   "documentação": [
+    22,
+    [
+     "doc/autocomplete/example.py",
+     "doc/autocomplete/function.py",
+     "doc/extract_doc.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "publications/IVMEM2021-symbolic-pointers-kuts.pdf",
+     "publications/SSTIC2015_French_slide_light_version_Triton_Concolic_Execution_FrameWork_FSaudel_JSalwan.pdf",
+     "publications/IVMEM2021-slide-symbolic-pointers-kuts.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "src/examples/python/ctf-writeups/defcon-2016-baby-re/baby-re.dump",
+     "src/testers/unittests/misc/emu_1.dump",
+     "src/examples/python/ctf-writeups/NorthSec-2018-MarsAnalytica/00400000-00e5e000.dump"
+    ]
+   ]
+  }
+ }
+]

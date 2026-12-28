@@ -1,0 +1,140 @@
+[
+ {
+  "commit": "fd5403629ac81aaca0feff0dc89e6cadd6353b26",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/taskdefs/jmod.xml",
+    815,
+    "/etc/shadow"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/taskdefs/jmod.xml"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/taskdefs/jmod.xml"
+   ],
+   [
+    "alto",
+    "Pacote tenta gravar arquivo fora da própria pasta",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/tests/antunit/taskdefs/zip/direscape-absolute.zip!/tmp/testdir/a"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/taskdefs/jar.xml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/tests/junit/org/apache/tools/ant/taskdefs/JarTest.java"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/testtarwithsymlinks.tar.gz!sub/file"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/testcases/taskdefs/jmod.xml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/main/org/apache/tools/ant/Evaluable.java"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/etc/poms/pom.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "jpsxdec/lib-tools/apache-ant-1.10.17-src.zip!apache-ant-1.10.17/src/main/org/apache/tools/ant/taskdefs/optional/ssh/SSHBase.java"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "jpsxdec/refrences/cdxa.0.5.tar.gz!cdxa/xmms-cdxaaudio/Makefile.in"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "jpsxdec/jpsxdec.exe"
+   ]
+  ],
+  "cobertura": [
+   848,
+   1015
+  ],
+  "fora": {
+   "traduções": [
+    31,
+    [
+     "jpsxdec/src/jpsxdec/i18n/exception/ILocalizedException.java",
+     "jpsxdec/src/jpsxdec/i18n/MiscResources_it.java",
+     "jpsxdec/src/jpsxdec/i18n/MiscResources_es.java"
+    ]
+   ],
+   "testes": [
+    47,
+    [
+     "jpsxdec/test/jpsxdec/TestLog.java",
+     "jpsxdec/test/jpsxdec/util/FractionTest.java",
+     "jpsxdec/test/jpsxdec/psxvideo/bitstreams/Iki.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "jpsxdec/src-lib/com/l2fprod/common/swing/JDirectoryChooser16-mono.gif",
+     "jpsxdec/src-lib/com/l2fprod/common/swing/JDirectoryChooser16.gif",
+     "jpsxdec/src-lib/org/openide/awt/resources/arrow.png"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "jpsxdec/doc/New-BSD.txt",
+     "jpsxdec/doc/CREDITS.txt",
+     "jpsxdec/doc/LICENSE.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "jpsxdec/src/jpsxdec/modules/video/sectorbased/fps/FpsSequence.txt",
+     "jpsxdec/lib-tools/apache-ant-1.10.17-bin.zip",
+     "jpsxdec/lib-tools/launch4j-3.50-win32.zip"
+    ]
+   ]
+  }
+ }
+]

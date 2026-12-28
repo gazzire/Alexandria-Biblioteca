@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "f8d381843d9001eab92184666682701c718b9612",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "freki/app/core/yara_rules/malware/APT_eqgrp_apr17.yar",
+    105,
+    "$s1 = \"sh >/dev/tcp/\" ascii"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "freki/app/core/yara_rules/malware/APT_eqgrp_apr17.yar"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "freki/app/core/yara_rules/malware/RANSOM_777.yar"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "freki/app/core/yara_rules/malware/APT_EQUATIONGRP.yar"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "freki/app/core/yara_rules/malware/APT_OPCleaver.yar"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "freki/app/core/yara_rules/malware/APT_EQUATIONGRP.yar"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "freki/app/core/yara_rules/malware/APT_Sofacy_Fysbis.yar"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "freki/app/core/yara_rules/malware/MALW_Enfal.yar"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "freki/app/core/virustotal.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "freki/app/core/yara_rules/malware/APT_Grizzlybear_uscert.yar"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "freki/app/core/capa.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "freki/app/core/yara_rules/malware/APT_Turla_RUAG.yar"
+   ],
+   [
+    "medio",
+    "Fala em sequestrar arquivos e cobrar resgate (só citado: comentário)",
+    "freki/app/core/yara_rules/malware/RANSOM_Petya_MS17_010.yar"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "freki/app/core/yara_rules/capabilities/capabilities.yar"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "freki/app/core/yara_rules/malware/RAT_Inocnation.yar"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "freki/app/core/yara_rules/malware/APT_EQUATIONGRP.yar"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "freki/app/core/bin/capa-v1.0.0-linux"
+   ]
+  ]
+ }
+]

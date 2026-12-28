@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "a5a6b1718e6bb04438ca5000257b99c1e740ef87",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/publish-binexplore.sh"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/FrontEnd/MIPS.Tests/MicroMIPSR6LifterTests.fs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/FrontEnd/ARM64.Tests/IRRunner.fs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/FrontEnd/BinFile.Tests/ELF/elf_aarch64.zip!elf_aarch64"
+   ]
+  ],
+  "cobertura": [
+   1952,
+   2031
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    39,
+    [
+     "src/RearEnd/BinExplore/Assets/down-dark.svg",
+     "src/RearEnd/BinExplore/Assets/down-light.svg",
+     "src/RearEnd/BinExplore/Assets/up-dark.svg"
+    ]
+   ],
+   "testes": [
+    6,
+    [
+     "tests/JumpTableTest/JumpTableTest.fsproj",
+     ".github/workflows/aot-test.yml",
+     ".github/workflows/build-test.yml"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/index.md",
+     "docs/favicon.ico",
+     "docs/_template.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    31,
+    [
+     "src/FrontEnd/ARM32/OperandParsingHelper.fs",
+     "src/FrontEnd/MIPS/GeneralLifter.fs",
+     "src/Assembly/Intel/AsmOpcode.fs"
+    ]
+   ]
+  }
+ }
+]

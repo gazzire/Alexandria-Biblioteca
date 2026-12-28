@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "3b1e366ff8d2449a4f4c3157dd95c6f39c0a310b",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "integration/runner.sh",
+    86,
+    "URL=\"https://api.telegram.org/bot$KEY\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "integration/runner.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "demos/fuzzing/setup_fuzz.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integration/run_test.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/afl-cmin"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/libdislocator/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/integration/amd64_cpp/Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/QuickStartGuide.txt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "librw_arm64/tests/arm_coreutils.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "integration/runner.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/afl-fuzz.c"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "demos/fuzzing/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "demos/fuzzing/kernel/fuzz-module.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/afl-fuzz.c"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demos/fuzzing/docker/afl-2.52b-patched.tar.gz!afl-2.52b/a.out"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

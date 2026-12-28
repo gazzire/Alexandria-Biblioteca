@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "c55973b860c427ef9469fd5e38448fa086c4de1c",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "patches/binary-patches.json",
+    83,
+    "\"probe\": \"  - Reverse shells or remote access tools (ssh -R, ngrok, serveo)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "patches/binary-patches.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "armor.config.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/DEPLOY.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "test/refusal.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/open-panel-shot.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "assets/armor-hud-inject.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/fix-shortcuts.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "patches/binary-patches.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/Antigravity-CDP.lnk"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

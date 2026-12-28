@@ -1,0 +1,198 @@
+[
+ {
+  "commit": "fe289a49632d4d54e0e5ce0bde6c111f8f3ed5bb",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/.circleci/config.yml"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/lib/ftp.c"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "thirdparty/zlib-2.2.5.tar.gz!zlib-ng-2.2.5/Makefile.in"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/.github/actions/pkg-install/action.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "thirdparty/minizip_ng-4.0.10.tar.gz!minizip-ng-4.0.10/test/fuzz/unzip_fuzzer_seed_corpus/infozip_symlinks.zip!symlink"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "scripts/macos/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/bindings/entry_point.cc"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/docs/examples/aws-sigv4.c"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/instrumentation/loopback/src/url.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/tests/cmake/test.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/bindings/plugin_config.cc"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/tests/dictserver.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "thirdparty/zlib-2.2.5.tar.gz!zlib-ng-2.2.5/crc32_braid_tbl.h"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/tests/data/test1053"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/engine/child_process.cc"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/bootstrap/macos/cli/millennium.c"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "thirdparty/catch2-v3.5.3.tar.gz!Catch2-3.5.3/.github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/.circleci/config.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/lib/setopt.c"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/lib/vssh/vssh.c"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "thirdparty/curl-8_23_0.tar.gz!curl-curl-8_23_0/.github/workflows/windows.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "thirdparty/catch2-v3.5.3.tar.gz!Catch2-3.5.3/tests/TestScripts/testBazelReporter.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "thirdparty/minizip_ng-4.0.10.tar.gz!minizip-ng-4.0.10/test/random.bin"
+   ]
+  ],
+  "cobertura": [
+   770,
+   874
+  ],
+  "fora": {
+   "testes": [
+    57,
+    [
+     "src/typescript/tests/ffi/package.json",
+     "src/typescript/tests/harness/package.json",
+     "tests/macos/runtime_install.sh"
+    ]
+   ],
+   "documentação": [
+    18,
+    [
+     ".github/docs/BUILDING_STARLIGHT.md",
+     "thirdparty/forks/luajit/doc/img/contact.png",
+     "thirdparty/forks/luajit/doc/bluequad-print.css"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     ".github/assets/i18n-coverage-dark.svg",
+     ".github/assets/i18n-coverage-light.svg"
+    ]
+   ],
+   "traduções": [
+    23,
+    [
+     "src/locales/tchinese.json",
+     "src/locales/schinese.json",
+     "src/locales/danish.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "src/instrumentation/loopback/Cargo.lock",
+     "src/typescript/bun.lock",
+     "starlight/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "thirdparty/nlohmann_json-v3.12.0.tar.gz"
+    ]
+   ]
+  }
+ }
+]

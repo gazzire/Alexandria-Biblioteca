@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "16dc8057d3b5d781c12f50981de8f10db354a203",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "kokoro/msi/build.bat"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "java/ui/src/main/resources/com/google/security/zynamics/bindiff/config/bindiff.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packaging/dmg/Scripts/postinstall"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packaging/msi/Setup.wxs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "kokoro/deb/build.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packaging/dmg/Resources/background.tiff"
+   ]
+  ],
+  "cobertura": [
+   1240,
+   1523
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    230,
+    [
+     "java/ui/src/main/resources/com/google/security/zynamics/bindiff/data/selectionicons/no-selected-graphnodes-gray.png",
+     "java/ui/src/main/resources/com/google/security/zynamics/bindiff/data/selectionicons/graph-selection-folder-all-unselected-gray.png",
+     "java/ui/src/main/resources/com/google/security/zynamics/bindiff/data/treeicons/changed-invisible-basicblock.png"
+    ]
+   ],
+   "testes": [
+    45,
+    [
+     "fixtures/minievil/minievil.truth",
+     "match/basic_block_instruction_count_test.cc",
+     "change_classifier_test.cc"
+    ]
+   ],
+   "documentação": [
+    7,
+    [
+     "docs/disassemblers.md",
+     "docs/README.md",
+     "docs/version-history.md"
+    ]
+   ]
+  }
+ }
+]

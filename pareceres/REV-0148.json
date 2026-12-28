@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "cd44c0c5b3353100eb9e29112a72f23fd6856cb9",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".ci/gitlab-ci.yml",
+    193,
+    "- python3 -m pip install -r requirements-dev.txt --extra-index-url=$EXTRA_INDEX_URL --pre"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".ci/gitlab-ci.yml"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".ci/gitlab-ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "doc/Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/disassemble_reassemble_check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/arm_misc_test.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".ci/run_conan.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/actions.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".ci/gitlab-ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "etc/sstrip"
+   ]
+  ]
+ }
+]

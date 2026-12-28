@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "80943d68cb508865701e057a755be468e51d8837",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/package_plugin.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/bench_video.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/build_plugin.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/catalog-refresh.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/catalog_check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/film_take.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/audit_decode.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/catalog-refresh.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "web/fm1.glb"
+   ]
+  ],
+  "cobertura": [
+   191,
+   786
+  ],
+  "fora": {
+   "testes": [
+    20,
+    [
+     "web/jit.test.mjs",
+     "web/stamp.test.mjs",
+     "crates/fm1-emu/tests/cli.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    552,
+    [
+     "web/shots/fm1sf2.webp",
+     "web/shots/zxfm.webp",
+     "web/shots/modularlandscape.webp"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "docs/releases/v0.2.0.md",
+     "docs/releases/v0.3.0.md",
+     "docs/releases/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Cargo.lock",
+     "crates/fm1-plugin/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

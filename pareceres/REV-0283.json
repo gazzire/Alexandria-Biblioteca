@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "280ca92a0cf48a21ffb7e8054bcd1f28d4dcaa0c",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/cordial-plugins/src/registry.rs",
+    295,
+    "for bad in [\"http://example.invalid/x.tar.zst\", \"file:///etc/shadow\", \"/etc/shadow\"] {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/cordial-plugins/src/registry.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/cordial-mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docs-site.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/cordial-shell/src/deep_link.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tools/discord-bridge/waituntil_test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/cordial-host-core/src/profile.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/appimage-web-check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/test_headless_compositor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/discord-bridge/github.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/broadway-relay.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_discord_release.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/client_report.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/cordial-plugins/src/unpack.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/container.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "third_party/mocktail-webview/mocktail_webview_helper.cc"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/cordial-plugins/src/manifest.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/apt.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/appimage-web-check.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/cordial-shell/src/character/light.bin"
+   ]
+  ]
+ }
+]

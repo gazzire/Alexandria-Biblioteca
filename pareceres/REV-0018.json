@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "581f7a3251545a97f66ee92b674dd810ee380a00",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/mastg_validate.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/mastg_validate.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/mastg_validate.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mastg_validate.py"
+   ]
+  ],
+  "cobertura": [
+   55,
+   524
+  ],
+  "fora": {
+   "testes": [
+    466,
+    [
+     "tests/data/AndroguardTest/gradlew.bat",
+     "tests/__init__.py",
+     "tests/data/AndroguardTest/app/src/test/java/androguard/test/ExampleUnitTest.java"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "docs/mcp-server.md",
+     "docs/mastg-coverage.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     ".github/logo.png"
+    ]
+   ]
+  }
+ }
+]

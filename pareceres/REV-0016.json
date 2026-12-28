@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "85b364bf093eb2ee4f3687cfe38a203fca89f23e",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "decompile-bench/run_exe_rate.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "decompile-bench/metrics/cal_execute_rate.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Dockerfile"
+   ]
+  ],
+  "cobertura": [
+   90,
+   121
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "samples/logo-light.png",
+     "samples/logo-dark.png",
+     "samples/pipeline.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "sk2decompile/LLaMA-Factory/SK2DECOMPILE/data/pseudo2norm-examples.jsonl",
+     "sk2decompile/LLaMA-Factory/SK2DECOMPILE/data/norm2code-examples.jsonl",
+     "sk2decompile/verl/SK2DECOMPILE/data/sk2decompile-rl-examples.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "decompile-bench/data/humaneval-decompile.json",
+     "sk2decompile/evaluation/data/mbpp_normsrcpseudo.json",
+     "decompile-bench/data/mbpp-decompile.json"
+    ]
+   ]
+  }
+ }
+]

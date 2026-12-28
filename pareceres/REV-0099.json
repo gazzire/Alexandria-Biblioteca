@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "9f3ad582a84438ae10cc8b1002afac08ead3cdee",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "desktop/src-tauri/src/lib.rs",
+    256,
+    "let code = if prelude.is_empty() { code } else { format!(\"{}\\nexec(compile({}, '<goal>', 'exec'))\", prelude, serde_json::to_string(&code).map_err(|e| e.to_strin"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "desktop/src-tauri/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/misc/desktop_mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/misc/desktop_mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/misc/install_tools.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/workflows/ctf-attack-file_ssrf.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/workflows/ctf-vuln-verify.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/src/views/extensions/ExtensionsView.tsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/src-tauri/src/network.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/workflows/ctf-vuln-discovery.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/skills/mcp/ReverseLabToolsMCP/reverselab_mcp/tools/procmon_filters.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/ctf-24h-fleet.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/misc/ai_tool.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/mitmproxy_capture/mitmproxy_capture.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "desktop/src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

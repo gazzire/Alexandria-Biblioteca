@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "1774b5081584815e33e42714727864b83c6d45e6",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/build-linux-old/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "dist/bundle_rz_frida.ps1"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/clang-format.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/feature_request.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dist/macos/DS_Store_ForDMGBackground"
+   ]
+  ]
+ }
+]

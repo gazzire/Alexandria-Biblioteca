@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "a76871a607f58217ff85d4b52207543576e506de",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "schemacrawler-sqlite/src/test/resources/SQLiteTest.details"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/check-bytecode-version.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/database-integration-tests.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "schemacrawler-sqlserver/src/test/resources/longProcedure.sql"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "schemacrawler-distrib/Dockerfile"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/database-integration-tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "schemacrawler-dbconnectors/src/test/resources/testdb/access/Books2010.accdb"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "1b5416dda3aaf38eb2baaf05d6cceadc3e500edc",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/getting-started.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/main/java/ghidrassist/graphrag/extraction/SecurityFeatures.java"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/main/java/ghidrassist/core/LlmErrorHandler.java"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/main/java/ghidrassist/apiprovider/AnthropicClaudeCliProvider.java"
+   ]
+  ]
+ }
+]

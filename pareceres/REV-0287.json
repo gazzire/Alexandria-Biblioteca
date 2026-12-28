@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "e81d45f251b01c7beea3d1f9e2270a6edae2f4e2",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Launcher/lib/features/maxima/providers/maxima_cubit.dart"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "API/scripts/gen-proto.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Module/ThirdParty/sentry/sentry/external/crashpad/util/net/generate_test_server_key.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Module/ThirdParty/ToolLib/ThirdParty/imgui/imgui/imgui_demo.cpp"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "CLI/rust/src/api/maxima.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "Launcher/lib/main.dart"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Module/ThirdParty/ToolLib/ThirdParty/fmt/fmt/support/build-docs.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "Module/ThirdParty/sentry/sentry/external/crashpad/util/mach/bootstrap.h"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Module/ThirdParty/ToolLib/ThirdParty/fmt/fmt/.github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-cli.yaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Module/ThirdParty/sentry/sentry/external/breakpad/src/client/mac/testapp/crashInMain"
+   ]
+  ],
+  "cobertura": [
+   3817,
+   7141
+  ],
+  "fora": {
+   "testes": [
+    1444,
+    [
+     "Module/ThirdParty/IXWebSocket/IXWebSocket/test/run.sh",
+     "Module/ThirdParty/json/tests/thirdparty/Fuzzer/build.sh",
+     "Module/ThirdParty/IXWebSocket/IXWebSocket/test/compatibility/python/websockets/Dockerfile"
+    ]
+   ],
+   "código de terceiros": [
+    459,
+    [
+     "Module/ThirdParty/IXWebSocket/IXWebSocket/third_party/remote_trailing_whitespaces.sh",
+     "Module/ThirdParty/sentry/sentry/external/crashpad/third_party/zlib/zlib/google/test/data/create_test_zip.sh",
+     "Module/ThirdParty/sentry/sentry/external/crashpad/third_party/zlib/zlib/contrib/minizip/Makefile"
+    ]
+   ],
+   "documentação": [
+    819,
+    [
+     "Module/ThirdParty/json/docs/mkdocs/Makefile",
+     "Module/ThirdParty/sentry/sentry/external/crashpad/doc/support/generate.sh",
+     "Module/ThirdParty/sentry/sentry/external/crashpad/doc/support/compat.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Module/ThirdParty/sentry/sentry/src/exports.map",
+     "Module/ThirdParty/IXWebSocket/IXWebSocket/ws/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    225,
+    [
+     "Launcher/assets/icons/LauncherUILine.png",
+     "Launcher/assets/icons/setup_divider.svg",
+     "Launcher/assets/icons/LauncherUILine1.png"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "Launcher/lib/core/i18n/app_locale.dart",
+     "Launcher/lib/core/i18n/localization.dart"
+    ]
+   ],
+   "passou do limite de leitura": [
+    373,
+    [
+     "Module/ThirdParty/zydis/zydis/include/Zydis/Encoder.h",
+     "Module/ThirdParty/glm/glm/glm/gtx/string_cast.inl",
+     "Module/ThirdParty/glm/glm/glm/detail/type_vec3.hpp"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "commit": "2d36040c82968d567107f0f8c25d7dd7eee2452b",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/sbf_callx_evidence/callx-coverage/branch_match.py",
+    7,
+    "lookup={};exec(compile(raw,'structural-choices-only','exec'),lookup)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/sbf_callx_evidence/fixed-input-witnesses/qualify.py",
+    48,
+    "'--output-on-failure','--no-tests=error','--parallel','4'],'ctest.log',dict(os.environ,NEVERD_RUN_SBF_PROTOCOL_CEILING_SCALE='1'))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/sbf_callx_evidence/fixed-input-witnesses/qualify.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/sbf_callx_evidence/callx-coverage/branch_match.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/collect_hvf_upload_crashes.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/benchmark_binary_diff_bindiff.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/web/desktop/wails/BuildInfo.cpp"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/neverd-gui/benchmarks/deep_links.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "unittests/semantic/aarch64/AArch64_FP16ArithRTTests.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/neverd-linux-kernel-signatures/scripts/mapped_gaps.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tools/neverd-harness/examples/fast-acceptance/contract.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/benchmark_binary_diff_diaphora.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "unittests/Inputs/source-patch/additional-processes/producers/arm64/c-hosted.bin"
+   ]
+  ],
+  "cobertura": [
+   4021,
+   15720
+  ],
+  "fora": {
+   "testes": [
+    1731,
+    [
+     "unittests/loader/fixtures/Makefile",
+     "unittests/unpack/fixtures/Makefile",
+     "scripts/fixtures/mips_relink/linux-smoke.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8662,
+    [
+     "scripts/check_mips_relink_board.py",
+     "unittests/acceleration/SortedSearchTests.cpp",
+     "lib/pipeline/evidence/ConstantStores.cpp"
+    ]
+   ],
+   "traduções": [
+    44,
+    [
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_en.ts",
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_zh_CN.ts",
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_zh_TW.ts"
+    ]
+   ],
+   "documentação": [
+    1061,
+    [
+     "docs/examples/driver-seh-scenario.json",
+     "docs/examples/driver-neither-scenario.json",
+     "docs/neverd-mba-literal-xor-equality.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    195,
+    [
+     "tools/neverd-gui/resources/icons/radio_dot.svg",
+     "tools/neverd-gui/resources/icons/code_item.svg",
+     "tools/neverd-gui/resources/icons/function_create.svg"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "third_party/forks.json",
+     "third_party/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/sbf_callx_evidence/callx-synthetic-exec/explore2/Cargo.lock",
+     "scripts/sbf_callx_evidence/callx-synthetic-exec/explore3/Cargo.lock",
+     "scripts/sbf_callx_evidence/callx-synthetic-exec/explore4/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

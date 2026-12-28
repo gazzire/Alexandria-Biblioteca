@@ -1,0 +1,96 @@
+[
+ {
+  "commit": "b94917b8bbdae1129d0d5196a83c5ae20f4d4acf",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apk_scan/apk_leaks.py",
+    81,
+    "\"Slack_Webhook\": \"https://hooks.slack.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}\","
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "init_local.sh",
+    177,
+    "./tools/qark-env/bin/pip install git+https://github.com/linkedin/qark"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "utils.py",
+    61,
+    "s.connect(('8.8.8.8', 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "utils.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apk_scan/apk_leaks.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "init_local.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apk_fuzz/drozer_scan.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "init_local.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apk_scan/apk_leaks.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cve_scan/cve_poc_dirtypipe.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cve_scan/cve_utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apk_scan/apk_audit.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apk_fuzz/drozer_scan.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "init_local.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "img-extract.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tools/fireline.jar"
+   ]
+  ]
+ }
+]

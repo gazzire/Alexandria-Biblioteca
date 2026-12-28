@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "661b72e73e9cbbf110f4e5f4472da94d0a99fb46",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/release.sh",
+    207,
+    "echo \"      npm install -g https://github.com/$REPO/releases/download/v$ver/ejfkdev-ddc-$ver.tgz\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/extract-android-api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packaging/bundle.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "crates/ddc-cli/src/mode_help.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packaging/sync.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packaging/bundle.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/ddc-cli/tests/fixtures/AndroidManifest.bin.xml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/npm/ddc/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-github-packages.yml"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "commit": "71fa73060b53e6ab3ec770631978a32e846c97f4",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install/patch.xml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "install/CERT-blue-short.bmp"
+   ]
+  ],
+  "cobertura": [
+   47,
+   78
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "single_step_backwards.png",
+     "screenshots/ida_single_step_icon.png",
+     "continue_backwards.png"
+    ]
+   ],
+   "testes": [
+    16,
+    [
+     "tests/CMakeLists.txt",
+     "tests/test_multithread.cc",
+     "tests/test_exceptions.cc"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "1000eb1d43c894c8c06d193fa3c1970e5e685987",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/Platform.kt"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/appstore.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "core/identity/src/commonMain/kotlin/com/macedonga/visor/core/identity/Pem.kt"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/ui/Advanced.kt"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "app/src/main/kotlin/com/macedonga/visor/notify/PhoneContacts.kt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/identity/src/jvmMain/kotlin/com/macedonga/visor/core/identity/bloks/Interpreter.kt"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/Autostart.kt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/src/debug/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "core/link/src/commonMain/kotlin/com/macedonga/visor/core/link/LinkCode.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/src/main/assets/glasses.glb"
+   ]
+  ]
+ }
+]

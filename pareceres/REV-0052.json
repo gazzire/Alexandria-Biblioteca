@@ -1,0 +1,50 @@
+[
+ {
+  "commit": "5dceb929917288f7a956618968da4a9a95e9978f",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "do-release.ps1"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Cpp2IL.Plugin.OrbisPkg/Deps/LibOrbisPkg.Core.dll"
+   ]
+  ],
+  "cobertura": [
+   651,
+   668
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    3,
+    [
+     "TestFiles/Simple_2019_4_34/Simple_2019_4_34_Data/il2cpp_data/etc/mono/2.0/settings.map",
+     "TestFiles/Simple_2019_4_34/Simple_2019_4_34_Data/il2cpp_data/etc/mono/4.0/settings.map",
+     "TestFiles/Simple_2019_4_34/Simple_2019_4_34_Data/il2cpp_data/etc/mono/4.5/settings.map"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/CallAnalyzer.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    13,
+    [
+     "TestFiles/Simple_2019_4_34/Simple_2019_4_34_Data/il2cpp_data/Metadata/global-metadata.dat",
+     "TestFiles/Simple_2022_3_35/Simple_2022_3_35_Data/globalgamemanagers.assets.resS",
+     "TestFiles/Simple_2019_4_34/Simple_2019_4_34_Data/Resources/unity default resources"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "088fe769e98e0bfbd3ed99e66b3982446bf8d197",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".gitlab-ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".gitlab-ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/netzob/Import/PCAPImporter/PCAPImporter.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/netzob/Simulator/Channels/SSLClient.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "test/resources/test_netzob/test_Hashes/SHA1LongMsg.rsp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "doc/documentation/source/conf.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "doc/documentation/source/tutorials/peach.rst"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".gitlab-ci.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/github-actions.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "doc/documentation/source/language_specification/img/partial_tcp_statemachine.dia"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "0d9567f08c0c23e8f604b2cad3d49450c93cfb40",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bindings/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "samples/Makefile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bindings/const_generator.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bindings/python/build_wheel.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bindings/masm/KSExample_x64/KSExample_x64.dlg"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bindings/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1051,
+   1095
+  ],
+  "fora": {
+   "testes": [
+    30,
+    [
+     "bindings/java/src/test/java/keystone/natives/CleanerContainerTest.java",
+     "bindings/rust/tests/keystone.rs",
+     "bindings/go/keystone/keystone_test.go"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/README.md",
+     "docs/COMPILE.md",
+     "docs/COMPILE-WINDOWS.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "bindings/masm/KSExample_x64/keystone.ico",
+     "bindings/masm/KSExample_x86/keystone.ico",
+     "bindings/vb6/screenshot.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "llvm/lib/Target/X86/X86GenInstrInfo.inc",
+     "llvm/lib/Target/X86/X86GenAsmMatcher.inc"
+    ]
+   ]
+  }
+ }
+]

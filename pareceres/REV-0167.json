@@ -1,0 +1,151 @@
+[
+ {
+  "commit": "413aab20d096f55ab07b0598690df4662326ab7a",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/cve-research-fingerprint/references/cve_exploit_scripter.md",
+    29,
+    "- file-read/traversal CVEs → read a non-sensitive indicator file, not <U+0060>/etc/shadow<U+0060> or private keys."
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/mobile-security-playbooks/references/mobile_static_scan_mobsf.md",
+    22,
+    "1. If a MobSF instance is available (<U+0060>MOBSF_URL<U+0060>, <U+0060>MOBSF_API_KEY<U+0060>): upload <U+0060>curl -s -F file=@{target} $MOBSF_URL/api/v1/uploa"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/red-team-operations/references/chain_sqli_to_rce_to_lpe.md",
+    32,
+    "- Upgrade the primitive to a stable shell as the web/db service user: drop a minimal reverse/bind shell to an authorized listener, or use <U+0060>sqlmap --os-pw"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/red-team-operations/references/chain_sqli_to_rce_to_lpe.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/mobile-security-playbooks/references/mobile_static_scan_mobsf.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "custom-tools/decoy_detect.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/cve-research-fingerprint/references/cve_exploit_scripter.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/vulnerability-playbooks/references/debug_mode.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/ai-redteam/references/llm_prompt_injection_direct.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/artex_kit.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "c2/adapters/sliver.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/cve-research-fingerprint/references/cve_poc_finder.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/vulnerability-playbooks/references/http_smuggling.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/artex_kit.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/pentest-internal-network/references/pentest-internal-network-en.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/mobile-security-playbooks/references/mobile_static_scan_mobsf.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "custom-tools/payload_encode.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "redirector/core.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "c2/adapters/base.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/ai-redteam/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/cloud-and-infra-security/references/linux_cron_writable.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/pentest-web-methodology/references/pentest-web-full-en.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "custom-tools/decoy_detect.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/ai-redteam/references/n8n_ai_node_audit.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/ad-credential-access/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "custom-tools/cors_check.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/code-audit-playbooks/references/code_insecure_tls.md"
+   ]
+  ]
+ }
+]

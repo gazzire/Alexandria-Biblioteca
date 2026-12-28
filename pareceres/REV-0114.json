@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "2408f791ba869e7dba8f901332e44a5fee96a973",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/CI.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/CI.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/base/linux_x64/Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "src/DexcaliburEngine.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/fuzzing/generator/SqlDictionaries.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/Utils.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/audit/SignatureServerAPI.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dexcalibur-adm.mts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "inspectors/OwaspMSTG/model.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "inspectors/ApplicationTopography/web/activity.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/CI.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docker/base/linux_x64/Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "docker/base/linux_x64/Dockerfile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/CI.yml"
+   ]
+  ],
+  "cobertura": [
+   909,
+   1064
+  ],
+  "fora": {
+   "testes": [
+    152,
+    [
+     "scripts/os_scripts/darwin.test.js",
+     "test/test_configuration.js",
+     "test/ios/IosPackageAnalyzer.test.ts"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "doc/rs.webp",
+     "doc/screenshots/graphmeth.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

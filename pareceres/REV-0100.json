@@ -1,0 +1,70 @@
+[
+ {
+  "commit": "8a7802aef9ba980dcb5d2a6a24c6ef19b06ae641",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "WPeGPT_Config/wpe_ai_controller.py",
+    1249,
+    "'/etc/passwd', '/etc/shadow', '/etc/sudoers', '/etc/crontab',"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "WPeGPT_Config/wpe_ai_controller.py",
+    1251,
+    "'/dev/tcp/', '/dev/udp/',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "WPeGPT.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "WPeGPT.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "WPeGPT.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "WPeGPT_Config/wpe_ai_controller.py"
+   ]
+  ]
+ }
+]

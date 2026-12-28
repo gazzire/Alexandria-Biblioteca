@@ -1,0 +1,56 @@
+[
+ {
+  "commit": "77c09ad0ab50765788fa8fb71da6b2fb1114ccb0",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "util/process.h"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "boost_parts/update-boost.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "boost_parts/boost/bind/bind.hpp"
+   ]
+  ],
+  "cobertura": [
+   3365,
+   3442
+  ],
+  "fora": {
+   "testes": [
+    20,
+    [
+     "boost_parts/boost/mpl/aux_/lambda_spec.hpp",
+     "util/timer_test.cc",
+     "boost_parts/boost/mpl/aux_/traits_lambda_spec.hpp"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "doc/binexport10-plugin-dialog.png",
+     "doc/binexport10-ida-addons-dialog.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    55,
+    [
+     "boost_parts/boost/fusion/container/deque/detail/cpp03/preprocessed/as_deque30.hpp",
+     "boost_parts/boost/mpl/vector/aux_/preprocessed/no_ctps/vector50.hpp",
+     "boost_parts/boost/preprocessor/iteration/detail/iter/limits/reverse1_1024.hpp"
+    ]
+   ]
+  }
+ }
+]

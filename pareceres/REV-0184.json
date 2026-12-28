@@ -1,0 +1,86 @@
+[
+ {
+  "commit": "098aaddfda40bc1539cf0d4f8ef1383218df359d",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "libagbsyscall/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/BriBaSA_ex/ext/raylib/src/Makefile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/anims/convert_palettes.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tools/BriBaSA_ex/ext/raylib/src/Makefile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "chao_garden/sound/direct_sound_samples/roland_jv2080__pr_e__jazz_drum_set1__2.aif"
+   ]
+  ],
+  "cobertura": [
+   3485,
+   17692
+  ],
+  "fora": {
+   "testes": [
+    4,
+    [
+     "src/game/sa1/ui/sound_test.c",
+     "src/game/sa2/sound_test.c",
+     "include/game/sa2/sound_test.h"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1915,
+    [
+     "src/data/sa2/sprite_oam_data.c",
+     "multi_boot/roms/collect_rings/sound/song_table.inc",
+     "data/sa2/maps/zone_2/act_boss/tilemaps/fg/height_map.coll"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    168,
+    [
+     "data/sa1/maps/chao_hunt/vs_zone_a/entities/rings.csv",
+     "data/sa1/maps/chao_hunt/vs_zone_b/entities/rings.csv",
+     "data/sa1/maps/chao_hunt/vs_zone_c/entities/rings.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12119,
+    [
+     "data/sa2/tilemaps/ta_and_mp_white_bg/tiles.png",
+     "data/sa2/tilemaps/tilemap_139/tiles.png",
+     "data/sa2/maps/zone_final/act_ta53/tilemaps/fg/tileset.png"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/PROTOTYPES.md"
+    ]
+   ]
+  }
+ }
+]

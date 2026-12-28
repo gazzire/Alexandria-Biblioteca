@@ -1,0 +1,87 @@
+[
+ {
+  "commit": "e79b8a8ac4893f6583b3865777a585653a18a82f",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "deps/pybind11/setup.py",
+    154,
+    "code = compile(txt, setup_py, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "deps/pybind11/setup.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deps/abc/Makefile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/main.cpp"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install_dependencies.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install_dependencies.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "deps/pybind11/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1849,
+   4566
+  ],
+  "fora": {
+   "testes": [
+    315,
+    [
+     "deps/spdlog-1.9.2/tests/main.cpp",
+     "deps/pybind11/tests/test_eval_call.py",
+     "deps/pybind11/tests/test_cmake_build/main.cpp"
+    ]
+   ],
+   "documentação": [
+    44,
+    [
+     "deps/pybind11/docs/benchmark.py",
+     "deps/pybind11/docs/conf.py",
+     "deps/pybind11/docs/requirements.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1637,
+    [
+     "plugins/dataflow_analysis/src/api/result.cpp",
+     "plugins/module_identification/src/architectures/lattice_ice40.cpp",
+     "deps/abc/src/bdd/reo/reoSwap.c"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    721,
+    [
+     "plugins/gui/resources/icons/arrow-right.svg",
+     "plugins/gui/resources/icons/arrow-down.svg",
+     "wiki_images/simulator/folder.png"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "819b28eb911d8816d3024967e12a022994992048",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "kernel/builder/build-kernel.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/fat_taint/src/shell_scan.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/fat_taint/sink_profiles/shell-command-exec.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/mcu/init-table/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/fat_analyze/src/analyzers/credential_static.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/fat_analyze/tests/bmc.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/fat_cli/src/identify_cmd/archive.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "crates/fat_cli/src/probe_cmd.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/fat_cli/src/debug_cmd.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/fat_core/src/firmware_diff.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "crates/fat_backend/tests/service_user_mode_substrate.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/fat_backend/src/emux.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/smoke-release.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/fat_cli/assets/fat-init-trampoline.mipsel"
+   ]
+  ]
+ }
+]

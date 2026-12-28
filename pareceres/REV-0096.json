@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "11a1516d84a6c2aa71ec23fbd11e4b99dc8c4a86",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pylingual/main.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dev_scripts/cflow.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pylingual/main.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dev_scripts/train_models.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dev_scripts/evaluate_cflow.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "test/test_nested_exceptions.py"
+   ]
+  ]
+ }
+]

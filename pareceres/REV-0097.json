@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "ccb01bee2434b66165b54c6a59c2a4c4ea184934",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".travis.yml",
+    34,
+    "- curl --upload-file ./Iai*.AppImage https://transfer.sh/Iaito-git.$(git rev-parse --short HEAD)-x86_64.AppImage"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".travis.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/html/graph/lib/js/disasm.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/html/graph/lib/js/jquery-1.9.0.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".travis.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/img/Enso copy.icns"
+   ]
+  ]
+ }
+]

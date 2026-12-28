@@ -1,0 +1,63 @@
+[
+ {
+  "commit": "a8a9a06fbf85dbf2241f9232c3776a515b05f8eb",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "binder_trace/setup.py"
+   ]
+  ],
+  "cobertura": [
+   16662,
+   18304
+  ],
+  "fora": {
+   "testes": [
+    257,
+    [
+     "binder_trace/binder_trace/tests/__init__.py",
+     "binder_trace/binder_trace/tests/tui/__init__.py",
+     "binder_trace/binder_trace/tests/tui/test_util.py"
+    ]
+   ],
+   "traduções": [
+    26,
+    [
+     "binder_trace/binder_trace/structs/android-12.1.0_r27/android/view/translation/UiTranslationSpec.struct",
+     "binder_trace/binder_trace/structs/android-14.0.0_r28/android/view/translation/UiTranslationSpec.struct",
+     "binder_trace/binder_trace/structs/android13.0.0-r_49/android/view/translation/UiTranslationSpec.struct"
+    ]
+   ],
+   "código de terceiros": [
+    57,
+    [
+     "binder_trace/binder_trace/structs/android-10.0.0_r47/android/vendor/powerstats/StateResidencyData.struct",
+     "binder_trace/binder_trace/structs/android-11.0.0_r48/android/vendor/powerstats/StateResidencyData.struct",
+     "binder_trace/binder_trace/structs/android-12.1.0_r27/android/vendor/powerstats/StateResidencyData.struct"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1298,
+    [
+     "binder_trace/binder_trace/structs/android-12.1.0_r27/android/hardware/camera2/extension/IImageCaptureExtenderImpl.struct",
+     "binder_trace/binder_trace/structs/android-8.1.0_r81/android/hardware/ICameraService.struct",
+     "binder_trace/binder_trace/structs/android9/android/hardware/ICameraService.struct"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "binder-trace-before-config.png",
+     "binder-trace-after-config.png",
+     "binder-trace.png"
+    ]
+   ]
+  }
+ }
+]

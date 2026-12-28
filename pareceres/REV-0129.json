@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "62a702e9e63c30017f3ce2bec866e9fd05420323",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/controller/AgentController.cpp"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugin/harmony-tools/lib/app_packing_tool.jar"
+   ]
+  ],
+  "cobertura": [
+   140,
+   232
+  ],
+  "fora": {
+   "testes": [
+    14,
+    [
+     "src/tests/RunInstallSamplesSmoke.ps1",
+     "src/tests/CommandRunnerTest.cpp",
+     "src/tests/AgentSettingsTest.cpp"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "third_party/tree-sitter-grammars/typescript/typescript/src/scanner.c",
+     "third_party/tree-sitter-grammars/javascript/src/scanner.c",
+     "third_party/tree-sitter-grammars/javascript/src/parser.c"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "resources/translations/reark_zh_CN.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "resources/icons/runtime-minus.svg",
+     "resources/icons/runtime-plus.svg",
+     "resources/icons/runtime-more.svg"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "docs/release-management.md",
+     "docs/shctf-analysis-path.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "samples/倩倩手机逆向包.rar",
+     "plugin/harmony-tools/lib/hap-sign-tool.jar"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,98 @@
+[
+ {
+  "commit": "856032801e62903d853a219f1706a30a45ee901d",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "bc20/port/tools/golden.py",
+    124,
+    "dict(os.environ, TZ=\"UTC0\"))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "bc20/port/tools/golden.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bc20/emstest/tools/build.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bc20/bcc/tools/fetch-testsuites.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bc20/cpp/tools/runcheck.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bc20/bcc/tools/modedits.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bc20/bcc/scripts/prepare.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bc20/bcc/tools/integrate_sources.py"
+   ]
+  ],
+  "cobertura": [
+   2701,
+   2954
+  ],
+  "fora": {
+   "testes": [
+    199,
+    [
+     "bc20/cpp/tests/run/T4.C",
+     "bc20/port/tests/BADOPT.C",
+     "bc20/bcc/tests/modbuild/USAGE.C"
+    ]
+   ],
+   "documentação": [
+    15,
+    [
+     "bc20/port/docs/RELEASE-README.md",
+     "bc20/port/docs/TRANSLATING.md",
+     "docs/HOW-IT-WORKS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "bc20/xloader/tlinkx/objects.csv",
+     "bc20/bcc/original-exeinfo.csv",
+     "bc20/bcc/source-modules.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     ".github/social-preview.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    29,
+    [
+     "bc20/bcc/linkgroups/native/CO04B.ASM",
+     "bc20/tasm/src/M4.ASM",
+     "bc20/bcc/linkgroups/CO008.ASM"
+    ]
+   ]
+  }
+ }
+]

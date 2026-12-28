@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "389b351bfdd988e93da5cce1a9e3bfd860548e7a",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hbctool/hasm.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "hbctool/hbc/hbc59/.DS_Store"
+   ]
+  ],
+  "cobertura": [
+   79,
+   89
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    1,
+    [
+     "poetry.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "image/hbctool_example.mp4",
+     "image/hbctool_example.gif"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "hbctool/hbc/hbc62/example/raw.out",
+     "hbctool/hbc/hbc76/example/pretty.out",
+     "hbctool/hbc/hbc59/example/raw.out"
+    ]
+   ]
+  }
+ }
+]

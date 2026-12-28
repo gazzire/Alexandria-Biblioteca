@@ -1,0 +1,98 @@
+[
+ {
+  "commit": "d6dd1e2b73d895a7919679c5d6235c624f3d3fcb",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "subjects/Microchip/ASM/DioLAN/src/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "subjects/Microchip/ASM/DioLAN/src/Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/UnitTests/Arch/Tlcs/Tlcs900DisassemblerTests.cs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/UnitTests/Decompiler/Evaluation/IdConstantTests.cs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "subjects/regressions/angr-148/cfg.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/Arch/MicrochipPIC.Design/Properties/Resources.resx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/reko.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "external/Capstone/X64/capstone.lib"
+   ]
+  ],
+  "cobertura": [
+   5092,
+   7422
+  ],
+  "fora": {
+   "testes": [
+    715,
+    [
+     "subjects/PE/x86-64/varargs_test/src/varargs_test.cpp",
+     "subjects/PE/x86-64/varargs_test/src/varargs_test.h",
+     "src/tests/.gitignore"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    60,
+    [
+     "src/Gui/Images/Back.ico",
+     "src/Gui/Images/Binary.ico",
+     "src/Gui/Images/CloseTab.ico"
+    ]
+   ],
+   "documentação": [
+    34,
+    [
+     "doc/release.md",
+     "doc/guide/api.md",
+     "doc/guide/glossary.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "subjects/MZ-x86/reko-864/dsbug.map",
+     "subjects/Microchip/C18/PIC18/src/PIC18Legacy.map",
+     "subjects/Microchip/C18/PIC18Extd/src/PIC18EggExtd.map"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1518,
+    [
+     "src/ImageLoaders/TypeLib/DisTypeLib.cs",
+     "src/Arch/Microchip/Common/PICRegisterTraits.cs",
+     "src/Arch/MilStd1750/MilStd1750Architecture.cs"
+    ]
+   ]
+  }
+ }
+]

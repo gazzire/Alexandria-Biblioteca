@@ -1,0 +1,111 @@
+[
+ {
+  "commit": "41814a78c070bc94f9220e4859bb0903773dd919",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/filter-support/filter.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "mips.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/filter-support/filter.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/copyright-check.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/gui/shell-wasm.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/xmake-build.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/chores.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".github/embed-probe/data.bin"
+   ]
+  ],
+  "cobertura": [
+   954,
+   1448
+  ],
+  "fora": {
+   "código de terceiros": [
+    147,
+    [
+     "third_party/imgui_lua_bindings/Makefile",
+     "third_party/lpeg/makefile",
+     "third_party/thorvg-config/tvgGlLoader.cpp"
+    ]
+   ],
+   "testes": [
+    318,
+    [
+     "tests/wasm/boot.mjs",
+     "tests/wasm/wake-lock.mjs",
+     "tests/wasm/measure.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "hardware/SIO-USBC/SIO-USBC-bom.csv",
+     "hardware/SIO-USBC/SIO-USBC-assembly.csv",
+     "hardware/PowerReplayUSB/PowerReplayUSB - BOM.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "resources/webapp/icon-192.png",
+     "resources/webapp/icon-512.png",
+     "resources/webapp/icon-maskable.png"
+    ]
+   ],
+   "traduções": [
+    9,
+    [
+     "i18n/pcsx-redux.pot",
+     "i18n/el.po",
+     "i18n/de.po"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "hardware/PSXPWR-Variant2/psxpwr.sch",
+     "hardware/PSXPWR-Variant1/psxpwr.sch",
+     "hardware/PIO-Dev-Lite/PIO-Dev-Lite.sch"
+    ]
+   ]
+  }
+ }
+]

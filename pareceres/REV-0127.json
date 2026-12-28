@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "9e7ee669cf7396244d7f8dba8023988901025196",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "malum-bmc/host/pi5_rescue_init.sh",
+    42,
+    "nc -l -p 2324 -e /bin/sh 2>/dev/null || sleep 0.5"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/record-mac-v80-operations-source.py",
+    23,
+    "compile(fix,'operation-recipe-default-fix','exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "malum-bmc/host/pi5_rescue_init.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/record-mac-v80-operations-source.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "malum-xlate/installer_ui.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "arm64/tools/drive-installed-boot-01.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/build-efi-image.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "arm64/tools/stage-recovery-hfs-data-03.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "malum-metal/build_malum_metal.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "malum-xlate/fetch_macos27_rootfs.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "arm64/tools/arm-graphics-console-control.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "malum-xlate/insncheck/x86libs_m1.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "arm64/tools/add-bigsur-fips.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "arm64/tools/build-recovery-pointer-probe.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "malum-xlate/installer_ui.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "arm64/tools/build-bigsur-child.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "malum-xlate/rpi5/malum-24mhz.bin"
+   ]
+  ],
+  "cobertura": [
+   1578,
+   2210
+  ],
+  "fora": {
+   "testes": [
+    483,
+    [
+     "tests/pi/build-fixed.sh",
+     "tests/pi/build_gpu_cost.sh",
+     "tests/air.sh"
+    ]
+   ],
+   "documentação": [
+    146,
+    [
+     "arm64/docs/libdmg-hfsplus-host-source.patch",
+     "arm64/docs/libtomcrypt-host-source.patch",
+     "arm64/docs/named-entry-darwin19-tag.patch"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "malum-bmc/j2-under-cooler-guide.png",
+     "malum-bmc/wiring-diagram-40pin.png",
+     "malum-bmc/wiring-diagram.png"
+    ]
+   ]
+  }
+ }
+]

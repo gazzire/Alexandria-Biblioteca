@@ -1,0 +1,84 @@
+[
+ {
+  "commit": "b5cdfa5dd70e023527ed8386335f6539f0755ed2",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "ReVa/skills/binary-triage/SKILL.md",
+    56,
+    "- Persistence: <U+0060>RegSetValueExW<U+0060>, <U+0060>CreateServiceW<U+0060>, <U+0060>CoCreateInstance<U+0060>; cron or systemd paths; <U+0060>SMJobBless<U+006"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "ReVa/skills/binary-triage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/main/java/reva/headless/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/workflows/publish-ghidra.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/test/java/reva/tools/scripts/ScriptDirectoryManagerTest.java"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/hooks/gradle-proxy.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ReVa/skills/ctf-pwn/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ReVa/skills/deep-analysis/patterns.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "ReVa/skills/deep-analysis/strategies.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/agents/reva-setup-installer.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/ghidra-api-expert.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/test_archive.zip!test_arm64"
+   ]
+  ]
+ }
+]

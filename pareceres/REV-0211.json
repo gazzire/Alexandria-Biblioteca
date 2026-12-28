@@ -1,0 +1,111 @@
+[
+ {
+  "commit": "9c9074e5b70700bd8dfe79a6a07b767f53ab1a65",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/platform/user_data.hpp"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cmake/IOSApp.cmake"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/release/render_option_clips.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/formats/community.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/fetch_terrain_assets.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "server/deploy/setup-debian.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "campaigns/emperor/voice/BUILDING.AUD"
+   ]
+  ],
+  "cobertura": [
+   1531,
+   2066
+  ],
+  "fora": {
+   "código de terceiros": [
+    34,
+    [
+     "third_party/meshoptimizer/allocator.cpp",
+     "third_party/quirc/quirc.c",
+     "third_party/quirc/version_db.c"
+    ]
+   ],
+   "testes": [
+    58,
+    [
+     "tests/terrain_check.py",
+     "tests/terrain_restart.py",
+     "tests/art_pack_discovery_test.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    127,
+    [
+     "assets/icon/png/opend2k-16.png",
+     "assets/icon/png/opend2k-24.png",
+     "assets/icon/png/opend2k-32.png"
+    ]
+   ],
+   "documentação": [
+    36,
+    [
+     "docs/horizon-os.md",
+     "docs/achievements.md",
+     "docs/imperial-guard.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "campaigns/emperor/E1V1.MAP",
+     "campaigns/emperor/E2V1.MAP",
+     "campaigns/emperor/E3V1.MAP"
+    ]
+   ],
+   "passou do limite de leitura": [
+    271,
+    [
+     "campaigns/emperor/voice/uk/HARVLOST.AUD",
+     "campaigns/emperor/voice/zh-CN/UNITREPAIRED.AUD",
+     "campaigns/emperor/voice/nl/CANTBUILD.AUD"
+    ]
+   ]
+  }
+ }
+]

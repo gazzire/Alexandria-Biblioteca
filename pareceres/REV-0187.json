@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "005bea168c61b699f24ba51e0eb0543442384c40",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "rules/anti-static/base64/exec.yara",
+    41,
+    "$bash_tcp          = \"exec 3<>/dev/tcp/\" base64"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "rules/credential/os/shadow.yara",
+    3,
+    "description = \"accesses /etc/shadow\""
+   ],
+   [
+    "Envio de dado para fora",
+    "rules/exfil/interface_testing.yara",
+    8,
+    "$webhook_site  = \"webhook.site\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "rules/anti-static/base64/exec.yara"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "rules/exfil/interface_testing.yara"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "rules/exfil/stealer/cloud.yara"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "rules/credential/os/shadow.yara"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "rules/discover/user/HOME.yara"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/codeql.yaml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "pkg/action/testdata/static.tar.xz!etc/mtab"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "pkg/render/testdata/golden/json_diff_files.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "rules/impact/remote_access/ssh.yara"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pkg/action/testdata/scan_archive"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "rules/discover/multiple.yara"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "rules/data/base64/base64-decode.yara"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "pkg/action/testdata/npm-token-exfil/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/actionlint.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pkg/report/override.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pkg/action/category.go"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "rules/evasion/file/prefix/prefix.yara"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "rules/credential/clipboard.yara"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "rules/exfil/stealer/ssh.yara"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "rules/exec/install_additional/package-install.yara"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "rules/discover/system/environment.yara"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "rules/fs/permission/permission-modify.yara"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "pkg/action/testdata/apko.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pkg/action/testdata/npm-token-exfil/package.json"
+   ]
+  ],
+  "cobertura": [
+   1435,
+   3453
+  ],
+  "fora": {
+   "testes": [
+    588,
+    [
+     "tests/find-missing-testdata.sh",
+     "pkg/render/race_off_test.go",
+     "pkg/file/mmap_unix_test.go"
+    ]
+   ],
+   "código de terceiros": [
+    1424,
+    [
+     "third_party/yara/update.sh",
+     "third_party/doc.go",
+     "third_party/third_party.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "images/wanted.png",
+     "images/scan.png",
+     "images/diff.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "pkg/action/testdata/apko_nested.tar.gz",
+     "pkg/action/testdata/apko.tar.gz"
+    ]
+   ]
+  }
+ }
+]

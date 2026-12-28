@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "f02f270c378b652dcfaca8a88f7d65bd4a95347b",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "crates/binlex_tools/binlex-web/src/assets/js/features/two_factor.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/ida/binlex_ida.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/cicd.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/binlex-mcp.Dockerfile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/llvm-asm/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/binlex_tools/binlex-mcp/src/samples.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bindings/python/docs.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cicd.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/python/__pycache__/server_analyze.cpython-314.pyc"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "plugins/ida/setup.py"
+   ]
+  ]
+ }
+]

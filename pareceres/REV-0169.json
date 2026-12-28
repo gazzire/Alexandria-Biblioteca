@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "967ab57f7cfbebf340a8f85744a1d095029cfbfe",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "lib/libudis86/libudis86/Makefile.in"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "doc/manual/en_us/Makefile"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/userdb.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "doc/manual/en_us/install.docbook"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/samples/helloworld.exe"
+   ]
+  ]
+ }
+]

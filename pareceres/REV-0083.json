@@ -1,0 +1,76 @@
+[
+ {
+  "commit": "0e85c11eb330457831b125bdd04790385baf7222",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gtest/src/gtest.cc"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tools/pathanalyzer/pathtests.ods"
+   ]
+  ],
+  "cobertura": [
+   282,
+   735
+  ],
+  "fora": {
+   "testes": [
+    440,
+    [
+     "tools/pathanalyzer/tests/dummy.cpp",
+     "tools/pathanalyzer/tests/fake_failed_test.cpp",
+     "tools/pathanalyzer/tests/assert_test_v2.cpp"
+    ]
+   ],
+   "documentação": [
+    11,
+    [
+     "share/doc/CMakeLists.txt",
+     "share/doc/pharos_env.pod",
+     "share/doc/build_pod.cmake"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "tools/pathanalyzer/pathtests.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "share/apidb/pharos-apidb.sqlite"
+    ]
+   ]
+  }
+ }
+]

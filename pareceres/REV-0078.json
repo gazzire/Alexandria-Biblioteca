@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "0f0b747dfbc68adbb1ee5491d28fab4c7fedc75a",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packaging/flatpak/build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "snapcraft.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packaging/snap/build.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "vmlinux_to_elf/ui/assets/vmlinux-to-elf.gresource"
+   ]
+  ],
+  "cobertura": [
+   48,
+   63
+  ],
+  "fora": {
+   "testes": [
+    1,
+    [
+     "tests/test_release_date.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12,
+    [
+     "pics/flathub_badge.svg",
+     "pics/snap_badge.svg",
+     "pics/landing_illustration.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "vmlinux_to_elf/kernel_db/database.sqlite3"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "commit": "9a42291d077f0c6a1a1a82fe53159aff2c3e0c6a",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/dist/play.linux.sh",
+    33,
+    "if ! (exec 3<>/dev/tcp/127.0.0.1/21201) 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/dist/play.linux.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "launcher/forza_launcher/build_env.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "launcher/packaging/test_portable_zip.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "launcher/forza_launcher/build_env.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "launcher/test_gamertag_ascii.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "launcher/test_fetch.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/discord-release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "launcher/forza_launcher/cleanenv.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "launcher/test_browser.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/test_discord_rpc.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "forza-recomp/regpu-plugin/seed/pipelines.manifest"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/discord-release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "forza-recomp/src/kernel/xam_loader.cpp"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "launcher/forza_launcher/fm4tracks.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/arm64-linux.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "launcher/forza_launcher/datafolder.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "forza-recomp/regpu-plugin/pgo/drive.profdata"
+   ]
+  ],
+  "cobertura": [
+   1207,
+   1532
+  ],
+  "fora": {
+   "código de terceiros": [
+    7,
+    [
+     "launcher/forza_launcher/haptics/vendor/__init__.py",
+     "launcher/forza_launcher/haptics/vendor/dualsense/__init__.py",
+     "launcher/forza_launcher/haptics/vendor/dualsense/_hidraw.py"
+    ]
+   ],
+   "testes": [
+    212,
+    [
+     "forza-recomp/tests/thumbnail-sync/extract_helper.py",
+     "forza-recomp/tests/graphics_resolution_test.cpp",
+     "forza-recomp/tests/garage_capacity_test.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    30,
+    [
+     "tools/native_menu/icons/social_block.svg",
+     "tools/native_menu/icons/social_search.svg",
+     "launcher/forza_launcher/ui/down.svg"
+    ]
+   ],
+   "documentação": [
+    74,
+    [
+     "docs/title_services.md",
+     "docs/blog/README.md",
+     "docs/hosting.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "forza-recomp/thirdparty/openxr/include/openxr/openxr.h",
+     "launcher/forza_launcher/data/pipelines-4D5309C9.json"
+    ]
+   ]
+  }
+ }
+]

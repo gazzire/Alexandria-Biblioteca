@@ -1,0 +1,66 @@
+[
+ {
+  "commit": "349de43762ca804555d1d7ee6c8c1e5d3a38ac0c",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooker.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hooker.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "js/apk_shell_scanner.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hooker.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/android-reverse-engineering/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/decompile.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "hooker.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mobile-deploy/busybox-armv7m"
+   ]
+  ],
+  "cobertura": [
+   60,
+   65
+  ],
+  "fora": {
+   "passou do limite de leitura": [
+    5,
+    [
+     "mobile-deploy/frpc_x86",
+     "mobile-deploy/frpc_arm",
+     "mobile-deploy/frpc_arm64"
+    ]
+   ]
+  }
+ }
+]

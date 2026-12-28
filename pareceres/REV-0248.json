@@ -1,0 +1,86 @@
+[
+ {
+  "commit": "b26404fb52f0499eb9708e0a155cf5736018e344",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "build_windows_package.py",
+    50,
+    "compile(raw, name, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "build_windows_package.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "config_engine.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "downloads/xiaoguai-oneclick-v1.3.1.zip!小怪破甲-CMD自动版/tests/test_config_engine.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "downloads/xiaoguai-oneclick-v1.3.1.zip!小怪破甲-CMD自动版/tests/test_oneclick.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "downloads/xiaoguai-oneclick-v1.3.1.zip!小怪破甲-CMD自动版/tests/test_oneclick.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "downloads/xiaoguai-oneclick-v1.3.1.zip!小怪破甲-CMD自动版/小怪破甲安装器.exe"
+   ]
+  ],
+  "cobertura": [
+   35,
+   53
+  ],
+  "fora": {
+   "testes": [
+    10,
+    [
+     "tests/test_windows_package.py",
+     "tests/test_privacy_check.py",
+     "tests/test_config_engine.py"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/UPLOAD.md",
+     "docs/TROUBLESHOOTING.md",
+     "docs/ACE-AND-PRIVACY.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "assets/support.jpg",
+     "assets/qq-group.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "downloads/xiaoguai-oneclick-v1.3.4.zip",
+     "downloads/xiaoguai-oneclick-v1.4.0.zip",
+     "小怪破甲安装器.exe"
+    ]
+   ]
+  }
+ }
+]

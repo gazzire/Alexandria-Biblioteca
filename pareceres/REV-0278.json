@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "411041305f90d1d7c994f67255b5c03ea8666e60",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/boomerang-cli/CommandlineDriver.cpp",
+    56,
+    "\"  -E <addr>        : Equivalent to -nc -e <addr>\\n\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/boomerang-cli/CommandlineDriver.cpp"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/regression-tests/regression-tester.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/run-clang-format.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/samples/OSX/banner"
+   ]
+  ]
+ }
+]

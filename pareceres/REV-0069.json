@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "034bbd09646a589d5eb1f10b740177d628da80fd",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "OMakefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/deb-build.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "vagrant/jessie64/Vagrantfile"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "lib_test/x86/test_pshufb.ml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "lib/arm/arm_lifter.ml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "lib/bap_core_theory/bap_core_theory.mli"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-ghidra/action.yml"
+   ]
+  ]
+ }
+]

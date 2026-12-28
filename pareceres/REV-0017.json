@@ -1,0 +1,136 @@
+[
+ {
+  "commit": "0bbdb9010cc60d8d797cfaef4b997660a69f6a91",
+  "data": "2026-12-28",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/linter-data.json",
+    582,
+    "\"T1003.008\": \"OS Credential Dumping::/etc/passwd and /etc/shadow\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "scripts/linter-data.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/linter-data.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/linter-data.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "capa/features/extractors/binja/find_binja_api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "web/rules/justfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/linter-data.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "capa/ida/plugin/icon.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "scripts/detect-binexport2-capabilities.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "capa/features/extractors/binja/find_binja_api.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "capa/render/default.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "web/rules/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug_report.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "sigs/1_flare_msvc_rtf_32_64.sig"
+   ]
+  ],
+  "cobertura": [
+   272,
+   373
+  ],
+  "fora": {
+   "testes": [
+    66,
+    [
+     "tests/test_cape_features.py",
+     "tests/test_drakvuf_features.py",
+     "tests/conftest.py"
+    ]
+   ],
+   "documentação": [
+    15,
+    [
+     "doc/faq.md",
+     "doc/rules.md",
+     "doc/limitations.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    18,
+    [
+     ".github/icon.png",
+     "web/explorer/src/assets/images/icon.png",
+     "web/public/img/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "web/explorer/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "sigs/2_flare_msvc_atlmfc_32_64.sig"
+    ]
+   ]
+  }
+ }
+]

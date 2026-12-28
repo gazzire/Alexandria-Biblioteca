@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "572d764caa4861d537f259256f81047f2e11d728",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hwdbg/sim/modelsim/modelsim.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "hwdbg/src/main/scala/hwdbg/configs/constants.scala"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hwdbg/sim/modelsim/modelsim.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/user/hyperdbg_app/hyperdbg_app.vcxproj"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "hwdbg/.github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "hyperdbg/script-engine/python/generator.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "hyperdbg/libraries/DIA/x64/msdia140.dll"
+   ]
+  ],
+  "cobertura": [
+   840,
+   871
+  ],
+  "fora": {
+   "testes": [
+    27,
+    [
+     "hyperdbg/hyperkd/code/debugger/tests/KernelTests.c",
+     "hyperdbg/hyperdbg-test/code/tests/test-semantic-scripts.cpp",
+     "hyperdbg/libhyperdbg/code/debugger/tests/tests.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     ".github/git/githelp.png",
+     ".github/git/githelp2.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "hyperdbg/libraries/keystone/release-lib/keystone.lib",
+     "hyperdbg/libraries/keystone/debug-lib/keystone.lib"
+    ]
+   ]
+  }
+ }
+]

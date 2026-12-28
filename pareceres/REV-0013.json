@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "7c5db94191defc1e04a4f66f4eb1220903cba837",
+  "data": "2026-12-28",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bindings/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "qemu/configure"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "bindings/Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bindings/ruby/sample_x86.rb"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "qemu/tcg/loongarch64/tcg-target.inc.c"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/Nuget-publishing.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/Nuget-publishing.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bindings/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   820,
+   1032
+  ],
+  "fora": {
+   "testes": [
+    199,
+    [
+     "tests/regress/regress.sh",
+     "tests/fuzz/dlcorpus.sh",
+     "tests/fuzz/Makefile"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/README.md",
+     "docs/unicorn1-logo.txt",
+     "docs/Testing.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "bindings/vb6/screenshot.png"
+    ]
+   ]
+  }
+ }
+]
