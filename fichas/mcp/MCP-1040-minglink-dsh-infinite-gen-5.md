@@ -3,7 +3,7 @@
 - CODEX: MCP-1040
 - Categoria: MCP
 - Status: SÓ CATÁLOGO
-- Etiquetas: mcp, tradução automática
+- Etiquetas: mcp, tradução automática, engenharia-reversa
 - Data de entrada: 2026-12-24
 - Origem: robô (tema mcp-server)
 - Link: https://github.com/Minglink/dsh-infinite-gen-5

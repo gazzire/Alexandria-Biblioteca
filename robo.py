@@ -38,7 +38,8 @@ REVERIFICAR = 300  # examinados conferidos por rodada: a fila não cresce junto 
 # (pasta, prefixo, categoria, tema no GitHub, mínimo de estrelas)
 LISTAS = (("mcp", "MCP", "MCP", "mcp-server", 100),
           ("skill", "SKL", "Skill", "claude-skills", 100),
-          ("agente", "AGT", "Agente", "ai-agents", 500))
+          ("agente", "AGT", "Agente", "ai-agents", 500),
+          ("reversa", "REV", "Engenharia Reversa", "reverse-engineering", 100))
 FINANCEIRO = re.compile(r"trading|stock market|crypto|quant(itative)? (trad|financ)|forex|invest", re.I)
 
 
@@ -183,6 +184,17 @@ def oficiais():
     return total
 
 
+# engenharia reversa: crack, trapaça em jogo, ataque e afins não entram
+PROIBIDO_REVERSA = re.compile(r"crack|keygen|cheat|aimbot|wallhack|game.?hack|bypass|stealer|jailbreak|leaked|unlock|inject|malware.?(sample|source|collection)|exploit|hacking|rootkit|spoof|license.?(patch|activat)|activator|pirat|scrap|deobfuscat.*license|gpt4free|decrypt|leaked|system.?prompts?|free.?api|web2api|copilot-api|gemini.?api|open-?claude|claude.?code.*source|clone|reverse.?engineered.?api|unofficial")
+
+
+def permitido(r, categoria):
+    if categoria != "Engenharia Reversa":
+        return True
+    texto = " ".join([r["full_name"], r.get("description") or ""] + (r.get("topics") or [])).lower()
+    return not PROIBIDO_REVERSA.search(texto)
+
+
 def gravar_ficha(r, lista, origem, conhecidos):
     """Cria a ficha se for nova, tiver descrição e não for do mercado financeiro."""
     pasta, prefixo, categoria = lista
@@ -213,6 +225,8 @@ def novidades():
         for r in procurar(tema, estrelas):
             if novos >= NOVOS_POR_LISTA:
                 break
+            if not permitido(r, categoria):
+                continue
             novos += gravar_ficha(r, (pasta, prefixo, categoria), "tema " + tema, conhecidos)
         total += novos
     return total

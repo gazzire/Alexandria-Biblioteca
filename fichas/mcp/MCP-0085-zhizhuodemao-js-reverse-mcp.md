@@ -3,7 +3,7 @@
 - CODEX: MCP-0085
 - Categoria: MCP
 - Status: SÓ CATÁLOGO
-- Etiquetas: mcp
+- Etiquetas: mcp, engenharia-reversa
 - Data de entrada: 2026-12-23
 - Origem: planilha MCP
 - Link: https://github.com/zhizhuodemao/js-reverse-mcp

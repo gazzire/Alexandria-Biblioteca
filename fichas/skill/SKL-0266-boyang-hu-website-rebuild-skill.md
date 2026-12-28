@@ -3,7 +3,7 @@
 - CODEX: SKL-0266
 - Categoria: Skill
 - Status: SÓ CATÁLOGO
-- Etiquetas: skill, agente
+- Etiquetas: skill, agente, engenharia-reversa
 - Data de entrada: 2026-12-23
 - Origem: planilha SKILL
 - Link: https://github.com/boyang-hu/website-rebuild-skill

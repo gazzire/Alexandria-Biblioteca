@@ -3,7 +3,7 @@
 - CODEX: MCP-1136
 - Categoria: MCP
 - Status: SÓ CATÁLOGO
-- Etiquetas: mcp, tradução automática
+- Etiquetas: mcp, tradução automática, engenharia-reversa
 - Data de entrada: 2026-12-26
 - Origem: robô (lista awesome)
 - Link: https://github.com/emirmrkaljevic/usb-rea
