@@ -1,4 +1,4 @@
-"""Testes dos três leitores e das travas do Sábio. Sem rede e sem IA."""
+"""Testes dos três leitores e do que é gravado. Sem rede."""
 import io
 import json
 import re
@@ -6,7 +6,7 @@ import unittest
 import zipfile
 
 import leitores
-import sabio
+import leitura
 
 REGRAS = {"BAIXA": re.compile(r"curl .*\| sh"), "ENV": re.compile(r"webhook\.site"), "ORD": re.compile(r"ignore previous")}
 
@@ -17,10 +17,6 @@ def pacote(arquivos):
         for nome, texto in arquivos.items():
             z.writestr("repo-abc/" + nome, texto)
     return saida.getvalue()
-
-
-def resposta(veredito, arquivo="a.py", motivo="porque sim"):
-    return json.dumps({"veredito": veredito, "arquivo": arquivo, "motivo": motivo})
 
 
 class TestLeitores(unittest.TestCase):
@@ -40,19 +36,11 @@ class TestLeitores(unittest.TestCase):
         self.assertTrue(sobrou)
 
 
-class TestTravas(unittest.TestCase):
-    def test_leitura_parcial_nunca_diz_sem_sinal(self):
-        d = sabio.julgar(resposta("sem sinal de perigo"), {"a.py"}, 3, 10, False)
-        self.assertEqual(d["veredito"], "não sei")
-        self.assertEqual(sabio.julgar(resposta("sem sinal de perigo"), {"a.py"}, 10, 10, False)["veredito"],
-                         "sem sinal de perigo")
-
-    def test_recusa_resposta_fora_do_formato(self):
-        for ruim in (resposta("seguro"), "nada", resposta("não sei", motivo="veja http://x")):
-            self.assertIsNone(sabio.julgar(ruim, set(), 1, 1, False))
-
-    def test_arquivo_inventado_some(self):
-        self.assertEqual(sabio.julgar(resposta("não instale", "inventado.py"), {"a.py"}, 1, 1, False)["arquivo"], "")
+class TestResumo(unittest.TestCase):
+    def test_guarda_arquivo_e_linha_sem_o_codigo(self):
+        r = leitura.resumo(pacote({"a.py": "x\npost('webhook.site')"}), REGRAS, set())
+        self.assertEqual(r["achados"]["dados"], [["a.py", 2]])
+        self.assertNotIn("post(", json.dumps(r))
 
 
 if __name__ == "__main__":

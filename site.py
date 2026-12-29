@@ -26,7 +26,7 @@ def simples(pareceres):
             if explica.nota(desc):
                 en += " (%s)" % explica.nota_ingles(desc)
             riscos.append([sev, oque, onde, fazer, en, fazer_en])
-        saida.append({**{k: p[k] for k in ("commit", "data", "veredito", "revisao", "cobertura", "fora", "sabio") if k in p}, "riscos": riscos})
+        saida.append({**{k: p[k] for k in ("commit", "data", "veredito", "revisao", "cobertura", "fora", "leitura") if k in p}, "riscos": riscos})
     return saida
 
 
@@ -100,7 +100,7 @@ const TEXTO={pt:{loc:"pt-BR",titulo:"Alexandria, a Grande Biblioteca do GitHub",
  icone:{VERDE:"🟢",AMARELO:"🟡",VERMELHO:"🔴 a confirmar"},nao:"🔵 ainda não examinado",semParecer:"Ainda não examinado. Não há parecer de risco.",
  oficial:"★ Oficial ",tipos:{},veredito:{},versao:(v,d)=>"Versão "+v+", examinada em "+d,parcial:(a,b)=>"Exame parcial: "+a+" de "+b+" arquivos lidos. Não lidos:",
  motivos:{},ex:"Ex.: ",antes:(a,d,b)=>"Antes: "+a+" em "+d+". Agora: "+b+".",alto:"Riscos altos",medio:"Pontos de atenção",fazer:"O que fazer: ",maisN:n=>"E mais "+n+".",
- revisao:"Revisão por IA (apoio, não muda o veredito)",sabio:x=>"🦉 O Sábio (IA, só opinião, não muda a cor): "+(x.veredito||x.opiniao)+". "+x.motivo+(x.arquivo?" Arquivo: "+x.arquivo+".":"")+(x.total?" Os leitores varreram "+x.lidos+" de "+x.total+" arquivos.":""),outra:(p,v)=>"Outra análise ("+p+"): "+v,apoio:(v,a,b)=>"Apoio, não muda o parecer do Atalaia. Versão "+v+". Provas conferidas: "+a+" de "+b+".",
+ revisao:"Revisão por IA (apoio, não muda o veredito)",olhar:"Onde olhar antes de instalar (achado automático, não é veredito)",leitor:{"instalação":"Instalação e download","dados":"Dados e permissões","ordens":"Ordens para a IA"},nenhum:"nada encontrado pelos padrões",varridos:(a,b,s)=>"Varridos "+a+" de "+b+" arquivos."+(s?" Há mais pontos além dos mostrados.":""),
  outraVersao:"Feita em outra versão do projeto.",abrir:"Abrir no GitHub",itens:["item","itens"],nada:"Nada encontrado. Tente outra palavra.",carregando:"Carregando o parecer...",falhou:"Não foi possível carregar. Feche e abra de novo."},
 en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skills, agents and MCPs: what they do and what the risk is",
  aviso:"Alerts are automatic, rule-based, and may be wrong. They are not an accusation against any project: check the code before deciding.",
@@ -114,7 +114,7 @@ en:{loc:"en-US",titulo:"Alexandria, the Great GitHub Library",sub:"Plugins, skil
  versao:(v,d)=>"Version "+v+", examined on "+d,parcial:(a,b)=>"Partial exam: "+a+" of "+b+" files read. Not read:",
  motivos:{"código de terceiros":"third-party code","testes":"tests","documentação":"documentation","traduções":"translations","imagens, vídeos e fontes":"images, videos and fonts","dados e arquivos gerados":"data and generated files","passou do limite de leitura":"over the reading limit"},
  ex:"E.g.: ",antes:(a,d,b)=>"Before: "+a+" on "+d+". Now: "+b+".",alto:"High risks",medio:"Points of attention",fazer:"What to do: ",maisN:n=>"And "+n+" more.",
- revisao:"AI review (support only, does not change the verdict; in Portuguese)",sabio:x=>"🦉 The Sage (AI opinion, does not change the color; in Portuguese): "+(x.veredito||x.opiniao)+". "+x.motivo+(x.arquivo?" File: "+x.arquivo+".":"")+(x.total?" Readers scanned "+x.lidos+" of "+x.total+" files.":""),outra:(p,v)=>"Second analysis ("+p+", in Portuguese): "+v,apoio:(v,a,b)=>"Support only, does not change the Atalaia report. Version "+v+". Evidence checked: "+a+" of "+b+".",
+ revisao:"AI review (support only, does not change the verdict; in Portuguese)",olhar:"Where to look before installing (automatic finding, not a verdict)",leitor:{"instalação":"Install and download","dados":"Data and permissions","ordens":"Instructions to the AI"},nenhum:"nothing matched the patterns",varridos:(a,b,s)=>"Scanned "+a+" of "+b+" files."+(s?" There are more points than shown.":""),
  outraVersao:"Made on a different version of the project.",abrir:"Open on GitHub",itens:["item","items"],nada:"Nothing found. Try another word.",carregando:"Loading the report...",falhou:"Could not load. Close and open again."}};
 let lingua="pt";
 try{lingua=localStorage.getItem("lingua")||(navigator.language.toLowerCase().startsWith("pt")?"pt":"en")}catch(e){}
@@ -203,7 +203,19 @@ function detalhar(i,d){
       d.append(el("p",titulo+" ("+r.length+")"),u);
       if(r.length>5)d.append(el("p",T.maisN(r.length-5),"meta"));
     });
-    if(p.sabio)d.append(el("p",T.sabio(p.sabio)));
+    if(p.leitura){
+      const u=el("ul"),repo=i.l.split("/tree/")[0].replace(/\\/+$/,"");
+      Object.entries(p.leitura.achados).forEach(([nome,lista])=>{
+        const li=el("li",T.leitor[nome]+(lista.length?"":": "+T.nenhum));
+        lista.forEach(([arq,n])=>{
+          const linha=el("p",undefined,"meta"),a=el("a",arq+":"+n);
+          a.href=repo+"/blob/"+p.commit+"/"+arq.split("/").map(encodeURIComponent).join("/")+"#L"+n;a.target="_blank";a.rel="noopener noreferrer";
+          linha.append(a);li.append(linha);
+        });
+        u.append(li);
+      });
+      d.append(el("p",T.olhar),u,el("p",T.varridos(p.leitura.lidos,p.leitura.total,p.leitura.sobrou),"meta"));
+    }
     if(p.revisao){
       const v=el("ul");
       p.revisao.alertas.forEach(a=>v.append(el("li",a.tipo+": "+CLASSE[a.classe]+". "+a.motivo)));

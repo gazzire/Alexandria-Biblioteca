@@ -96,11 +96,8 @@ Being in the catalog is not a recommendation: every item still goes through the 
 
 The robot translates new records on its own (`traduzir.py`, Argos Translate models). It is machine translation and may contain errors.
 
-## O Sábio
+## Três leitores
 
-Três leitores (`leitores.py`) varrem o projeto sem IA: **instalação**, **dados** e **ordens à IA**. O Sábio
-(`sabio.py`) recebe os trechos e responde **não instale**, **use com cuidado**, **sem sinal de perigo** ou
-**não sei**, com o motivo e o arquivo. Se parte do projeto ficou de fora, ele não pode dizer "sem sinal de perigo".
-É uma segunda opinião sobre os vermelhos: **não muda a cor**.
-
-**Desligado por enquanto:** a IA gratuita usada (GitHub Models) foi desativada.
+Nos alertas vermelhos, três leitores (`leitores.py`, gravados por `leitura.py`) varrem o projeto e mostram na página
+**o arquivo e a linha** para olhar: **instalação**, **dados e permissões** e **ordens para a IA**, além de quantos
+arquivos foram varridos. São padrões, sem IA: apontam onde conferir, não dão veredito e não mudam a cor.

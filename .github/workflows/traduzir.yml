@@ -18,6 +18,9 @@ jobs:
           ref: main
       - run: pip install ctranslate2 sentencepiece
       - run: python3 traduzir.py
+      - name: Três leitores nos alertas vermelhos
+        continue-on-error: true
+        run: python3 leitura.py
       - name: Gravar
         run: |
           python3 conferir.py --gravar
@@ -25,6 +28,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add fichas indice.csv pareceres
           git diff --cached --quiet && exit 0
-          git commit -m "Robo: traducao e leitura do Sabio"
+          git commit -m "Robo: traducao e leitura dos alertas"
           git pull --rebase origin main
           git push origin HEAD:main

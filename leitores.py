@@ -1,4 +1,4 @@
-"""Os três leitores do Sábio. São programas, sem IA: varrem o projeto e separam o que ele precisa ver.
+"""Os três leitores. São programas, sem IA: varrem o projeto e separam o que a pessoa precisa ver.
 
 Leitor 1: instalação. Leitor 2: dados e poder. Leitor 3: ordens à IA. Nada baixado é executado.
 """
