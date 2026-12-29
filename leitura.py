@@ -33,17 +33,20 @@ def principal():
     motor = porteiro.motor()
     regras = {r[0]: r[4] for r in motor.RULES}
     fim = time.monotonic() + MINUTOS * 60
-    baixado, pacote, feitos = None, None, 0  # várias fichas vêm do mesmo repositório
+    baixado, pacote, lido, feitos = None, None, {}, 0  # várias fichas vêm do mesmo repositório: lê uma vez só
     for ficha, historico in pendentes():
         if time.monotonic() > fim:
             break
         codigo, atual = campo(ficha, "CODEX"), historico[-1]
         endereco = "%s/tree/%s" % (campo(ficha, "Link").split("/tree/")[0].rstrip("/"), atual["commit"])
         try:
-            if endereco != baixado:
-                baixado, pacote = None, motor.fetch_github(endereco)
-                baixado = endereco
-            atual["leitura"] = resumo(pacote, regras, {r[2] for r in atual["riscos"] if r[0] == "alto"})
+            alertados = frozenset(r[2] for r in atual["riscos"] if r[0] == "alto")
+            if (endereco, alertados) not in lido:
+                if endereco != baixado:
+                    baixado, pacote = None, motor.fetch_github(endereco)
+                    baixado = endereco
+                lido[endereco, alertados] = resumo(pacote, regras, alertados)
+            atual["leitura"] = lido[endereco, alertados]
         except Exception as e:  # download ou zip com problema: tenta de novo na próxima
             print("%s: não li (%s)" % (codigo, type(e).__name__))
             continue
