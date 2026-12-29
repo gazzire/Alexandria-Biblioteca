@@ -1,17 +1,11 @@
 [
  {
   "commit": "0d4b8715164ab23aed749f29e12d3c7a2db82de9",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "crates/openfang-api/src/routes.rs",
-    2988,
-    "let url = format!(\"https://api.telegram.org/bot{token}/sendMessage\");"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "crates/openfang-kernel/src/config.rs",
@@ -30,11 +24,6 @@
     "alto",
     "Baixa da internet e executa na hora",
     "crates/openfang-skills/bundled/sysadmin/SKILL.md"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "crates/openfang-api/src/routes.rs"
    ],
    [
     "alto",
@@ -110,6 +99,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "crates/openfang-hands/bundled/clip/HAND.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "crates/openfang-api/src/routes.rs"
    ],
    [
     "medio",

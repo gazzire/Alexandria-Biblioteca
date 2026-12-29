@@ -1,24 +1,12 @@
 [
  {
   "commit": "263bf621682c51dadcf6efe9a5be1435ee6b9ae3",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "all_agents_tutorials/blog_writer_swarm.ipynb",
-    119,
-    "\"%pip install git+https://github.com/openai/swarm.git\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "all_agents_tutorials/blog_writer_swarm.ipynb"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +36,11 @@
     "medio",
     "Executa comando ou código no computador",
     "all_agents_tutorials/Gutenbergs_Sage.ipynb"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "all_agents_tutorials/blog_writer_swarm.ipynb"
    ],
    [
     "medio",

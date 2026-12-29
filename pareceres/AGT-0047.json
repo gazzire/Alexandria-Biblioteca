@@ -288,5 +288,149 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "49a420a716c397a45c27baf8bd809f1719a55912",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "search/healthcheck.sh",
+    200,
+    "if (exec 3<>\"/dev/tcp/localhost/${FERRETDB_HOST_PORT}\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "search/healthcheck.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/actions/mongodb-binary/prewarm.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/worktree-installs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/hooks/Audio/MediaSourceAppender.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/closed-runs.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "api/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/data-provider/src/channelLink.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/mongodb-binary/prewarm.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "e2e/golden/plugins/keeper/ai.librechat/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/api/src/agents/handlers.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "config/deployed-update.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "config/jest.swc.cjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5312,
+   12516
+  ],
+  "fora": {
+   "testes": [
+    5169,
+    [
+     "e2e/fixtures/deployment-skills/e2e-removed-file-skill/SKILL.md",
+     "e2e/fixtures/deployment-skills/e2e-deployment-skill/SKILL.md",
+     "packages/api/src/agents/toolDispatchName.spec.ts"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "vendor/code/package.json",
+     "vendor/code/generate.mjs",
+     "vendor/code/secrets-protocol.js"
+    ]
+   ],
+   "documentação": [
+    13,
+    [
+     "docs/sdk/agents.md",
+     "docs/conversation-metadata-api.md",
+     "docs/workspace-checkouts.md"
+    ]
+   ],
+   "traduções": [
+    79,
+    [
+     "client/src/locales/resolve.ts",
+     "packages/client/src/locales/i18n.ts",
+     "client/src/locales/i18n.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1870,
+    [
+     "packages/chat/src/components/messages/MessageRender.tsx",
+     "packages/chat/src/core/errors/attachments.ts",
+     ".github/scripts/merge-gate.mjs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    63,
+    [
+     "client/public/assets/c.svg",
+     "client/public/assets/google.svg",
+     "client/public/assets/favicon-16x16.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "scripts/readme/package-lock.json",
+     "bun.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

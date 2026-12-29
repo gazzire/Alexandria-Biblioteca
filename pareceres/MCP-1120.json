@@ -1,10 +1,10 @@
 [
  {
   "commit": "91bf421c3992a75773e7b2a5194978f76b57fa22",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -44,23 +44,13 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".agents/skills/managing-github-actions-secrets/SKILL.md"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "tools/infra-scripts/mcp/mcp-grafana-wrapper.sh"
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "products/signals/skills/signals-scout-skills-store/SKILL.md"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
-    ".agents/skills/triaging-warehouse-sync-tickets/SKILL.md"
+    "products/feature_flags/skills/cleaning-up-stale-feature-flags/SKILL.md"
    ],
    [
     "alto",
@@ -129,13 +119,13 @@
    ],
    [
     "medio",
-    "Envio de dado para fora (só citado: comentário)",
-    "ee/benchmarks/measure.sh"
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "products/workflows/skills/designing-email-templates/SKILL.md"
    ],
    [
     "medio",
-    "Envio de dado para fora (só citado: endereço de exemplo)",
-    "products/workflows/skills/designing-email-templates/SKILL.md"
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "ee/benchmarks/measure.sh"
    ],
    [
     "medio",
@@ -179,8 +169,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "products/signals/skills/signals-scout-skills-store/SKILL.md"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "posthog/clickhouse/migrations/0200_initial_logs_migration.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    ".agents/skills/triaging-warehouse-sync-tickets/SKILL.md"
    ],
    [
     "medio",

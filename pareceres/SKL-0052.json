@@ -135,5 +135,142 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7390abc9237e80bf1846d5975f00a532c5c5466c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "library/design/templates/ib-pitch-book/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/scripts/coinstall.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "library/design/skills/hatch-pet/scripts/test_generate_pet_images.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/openmotion-game/scripts/game_model_tools.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/motion-release-notes.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/src/telemetry.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/maintainability/report.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "library/design/skills/library-curator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/motion-scan.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "studio/src/hooks/useElementLifecycleOps.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/auth/pat.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "library/design/skills/ui-animation/scripts/extract_frames.py"
+   ]
+  ],
+  "cobertura": [
+   4075,
+   15684
+  ],
+  "fora": {
+   "testes": [
+    1310,
+    [
+     "studio/tests/e2e/fixtures/design-panel-qa/package.json",
+     "studio/tests/e2e/fixtures/composition-reliability/package.json",
+     "studio/src/hooks/usePreviewPersistence.test.ts"
+    ]
+   ],
+   "documentação": [
+    356,
+    [
+     "library/design/skills/doc/SKILL.md",
+     "docs/readme/diagrams/generate.py",
+     "docs/readme/media/aurora.mp4"
+    ]
+   ],
+   "traduções": [
+    72,
+    [
+     "studio/src/i18n/virtual.d.ts",
+     "studio/src/i18n/skill-library/index.ts",
+     "studio/src/i18n/sourceCatalog.ts"
+    ]
+   ],
+   "código de terceiros": [
+    143,
+    [
+     "library/skills/openmotion-design-remix/vendor/three-0.170.0/examples/jsm/shaders/CopyShader.js",
+     "library/skills/openmotion-design-remix/vendor/three-0.181.2/examples/jsm/shaders/CopyShader.js",
+     "library/skills/openmotion-design-remix/vendor/three-0.170.0/examples/jsm/postprocessing/ShaderPass.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6596,
+    [
+     "studio/src/motion/AudioNavMenu.tsx",
+     "library/templates/catalog/motion-10adc0e0-3f63-45c9-9389-2657360c8aa0/source/demos/data.js",
+     "library/templates/catalog/motion-a8969c13-c7db-4e76-aa48-cfcb0674cf99/source/demos/data.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3126,
+    [
+     "studio/preview-media/godot.webp",
+     "studio/preview-media/higgsfield-brandkit.webp",
+     "studio/preview-media/higgsfield-faceless-video.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "templates/game-kits/coop-3d/design/assets.csv",
+     "scripts/runtime-lock.json",
+     ".github/maintainability/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

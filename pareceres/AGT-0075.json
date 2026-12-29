@@ -1,24 +1,12 @@
 [
  {
   "commit": "11ddf34c5a5f20cc17e82e9277fc879d2c371fd3",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/hypit/references/environment/local-tools.md",
-    340,
-    "| Python packages | pip uses <U+0060>--index-url<U+0060> / <U+0060>PIP_INDEX_URL<U+0060>; uv uses <U+0060>--default-index<U+0060> / <U+0060>UV_DEFAULT_INDEX<U+0"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/hypit/references/environment/local-tools.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -58,6 +46,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "examples/interview/assets/aida.wav"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/hypit/references/environment/local-tools.md"
    ]
   ],
   "cobertura": [

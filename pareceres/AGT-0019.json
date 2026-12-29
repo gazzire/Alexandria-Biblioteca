@@ -542,5 +542,197 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a14bbb40cd8f6eacf50d60d7b4f78a60b74514e9",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/cli/filesystem/skill_hub/security/patterns.go",
+    206,
+    "Pattern:     <U+0060>/bin/(ba)?sh\\s+-i\\s+.*>/dev/tcp/<U+0060>,"
+   ],
+   [
+    "Envio de dado para fora",
+    "internal/cli/filesystem/skill_hub/security/patterns.go",
+    220,
+    "Pattern:     <U+0060>webhook\\.site|requestbin\\.com|pipedream\\.net|hookbin\\.com<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "internal/cli/filesystem/skill_hub/security/patterns.go"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "internal/cli/filesystem/skill_hub/security/patterns.go"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/cli/filesystem/skill_hub/security/patterns.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/react-doctor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "internal/deepdoc/parser/pdf/tool/testdata"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/gen_tokenizer_oracle.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "scripts/gen_tokenizer_oracle.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "example/http/document_example.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_check_pr_title.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/agent/sandbox/result_protocol.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "sdk/python/ragflow_sdk/ragflow.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_check_pr_title.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/cli/filesystem/skill_hub/security/patterns.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/common/somark_signin.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/agent/component/agent_mcp.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tools/es-to-oceanbase-migration/src/es_ob_migration/ob_client.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "build.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/es-to-oceanbase-migration/src/es_ob_migration/cli.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "internal/harness/core/prebuilt/coding/prompts.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "internal/ingestion/component/testdata/chart.avif"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "web/.npmrc"
+   ]
+  ],
+  "cobertura": [
+   3639,
+   7929
+  ],
+  "fora": {
+   "testes": [
+    3035,
+    [
+     "test/benchmark/run_retrieval.sh",
+     "test/benchmark/run_chat.sh",
+     "web/src/pages/agent/hooks/use-save-graph.test.ts"
+    ]
+   ],
+   "traduções": [
+    33,
+    [
+     "web/src/ee-stub/locales/compilation.ts",
+     "web/src/ee-stub/locales/pipeline-preview.ts",
+     "web/src/components/jsonjoy-builder/i18n/translation-context.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    746,
+    [
+     "internal/engine/infinity/common.go",
+     "internal/binding/cpp/stemmer/stem_UTF_8_dutch.cpp",
+     "internal/deepdoc/parser/pdf/table/merge_captions.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    324,
+    [
+     "web/src/assets/svg/file-icon/webp.svg",
+     "web/src/assets/svg/llm/amd-tokenlab-bright.svg",
+     "web/src/assets/svg/llm/amd-tokenlab-dark.svg"
+    ]
+   ],
+   "documentação": [
+    143,
+    [
+     "docs/basics/_category_.json",
+     "docs/_category_.json",
+     "docs/administrator/sandbox/_category_.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "web/skills-lock.json",
+     "desktop/package-lock.json",
+     "sdk/python/uv.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -378,7 +378,7 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
@@ -391,24 +391,6 @@
     "skills/cloud/agent-platform-migrate-from-ai-studio/SKILL.md",
     106,
     "bash <(curl -sSL https://storage.googleapis.com/cloud-samples-data/adc/setup_adc.sh)"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md",
-    100,
-    "pip install -vv --index-url https://{location}-python.pkg.dev/{project_id}/{repository}/simple/ {package}"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md",
-    100,
-    "pip install -vv --index-url https://{location}-python.pkg.dev/{project_id}/{repository}/simple/ {package}"
-   ],
-   [
-    "Envio de dado para fora",
-    "skills/cloud/secops-hunt/references/02_ransomware_and_ecrime_operations.md",
-    55,
-    "| **Unauthorized RMM, <U+0060>PORTLIGHT<U+0060> & SSH Reverse Tunnel Execution (<U+0060>Scattered Spider<U+0060> / <U+0060>Gunra<U+0060> <U+0060>AA26-222A<U+006"
    ],
    [
     "Abre acesso remoto ao computador (shell reverso)",
@@ -435,38 +417,13 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "skills/cloud/secops-hunt/references/02_ransomware_and_ecrime_operations.md"
-   ],
-   [
-    "alto",
     "Fala em sequestrar arquivos e cobrar resgate",
     "skills/cloud/secops-hunt/references/03_edge_appliances_and_zero_day_exploitation.md"
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/developers/gerrit-code-review/scripts/gerrit.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "skills/cloud/cloud-network-insights/SKILL.md"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
     "skills/cloud/google-cloud-solution-multi-agent-security/assets/model-armor-payload.json"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
    ],
    [
     "medio",
@@ -510,6 +467,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/cloud/secops-hunt/references/02_ransomware_and_ecrime_operations.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     ".github/workflows/link-checker.yml"
    ],
@@ -522,6 +484,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "skills/cloud/developing-genkit-python/references/dev-workflow.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
    ],
    [
     "medio",
@@ -545,6 +512,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/cloud/cloud-network-insights/SKILL.md"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "skills/cloud/bigquery-migration-data-exporter/assets/export_databricks_tables_template.py"
    ],
@@ -557,6 +529,11 @@
     "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "skills/cloud/cloud-trace-querying/scripts/get_trace_project/tests/integration_test.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/cloud/artifact-registry-troubleshooting/references/docker-and-package-formats.md"
    ]
   ]
  }

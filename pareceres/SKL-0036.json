@@ -1,10 +1,10 @@
 [
  {
   "commit": "40b19f35dbeb989f87fae219f700cbc7af635a61",
-  "data": "2026-12-23",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -17,12 +17,6 @@
     "agent-launcher/skills/stage-launch/scripts/launch_script_writer.py",
     52,
     "ENV_ID=\"$(curl -sS \"${{hdr[@]}}\" -X POST \"$BASE_URL/v1/environments\" -d @\"$P/01-environment.json\" | extract_id)\""
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py",
-    359,
-    "\"note\": \"Install gws first: npm install -g @googleworkspace/cli  OR  https://github.com/googleworkspace/cli/releases\"}  # noqa: SEC-AUDITOR (install hint shown "
    ],
    [
     "Monta e prepara código recebido para executar",
@@ -56,18 +50,8 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "engineering/coding-agent-rollout/skills/coding-agent-rollout/assets/managed-settings.example.json"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "engineering/skillopt-sleep/commands/skillopt-sleep.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py"
    ],
    [
     "alto",
@@ -168,6 +152,11 @@
     "medio",
     "Instala algo que continua rodando depois (só citado: comentário)",
     "engineering/skillopt-sleep/scripts/install-cron.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "engineering-team/google-workspace-cli/skills/google-workspace-cli/scripts/auth_setup_guide.py"
    ],
    [
     "medio",

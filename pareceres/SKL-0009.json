@@ -566,5 +566,142 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4e9bcf344738873b4ae4601aee8be5a47262ddfa",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/archify-tuning/scripts/collect.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/archify-tuning/scripts/replay.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/windows-path-fixtures.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "archify/bin/visual-check-browser.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "archify/modules/code-analysis/bin/serve.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/archify-tuning/scripts/collect.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "website/src/pages/index.astro"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "archify/bin/investigation/snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "integrations/github-action/lib/github.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "archify/explainer/sources.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "website/src/data/source-cases.mjs"
+   ]
+  ],
+  "cobertura": [
+   1237,
+   2424
+  ],
+  "fora": {
+   "testes": [
+    782,
+    [
+     "archify/modules/code-analysis/test/fixtures/py-basic/app/util/__init__.py",
+     "archify/modules/code-analysis/test/fixtures/py-tasks/app/__init__.py",
+     "archify/modules/code-analysis/test/fixtures/py-tasks/domain/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    36,
+    [
+     "archify/explainer/vendor/pele/diagrams/venn.js",
+     "archify/explainer/vendor/pele/chunks/RVARI57O.js",
+     "archify/explainer/vendor/pele/diagrams/radar.js"
+    ]
+   ],
+   "documentação": [
+    194,
+    [
+     "docs/specs/explainer/prototypes/build.mjs",
+     "docs/.nojekyll",
+     "docs/cases/explainer/narrative-refactor-demo.archify.md"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "archify/locales/manifest.json",
+     "archify/locales/README.md",
+     "archify/examples/locales/pt.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    126,
+    [
+     "archify/story/brand.svg",
+     "experiments/v3-mermaid-validation/output-A-stock/1.png",
+     "experiments/v3-mermaid-validation/screenshots/img-08-weo4.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "archify/modules/code-analysis/extract/rust/Cargo.lock",
+     "archify/package-lock.json",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    29,
+    [
+     "archify/assets/template.html",
+     "examples/drilldown-api-sequence.html",
+     "examples/drilldown-api-dataflow.html"
+    ]
+   ]
+  }
  }
 ]

@@ -1,10 +1,10 @@
 [
  {
   "commit": "cda82fc853026cda5cfac488ea6d931cf5c89859",
-  "data": "2026-12-23",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
@@ -13,22 +13,10 @@
     "| Not installed | <U+0060>curl -s https://get.nextflow.io \\| bash && mv nextflow ~/bin/<U+0060> |"
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "bio-research/skills/scvi-tools/references/environment_setup.md",
-    18,
-    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "bio-research/skills/scvi-tools/references/environment_setup.md",
-    18,
-    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
-   ],
-   [
     "Envio de dado para fora",
-    "partner-built/zoom-plugin/skills/general/use-cases/testing-development.md",
-    93,
-    "### Option 1: ngrok (Recommended)"
+    "partner-built/zoom-plugin/skills/team-chat/SKILL.md",
+    358,
+    "### ngrok for Local Development"
    ]
   ],
   "riscos": [
@@ -40,22 +28,12 @@
    [
     "alto",
     "Envio de dado para fora",
-    "partner-built/zoom-plugin/skills/general/use-cases/testing-development.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "bio-research/skills/scvi-tools/references/environment_setup.md"
+    "partner-built/zoom-plugin/skills/team-chat/SKILL.md"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
     "small-business/shared/untrusted-content.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "bio-research/skills/scvi-tools/references/environment_setup.md"
    ],
    [
     "medio",
@@ -89,6 +67,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "partner-built/zoom-plugin/skills/general/use-cases/testing-development.md"
+   ],
+   [
+    "medio",
     "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
     "partner-built/zoom-plugin/skills/rest-api/examples/webhook-server.md"
    ],
@@ -101,6 +84,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "bio-research/skills/nextflow-development/references/installation.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "bio-research/skills/scvi-tools/references/environment_setup.md"
    ],
    [
     "medio",
@@ -121,6 +109,11 @@
     "medio",
     "Pede poder de administrador",
     "bio-research/skills/nextflow-development/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "bio-research/skills/scvi-tools/references/environment_setup.md"
    ]
   ]
  }

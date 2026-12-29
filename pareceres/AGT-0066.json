@@ -85,5 +85,80 @@
     "assets/launch/01_steel_flange.glb"
    ]
   ]
+ },
+ {
+  "commit": "36d0cfe89252ebdfd3bd8918f3783af2e897d275",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/colab_autoresearch_w4.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/eval_baseline.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "notebooks/sculta_autoresearch_colab.ipynb"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "bench/csg_fuzz.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/npm_smoke.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/goal-planner/product_plan.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/autoresearch_runner.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/launch/01_steel_flange.glb"
+   ]
+  ]
  }
 ]

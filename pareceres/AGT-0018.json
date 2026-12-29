@@ -794,5 +794,143 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0913ce9d50006079b07ed9d3d80694b6310920b7",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx",
+    66,
+    "if (example === 'asr') return curl + \" -F 'file=@sample.wav;type=audio/wav' --form-string \" + shellSingle('model=' + model)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/standalone/frontend/agent-access-drawer.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/local-hub/agents/detect.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/aggregate.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/ui-preview.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "client.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "contracts/ofm-native/community-source.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/standalone/web/agent-access-drawer--4vfe9Fx.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "client/verify-determinism.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   1003,
+   2239
+  ],
+  "fora": {
+   "testes": [
+    527,
+    [
+     "server/leaderboard/test/package.json",
+     "scripts/fixtures/updater-file-lock.ps1",
+     "packages/market-service/tests/service.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    195,
+    [
+     "vendor/channel-pack/package.json",
+     "vendor/channel-pack/src/qoder-errors.ts",
+     "vendor/channel-pack/src/credit-expiry-window.ts"
+    ]
+   ],
+   "documentação": [
+    371,
+    [
+     "docs/verification/standalone-ui-phase1/long-list.json",
+     "docs/verification/standalone-ui-phase1/performance-before.json",
+     "docs/plans/toolshape-benchmark.jsonl"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "packages/desktop/src-tauri/icons/Square30x30Logo.png",
+     "packages/desktop/src-tauri/icons/32x32.png",
+     "packages/desktop/src-tauri/icons/Square44x44Logo.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    120,
+    [
+     "client/BUILD_VERIFICATION.md",
+     ".github/workflows/release-sign.yml",
+     "packages/local-hub/bench/result.schema.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "server/leaderboard/package-lock.json",
+     "packages/desktop/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

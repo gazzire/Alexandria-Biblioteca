@@ -1309,7 +1309,7 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -1319,16 +1319,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "packages/coding-agent/src/core/mcp-config-schema.ts"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "packages/coding-agent/src/extensions/mcp/cli.ts"
-   ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
@@ -1406,8 +1396,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/coding-agent/src/core/mcp-config-schema.ts"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "apps/roam/plugins/sign-in/contract.server.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/coding-agent/src/extensions/mcp/cli.ts"
    ],
    [
     "medio",

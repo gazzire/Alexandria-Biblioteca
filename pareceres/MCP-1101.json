@@ -1,61 +1,12 @@
 [
  {
   "commit": "e3d6e2184d7d741772b512abaf0c0208d1af445c",
-  "data": "2026-12-25",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile.browser",
-    143,
-    "pip install --no-cache-dir \"cloakbrowser @ git+${CLOAKBROWSER_REPO}@${CLOAKBROWSER_COMMIT}\" \\"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/dtk/api/routes/setup.py",
-    247,
-    "return await seed_from_env(dict(os.environ))"
-   ],
-   [
-    "Envio de dado para fora",
-    "src/dtk/ops/channels.py",
-    53,
-    "TELEGRAM_API: Final[str] = \"https://api.telegram.org/bot{token}/sendMessage\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/dtk/api/routes/setup.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "src/dtk/ops/channels.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/dtk/api/routes/setup.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile.browser"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/dtk/core/config.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "documents/en/01-quickstart.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -98,6 +49,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/dtk/api/routes/setup.py"
+   ],
+   [
+    "medio",
     "Código embaralhado",
     "src/dtk/ops/backup.py"
    ],
@@ -110,6 +66,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "tests/unit/test_session_checks.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/dtk/ops/channels.py"
    ],
    [
     "medio",
@@ -128,8 +89,23 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/Dockerfile.browser"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "src/dtk/db/models.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "web/src/components/BatchParse.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/dtk/core/config.py"
    ],
    [
     "medio",
@@ -145,6 +121,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "src/dtk/ops/diagnose.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "documents/en/01-quickstart.md"
    ],
    [
     "medio",

@@ -1,35 +1,19 @@
 [
  {
   "commit": "5d9e1294f59d58e8f037072fff5501885380101c",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "surfsense_local/backend/modules/agent/tool_endpoint/script_check.py",
     87,
     "compile(script, \"script.py\", \"exec\", dont_inherit=True)"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py",
-    56,
-    "return cls(Path.home(), dict(os.environ), sys.platform)"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py"
-   ],
    [
     "alto",
     "Monta e prepara código recebido para executar",
@@ -89,6 +73,11 @@
     "medio",
     "Chave ou senha escrita dentro do arquivo (poder sensível)",
     "backend/plugins/proprietary/youtube/innertube.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "surfsense_local/backend/modules/llm/catalog/local/engines/llamacpp/elsewhere/looking.py"
    ],
    [
     "medio",

@@ -1,34 +1,12 @@
 [
  {
   "commit": "d384e89be45cda3353221d11b877b9b2c869d7b6",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    ".claude-plugin/marketplace.json",
-    2886,
-    "\"description\": \"DM your Claude Code agent from your phone and get answers back. C3Poh connects Claude Code to Telegram using long-polling, so there are no webho"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    ".claude-plugin/marketplace.json"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".claude-plugin/marketplace.json"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "tres-finance-plugin/skills/tres-explorer-tx-to-ledger/SKILL.md"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -48,6 +26,11 @@
     "medio",
     "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
     ".github/actions/validate-plugins/scripts/11-validate-invariants.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    ".claude-plugin/marketplace.json"
    ],
    [
     "medio",
@@ -78,6 +61,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "tres-finance-plugin/skills/tres-explorer-tx-to-ledger/SKILL.md"
    ],
    [
     "medio",

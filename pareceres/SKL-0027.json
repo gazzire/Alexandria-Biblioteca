@@ -315,25 +315,13 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
     "agents/droid.agent.md",
     21,
     "curl -fsSL https://app.factory.ai/cli | sh"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "agents/python-win-arm64-gha-wheel-builder.agent.md",
-    220,
-    "Pass it to <U+0060>pip<U+0060> via <U+0060>--index-url<U+0060> (or <U+0060>--extra-index-url<U+0060>), for example"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "agents/python-win-arm64-gha-wheel-builder.agent.md",
-    221,
-    "<U+0060>pip install torch --index-url https://download.pytorch.org/whl/cpu<U+0060>. Use a"
    ],
    [
     "Lê segredo ou arquivo pessoal",
@@ -384,23 +372,8 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "agents/kubestellar-console.agent.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "agents/python-win-arm64-gha-wheel-builder.agent.md"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "cookbook/copilot-sdk/python/recipe/error_recovery_hooks.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "agents/cloud-saas-outage-triage.agent.md"
    ],
    [
     "alto",
@@ -410,17 +383,12 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "agents/trojan-skill-hunter.agent.md"
+    "hooks/governance-audit/audit-prompt.sh"
    ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
     "hooks/session-auto-commit/auto-commit.sh"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "agents/python-win-arm64-gha-wheel-builder.agent.md"
    ],
    [
     "medio",
@@ -504,6 +472,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "agents/dotnet-maui.agent.md"
    ],
@@ -519,6 +492,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "agents/cloud-saas-outage-triage.agent.md"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "agents/se-security-reviewer.agent.md"
    ],
@@ -526,6 +504,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "skills/cypress-flake-fixer/scripts/scan-cypress.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "agents/trojan-skill-hunter.agent.md"
    ],
    [
     "medio",
@@ -566,6 +549,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "extensions/arcade-canvas/assets/ninja-runner/sounds/SoundClick.m4a"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "agents/python-win-arm64-gha-wheel-builder.agent.md"
    ]
   ],
   "cobertura": [

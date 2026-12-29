@@ -214,10 +214,10 @@
  },
  {
   "commit": "e9ae26d8afef9899c8e7cf6b3d50b1755d337cf3",
-  "data": "2026-12-23",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
@@ -230,12 +230,6 @@
     "plugins/openai-developers/skills/build-chatgpt-app/SKILL.md",
     250,
     "- Expose the local server with a public HTTPS tunnel (for example <U+0060>ngrok http <port><U+0060>)"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md",
-    74,
-    "pip install git+https://github.com/twilio/twilio-agent-connect-python.git"
    ]
   ],
   "riscos": [
@@ -248,21 +242,6 @@
     "alto",
     "Envio de dado para fora",
     "plugins/openai-developers/skills/build-chatgpt-app/SKILL.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "plugins/data-analytics/src/analytics-app/scripts/package_utils.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "plugins/openai-developers/skills/openai-platform-api-key/SKILL.md"
    ],
    [
     "alto",
@@ -326,6 +305,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/twilio-developer-kit/skills/twilio-agent-connect/SKILL.md"
+   ],
+   [
+    "medio",
     "Instalação puxa pacote de fonte fora do padrão",
     "plugins/creative-production/requirements-dev.txt"
    ],
@@ -346,8 +330,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "plugins/openai-developers/skills/openai-platform-api-key/SKILL.md"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "plugins/codex-security/scripts/workbench_finding_workflows.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "plugins/higgsfield/skills/subtitles/SKILL.md"
    ],
    [
     "medio",

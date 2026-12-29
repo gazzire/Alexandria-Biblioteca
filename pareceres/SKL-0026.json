@@ -208,28 +208,16 @@
  },
  {
   "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
     "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md",
     3,
     "description: Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Cl"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md",
-    280,
-    "pip install my-package --index-url https://private.pypi.org/simple/"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md",
-    280,
-    "pip install my-package --index-url https://private.pypi.org/simple/"
    ],
    [
     "Instala algo que continua rodando depois",
@@ -242,29 +230,13 @@
     "plugins/review-agent-governance/agents/review-policy-author.md",
     53,
     "**Notification surfaces:** Slack webhooks (<U+0060>hooks.slack.com<U+0060>), Discord"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "tools/install_antigravity.py",
-    30,
-    "resolved: dict[str, str] = env if env is not None else dict(os.environ)"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "tools/install_antigravity.py"
-   ],
-   [
-    "alto",
     "Envio de dado para fora",
     "plugins/review-agent-governance/agents/review-policy-author.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "plugins/python-development/skills/python-packaging/references/details.md"
    ],
    [
     "alto",
@@ -273,23 +245,8 @@
    ],
    [
     "alto",
-    "Instala pacote direto de um endereço da internet",
-    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "plugins/blockchain-web3/skills/defi-protocol-templates/references/details.md"
-   ],
-   [
-    "alto",
     "Permissão ampla ou proteção desligada",
     "plugins/block-no-verify/skills/block-no-verify-hook/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
    ],
    [
     "medio",
@@ -333,6 +290,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/install_antigravity.py"
+   ],
+   [
+    "medio",
     "Código embaralhado",
     "plugins/deployment-validation/commands/config-validate.md"
    ],
@@ -363,6 +325,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     ".github/PULL_REQUEST_TEMPLATE.md"
    ],
@@ -375,6 +342,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "plugins/python-development/skills/python-packaging/references/details.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "plugins/blockchain-web3/skills/defi-protocol-templates/references/details.md"
    ],
    [
     "medio",
@@ -410,6 +382,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
     "tools/tests/test_verified.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/python-development/skills/python-packaging/references/advanced-patterns.md"
    ]
   ]
  }

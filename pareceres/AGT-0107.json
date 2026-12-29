@@ -222,5 +222,207 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "633df391ad6015760f168994d61931a11f756a3d",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "apps/desktop/electron/computer-scripting/openwork_blender.py",
+    47,
+    "exec(compile(code, \"<openwork>\", \"exec\"), scope)"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "worlds/lib/cua/services.sh",
+    33,
+    "ready bash -c 'exec 3<>/dev/tcp/127.0.0.1/5900'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "worlds/lib/cua/services.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "apps/desktop/electron/computer-scripting/openwork_blender.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".opencode/skills/fake-model-faults/scripts/fault-providers.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/ee-update-feed.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/desktop/electron/testdata/chain-repair/generate.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "evals/worlds/config-blobs-cloud-to-self-hosted.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/cli/src/commands/members.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "evals/worlds/provider-share-invite.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "ee/apps/headless-runner/cloud-chats/managed-integration.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".devcontainer/start-daytona-server.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/helm-handoff/test_handoff.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".opencode/skills/drive-desktop-cdp/scripts/cdp.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/contributor-pr.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "ee/apps/den-api/src/sandbox-tool-catalog.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".devcontainer/novnc/clipboard-owner.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/world-freestyle/src/build-recipes.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "ee/apps/landing/app/start.md/route.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "worlds/lib/workshop-snapshot.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "ee/apps/den-api/src/remote-sessions/cloud-context.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/novnc/install-paste.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".opencode/agents/changelog.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".devcontainer/start-daytona-electron.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "worlds/lib/preview-live-model.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5400,
+   11809
+  ],
+  "fora": {
+   "testes": [
+    2319,
+    [
+     "packaging/helm/openwork-ee/tests/upgrade-and-migration.sh",
+     "packaging/helm/openwork-ee/tests/dashboards-enabled.sh",
+     "packaging/helm/openwork-ee/tests/openwork-web-enabled.sh"
+    ]
+   ],
+   "documentação": [
+    1439,
+    [
+     "ee/apps/landing/app/docs/roadmap/page.tsx",
+     "ee/apps/landing/app/docs/start-here/migrate-from-claude-cowork/page.tsx",
+     "packages/docs/snippets/openwork-connect-installer.jsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    26,
+    [
+     "apps/server/src/managed-opencode-lock.ts",
+     "evals/worlds/packaged-sandbox-lock.ts",
+     "specs/formal/automations/run.jsonl"
+    ]
+   ],
+   "traduções": [
+    12,
+    [
+     "apps/app/src/i18n/index.ts",
+     "apps/app/src/i18n/locales/zh.ts",
+     "apps/app/src/i18n/locales/pt-BR.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2520,
+    [
+     "ee/apps/den-web/components/admin/runner-fleet/runner-fleet-model.ts",
+     "ee/apps/den-web/components/admin/features/feature-rollouts-page.tsx",
+     "ee/apps/den-api/src/routes/admin/sandbox-organizations.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    93,
+    [
+     "apps/app/public/ext-microsoft-365.svg",
+     "ee/apps/den-web/public/integrations/okta.svg",
+     "apps/app/public/ext-linear.svg"
+    ]
+   ]
+  }
  }
 ]

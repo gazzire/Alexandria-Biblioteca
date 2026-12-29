@@ -182,5 +182,189 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "514d192bbfa519726a69214016abbd80fce349e9",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deeptutor/services/search/source_filter.py",
+    543,
+    "value = str(os.environ.get(name) or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deeptutor/services/search/source_filter.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deeptutor/services/search/source_filter.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deeptutor/agents/video_lesson/layout_check.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "deeptutor/services/skill/spec.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "deeptutor/runtime/agentic/labels.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/bundles.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/issue-labeler.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/platforms/linux-x64/package.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "eduhub/skills/NoxsMedia/explain-it-back/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "eduhub/skills/registry.official.deeptutor/clawhub-study/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "deeptutor/services/calendar/layers.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "deeptutor/agents/loop/prompt_blocks.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "deeptutor/runtime/update_worker.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "deeptutor/services/llm/openai_http_client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "deeptutor/services/subagent/config.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packaging/deeptutor-cli/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2875,
+   6722
+  ],
+  "fora": {
+   "testes": [
+    2048,
+    [
+     "tests/agents/__init__.py",
+     "tests/agents/test_base_agent_binding.py",
+     "tests/agents/test_failure_notices_name_the_cause.py"
+    ]
+   ],
+   "documentação": [
+    390,
+    [
+     "docs/pages/zh-cn/docs/customize/agents.md",
+     "docs/pages/en/docs/customize/agents.md",
+     "docs/scripts/generate_reference.py"
+    ]
+   ],
+   "traduções": [
+    34,
+    [
+     "web/i18n/index.ts",
+     "web/i18n/I18nClientBridge.tsx",
+     "deeptutor/i18n/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    20,
+    [
+     "web/vendor/thinking-orbs/engine/types.ts",
+     "web/vendor/thinking-orbs/engine/registry.ts",
+     "web/vendor/thinking-orbs/engine/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    993,
+    [
+     "deeptutor/reading/catalog_store.py",
+     "deeptutor/services/workspace/data_migration.py",
+     "deeptutor/api/routers/sessions.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    357,
+    [
+     "assets/figs/badges/divider.svg",
+     "web/public/provider-icons/standardcompute.svg",
+     "web/public/provider-icons/novita-official.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "eduhub/skills/registry.official.deeptutor/kdense-scientific-writing/assets/claim_evidence_template.csv",
+     "packages/chat-engine/package-lock.json",
+     "deeptutor/agents/video_lesson/remotion/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

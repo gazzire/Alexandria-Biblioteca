@@ -844,7 +844,7 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -863,12 +863,6 @@
     "manuals/agent-substrate-101/capture/lab/X-remote-store-pg/_scripts/x0b-wait.sh",
     21,
     "echo \"tcp to 10.0.2.2:19000 from guest: $(timeout 5 bash -c '</dev/tcp/10.0.2.2/19000' 2>&1 && echo open || echo closed-or-refused)\" | tee -a 01-health-after-wa"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "phases/00-setup-and-tooling/07-docker-for-ai/code/Dockerfile",
-    32,
-    "--index-url https://download.pytorch.org/whl/cu124"
    ],
    [
     "Monta e prepara código recebido para executar",
@@ -890,33 +884,18 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "phases/15-autonomous-systems/10-claude-code-permission-modes/code/main.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "certifications/claude/lessons/30-developer-application-capstone/code/main.py"
-   ],
-   [
-    "alto",
     "Monta e prepara código recebido para executar",
     "phases/19-capstone-projects/72-code-exec-metric/code/main.py"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "manuals/agent-substrate-101/figures/src/fig-6-5.js"
+    "phases/11-llm-engineering/12-guardrails/code/main.ts"
    ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
     "interviews/questions/agents/pick-the-permission-mode.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "phases/00-setup-and-tooling/07-docker-for-ai/code/Dockerfile"
    ],
    [
     "medio",
@@ -936,6 +915,11 @@
    [
     "medio",
     "Baixa da internet e executa na hora (poder sensível)",
+    "manuals/agent-substrate-101/capture/lab/K-kagent/scripts/k01-provision.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
     "certifications/mcpa/lessons/22-trust-boundaries/code/main.py"
    ],
    [
@@ -985,6 +969,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "site/landscape-rules.js"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "manuals/agent-substrate-101/capture/demos/idle-suspender/suspender.py"
    ],
@@ -1011,7 +1000,7 @@
    [
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
-    "certifications/claude/lessons/13-application-security-and-secrets/code/main.py"
+    "manuals/agent-substrate-101/capture/lab/W-ax-kagent-2/_scripts/w01-ready.sh"
    ],
    [
     "medio",
@@ -1020,8 +1009,18 @@
    ],
    [
     "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "certifications/claude/lessons/13-application-security-and-secrets/code/main.py"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "site/agent-skills/ai-engineering-from-scratch/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "certifications/claude/lessons/30-developer-application-capstone/code/main.py"
    ],
    [
     "medio",
@@ -1030,13 +1029,28 @@
    ],
    [
     "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "projects/skill-scanner/solution/stage2.rs"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
-    "certifications/aws/lessons/141-securing-ai-service-integrations/code/main.py"
+    "phases/11-llm-engineering/10-evaluation/code/eval_framework.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "manuals/agent-substrate-101/figures/src/fig-6-5.js"
    ],
    [
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
     "phases/11-llm-engineering/12-guardrails/code/guardrails.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "certifications/aws/lessons/141-securing-ai-service-integrations/code/main.py"
    ],
    [
     "medio",
@@ -1062,6 +1076,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "manuals/langchain-101/capture/lab/T18-evaluate-leak-x86/._t18_summarize.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "phases/00-setup-and-tooling/07-docker-for-ai/code/Dockerfile"
    ]
   ],
   "cobertura": [

@@ -1,29 +1,12 @@
 [
  {
   "commit": "de23e66316caa9edbc571427c9d9e617a8abf458",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "chromadb/utils/embedding_functions/open_clip_embedding_function.py",
-    45,
-    "\"The open_clip python package is not installed. Please install it with <U+0060>pip install open-clip-torch<U+0060>. https://github.com/mlfoundations/open_clip\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "deployments/azure/main.tf"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "chromadb/utils/embedding_functions/open_clip_embedding_function.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -78,6 +61,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "bin/generate_cloudformation.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "chromadb/utils/embedding_functions/open_clip_embedding_function.py"
    ],
    [
     "medio",

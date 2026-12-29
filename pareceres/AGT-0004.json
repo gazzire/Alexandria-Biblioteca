@@ -258,7 +258,7 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -270,13 +270,8 @@
   "riscos": [
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "apps/dot-net-sdk/Firecrawl/FirecrawlHttpClient.cs"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
-    "apps/local/src/serve.rs"
+    "apps/test-site/src/pages/prompt-injection.astro"
    ],
    [
     "alto",
@@ -355,8 +350,23 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/dot-net-sdk/Firecrawl/FirecrawlHttpClient.cs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/ruby-sdk/lib/firecrawl/http_client.rb"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "apps/api/src/__tests__/snips/v2/safe-mode.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "apps/local/src/serve.rs"
    ],
    [
     "medio",

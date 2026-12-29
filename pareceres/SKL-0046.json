@@ -1,24 +1,12 @@
 [
  {
   "commit": "0afc45c29c360ba7bc8260f1bb0bf34e9155f4fa",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    ".npmrc",
-    1,
-    "@titanwings:registry=https://npm.pkg.github.com"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    ".npmrc"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -68,6 +56,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
     "tests/e2e/owner_discovery/turn.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".npmrc"
    ]
   ]
  }

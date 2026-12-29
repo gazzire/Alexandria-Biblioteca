@@ -1,24 +1,12 @@
 [
  {
   "commit": "827110332c21cbe000ab13f6d292d5adb1f1f8db",
-  "data": "2026-12-23",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "Discord/Discord AI-powered bot.json",
-    144,
-    "\"webhookUri\": \"https://discord.com/api/webhooks/<YOUR WEBHOOK HERE>\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "Discord/Discord AI-powered bot.json"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -48,6 +36,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "Airtable/vAssistant for Hubspot Chat using OpenAi and Airtable.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "Discord/Discord AI-powered bot.json"
    ],
    [
     "medio",

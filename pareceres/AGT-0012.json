@@ -349,22 +349,16 @@
  },
  {
   "commit": "fb2d8d0d31b2ad1203c291c9f304a53e833d360f",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "browser_use/repl/worker.py",
     1207,
     "tree = compile(code, f'<cell {n}>', 'exec', flags=ast.PyCF_ONLY_AST | flags)"
-   ],
-   [
-    "Envio de dado para fora",
-    "browser_use/telemetry/stats.py",
-    53,
-    "'ngrok-free.app',"
    ],
    [
     "Baixa da internet e executa na hora",
@@ -378,21 +372,6 @@
     "alto",
     "Baixa da internet e executa na hora",
     "skills/qa/SKILL.md"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "browser_use/telemetry/stats.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/x402/SKILL.md"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "browser_use/agent/prompt.py"
    ],
    [
     "alto",
@@ -466,6 +445,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "browser_use/telemetry/stats.py"
+   ],
+   [
+    "medio",
     "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
     "tests/ci/test_telemetry.py"
    ],
@@ -491,8 +475,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "browser_use/agent/prompt.py"
+   ],
+   [
+    "medio",
     "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
     "tests/ci/test_browser_use_skill_install_docs.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "browser_use/repl/worker.py"
    ],
    [
     "medio",

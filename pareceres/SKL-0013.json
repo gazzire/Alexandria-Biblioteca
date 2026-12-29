@@ -159,7 +159,7 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Instala pacote direto de um endereço da internet",
@@ -178,12 +178,6 @@
     "skills/last30days/scripts/lib/chrome_cookies.py",
     266,
     "Calls <U+0060>/usr/bin/security find-generic-password<U+0060> which may trigger a system dialog"
-   ],
-   [
-    "Envio de dado para fora",
-    "skills/last30days/scripts/watchlist.py",
-    123,
-    "if (parsed.hostname or \"\").rstrip(\".\").lower() == \"hooks.slack.com\":"
    ]
   ],
   "riscos": [
@@ -194,16 +188,6 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "skills/last30days/scripts/watchlist.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/last30days/scripts/lib/youtube_yt.py"
-   ],
-   [
-    "alto",
     "Instala pacote direto de um endereço da internet",
     "skills/last30days/references/setup-wizard.md"
    ],
@@ -211,11 +195,6 @@
     "alto",
     "Lê segredo ou arquivo pessoal",
     "skills/last30days/scripts/lib/chrome_cookies.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "skills/last30days/scripts/lib/render.py"
    ],
    [
     "medio",
@@ -254,6 +233,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/last30days/scripts/watchlist.py"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "AGENTS.md"
    ],
@@ -276,6 +260,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "skills/last30days/scripts/lib/cookie_extract.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/last30days/scripts/lib/render.py"
    ],
    [
     "medio",

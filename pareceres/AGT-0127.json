@@ -121,5 +121,115 @@
     "examples/serve-agent/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "704dd6e5491bf404e2e9962dd37b29d2fe10d48f",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "core/wren/src/wren/agent_project.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/wren-core-py/justfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/core/get_started/installation.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "core/wren/src/wren/context_cli.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "skills/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "core/wren/src/wren/declared_defaults.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "core/wren/tests/unit/test_genbi_verify.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "core/wren/src/wren/policy.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/wren-core-py/tests/test_modeling_core.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/wren/src/wren/cloud.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/wren-core-base/src/mdl/cls.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/wren/src/wren/genbi/providers/vercel.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "core/wren-core-py/scripts/publish.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "core/wren/src/wren/connector/athena.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/wren-ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/wren/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/wren-core-wasm/examples/data/orders.parquet"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/serve-agent/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "core/wren-core-py/scripts/publish.sh"
+   ]
+  ]
  }
 ]

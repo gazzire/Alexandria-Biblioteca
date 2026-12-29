@@ -200,10 +200,10 @@
  },
  {
   "commit": "65067659da4db7a7f354379b7aa118b3cf2b749a",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
@@ -216,35 +216,13 @@
     ".npmrc",
     1,
     "@google:registry=https://wombat-dressing-room.appspot.com"
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "packages/test-utils/src/test-rig.ts",
-    1657,
-    "const ptyProcess = pty.spawn(executable, commandArgs, ptyOptions);"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "scripts/lint.js",
-    108,
-    "<U+0060>\"${pythonVenvPythonPath}\" -m pip install \"yamllint==${YAMLLINT_VERSION}\" --index-url https://pypi.org/simple<U+0060>"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "packages/test-utils/src/test-rig.ts"
-   ],
-   [
-    "alto",
     "Baixa da internet e executa na hora",
     ".gemini/skills/agent-tui/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "scripts/lint.js"
    ],
    [
     "alto",
@@ -255,6 +233,11 @@
     "alto",
     "Troca a fonte de onde os pacotes são baixados",
     ".npmrc"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "packages/test-utils/src/test-rig.ts"
    ],
    [
     "medio",
@@ -333,6 +316,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/lint.js"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "packages/core/src/prompts/snippets.legacy.ts"
    ],
@@ -355,6 +343,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "packages/a2a-server/src/http/auth.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "tools/caretaker-agent/cloudrun/triage-worker/.gemini/triage_orchestrator.md"
    ],
    [
     "medio",
@@ -385,6 +378,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/lint.js"
    ],
    [
     "medio",

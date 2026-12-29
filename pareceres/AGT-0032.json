@@ -241,17 +241,11 @@
  },
  {
   "commit": "b805324127e6ba43fda2d1d39b4c8633d6ffe3dd",
-  "data": "2026-12-27",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py",
-    162,
-    "return [PYTHON, \"-I\", \"-\"], script, dict(os.environ)"
-   ],
    [
     "Baixa da internet e executa na hora",
     "Anthropic/claude-code/skills/claude-api/SKILL.md",
@@ -269,12 +263,6 @@
     "Anthropic/claude-code/skills/update-config/SKILL.md",
     95,
     "\"deny\": [\"Bash(rm -rf *)\"],"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Anthropic/claude-science/skills/sci-bio-single-cell/services/scvi_tools.py",
-    45,
-    "SCVI_CPU_INDEX = PYTORCH.address(\"/whl/cpu\")  # what pip is given as --index-url; pip's own requests carry pip's name"
    ]
   ],
   "riscos": [
@@ -290,21 +278,6 @@
    ],
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "Anthropic/claude-code/skills/claude-api/shared/preserved-thinking-migration/drop_block_probe.py"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
     "Anthropic/claude-code/skills/import-memory/SKILL.md"
    ],
@@ -312,11 +285,6 @@
     "alto",
     "Permissão ampla ou proteção desligada",
     "Anthropic/claude-code/skills/doctor/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Anthropic/claude-science/skills/sci-bio-single-cell/services/scvi_tools.py"
    ],
    [
     "medio",
@@ -347,6 +315,11 @@
     "medio",
     "Comando envia dado pela rede",
     "Google/antigravity/skills/conversations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "Anthropic/claude-code/skills/artifact-emulator/scripts/auto_look.py"
    ],
    [
     "medio",
@@ -405,6 +378,21 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "Meta/muse-agent/skills/skill-creator/references/mcp-cli.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "Anthropic/claude-code/skills/claude-api/shared/preserved-thinking-migration/drop_block_probe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "Qwen/qwen3.8-max.md"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
     "Meta/muse-agent/skills/voice-selector/README.md"
    ],
@@ -432,6 +420,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: comentário)",
     "Anthropic/claude-code/skills/plugin-authoring/types/claude-code.d.ts"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Anthropic/claude-science/skills/sci-bio-single-cell/services/scvi_tools.py"
    ]
   ],
   "cobertura": [

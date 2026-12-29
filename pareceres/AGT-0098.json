@@ -114,17 +114,12 @@
  },
  {
   "commit": "5ef2e6f9e0c6c75802906b54dc4941282f53a3ef",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "packages/cli/src/lib/secrets/api.ts"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -174,6 +169,11 @@
     "medio",
     "Executa comando ou código no computador",
     ".github/actions/setup-chrome-verified/action.yml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/cli/src/lib/secrets/api.ts"
    ],
    [
     "medio",

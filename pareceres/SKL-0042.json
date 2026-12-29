@@ -1,40 +1,12 @@
 [
  {
   "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts",
-    109,
-    "const tgResp = await fetch(<U+0060>https://api.telegram.org/bot${botToken}/sendPhoto<U+0060>, {"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/baoyu-wechat-summary/references/setup.md",
-    9,
-    "1. **wx-cli installed** — run <U+0060>wx --version<U+0060>. If missing, tell the user to install it themselves (<U+0060>npm install -g @jackwener/wx-cli<U+0060>"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/baoyu-post-to-wechat/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/baoyu-wechat-summary/references/setup.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -72,6 +44,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "packages/baoyu-chrome-cdp/dist/index.cjs"
    ],
@@ -79,6 +56,11 @@
     "medio",
     "Há conteúdo que não foi examinado (ver lista)",
     "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/baoyu-wechat-summary/references/setup.md"
    ],
    [
     "medio",

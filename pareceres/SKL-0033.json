@@ -1,17 +1,12 @@
 [
  {
   "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
-  "data": "2026-12-23",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "crates/google-workspace-cli/src/auth.rs"
-   ],
    [
     "medio",
     "Chave ou senha escrita dentro do arquivo (poder sensível)",
@@ -36,6 +31,11 @@
     "medio",
     "Fala em extrair dado escondido (confira o contexto)",
     "crates/google-workspace-cli/src/helpers/gmail/mod.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "crates/google-workspace-cli/src/auth.rs"
    ],
    [
     "medio",

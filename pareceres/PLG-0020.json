@@ -1,22 +1,16 @@
 [
  {
   "commit": "cb4843d918fcbcbea20d7bfdb38b32cd3a3e2306",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "skills/gcp-spark-troubleshooting/scripts/spark_stage_diagnostics.py",
     316,
     "self._code = compile(tree, \"<rule>\", \"eval\")"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/managed-mlflow-notebook/scripts/inspect_folder.py",
-    161,
-    "\"--index-url\","
    ]
   ],
   "riscos": [
@@ -24,11 +18,6 @@
     "alto",
     "Monta e prepara código recebido para executar",
     "skills/gcp-spark-troubleshooting/scripts/spark_stage_diagnostics.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/managed-mlflow-notebook/scripts/inspect_folder.py"
    ],
    [
     "medio",
@@ -104,6 +93,11 @@
     "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "mcp/dist/index.js"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/managed-mlflow-notebook/scripts/inspect_folder.py"
    ]
   ]
  }

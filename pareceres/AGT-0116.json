@@ -1,24 +1,12 @@
 [
  {
   "commit": "aaf3a2c23175339af1b6b612bbed35e7a5ead199",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "tutorials/runpod-gpu-deploy/crew-ai-ollama-runpod-tutorial/Dockerfile",
-    46,
-    "pip install git+https://github.com/justinwlin/litellm.git@main --no-deps"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "tutorials/runpod-gpu-deploy/crew-ai-ollama-runpod-tutorial/Dockerfile"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -53,6 +41,11 @@
     "medio",
     "Executa comando ou código no computador",
     "tutorials/agent-evaluation-intellagent/intellagent-evaluation-tutorial.ipynb"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "tutorials/runpod-gpu-deploy/crew-ai-ollama-runpod-tutorial/Dockerfile"
    ],
    [
     "medio",

@@ -252,5 +252,120 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8f23494172efaa3bb17cdf689a32c5df6a9a0d7e",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/help.zon"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/lightpanda.zig"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/network/WebBotAuth.zig"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/browser/tools.zig"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/browser/clutter.zig"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/browser/webapi/Navigator.zig"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/datetime.zig"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/data/public_suffix_list.zig"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr-triage.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/browser/tools/login.zig"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install/action.yml"
+   ]
+  ],
+  "cobertura": [
+   807,
+   1794
+  ],
+  "fora": {
+   "testes": [
+    980,
+    [
+     "tests/completion-bash.sh",
+     "src/browser/tests/element/html/script/empty.js",
+     "src/browser/tests/page/empty.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     ".github/workflows/cla-lock.yml",
+     "flake.lock",
+     "src/rust/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "src/rust/render/fonts/DejaVuSansMono-Bold.ttf",
+     "src/rust/render/fonts/DejaVuSansMono.ttf",
+     "src/rust/render/fonts/DejaVuSans-Bold.ttf"
+    ]
+   ]
+  }
  }
 ]

@@ -55,5 +55,50 @@
     "server/gti/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "9652648762c7fd7543c0f33c56acf4c629c1a974",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agent"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/secops/secops_mcp/tools/parser_management.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/secops-soar/tests/unit/test_http_errors.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/conf.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/secops/secops_mcp/tools/data_table_management.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "server/gti/setup.py"
+   ]
+  ]
  }
 ]

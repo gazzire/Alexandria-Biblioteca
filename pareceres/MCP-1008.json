@@ -1,17 +1,12 @@
 [
  {
   "commit": "528341bdd3b0a60b68823050865b18243e6c49ac",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/mcp/client/client.py"
-   ],
    [
     "medio",
     "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
@@ -61,6 +56,16 @@
     "medio",
     "Instrução escondida em comentário",
     "docs/whats-new.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/mcp/client/oauth/_settings.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/mcp/client/client.py"
    ],
    [
     "medio",
