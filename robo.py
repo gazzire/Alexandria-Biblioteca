@@ -259,8 +259,14 @@ def fila():
         return (not porteiro.destaque(item[2]), -item[0], item[1])
 
     mudaram.sort(key=ordem)
+    # filtro novo: os vermelhos antigos são refeitos antes de tudo, para sair logo o alarme errado
+    def antigo_vermelho(i):
+        u = porteiro.historico(i[1])[-1]
+        return u["veredito"] == "VERMELHO" and u.get("filtro") != contexto.VERSAO
+    urgentes = [i for i in mudaram if antigo_vermelho(i)]
+    mudaram = [i for i in mudaram if not antigo_vermelho(i)]
     novos.sort(key=ordem)
-    return mudaram[:REEXAMES_NA_FRENTE] + novos + mudaram[REEXAMES_NA_FRENTE:]
+    return urgentes + mudaram[:REEXAMES_NA_FRENTE] + novos + mudaram[REEXAMES_NA_FRENTE:]
 
 
 def preencher_licencas(limite=LICENCAS_POR_DIA):
