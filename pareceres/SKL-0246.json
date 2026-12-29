@@ -1,22 +1,16 @@
 [
  {
   "commit": "3183ebbd38ccb925d724465f0a51f195223a0b6e",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "capabilities/code_runner/sandbox.py",
     46,
     "exec(compile(source, \"user_code.py\", \"exec\"), ns)"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "frontends/core-business/Dockerfile",
-    12,
-    "npm config set registry https://registry.npmmirror.com; \\"
    ],
    [
     "Envio de dado para fora",
@@ -40,11 +34,6 @@
     "alto",
     "Ordem escondida para a inteligência artificial",
     "Reference/OpenKB/skills/openkb/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "frontends/core-business/Dockerfile"
    ],
    [
     "medio",
@@ -113,6 +102,11 @@
    ],
    [
     "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "jonex_core/common/tool_runtime.py"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
     "capabilities/platform/services/tool_description_policy.py"
    ],
@@ -135,6 +129,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "Reference/LightRAG/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "frontends/core-business/Dockerfile"
    ]
   ],
   "cobertura": [

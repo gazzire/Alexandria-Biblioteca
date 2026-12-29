@@ -172,5 +172,187 @@
     "src/index.ts"
    ]
   ]
+ },
+ {
+  "commit": "f49e1b15855e9ff44db7e7d7c92cb1a98fc0eaa5",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "servers/haryai.json",
+    278,
+    "\"description\": \"For agents with a shell: a URL to PUT a local image, video or audio file to (curl -X PUT -H 'content-type: <type>' --data-binary @file '<put>'),"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "servers/ssh-exec.json",
+    38,
+    "\"example\": \"$(cat ~/.ssh/id_rsa)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "servers/haryai.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "servers/ssh-exec.json"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "src/middlewares/toolCallGuard.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/profile.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.ar.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "articals/intro2.md"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "servers/descope.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "servers/aws-cost-explorer.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/middlewares/toolCallGuard.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "servers/haryai.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/services/capabilitySnapshotService.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/verify-mcphub-image/scripts/probe.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/submit-server-from-issue.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/utils/bearerKeyToken.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "servers/m2m-ssh-gateway.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/middlewares/toolCallGuard.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "servers/pandoc.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/index.ts"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/utils/cacheUtils.ts"
+   ]
+  ],
+  "cobertura": [
+   1228,
+   2115
+  ],
+  "fora": {
+   "testes": [
+    602,
+    [
+     "tests/docker/replicas/settings.json",
+     "tests/docker/replicas/Dockerfile",
+     "tests/cli/commands/export.test.ts"
+    ]
+   ],
+   "documentação": [
+    234,
+    [
+     "docs/agents/api-and-cli.md",
+     "docs/agents/guide-maintenance.md",
+     "docs/agents/domain.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "frontend/src/components/icons/github.svg",
+     "frontend/src/components/icons/sponsor.svg",
+     "frontend/src/components/icons/wechat.svg"
+    ]
+   ],
+   "traduções": [
+    11,
+    [
+     "locales/zh.json",
+     "locales/en.json",
+     "locales/ko.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

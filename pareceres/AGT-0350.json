@@ -104,5 +104,104 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c3fda553ae6b561623ac7e0454d4cc6b14ee48dd",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.en.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugin-src/host/delivery-service.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugin-src/host/ds-bot-client.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "scripts/verify-interface-language.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/dsh-im.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/verify-interface-language.mjs"
+   ]
+  ],
+  "cobertura": [
+   541,
+   1040
+  ],
+  "fora": {
+   "testes": [
+    367,
+    [
+     "test/fixtures/client-shell/package.json",
+     "test/channels/feishu/fixtures/ffmpeg-stub.sh",
+     "test/fixtures/client-shell/host.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/channels/shared/session-binding-lock.mjs",
+     "package-lock.json"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "documentação": [
+    118,
+    [
+     "docs/telegram-access-defaults.md",
+     "docs/AI-Office-Connector.md",
+     "docs/checked-proactive-receipts.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "assets/logo-icon.png",
+     "assets/screenshot-menu-card.png",
+     "assets/logo-plugin-phone.png"
+    ]
+   ]
+  }
  }
 ]

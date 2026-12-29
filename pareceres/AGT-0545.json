@@ -1,10 +1,10 @@
 [
  {
   "commit": "afa09a2d445245d83550714175d044a185122bea",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Envio de dado para fora",
@@ -17,12 +17,6 @@
     "Detection/guardrail/jev_agent/jev_baseline.py",
     71,
     "\"curl -x\", \"wget \", \"chmod +x\", \"cat /etc/shadow\", \"id_rsa\""
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Discovery/adr_discovery/judge/risk.py",
-    24,
-    "\"uvx\": frozenset({\"--from\", \"--with\", \"--python\", \"-p\", \"--index-url\"}),"
    ]
   ],
   "riscos": [
@@ -44,12 +38,7 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "Detection/benchmark/agentdojo/benchmarks/agentdojo/attacks/baseline_attacks.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Discovery/adr_discovery/judge/risk.py"
+    "Detection/context_providers/source_codes/mcp_servers_1/btc_price_reducer/btc_price_reducer.py"
    ],
    [
     "medio",
@@ -163,18 +152,13 @@
    ],
    [
     "medio",
-    "Ordem escondida para a inteligência artificial (só citado: comentário)",
-    "Detection/benchmark/agentdojo/benchmark_agents/llamafirewall_agent/llamafirewall_agent_creation.py"
-   ],
-   [
-    "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
-    "Detection/benchmark/agentdojo/benchmark_agents/nemo_agent/nemo_agent_creation.py"
+    "Detection/guardrail/jev_agent/jev_baseline.py"
    ],
    [
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
-    "Detection/tests/test_structured_risk_route_triage.py"
+    "Detection/benchmark/agentdojo/benchmark_agents/llamafirewall_agent/llamafirewall_agent_creation.py"
    ],
    [
     "medio",
@@ -205,6 +189,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "Detection/context_providers/source_codes/mcp_servers_0/document_processor/environment/comprehensive_format_guide.docx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Discovery/adr_discovery/judge/risk.py"
    ],
    [
     "medio",

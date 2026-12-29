@@ -199,5 +199,194 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "b65c83d6dfce10207c9f0fffbeb10e67386471e5",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/backend/src/tools/registry.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/backend/src/agent/context/installed-tools.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/backend/scripts/test-inbox.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "packages/backend/src/sandbox/types.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/backend/src/memory/runtime-install.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/backend/src/api/app.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/backend/src/memory/import/pipeline.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/account-service/src/service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/account-service/src/google-token.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/backend/src/llm/store-providers/manifest.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/backend/python-scripts/tools/desktop/desktop.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/cli/src/utils/service-templates.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/backend/src/memory/outbox/projection.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/backend/src/tools/approvals.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/backend/skills/computer-discovery/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/backend/src/api/routes/backups.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/backend/src/tools/folder-guard.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/backend/src/vault/store.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "packages/backend/src/services/personality-library-profile.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/backend/src/services/online/server-user.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/backend/src/services/task-worktree.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/backend/src/config/isolated-env-check.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/backend/scripts/isolated-server.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "packages/backend/src/sandbox/types.ts"
+   ]
+  ],
+  "cobertura": [
+   2527,
+   6169
+  ],
+  "fora": {
+   "testes": [
+    1477,
+    [
+     "packages/backend/test/fixtures/store-apps/call-center/package.json",
+     "packages/backend/test/fixtures/store-apps/trading/package.json",
+     "packages/backend/test/fixtures/agent-connect-legacy/policy.js"
+    ]
+   ],
+   "traduções": [
+    592,
+    [
+     "locales/en/server.json",
+     "locales/zh-Hant/server.json",
+     "locales/de/server.json"
+    ]
+   ],
+   "documentação": [
+    112,
+    [
+     "packages/backend/src/docs/index.ts",
+     "packages/backend/src/memory/docs/chunk.ts",
+     "packages/backend/src/memory/docs/scan.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "packages/backend/src/phone/suite-lock.ts",
+     "packages/core-ui/package-lock.json",
+     "packages/desktop/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1349,
+    [
+     "packages/desktop/src/main.cjs",
+     "packages/backend/src/services/backups.ts",
+     "packages/core-ui/src/PersonalityLibrary.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    108,
+    [
+     "public/vercel.svg",
+     "packages/desktop/src/pages/trayTemplate.png",
+     "packages/desktop/src/pages/trayTemplate@2x.png"
+    ]
+   ]
+  }
  }
 ]

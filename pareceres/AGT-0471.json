@@ -1,17 +1,12 @@
 [
  {
   "commit": "d88065eb7a5b7ed3ce36b0beb19803a714ef5c3a",
-  "data": "2026-12-25",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "internal/notify/notify.go"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -71,6 +66,16 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "internal/isolation/docker_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/notify/notify.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "internal/server/handle_auth.go"
    ],
    [
     "medio",

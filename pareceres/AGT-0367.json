@@ -147,5 +147,83 @@
     "integrations/dsh/tests/env-reme.test.mjs"
    ]
   ]
+ },
+ {
+  "commit": "3671e2cf17e7cb7f14b0bc080b536dcd36105bf2",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/src/daemon/task_worker.py",
+    33,
+    "os.dup2(source.fileno(), sys.stdin.fileno())"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "reme/plugins/file_system/components/file_system/python/sdk.py",
+    53,
+    "exec(compile(code, \"<reme_python>\", \"exec\"), {\"__name__\": \"__main__\", \"reme\": Shell(commands)})"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/src/daemon/task_worker.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "reme/plugins/file_system/components/file_system/python/sdk.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/src/components/agent_wrapper/claude_code/session_store.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "app/src/config/environment.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "app/tests/integration/conftest.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "engine/tests/python/test_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/src/components/service_client/http.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/src/components/agent_wrapper/agentscope/tools.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/unit/test_harness_sqlite.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-python.yml"
+   ]
+  ]
  }
 ]

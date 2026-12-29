@@ -150,5 +150,162 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "28977a61b70c74317f006a32c39fa5e15a81d037",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/server/src/mcpConnectors/importServers.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/cloudflared-smoke.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/src/components/ChatMarkdown.direction.browser.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/web/src/components/ChatMarkdown.direction.browser.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/api/src/identity/signing.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/accountActivity.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/cua-linux-smoke.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "apps/web/src/components/Icons.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/ci-audit.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/server/src/provider/connectorMentionContext.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/api/cloudflare/legacy-proxy.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/web/src/components/BrowserVault.browser.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/desktop/src/browserAutomation/browserDiagnostics.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/server/native/device-helper/build.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/server/src/git/Layers/GitLabCli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/pre-push-check.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "apps/server/src/provider/claudePermissionMode.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/web/src/lib/accountUsageAdapter.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/marketing/package.json"
+   ]
+  ],
+  "cobertura": [
+   3903,
+   11431
+  ],
+  "fora": {
+   "testes": [
+    1929,
+    [
+     "apps/web/src/hooks/useThrottledStreamingValue.test.ts",
+     "apps/web/src/hooks/useComposerThreadMentionDrop.test.ts",
+     "apps/web/src/hooks/useSmoothStreamedText.energy.test.ts"
+    ]
+   ],
+   "documentação": [
+    571,
+    [
+     "docs/providers/claude.md",
+     "apps/marketing/src/app/docs/layout.tsx",
+     "apps/marketing/src/app/llms.mdx/docs/[[...slug]]/route.ts"
+    ]
+   ],
+   "traduções": [
+    49,
+    [
+     "packages/shared/src/locales/en/settings.json",
+     "apps/web/src/i18n/Translation.tsx",
+     "apps/web/src/i18n/bootTranslator.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    574,
+    [
+     "packages/shared/src/providerInstances.ts",
+     "apps/web/e2e/browserAnnotations.e2e.ts",
+     "apps/server/src/provider/openCodeV2Messages.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4404,
+    [
+     "apps/marketing/public/vercel.svg",
+     "apps/web/public/central-icons-fill/form-circle.svg",
+     "apps/web/public/central-icons-reversed/npm.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
  }
 ]

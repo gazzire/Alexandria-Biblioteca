@@ -159,5 +159,149 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a95c3790c7728b8243acdeb37ea62a877c04d11a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "static/templates/prompts/safety.tmpl"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/scripts/build-notifier-macos.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/cmd/doctor.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "static/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "static/agti/types.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/cloud/test_alipay_callback_logs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/scripts/cli-artifacts.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "console/webapp/src/pages/items/list.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/scripts/notifier-checkpoint.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "static/templates/prompts/process_item.tmpl"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/cmd/devbuild/main.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/ef-broadcast/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "static/templates/prompts/safety.tmpl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/ef-communication/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "rpc/pm/sendguard/guard.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-skills.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/scripts/verify-published-bridge.py"
+   ]
+  ],
+  "cobertura": [
+   1448,
+   2569
+  ],
+  "fora": {
+   "testes": [
+    993,
+    [
+     "tests/deployment/test_readiness.sh",
+     "tests/run.sh",
+     "tests/deployment/test_api_only.sh"
+    ]
+   ],
+   "documentação": [
+    110,
+    [
+     "api/docs/docs.go",
+     "console/console_api/docs/docs.go",
+     "docs/dev/today-brief-recovery.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     "console/webapp/public/vite.svg",
+     "console/webapp/src/assets/react.svg",
+     "cli/internal/desktopnotify/macos/Icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "scripts/discovery_fidelity_replay/evidence-20261109/ugc-ownership.csv",
+     "scripts/discovery_fidelity_replay/evidence-20261109/ugc-ownership-metadata.csv",
+     "scripts/discovery_fidelity_replay/evidence-20261109/ugc-ownership-paired.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "cron"
+    ]
+   ]
+  }
  }
 ]

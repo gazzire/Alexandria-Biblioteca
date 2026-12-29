@@ -1,17 +1,12 @@
 [
  {
   "commit": "498941a5d542fc281c9ea95eefb7cfbb157d3c12",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/benchmark/trulens/benchmark/generate/generate_test_set.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -86,6 +81,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "src/connectors/snowflake/trulens/connectors/snowflake/dao/run.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/benchmark/trulens/benchmark/generate/generate_test_set.py"
    ],
    [
     "medio",

@@ -1,17 +1,12 @@
 [
  {
   "commit": "e7b6b03eab2c4c4ece7ac312a198449f395891dd",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/proxy/query.ts"
-   ],
    [
     "medio",
     "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
@@ -91,6 +86,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "src/proxy/oauthUsage.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "src/proxy/query.ts"
    ],
    [
     "medio",

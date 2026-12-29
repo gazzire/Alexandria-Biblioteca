@@ -1,45 +1,28 @@
 [
  {
   "commit": "bb4ebff96d1dd9627476f4df1f081ad017de6305",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile",
-    147,
-    "--index-url https://download.pytorch.org/whl/cu132"
-   ],
    [
     "Conecta direto em um endereço IP da internet",
     "open_terminal/cli.py",
     169,
     "s.connect((\"8.8.8.8\", 80))"
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "open_terminal/utils/runner.py",
-    305,
-    "pty.spawn(executable, cmdline=cmdline, cwd=cwd or os.getcwd(), env=env_block)"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "open_terminal/utils/runner.py"
-   ],
    [
     "alto",
     "Conecta direto em um endereço IP da internet",
     "open_terminal/cli.py"
    ],
    [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile"
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "open_terminal/utils/runner.py"
    ],
    [
     "medio",
@@ -100,6 +83,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "open_terminal/utils/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
    ]
   ]
  }

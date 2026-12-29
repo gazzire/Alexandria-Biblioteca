@@ -1,40 +1,19 @@
 [
  {
   "commit": "0ace207cec069ab1d52e2c2761afcab50fa285f4",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
     ".claude/settings.json",
     3,
     "\"defaultMode\": \"bypassPermissions\","
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/core/launchd-config.py",
-    99,
-    "encoded = render(args.project, args.path, dict(os.environ))"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/core/launchd-config.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "scripts/core/openai-compatible-agent.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "CLAUDE.md"
-   ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
@@ -64,6 +43,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "examples/field-return-audit/tests/test_audit.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/core/launchd-config.py"
    ],
    [
     "medio",
@@ -129,6 +113,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/test_engine_adapters.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "CLAUDE.md"
    ],
    [
     "medio",

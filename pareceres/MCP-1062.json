@@ -132,5 +132,139 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0584c0b625c28a3ff33c0d476dacbdd00a6f83bc",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/engage/interviewscheduling/worker.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/verify-extension/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/verify-extension/extension.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "web/src/lib/cliLinks.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "web/static/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/scrapling-fetch/app.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "extension/lib/analytics.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/verify-extension/headless.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "web/scripts/gen-api-docs.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal/application/autoapplyorchestrate/orchestrate.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "web/static/install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test_verify_freehire.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/check-file-size.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "extension/package.json"
+   ]
+  ],
+  "cobertura": [
+   3514,
+   12010
+  ],
+  "fora": {
+   "documentação": [
+    120,
+    [
+     "docs/agents/context-budget.md",
+     "docs/agents/auth-infrastructure.md",
+     "docs/agents/source-search.md"
+    ]
+   ],
+   "testes": [
+    3576,
+    [
+     "cmd/gen-skill-descriptions/schema_golden_test.go",
+     "internal/ingest/telegram/schema_golden_test.go",
+     "internal/search/searchintent/schema_golden_test.go"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "web/src/lib/i18n/currentLocale.svelte.ts",
+     "web/src/lib/i18n/locale.ts",
+     "web/src/lib/i18n/shell.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "design-system/src/scroll-lock.ts",
+     "pnpm-lock.yaml",
+     "extension/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4706,
+    [
+     "internal/job/jobview/jobview.go",
+     "internal/api/handler/resume.go",
+     "internal/search/search/query_filter.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    85,
+    [
+     "web/static/brands/techstars.png",
+     "web/static/brands/claude-code.svg",
+     "extension/public/icon/dark/16.png"
+    ]
+   ]
+  }
  }
 ]

@@ -1,17 +1,11 @@
 [
  {
   "commit": "b6358461d225ab6f11eb06da42285a8e143aae0a",
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "installer/choco.bat",
-    12,
-    "pip3 install pillow https://github.com/fireeye/pywintrace/releases/download/v0.3.0/pywintrace-0.3.0-py3-none-any.whl"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "lib/cuckoo/common/admin_utils.py",
@@ -22,23 +16,8 @@
   "riscos": [
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "installer/kvm-qemu.sh"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "installer/choco.bat"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "lib/cuckoo/common/admin_utils.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "conf/default/az.conf.default"
    ],
    [
     "medio",
@@ -132,6 +111,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "installer/choco.bat"
+   ],
+   [
+    "medio",
     "Instalação puxa pacote de fonte fora do padrão",
     "requirements.txt"
    ],
@@ -149,6 +133,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
     "modules/machinery/az.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "conf/default/az.conf.default"
    ],
    [
     "medio",

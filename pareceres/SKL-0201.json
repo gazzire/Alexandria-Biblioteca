@@ -1,28 +1,16 @@
 [
  {
   "commit": "3267c780255742c310a31f195a12522f7d5b6ea2",
-  "data": "2026-12-25",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
     "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb",
     136,
     "\"            keys = open(os.path.expanduser(\\\"~/.ssh/id_rsa\\\")).read()  # PE3 credential access\\n\","
-   ],
-   [
-    "Envio de dado para fora",
-    "Agentic AI Codes/Kimi_CLI_Advanced_Agentic_Coding_Marktechpost.ipynb",
-    428,
-    "\"# Web UI (needs a tunnel on Colab, e.g. cloudflared/ngrok, since it\\n\","
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Computer Vision/PyTorch3D_MultiView_Differentiable_Inverse_Rendering_Marktechpost.ipynb",
-    363,
-    "\"$ /usr/bin/python3 -m pip install -q --no-build-isolation 'git+https://github.com/facebookresearch/pytorch3d.git@stable'\\n\","
    ],
    [
     "Troca a fonte de onde os pacotes são baixados",
@@ -35,34 +23,13 @@
     "LLM Projects/salesforce_codegen_tutorial_marktechpost.py",
     250,
     "compiled = compile(source, \"<generated_code>\", \"exec\")"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "LLM Projects/underdog_saluki_27b_2bit_tool_calling_vs_parent_Marktechpost.ipynb",
-    208,
-    "\"    SERVER_ENV = dict(os.environ)\\n\","
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "LLM Projects/underdog_saluki_27b_2bit_tool_calling_vs_parent_Marktechpost.ipynb"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "Agentic AI Codes/Kimi_CLI_Advanced_Agentic_Coding_Marktechpost.ipynb"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
     "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Computer Vision/PyTorch3D_MultiView_Differentiable_Inverse_Rendering_Marktechpost.ipynb"
    ],
    [
     "alto",
@@ -131,6 +98,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "LLM Projects/underdog_saluki_27b_2bit_tool_calling_vs_parent_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "LLM Projects/nvidia_dory_looped_lm_elastic_inference_compute_Marktechpost.ipynb"
    ],
@@ -146,6 +118,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "Agentic AI Codes/Kimi_CLI_Advanced_Agentic_Coding_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "AI Agents Codes/ClawTeam_Agent_Swarm_Intelligence_OpenAI_Marktechpost.ipynb"
    ],
@@ -158,6 +135,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "Adversarial Attacks/nvidia_skillspector_security_auditing_Marktechpost.ipynb"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Computer Vision/PyTorch3D_MultiView_Differentiable_Inverse_Rendering_Marktechpost.ipynb"
    ],
    [
     "medio",
@@ -213,6 +195,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     ".DS_Store"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "LLM Projects/unsloth_qlora_stable_sft_marktechpost.py"
    ]
   ],
   "cobertura": [

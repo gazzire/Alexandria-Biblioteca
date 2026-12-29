@@ -144,5 +144,151 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8114be09c71cb0f2914f9e0a80df2f7208083b3b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "server/agents/mcp/tools/assets.ts",
+    58,
+    "command: <U+0060>curl -sS -T \"<path-to-your-file>\" ${upload_url}<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "server/agents/mcp/tools/assets.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/scripts/macos-universal.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "ios/README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "ios/README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src-tauri/src/acp.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/doop/client.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/doop-storybook.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "server/assets/routes/assets.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/chrome/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "android/scripts/build-native.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/src-tauri/src/claude.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1794,
+   2889
+  ],
+  "fora": {
+   "testes": [
+    876,
+    [
+     "tests/support/people.ts",
+     "tests/imageSizing.ts",
+     "tests/support/shippedAgents.ts"
+    ]
+   ],
+   "traduções": [
+    118,
+    [
+     "src/lib/i18n/zh-CN/ui.ts",
+     "src/lib/i18n/en/common.ts",
+     "src/lib/i18n/zh-CN/common.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    59,
+    [
+     "vscode-extension/media/doop.svg",
+     "ios/Doop/Assets.xcassets/MicrosoftMark.imageset/microsoft.svg",
+     "src/components/ui/brand/app/linear.svg"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "docs/webhooks.md",
+     "docs/linear.md",
+     "docs/slack.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "desktop/bun.lock",
+     "ios/BlitzKit/rust/Cargo.lock",
+     "desktop/src-tauri/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    28,
+    [
+     "server/db/migrations/meta/0072_snapshot.json",
+     "server/db/migrations/meta/0073_snapshot.json",
+     "server/db/migrations/meta/0074_snapshot.json"
+    ]
+   ]
+  }
  }
 ]

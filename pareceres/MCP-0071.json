@@ -1,22 +1,16 @@
 [
  {
   "commit": "bcf087c4fed4e91889d76d81a54f5e70d4884b42",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
     "docker-compose.yaml",
     229,
     "test: [\"CMD-SHELL\", \"bash -c 'exec 3<>/dev/tcp/localhost/7280 && echo -e \\\"GET /health/livez HTTP/1.0\\\\r\\\\nHost: localhost\\\\r\\\\n\\\\r\\\\n\\\" >&3 && grep -q true <&3"
-   ],
-   [
-    "Envio de dado para fora",
-    "testdata/alertmanager.yml",
-    25,
-    "- api_url: 'https://hooks.slack.com/services/test'"
    ]
   ],
   "riscos": [
@@ -24,16 +18,6 @@
     "alto",
     "Abre acesso remoto ao computador (shell reverso)",
     "docker-compose.yaml"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "testdata/alertmanager.yml"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "tools/datasource_schemas/yesoreyeram-infinity-datasource_schema.json"
    ],
    [
     "medio",
@@ -77,6 +61,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "testdata/alertmanager.yml"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     ".claude-plugin/install-binary.mjs"
    ],
@@ -89,6 +78,11 @@
     "medio",
     "Instrução escondida em comentário",
     ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "tools/datasource_schemas/yesoreyeram-infinity-datasource_schema.json"
    ],
    [
     "medio",

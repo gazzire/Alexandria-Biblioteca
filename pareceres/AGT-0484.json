@@ -1,10 +1,10 @@
 [
  {
   "commit": "e5d7aa02c4c0c29a90e4789034b45e0cb7488e89",
-  "data": "2026-12-25",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
@@ -35,12 +35,6 @@
     "agents/phishing-operator.md",
     348,
     "# Interactive menu: choose platform, get a tunneled URL via ngrok or serveo"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "agents/supply-chain-auditor.md",
-    111,
-    "- pip: <U+0060>--index-url<U+0060> versus <U+0060>--extra-index-url<U+0060> (the latter is the dangerous one; it merges indexes and prefers the higher version)"
    ]
   ],
   "riscos": [
@@ -61,11 +55,6 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "agents/container-breakout.md"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "agents/forensics-analyst.md"
    ],
@@ -77,17 +66,12 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "agents/credential-tester.md"
+    "agents/llm-redteam.md"
    ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
     "agents/crypto-analyzer.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "agents/supply-chain-auditor.md"
    ],
    [
     "medio",
@@ -141,6 +125,11 @@
    ],
    [
     "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "agents/credential-tester.md"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
     "docs/FINDINGS-DB.md"
    ],
@@ -153,6 +142,11 @@
     "medio",
     "Pede terminal sem restrição ou todas as ferramentas",
     "agents/ad-attacker.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "agents/supply-chain-auditor.md"
    ]
   ]
  }

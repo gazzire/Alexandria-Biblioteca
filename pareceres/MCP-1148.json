@@ -255,5 +255,244 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a82aa498a87bfbb3529c6c150921bed2f3bcf1c0",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "meetings/shared/deploy/helm/probe.sh",
+    43,
+    "(exec 3<>\"/dev/tcp/127.0.0.1/$lport\") 2>/dev/null && { exec 3>&- 3<&-; return 0; }"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "shared/checks/hooks/pre-push",
+    52,
+    "echo \"      curl -LsSf https://astral.sh/uv/install.sh | sh\" ;;"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "meetings/shared/deploy/helm/probe.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "shared/checks/hooks/pre-push"
+   ],
+   [
+    "alto",
+    "Pacote tenta gravar arquivo fora da própria pasta",
+    "meetings/shared/contracts/meeting-bundle.v1/golden/parts/parts-zip-slip.zip!workspace/../../etc/passwd"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "brain/installer/pkg/send/stored.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "brain/shared/checks/gates/goldens.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "meetings/bot/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "brain/core/bootstrap.sql"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "meetings/bot/modules/join/src/googlemeet/join-notice.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "meetings/bot/Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "brain/packages/shell/views/words.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "meetings/runtime/vexa_runtime/backends/k8s/backend.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "brain/installer/pkg/install/boundary.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "brain/installer/run_tests.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "brain/core/api/records/bytes.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "brain/core/api/server/dev_signin.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "broker/contracts/credential-broker.v1/golden/ConnectionList.mixed.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "brain/installer/pkg/install/boundary.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "meetings/meeting-api/doubles/bundle_goldens.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "brain/packages/shell/ui/compose.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "meetings/bot/modules/remote-browser/src/session-profile.v1.schema.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "meetings/runtime/vexa_runtime/backends/k8s/api_server.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "broker/vexa_broker/broker.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "meetings/shared/deploy/compose/Makefile"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "meetings/meeting-api/vexa_meeting_api/events/webhooks/signing.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "meetings/clients/dashboard/src/app/call/[room]/page.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "meetings/shared/contracts/webhook.v1/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "meetings/shared/deploy/helm/Makefile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "brain/shared/load/same_answer/brains.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "brain/shared/deploy/proofs/connstandcheck.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "shared/checks/gates.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "meetings/shared/contracts/meeting-bundle.v1/golden/bundles/with-audio.zip!media/recording-1-audio.webm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "shared/checks/release/python-licenses.mjs"
+   ]
+  ],
+  "cobertura": [
+   4993,
+   8096
+  ],
+  "fora": {
+   "testes": [
+    2363,
+    [
+     "brain/shared/stand/fixtures/people/load.sh",
+     "brain/shared/stand/fixtures/core-people/load.sh",
+     "brain/shared/stand/fixtures/accounts/load.sh"
+    ]
+   ],
+   "documentação": [
+    519,
+    [
+     "meetings/clients/dashboard/src/lib/docs/webapp-url.ts",
+     "meetings/clients/dashboard/src/components/docs/docs-link.tsx",
+     "shared/docs/calm/architecture.seal.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "meetings/shared/contracts/session-profile.v1/golden/Refused.leveldb-lock.json",
+     "meetings/shared/deploy/lite/uv.lock",
+     "meetings/shared/deploy/storage/uv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    30,
+    [
+     "brain/packages/shell/ui/icons/home.svg",
+     "brain/packages/shell/ui/icons/default.svg",
+     "brain/packages/shell/ui/icons/chats.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    165,
+    [
+     "brain/core/sql/steps/92.sql",
+     "meetings/shared/contracts/session-profile.v1/golden/WritebackBody.max-files.json",
+     "meetings/meeting-api/README.md"
+    ]
+   ]
+  }
  }
 ]

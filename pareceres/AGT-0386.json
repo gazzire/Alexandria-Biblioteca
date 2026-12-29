@@ -1,24 +1,12 @@
 [
  {
   "commit": "efb64518cb5e3b2d6a12b58b253ddc10d35b215e",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "containers/Containerfile.docling",
-    23,
-    "torch torchvision --index-url https://download.pytorch.org/whl/cpu"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "containers/Containerfile.docling"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -63,6 +51,11 @@
     "medio",
     "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
     "containers/Containerfile.torch"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "containers/Containerfile.docling"
    ]
   ],
   "cobertura": [

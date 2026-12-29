@@ -1,24 +1,12 @@
 [
  {
   "commit": "a253cd1bd6fc80d02df51ff1fcfc86fc875967fb",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "crates/ralph-cli/src/bot.rs",
-    608,
-    "let url = format!(\"https://api.telegram.org/bot{}/getMe\", token);"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "crates/ralph-cli/src/bot.rs"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -73,6 +61,11 @@
     "medio",
     "Código envia dado pela rede",
     "backend/ralph-web-server/src/api/rest.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "crates/ralph-cli/src/bot.rs"
    ],
    [
     "medio",

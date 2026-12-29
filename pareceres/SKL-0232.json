@@ -1,24 +1,12 @@
 [
  {
   "commit": "fc7ccd651459549a962c8b7aa08f60f8849fd9a5",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    ".claude/commands/portaljs-add-dcat.md",
-    199,
-    "<U+0060>pip install pyshacl<U+0060> + the [DCAT-AP SHACL shapes](https://github.com/SEMICeu/DCAT-AP/tree/master/releases))."
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    ".claude/commands/portaljs-add-dcat.md"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -63,6 +51,11 @@
     "medio",
     "Executa comando ou código no computador",
     ".claude/commands/portaljs-deploy.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".claude/commands/portaljs-add-dcat.md"
    ],
    [
     "medio",

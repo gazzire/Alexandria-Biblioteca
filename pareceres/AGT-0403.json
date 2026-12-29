@@ -1,28 +1,21 @@
 [
  {
   "commit": "83b3e6e0d8d6831a890e4df73435a3987b086e20",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "Sidekick/Logic/Inference/llama.cpp/LlamaServer+Chat.swift",
-    199,
-    "request.setValue(\"nil\", forHTTPHeaderField: \"ngrok-skip-browser-warning\")"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "Sidekick/Logic/Inference/llama.cpp/LlamaServer+Chat.swift"
-   ],
    [
     "medio",
     "Caractere invisível (pode esconder ordem)",
     "Sidekick/Localizable.xcstrings"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "Sidekick/Logic/Inference/llama.cpp/LlamaServer+Chat.swift"
    ],
    [
     "medio",

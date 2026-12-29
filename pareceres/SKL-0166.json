@@ -1,10 +1,10 @@
 [
  {
   "commit": "8a99c4e46026c9c61e408b866bf28fd8ba61f722",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -13,16 +13,10 @@
     "# WARNING: --dangerously-skip-permissions bypasses all user confirmations"
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "bundled/skills/evaluating-code-models/references/issues.md",
-    17,
-    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
-   ],
-   [
     "Instala pacote direto de um endereço da internet",
-    "bundled/skills/evaluating-code-models/references/issues.md",
-    17,
-    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
+    "bundled/skills/torch-geometric/SKILL.md",
+    43,
+    "uv pip install pyg_lib torch_scatter torch_sparse torch_cluster torch_spline_conv -f https://data.pyg.org/whl/torch-${TORCH}+${CUDA}.html"
    ],
    [
     "Envio de dado para fora",
@@ -50,23 +44,13 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "bundled/skills/autonomous-builder/references/multi-layer-security.md"
-   ],
-   [
-    "alto",
     "Instala pacote direto de um endereço da internet",
-    "bundled/skills/evaluating-code-models/references/issues.md"
+    "bundled/skills/torch-geometric/SKILL.md"
    ],
    [
     "alto",
     "Permissão ampla ou proteção desligada",
     "bundled/skills/autonomous-builder/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "bundled/skills/evaluating-code-models/references/issues.md"
    ],
    [
     "medio",
@@ -110,6 +94,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "packages/installer-core/src/vgo_installer/adapter_registry.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "apps/vgo-cli/src/vgo_cli/hosts.py"
    ],
@@ -147,6 +136,11 @@
     "medio",
     "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
     "bundled/skills/scientific-schematics/references/README.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "bundled/skills/evaluating-code-models/references/issues.md"
    ],
    [
     "medio",
@@ -197,6 +191,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
     "bundled/skills/error-resolver/replay/README.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "bundled/skills/evaluating-code-models/references/issues.md"
    ]
   ],
   "cobertura": [

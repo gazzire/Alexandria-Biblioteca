@@ -1,17 +1,11 @@
 [
  {
   "commit": "3aac964122415fe289a1b8af1000474b397c916b",
-  "data": "2026-12-25",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "py/telegram_client.py",
-    61,
-    "url = f\"https://api.telegram.org/bot{self.bot_token}/getUpdates\""
-   ],
    [
     "Conecta direto em um endereço IP da internet",
     "server.py",
@@ -34,16 +28,6 @@
    [
     "alto",
     "Conecta direto em um endereço IP da internet",
-    "server.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "py/telegram_client.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
     "server.py"
    ],
    [
@@ -85,6 +69,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "static/fontawesome/js/brands.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "py/telegram_client.py"
    ],
    [
     "medio",

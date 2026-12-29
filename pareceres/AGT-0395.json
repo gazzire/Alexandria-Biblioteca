@@ -1,46 +1,12 @@
 [
  {
   "commit": "534b577efe27fb4cb379ed19e43926ddf486c154",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile.kali",
-    69,
-    "RUN /opt/venv/bin/pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile.kali",
-    69,
-    "RUN /opt/venv/bin/pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu"
-   ],
-   [
-    "Envio de dado para fora",
-    "pentestagent/runtime/runtime.py",
-    111,
-    "\"ngrok\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "pentestagent/runtime/runtime.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile.kali"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile.kali"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -88,6 +54,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "pentestagent/runtime/runtime.py"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "pentestagent/mcp/transport.py"
    ],
@@ -95,6 +66,11 @@
     "medio",
     "Fala em extrair dado escondido (confira o contexto)",
     "pentestagent/agents/prompts/pa_agent.jinja"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile.kali"
    ],
    [
     "medio",
@@ -125,6 +101,11 @@
     "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "pentestagent/runtime/runtime.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile.kali"
    ]
   ]
  }

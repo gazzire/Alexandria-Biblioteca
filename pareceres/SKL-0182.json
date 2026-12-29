@@ -1,29 +1,12 @@
 [
  {
   "commit": "60db3af376712c9019b83d88a38b0fac63290ebb",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "packages/argent-cli/src/link.ts",
-    136,
-    "or tunnel (ngrok, cloudflared, nginx). The"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "packages/argent-cli/src/link.ts"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "packages/tool-server/src/tools/clipboard/platforms/ios.ts"
-   ],
    [
     "alto",
     "Manda vazar ou revelar segredo",
@@ -68,6 +51,11 @@
     "medio",
     "Envio de dado para fora (só citado: comentário)",
     "packages/argent-tools-client/src/link-config.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/argent-cli/src/link.ts"
    ],
    [
     "medio",

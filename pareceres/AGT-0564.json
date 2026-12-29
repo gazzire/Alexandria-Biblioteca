@@ -1,17 +1,11 @@
 [
  {
   "commit": "6fd5941cce8c3f6f411fd14cde0daa663ccffa8f",
-  "data": "2026-12-26",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "agents/engineering/engineering-feishu-integration-developer.md",
-    587,
-    "- Deploy to a publicly accessible environment (or use tunneling tools like ngrok for local development)"
-   ],
    [
     "Permissão ampla ou proteção desligada",
     "hooks/scripts/git-pre-commit.sh",
@@ -30,16 +24,6 @@
     "alto",
     "Apaga ou destrói arquivo do sistema ou do usuário",
     "hooks/scripts/hook_runner.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "agents/engineering/engineering-feishu-integration-developer.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "agents/scripts/scan_agent_safety.py"
    ],
    [
     "alto",
@@ -110,6 +94,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "agents/scripts/scan_agent_safety.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "agents/engineering/engineering-feishu-integration-developer.md"
    ],
    [
     "medio",

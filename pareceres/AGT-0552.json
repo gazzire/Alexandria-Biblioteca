@@ -231,5 +231,226 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f44c33bcec0ced76df3ebbfec32be7d7115a166b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "optimal-engine/scripts/proof-seed.sh",
+    356,
+    "code=$(curl -sS -X POST -T \"$local_bundle\" -H \"Content-Type: application/gzip\" -H \"Expect:\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "optimal-engine/scripts/proof-seed.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "desktop/scripts/check-native.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/src/main/ipc/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/onebox/backup/backup.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-windows.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "desktop/backend-go/internal/terminal/sanitizer.go"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "optimal-engine/apps/cli/oe"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "workers/studio/scripts/boot.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "desktop/backend-go/internal/services/onboarding_app_customizer.go"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "scripts/fos/demo/run-egress-suite.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/fos/demo/run-egress-suite.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/backend-go/internal/container/filesystem.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "desktop/backend-go/scripts/debug/test_dashboard_flow.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "workers/studio/fos_worker/doctor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/src/main/pty-daemon/main.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/src/lib/api/osa-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/backend-go/internal/founderos/canvassync/schema.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "services/canopy/desktop/src/lib/domain/agents/config.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/backend-go/cmd/fos-usage-push/main.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "desktop/src/main/worker/local.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "desktop/src/main/security/harness-policy.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "desktop/backend-go/internal/handlers/email.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "optimal-engine/scripts/proof-upgrade-graph.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "desktop/backend-go/internal/founderos/settings/service_invites.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "workers/studio/fos_worker/config.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "desktop/backend-go/scripts/performance/install_k6.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "optimal-engine/benchmarks/scripts/release_benchmark.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/src/main/security/bypass-flags.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "workers/studio/fos_worker/session.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "frontend/package.json"
+   ]
+  ],
+  "cobertura": [
+   3770,
+   12125
+  ],
+  "fora": {
+   "testes": [
+    2909,
+    [
+     "optimal-engine/evidence/control-plane/fixtures/competing-concept-owner/AGENTS.md",
+     "optimal-engine/evidence/control-plane/fixtures/empty-permission-baseline/AGENTS.md",
+     "optimal-engine/evidence/control-plane/fixtures/historical-current-owner/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    119,
+    [
+     "workspace/src/vendor/paradev/ui/hooks/use-run-after-menu-close.ts",
+     "workspace/src/vendor/founderos-glass/hooks/use-reduced-motion.ts",
+     "workspace/src/vendor/founderos-glass/hooks/use-indicator.ts"
+    ]
+   ],
+   "documentação": [
+    286,
+    [
+     "optimal-engine/apps/docs/package.json",
+     "optimal-engine/apps/docs/vite.config.ts",
+     "optimal-engine/apps/docs/svelte.config.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4584,
+    [
+     "desktop/backend-go/internal/integrations/microsoft/todo.go",
+     "desktop/backend-go/internal/services/credential_vault.go",
+     "web/src/modules/studio/library/style-page.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    409,
+    [
+     "optimal-engine/extensions/browser/public/icons/icon16.png",
+     "services/canopy/backend/priv/static/favicon.ico",
+     "optimal-engine/extensions/browser/public/icons/icon32.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    47,
+    [
+     "desktop/backend-go/internal/founderos/studio/testdata/tracker_videos_header.csv",
+     "desktop/backend-go/internal/founderos/burn/parse/testdata/codex/2026/11/20/rollout-2026-11-20T11-00-00-exec.jsonl",
+     "optimal-engine/benchmarks/sample_questions.jsonl"
+    ]
+   ]
+  }
  }
 ]

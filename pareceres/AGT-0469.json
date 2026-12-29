@@ -155,5 +155,162 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ea07ae7c157e1e3ec24a73b82155bc5e393b2622",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "server-plugins/openwebui/build.py",
+    105,
+    "compile(built, \"conduit_push.py\", \"exec\")"
+   ],
+   [
+    "Envio de dado para fora",
+    "tool/librechat_dev/record_sse.sh",
+    40,
+    "curl -sf -c \"$jar\" -A \"$ua\" -H 'Content-Type: application/json' -d @- \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "tool/librechat_dev/record_sse.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "server-plugins/openwebui/build.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "desktop/crates/app/src/views/chat/held_page.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/crates/daemon/src/paths.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/crates/app/src/stores/ui_requests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/crates/app/src/shell/open_url.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tool/librechat_dev/record_sse.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/packaging/macos/check_appcast.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/crates/app/src/chart_page_fixture/ways.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/mathjax_font/calligraphic.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/crates/app/src/views/terminal/computer.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "desktop/crates/app/src/updates/feed.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "desktop/crates/app/src/stores/files.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "desktop/crates/app/src/views/direct/mcp.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "desktop/crates/app/src/views/hermes.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "desktop/crates/app/src/e2e/hermes_cards.rs"
+   ]
+  ],
+  "cobertura": [
+   2011,
+   8166
+  ],
+  "fora": {
+   "testes": [
+    2481,
+    [
+     "tool/local_owui/ports_test.sh",
+     "tool/local_owui/version_test.sh",
+     "packages/conduit_core/test/fixtures/legacy_install/generate.sh"
+    ]
+   ],
+   "código de terceiros": [
+    372,
+    [
+     "desktop/vendor/gpui-pre/src/platform/test.rs",
+     "desktop/vendor/accesskit_macos/src/filters.rs",
+     "desktop/vendor/markdown/src/util/mod.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2939,
+    [
+     "desktop/crates/app/src/stores/chat_list.rs",
+     "assets/mathjax_font/symbols-b-i.js",
+     "desktop/crates/daemon/src/secrets.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    328,
+    [
+     "android/app/src/main/res/drawable-night-v21/background.png",
+     "android/app/src/main/res/drawable-night/background.png",
+     "android/app/src/main/res/drawable-v21/background.png"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/internals/long-lived-providers.md",
+     "docs/parity/flutter.md",
+     "docs/store-badges/apple.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "android/Gemfile.lock",
+     "ios/Gemfile.lock",
+     "tool/pigeon_codegen/pubspec.lock"
+    ]
+   ]
+  }
  }
 ]

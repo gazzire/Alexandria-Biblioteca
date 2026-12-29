@@ -264,5 +264,279 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "02ecb838d66cb7d76ef87989726d3869af39fb91",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/all-commands/commands/commit.md",
+    20,
+    "/commit --no-verify"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/all-skills/skills/mcp-security-check/SKILL.md",
+    30,
+    "- Flag <U+0060>curl ... | sh<U+0060>, <U+0060>wget ... | bash<U+0060>, <U+0060>eval(<U+0060>, <U+0060>exec(<U+0060>, <U+0060>child_process.exec<U+0060>, <U+0060"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/all-skills/skills/second-deposit-igaming/SKILL.md",
+    130,
+    "<U+0060>(crontab -l 2>/dev/null; echo '0 9 * * * <python3> <папка скилла>/scripts/sd_analyze.py --mapping <папка>/mapping.json --out <папка>/second-deposit --la"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugins/claude-ops/skills/ops-ecom/SKILL.md",
+    491,
+    "security find-generic-password -s \"shopify-admin-token\" -w 2>/dev/null"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/claude-ops/skills/setup/SKILL.md",
+    391,
+    "rm -f \"$HOME/Library/LaunchAgents/com.claude-ops.wacli-keepalive.plist\""
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/claude-ops/skills/setup/SKILL.md",
+    2426,
+    "**Discord** — if the user already set <U+0060>discord_default_webhook_url<U+0060> via a prior run (or issue #20's work), reuse it; otherwise Rule-3-prompt for a"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "plugins/claude-ops/skills/setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/all-skills/skills/mcp-security-check/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/claude-ops/skills/setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/claude-ops/skills/ops-ecom/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/all-skills/skills/second-deposit-igaming/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugins/claude-ops/skills/ops-ecom/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/all-skills/skills/cohesivity/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/all-skills/skills/ad-angle-research/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/all-commands/commands/commit.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/all-skills/skills/browser-extension-launch/scripts/project.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "plugins/drill-me/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "plugins/archcore/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "plugins/all-skills/skills/launch-check/scripts/launch_check.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/production-fast-api-template/skills/production-fast-api-template/PYDANTIC_STANDARDS.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/agents-uc-taskmanager/agents/scheduler.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugins/all-skills/skills/x-research/scripts/test_x_client.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/magic-cc-codex-worker/dist/index.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/all-commands/commands/add-performance-monitoring.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "plugins/claude-ops/skills/ops-comms/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "plugins/claude-ops/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/all-commands/commands/task-from-pr.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/all-skills/skills/mcp-security-check/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/aiboarding/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/all-skills/skills/feraterra-arena/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/all-skills/skills/docx/ooxml.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/all-commands/commands/commit-fast.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "plugins/all-skills/skills/bvt-save-token/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/all-skills/skills/cooper-email/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "plugins/all-skills/skills/wan30-media/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "plugins/all-skills/skills/ugc-ad-remix/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "plugins/claude-ops/skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/agent-triforce/agents/centinela-qa.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude-plugin/marketplace.json"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugins/all-skills/skills/second-deposit-igaming/examples/export-example.xlsx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/all-skills/skills/verify-watermark-removal/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   2750,
+   2930
+  ],
+  "fora": {
+   "testes": [
+    42,
+    [
+     "plugins/all-commands/commands/svelte-test.md",
+     "plugins/commands-framework-svelte/commands/svelte-test.md",
+     "plugins/ag2-agent-builder/commands/workflow-from-spec.md"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "web-ui/app/docs/page.tsx",
+     "web-ui/app/docs/installation/page.tsx"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    27,
+    [
+     "plugins/all-skills/skills/mcm-cumcm-modeling/assets/templates/requirement_matrix.csv",
+     "plugins/claude-hud/dist/types.js.map",
+     "plugins/all-skills/skills/mcm-cumcm-modeling/assets/templates/review_log.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    109,
+    [
+     "web-ui/public/vercel.svg",
+     "plugins/all-skills/skills/browser-extension-launch/assets/starter/chrome-mv3/icons/icon-16.png",
+     "plugins/all-skills/skills/browser-extension-launch/assets/starter/chrome-mv3/icons/icon-32.png"
+    ]
+   ]
+  }
  }
 ]

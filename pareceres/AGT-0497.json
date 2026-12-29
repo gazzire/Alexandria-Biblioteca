@@ -1,29 +1,12 @@
 [
  {
   "commit": "5116e61cf8ce0ab1dc223e4555826baeacdefadd",
-  "data": "2026-12-25",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/ai_write_x/crew_main.py",
-    220,
-    "json.dump(dict(os.environ), f, ensure_ascii=False, indent=2)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/ai_write_x/crew_main.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/ai_write_x/crew_main.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -38,6 +21,11 @@
     "medio",
     "Caractere invisível (pode esconder ordem) (poder sensível)",
     "src/ai_write_x/web/static/lib/grapesjs/grapes.min.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/ai_write_x/crew_main.py"
    ],
    [
     "medio",
