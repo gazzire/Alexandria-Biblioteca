@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "56f20d39b4dd0ece862067158220aabeb0121426",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfiles/Dockerfile.release"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfiles/Dockerfile.release"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/Makefile.common"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin2llvm.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build_docker.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bin2llvm.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/ls-example"
+   ]
+  ]
+ }
+]

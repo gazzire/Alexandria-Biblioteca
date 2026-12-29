@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "a3b719168c890d36994db0912f5b80d5070f1693",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/release/smoke.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tools/nightly-tests.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/Ro3Emu.Loc/Ro3Loc.cs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/Ro3Emu.Setup.Core/translations-zhtw/zhtw-03.tsv"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/Ro3Emu.Server/ServerOptions.cs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/server.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/Ro3Emu.DataExport/Ro3Emu.DataExport.csproj"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/server.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "prebuilt/client/Ro3Emu.ClientHooks.dll"
+   ]
+  ],
+  "cobertura": [
+   1688,
+   2496
+  ],
+  "fora": {
+   "documentação": [
+    96,
+    [
+     "docs/site/site.js",
+     "docs/site/sitemap.xml",
+     "docs/site/favicon.svg"
+    ]
+   ],
+   "testes": [
+    692,
+    [
+     "tests/Ro3Emu.Tests/Fixtures/GameData/config/GVGConfig.json",
+     "tests/Ro3Emu.Tests/Fixtures/GameData/config/GuildTransportConfig.json",
+     "tests/Ro3Emu.Tests/Fixtures/GameData/config/GuideConfig.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "src/Ro3Emu.Panel/www/icon.svg",
+     "src/Ro3Emu.Launcher/ui/assets/fonts/zen-maru-gothic-400-latin-ext.woff2",
+     "src/Ro3Emu.Launcher/ui/assets/fonts/zen-maru-gothic-700-latin-ext.woff2"
+    ]
+   ],
+   "traduções": [
+    10,
+    [
+     "src/Ro3Emu.Loc/translations/runtime-01.tsv",
+     "src/Ro3Emu.Loc/translations/launcher.tsv",
+     "src/Ro3Emu.Loc/translations/core-04.tsv"
+    ]
+   ]
+  }
+ }
+]

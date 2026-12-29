@@ -1,0 +1,61 @@
+[
+ {
+  "commit": "9080e0fa6f6d8eddcb1fa5864f2084b81ef34b4b",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "installer/package.ps1"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/app.cpp"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packaging/macos/ceasta.icns"
+   ]
+  ],
+  "cobertura": [
+   118,
+   607
+  ],
+  "fora": {
+   "código de terceiros": [
+    477,
+    [
+     "third_party/imgui/examples/example_qnx_opengl3/Makefile",
+     "third_party/imgui/examples/example_qnx_opengl3/nto/aarch64/o.le/Makefile",
+     "third_party/imgui/examples/example_qnx_opengl3/nto/x86_64/o/Makefile"
+    ]
+   ],
+   "documentação": [
+    10,
+    [
+     "docs/icon.svg",
+     "docs/icon.png",
+     "docs/mcp.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "packaging/linux/ceasta.png",
+     "src/ceasta.ico"
+    ]
+   ]
+  }
+ }
+]

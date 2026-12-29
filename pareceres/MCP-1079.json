@@ -1,0 +1,181 @@
+[
+ {
+  "commit": "cdfe3092d0908dfa464ea33d7f0f7353d214815b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "extension/vault/site-match.js",
+    95,
+    "'ngrok.io', 'ngrok.app', 'ngrok-free.app',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "extension/vault/site-match.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "extension/ai/tool-definitions.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/build/index.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp/src/agent-providers/runtime-files.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "safari/FSB/FSB Extension/Resources"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "extension/utils/capability-rot-detector.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "extension/utils/capability-fetch.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "catalog/handlers/outlook.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "catalog/handlers/amplitude.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/scripts/build-readme-screens.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "extension/utils/upload-path-denylist.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "android/app/src/main/java/com/fullselfbrowsing/phone/act/ResultWords.kt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "extension/ai/tool-definitions.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "extension/utils/native-file-reader.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "extension/utils/network-capture-redactor.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "showcase/server/scripts/concierge-eval.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "showcase/server/src/jev/scrubber.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/verify-agent-provider-flags.mjs"
+   ]
+  ],
+  "cobertura": [
+   1783,
+   11407
+  ],
+  "fora": {
+   "código de terceiros": [
+    2928,
+    [
+     "vendor/opentabs-snapshot/plugins/mastodon/package.json",
+     "vendor/opentabs-snapshot/plugins/grubhub/package.json",
+     "vendor/opentabs-snapshot/plugins/ubereats/package.json"
+    ]
+   ],
+   "testes": [
+    993,
+    [
+     "showcase/angular/src/app/pages/blog-fsb-is-mit/blog-fsb-is-mit-page.component.spec.ts",
+     "showcase/angular/src/app/pages/blog-action-receipts/blog-action-receipts-page.component.spec.ts",
+     "showcase/angular/src/app/pages/blog-claude-code-real-chrome/blog-claude-code-real-chrome-page.component.spec.ts"
+    ]
+   ],
+   "traduções": [
+    19,
+    [
+     "showcase/angular/src/app/core/i18n/locale-constants.ts",
+     "showcase/angular/src/app/core/i18n/locale.service.ts",
+     "showcase/angular/src/locale/I18N-BOUNDARIES.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "mcp/src/file-lock.ts",
+     "mind2web/results/benchmark-publication-20261022/charts/top-10.csv",
+     "showcase/server/data/dbip-city-lite.ipv6.fixture.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5373,
+    [
+     "extension/ui/options.js",
+     "extension/ws/mcp-tool-dispatcher.js",
+     "extension/content/actions.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    207,
+    [
+     "mind2web/schema/example_v2/1b867afecf072cb877ebfa4069263746/trajectory/0000.png",
+     "mind2web/schema/example_v2/1b867afecf072cb877ebfa4069263746/trajectory/0001.png",
+     "mind2web/schema/example_v2/1b867afecf072cb877ebfa4069263746/trajectory/0002.png"
+    ]
+   ],
+   "documentação": [
+    88,
+    [
+     "docs/assets/online-mind2web-badge.svg",
+     "docs/assets/fa-chrome.svg",
+     "docs/assets/android-badge.svg"
+    ]
+   ]
+  }
+ }
+]

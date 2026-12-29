@@ -1,0 +1,184 @@
+[
+ {
+  "commit": "e8380d18555a694080a79fb6246838f4f5100aa5",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/verify_recall.py",
+    20,
+    "ENV = dict(os.environ, XT_HOME=_XT_TMP)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/verify_recall.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/xt-native/index.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_re_firmwarecarve.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "prompts/install.md.tpl"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_goal_verify.py"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secret_hunt/leak.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "native/xtforge-rs/src/scan_fast.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secret_hunt/leak.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "native/xtforge-go/internal/guard/guard_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/verify_artifact.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_call_recovery.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_phases_1_5.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "engines/xt-forge-3d/workers/cv-depth-pnp/worker.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "tests/test_re_elf_constructors.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/npx-xtforge.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "native/xtforge-go/internal/mcp/audit.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/npx-xtforge.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_re_native.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tests/fixtures/secret_hunt/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "tests/test_mcp_meta_audit.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "native/xtforge-go/internal/guard/guard.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "native/xtforge-rs/src/scan_fast.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "native/xtforge-go/internal/mcp/audit_test.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "xtforge/cli/search_cmd.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "native/xtforge-rs/src/scan_fast.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "native/xtforge-go/internal/mcp/audit_test.go"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/bench_discovery_cost.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secret_hunt/risky.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: padrão de busca)",
+    "xtforge/core/scan/__init__.py"
+   ]
+  ]
+ }
+]

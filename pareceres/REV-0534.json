@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "15e310769663431d1902069f58378eed27b565d1",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/export-dlg-json.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/src/windows.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src-tauri/bridge.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-file-names.mjs"
+   ]
+  ],
+  "cobertura": [
+   2945,
+   4461
+  ],
+  "fora": {
+   "testes": [
+    1393,
+    [
+     "src/tests/apps/forge/commands/forgeKeybindings.test.ts",
+     "src/tests/apps/forge/commands/forgeCommands.test.ts",
+     "src/tests/styleMock.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    37,
+    [
+     "src/engine/nwscript/NWScriptDefK1.ts",
+     "src/apps/forge/components/tabs/tab-image-viewer/TabImageViewer.scss",
+     "src/apps/game/index.html"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    76,
+    [
+     "src/assets/icons/icons/png/16x16.png",
+     "src/assets/icons/icons/png/24x24.png",
+     "src/assets/icons/icons/png/32x32.png"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/production/KOTORJS_TOOLING.md",
+     "docs/production/README.md",
+     "docs/production/DIRECTOR.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src-tauri/Cargo.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

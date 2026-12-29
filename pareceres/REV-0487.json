@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "3928d9947b1ed11752d992c77c86f64e537eb5ea",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/research-ui/captured_client.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-research-app.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/reb-api-workflow"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/research-ui/source_syntax_tokens.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "tools/check-wasm-function-names.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/origin-trace-backend/src/session_launch/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/brave_patch_contract.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/research-ui/agent-runtime/src/runtime.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/origin-trace-backend/src/flow_graph/tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/deobfuscator-worker/src/fold.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/brave_parity/collect.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/origin-trace-backend/assets/evidence-packages/source-v1/wasm.bin"
+   ]
+  ],
+  "cobertura": [
+   1448,
+   3048
+  ],
+  "fora": {
+   "testes": [
+    693,
+    [
+     "apps/origin-trace-backend/tests/http/support/program.sh",
+     "tools/fixtures/first-recording/cycle-broken.js",
+     "tools/fixtures/first-recording/cycle-throws.js"
+    ]
+   ],
+   "código de terceiros": [
+    64,
+    [
+     "apps/origin-trace-backend/vendor/triskel/lib/src/layout/ilayout.cpp",
+     "apps/origin-trace-backend/vendor/triskel/lib/src/analysis/udfs.cpp",
+     "apps/origin-trace-backend/vendor/triskel/lib/src/layout/sugiyama/tamassia.cpp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    746,
+    [
+     "tools/origin-trace-rendered-ui/OriginTraceRenderedUITests+VmLab.swift",
+     "apps/research-ui/native_console.js",
+     "tools/check-integrated-brave-state.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "apps/origin-trace-backend/assets/evidence-packages/source-v1/manifest.jsonl",
+     "apps/js-lexer/Cargo.lock",
+     "apps/origin-trace-backend/assets/evidence-packages/source-v1/events.jsonl"
+    ]
+   ],
+   "documentação": [
+    86,
+    [
+     "docs/product/wasm-inspection-v1.md",
+     "docs/product/wasm-identification-v1.md",
+     "docs/product/wasm-readable-view-v1.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "apps/research-ui/macos/assets/origin-trace-icon.png"
+    ]
+   ]
+  }
+ }
+]

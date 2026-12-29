@@ -1,0 +1,50 @@
+[
+ {
+  "commit": "b7785a19024454ef366500243648cb64e687164b",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile.gnumake"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/bankb7.bin"
+   ]
+  ],
+  "cobertura": [
+   152,
+   581
+  ],
+  "fora": {
+   "código de terceiros": [
+    423,
+    [
+     "vendor/wla-dx/examples/65816/checksum_12mbit_lorom/makefile",
+     "vendor/wla-dx/examples/65816/checksum_24mbit_lorom/makefile",
+     "vendor/wla-dx/examples/65816/checksum_8mbit_hirom/makefile"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     ".github/workflows/build-and-test.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "src/bankae.asm",
+     "src/bank91.asm",
+     "src/bankb2.asm"
+    ]
+   ]
+  }
+ }
+]

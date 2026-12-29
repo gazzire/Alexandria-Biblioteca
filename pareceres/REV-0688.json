@@ -1,0 +1,113 @@
+[
+ {
+  "commit": "b74b59bd3f7b6e05bb2e736c235869002a346ba5",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/termux/build-bootstrap-prefix.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mira/mcp/frida_agent.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".codex/skills/mira-article-updater"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mira/relay/managed.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/console/lib/relay.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mira/cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mira/bridge/termux/pty_session.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tools/ios/patches/ish-mira.patch"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mira/bridge/termux/pty_session.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/app/src/main/assets/toolbox/busybox/arm64-v8a/busybox"
+   ]
+  ],
+  "cobertura": [
+   226,
+   418
+  ],
+  "fora": {
+   "código de terceiros": [
+    45,
+    [
+     "third_party/frida-tools/pyproject.toml",
+     "third_party/frida-tools/setup.py",
+     "third_party/frida-tools/frida_tools/__init__.py"
+    ]
+   ],
+   "testes": [
+    55,
+    [
+     "tests/java/com/vwww/mira/command/stubs/android/content/Context.java",
+     "tests/java/com/vwww/mira/command/stubs/org/json/JSONException.java",
+     "tests/java/com/vwww/mira/discovery/stubs/org/json/JSONException.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    47,
+    [
+     "ios/Mira/Mira/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+     "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+     "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png"
+    ]
+   ],
+   "documentação": [
+    38,
+    [
+     "docs/mira-mcp-claude.png",
+     "docs/mira-readme-icon-round.png",
+     "docs/android-remote-frida.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "apps/console/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "android/app/src/main/jniLibs/armeabi-v7a/libdynamic.so",
+     "android/app/src/main/jniLibs/arm64-v8a/libdynamic.so"
+    ]
+   ]
+  }
+ }
+]

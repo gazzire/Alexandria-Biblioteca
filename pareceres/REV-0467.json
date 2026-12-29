@@ -1,0 +1,170 @@
+[
+ {
+  "commit": "66558abd763e53886f05f12c36c5666e3fc8af2c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "public/data/mitre-attack.json",
+    1,
+    "odules and further evade detection, utilizing named pipes or other inter-process communication (IPC) mechanisms as a communication channel.\"},{\"tid\":\"T1567.004\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/test-browser.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "public/app.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/reva.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "public/data/mitre-attack.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "client/src/main.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "public/data/mitre-attack.json"
+   ]
+  ],
+  "cobertura": [
+   109,
+   177
+  ],
+  "fora": {
+   "testes": [
+    31,
+    [
+     "test/fixtures/argument-check.c",
+     "test/containerEntries.test.mjs",
+     "test/requestTimeout.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    12,
+    [
+     "public/vendor/prism/prism-json.min.js",
+     "public/vendor/prism/prism-nasm.min.js",
+     "public/vendor/prism/prism-c.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     "client/assets/hicolor/32x32/apps/reva-client.png",
+     "client/assets/hicolor/48x48/apps/reva-client.png",
+     "client/assets/hicolor/64x64/apps/reva-client.png"
+    ]
+   ],
+   "documentação": [
+    13,
+    [
+     "docs/screenshots/sign-in.webp",
+     "docs/PRODUCTION-UI-AUDIT.md",
+     "docs/SECURITY-REVIEW.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "client/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "bin/rea"
+    ]
+   ]
+  }
+ }
+]

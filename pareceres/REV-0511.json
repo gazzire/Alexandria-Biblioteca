@@ -1,0 +1,94 @@
+[
+ {
+  "commit": "bf2cfc1dca474b76002de04eecd4083d66547d57",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Brovan/Core/Emulation/Guests/WindowsGuest.cs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/fuzz.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Brovan.Graphics/guest-drivers/build.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Brovan.Graphics/guest-drivers/zink/build.ps1"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Brovan/Core/Helpers/Utils.cs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Brovan.Graphics/guest-drivers/zink/build.ps1"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Brovan/Android/app/brovan/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/fuzz.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Brovan.Tests/Data/Stores/lzma-mixed-300000-p6-020.lzma"
+   ]
+  ],
+  "cobertura": [
+   1834,
+   1858
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    2,
+    [
+     "Brovan/native/guestmem/brovmem.map",
+     "Brovan/native/fex/brovfex.map"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "Brovan/Android/app/brovan/src/main/res/drawable-nodpi/companion_scenes.png",
+     "BrovanGUI/Assets/scenes.png",
+     "BrovanGUI/Assets/poses_classic.png"
+    ]
+   ],
+   "documentação": [
+    10,
+    [
+     "docs/images/debugger.png",
+     "docs/images/api-trace.png",
+     "docs/images/left-4-dead-2.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "Brovan/Core/Emulation/OS/Windows/WinSyscallsHelper.cs",
+     "Brovan/Core/Emulation/OS/Windows/Win32k/Win32kHelper.cs",
+     "Brovan.Graphics/vulkan-headers/vulkan/vulkan_core.h"
+    ]
+   ]
+  }
+ }
+]

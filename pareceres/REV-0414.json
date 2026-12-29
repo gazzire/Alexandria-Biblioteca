@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "4b882d6232270da1d56bb04b487e79d67e627459",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "decompiler/util/closeable_named_temporary_file.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "decompiler/util/serialization/pseudo_serializer.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "decompiler/util/bugfinder/bugfinder.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "decompiler/util/bugfinder/bugfinder.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/coreutils/binaries/["
+   ]
+  ]
+ }
+]

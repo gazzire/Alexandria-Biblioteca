@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "67891072dc6faba0161b25a69bdb460f6a092c79",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build_doc.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "doom_port/DOOM/linuxdoom-1.10/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "setsumei/HOW-TO-BUILD.ios.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "experiments/ps1-test/refine_images.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "doom_port/build.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/converters.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/rfvp/src/sjis_table.bin"
+   ]
+  ],
+  "cobertura": [
+   1034,
+   1165
+  ],
+  "fora": {
+   "testes": [
+    19,
+    [
+     "doom_port/tests/rv32_fnptr_smoke.c",
+     "doom_port/tests/run_all.py",
+     "doom_port/tests/test_elf_audit.py"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "crates/rfvp/vendor/rfvp_psv_pixels.c",
+     "crates/rfvp/vendor/rfvp_ogg_vorbis.c",
+     "crates/rfvp/vendor/stb_vorbis.c"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    87,
+    [
+     "win95_painter_demo/assets_src/w95_eraser.png",
+     "win95_painter_demo/assets_src/w95_close.png",
+     "win95_painter_demo/assets_src/w95_bucket.png"
+    ]
+   ],
+   "documentação": [
+    11,
+    [
+     "docs/adr/0003-prim-scale-clamp.md",
+     "docs/adr/0004-true-type-tag.md",
+     "docs/adr/README.md"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "translation/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "platform/psp/patches/psp/Cargo.lock",
+     "crates/hcb2lua_decompiler/Cargo.lock",
+     "crates/lua2hcb_compiler/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "reverse/WhiteEternity.exe.i64"
+    ]
+   ]
+  }
+ }
+]

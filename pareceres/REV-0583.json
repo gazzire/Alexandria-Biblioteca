@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "61fe7bd82d86fdc93dbe501ee40f2157190fa05e",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "DeveloperTools/SkynetHookCheck/ContentChecks.cs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "DeveloperTools/CaptureRedact/redact.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "DeveloperTools/SkynetMcp/selftest.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "SKYNET server/Services/Workshop/WorkshopPathRules.cs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "SKYNET server/Services/Workshop/WorkshopPathRules.cs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "DeveloperTools/SkynetHookCheck/ContentChecks.cs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "SKYNET server/Services/Localization/I18nWebSelfCheck.Packs.cs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "DeveloperTools/CaptureRedact/redact.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "SKYNET server/Pages/Admin/Workshop.cshtml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/verify-coordinators-ui.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "DeveloperTools/InjectSpike/InjectSpike.Driver/InjectSpike.Driver.csproj"
+   ]
+  ],
+  "cobertura": [
+   1202,
+   1333
+  ],
+  "fora": {
+   "testes": [
+    80,
+    [
+     "SKYNET server/Backends/tests/vm/modules/limits.ts",
+     "SKYNET server/Backends/tests/vm/logical/sub.dir/lib.ts",
+     "SKYNET server/Backends/tests/vm/logical/sub-dir/lib.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    24,
+    [
+     "SKYNET server/wwwroot/lib/fontawesome/webfonts/fa-v4compatibility.woff2",
+     "SKYNET server/wwwroot/lib/inter/inter-latin-400-normal.woff2",
+     "SKYNET server/wwwroot/lib/inter/inter-latin-900-normal.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "SKYNET server/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.min.css.map",
+     "SKYNET server/wwwroot/lib/bootstrap/dist/css/bootstrap-reboot.rtl.min.css.map",
+     "SKYNET server/GC/570/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "SKYNET server/Services/GameCoordinator/Generated/dota_gcmessages_client.cs",
+     "DeveloperTools/SteamClientVtableProbe/x86/flat_wrapper_abi.tsv"
+    ]
+   ]
+  }
+ }
+]

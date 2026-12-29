@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "3252bd7bdc0075ef283043b2a42aae8ba1b06d9e",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    3,
+    "\"defaultMode\": \"bypassPermissions\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/check-changelog-frozen.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check-assembled-suite.js"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/frontend-design"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/test-publish-build.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "scripts/test-close-session-mode.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test-operator-demo.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/agents/analyst.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/case-study/metrics.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "templates/FEEDBACK_ITEM_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/test-publish-build.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/test-feedback-github.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/mavp-shared-checkout-guard-hook.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/analyst.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mavp-publish-assemble.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/mavp-install.js"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "commit": "96197b022e3e38f7ac28a3a1a29a51ca5d23b6a4",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/compatibility.py",
+    116,
+    "eval(compile(_PY2_EXEC_FUNCTION, \"<exec_function>\", \"exec\"))"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "corpus/shell/bash/megafile/edge_cases.sh",
+    79,
+    "diff <(echo -e \"a\\nb\\nc\") <(echo -e \"a\\nB\\nc\") >/dev/null 2>&1 || true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "corpus/shell/bash/megafile/edge_cases.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/fetcher.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "editors/binja/__init__.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/compatibility.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/real-tools/bitmono.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/disrobe-pass-nuitka/regen.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "benches/ghidra-harness-tests.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "corpus/src/javascript/edge_cases/whitespace_categories.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "corpus/src/python/edge_cases/_invisible_RTL.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "corpus/jvm/allatori/Secret.java"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "corpus/shell/bash/megafile/edge_cases.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "corpus/evm/build.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "corpus/js/anti-analysis/debugger_harness.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "corpus/js/jsconfuser/recovery/obf_integrity.real.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "corpus/apk/packers/build.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "playground/src/lib/samples.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/auth.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/real-tools/hercules.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "corpus/python/freezers/pex/extracted/.bootstrap/pex/pex_root.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/disrobe-pass-js-deob/src/analysis/hotspots/mod.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "corpus/binfmt/arc/methods.arc"
+   ]
+  ],
+  "cobertura": [
+   3738,
+   11674
+  ],
+  "fora": {
+   "testes": [
+    3701,
+    [
+     "crates/disrobe-typerec/tests/fixtures/regen_abi.sh",
+     "crates/disrobe-typerec/tests/fixtures/regen.sh",
+     "crates/disrobe-typerec/tests/fixtures/regen_struct.sh"
+    ]
+   ],
+   "documentação": [
+    328,
+    [
+     "docs/gen-llms-full.sh",
+     "docs/src/integrations/agents.md",
+     "docs/demo/media-version.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    168,
+    [
+     "corpus/python/freezers/pex/extracted/.bootstrap/pex/vendor/_vendored/__init__.py",
+     "corpus/python/freezers/pex/extracted/.bootstrap/pex/vendor/_vendored/ansicolors/__init__.py",
+     "corpus/python/freezers/pex/extracted/.bootstrap/pex/vendor/_vendored/appdirs/__init__.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3653,
+    [
+     "crates/disrobe-pass-mobile/src/hermes/structure/stackify.rs",
+     "corpus/python/pyarmor/v8/period/chunk_00_try_except_basic_try_except_else.py",
+     "corpus/python/pyarmor/v8/restrict/chunk_00_try_except_basic_try_except_else.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    37,
+    [
+     "corpus/webview/tauri-v1/dist/assets/logo.png",
+     "corpus/webview/tauri/dist/assets/logo.png",
+     "corpus/webview/wails/frontend/dist/assets/logo.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    49,
+    [
+     "corpus/webview/tauri-v1/dist/app.js.map",
+     "corpus/webview/tauri/dist/app.js.map",
+     "corpus/webview/wails/frontend/dist/app.js.map"
+    ]
+   ]
+  }
+ }
+]

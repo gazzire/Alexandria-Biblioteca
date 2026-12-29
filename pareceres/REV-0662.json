@@ -1,0 +1,46 @@
+[
+ {
+  "commit": "5210fc599e666f1682b543f5bbadb794bcba98d2",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dist/libs/xdvlib.lib"
+   ]
+  ],
+  "cobertura": [
+   91,
+   103
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "test/test.cpp",
+     "test/test.vcxproj.filters",
+     "test/test.vcxproj"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "screenshot/3.PNG",
+     "screenshot/5.PNG",
+     "screenshot/0.PNG"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "dist/libs/dbgcore_static.lib",
+     "dist/libs/dbgcore_static_x64.lib"
+    ]
+   ]
+  }
+ }
+]

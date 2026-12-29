@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "494bccf8d6ed0d3e01526a0c294099993e22f805",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "legacy/src/remote/cuda_mvs_server.py",
+    700,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "legacy/src/remote/cuda_mvs_server.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/openscad_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "legacy/old/download_sam2_checkpoint.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_integration.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_docker.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "legacy/src/ai/gemini_api.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "legacy/src/ai/gemini_api.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "legacy/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "legacy/old/src/models/threestudio_generator.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ]
+  ]
+ }
+]

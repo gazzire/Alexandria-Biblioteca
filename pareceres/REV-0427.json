@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "7fc8990815cd24e8fe392572eee240bf88ebaf1f",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/ghidra2dwarf.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/ghidra2dwarf.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "test/generate_dbg.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "test/binaries/passcode"
+   ]
+  ]
+ }
+]

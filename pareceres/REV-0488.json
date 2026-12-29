@@ -1,0 +1,73 @@
+[
+ {
+  "commit": "30974e39b6ec1a87af6c1c171ad4e71a13e6d29a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "rust/crates/sim/src/game_content/tests.rs",
+    271,
+    "assert_eq!(empty.spawn_point(0, 0), None);"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "rust/crates/sim/src/game_content/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "rust/crates/lobby/src/lobby_transport.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "rust/crates/inspector/assets/debug.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rust/crates/sim/src/game_combat/deployables/proximity.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/public-checks.yml"
+   ]
+  ],
+  "cobertura": [
+   666,
+   1614
+  ],
+  "fora": {
+   "testes": [
+    917,
+    [
+     "rust/crates/sim/src/scene_assets/tests/junkenstein/mod.rs",
+     "rust/crates/sim/src/game_combat/stock_bot/tests/mod.rs",
+     "rust/crates/sim/src/script_enemy/tests/mod.rs"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/BRANCH_TRANSITION.md",
+     "docs/specs/RAW_PAYLOADS_174.txt",
+     "docs/specs/PACKET_BUDGET.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "rust/crates/assets/data/guid_names.csv",
+     "Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

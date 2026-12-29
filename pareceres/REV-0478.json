@@ -1,0 +1,86 @@
+[
+ {
+  "commit": "60819eff3cdf2abe0037081c9e6a484bf06bb9dc",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "analysis/68k-reverse-engineering/68K_EXTENDED_REGIONS.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/annotate_workflow.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/enhanced_annotate.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "_archive/pdcore/tools/slave_diag"
+   ]
+  ],
+  "cobertura": [
+   1611,
+   1986
+  ],
+  "fora": {
+   "testes": [
+    20,
+    [
+     "_archive/pdcore/test/Makefile",
+     "tools/patch_single_nop_test.py",
+     "_archive/pdcore/tests/test_mvp1.c"
+    ]
+   ],
+   "documentação": [
+    38,
+    [
+     "docs/QUICK_FIFO_CAPTURE.md",
+     "docs/PROFILING_QUICKSTART.md",
+     "docs/SETUP.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "tools/libretro-profiling/vrd_profile_v40_title_screen.csv",
+     "tools/libretro-profiling/vrd_profile_v40_racing.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "analysis/key_functions_call_graph.svg",
+     "analysis/key_functions_call_graph.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    313,
+    [
+     "disasm/sections/code_17e200.asm",
+     "disasm/sections/code_180200.asm",
+     "disasm/sections/code_18200.asm"
+    ]
+   ]
+  }
+ }
+]

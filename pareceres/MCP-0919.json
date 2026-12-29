@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "381e86e48b9961f2166ccf46bfc1eff13cdfb53a",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packaging/ohos/build_pdf_ocr.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packaging/ohos/check_run_update.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "third_party/word/library.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check_local_config.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "entry/libs/arm64-v8a/libQt5Svg.so"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "third_party/markitdown/skill/huiwen-pdf-to-md/scripts/setup.py"
+   ]
+  ]
+ }
+]

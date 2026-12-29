@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "d04667fea1828ba4f5e60565c934bf3be64fd62a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/check_blender_addon.py",
+    384,
+    "for label, exe, env in ((\"Blender's Python\", py, dict(os.environ, PYTHONPATH=deps)),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/check_blender_addon.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mods_sdk/vscode/extension.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/update_key.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".github/scripts/issue_reports.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/blender/aom_colossus/core/jobs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/gamecore/camera/cameraman.h"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/manager/camera/screen_radius.h"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release_text.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/update_manifest.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "mods_examples/beach_ball/import/beach_ball.glb"
+   ]
+  ],
+  "cobertura": [
+   2965,
+   4186
+  ],
+  "fora": {
+   "testes": [
+    385,
+    [
+     "tests/test_net.cpp",
+     "tests/mods/beach_reload_probe/touch.py",
+     "tests/mods/ball_followup_probe/make_group.py"
+    ]
+   ],
+   "documentação": [
+    177,
+    [
+     "docs_site/docs/assets/javascripts/tips.js",
+     "docs_site/docs/assets/javascripts/filter.js",
+     "docs_site/docs/assets/javascripts/top.js"
+    ]
+   ],
+   "código de terceiros": [
+    26,
+    [
+     "third_party/monocypher/monocypher-ed25519.c",
+     "third_party/xbrz/xbrz.cpp",
+     "third_party/monocypher/monocypher.c"
+    ]
+   ],
+   "passou do limite de leitura": [
+    627,
+    [
+     "src/shaders/compiled/fs_modeltex_geqfua2.dx11.h",
+     "src/gamecore/stage/segment_variation_swap.h",
+     "src/gamecore/player/player_sight_on_direction.h"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "tools/data/app_icon/awakening_of_mono.png",
+     "tools/data/achievements/coin_bronze.png",
+     "tools/data/achievements/coin_silver.png"
+    ]
+   ]
+  }
+ }
+]

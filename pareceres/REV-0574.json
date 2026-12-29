@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "919bf0f4d792e80eda780e2f27ca9f5cb48e1817",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mitmproxy_mcp/core/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/test_security_curl.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_security_curl.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mitmproxy_mcp/core/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/test_generate_scraper_code.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/mitmproxy_mcp/core/recorder.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_generate_scraper_code.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mitmproxy_mcp/templates/curl_cffi.jinja2"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "test_outlier.py"
+   ]
+  ]
+ }
+]

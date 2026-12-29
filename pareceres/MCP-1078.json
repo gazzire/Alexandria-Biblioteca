@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "ac723e62a7b18b7b18a18e7a66bfb344775a1c8a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "scripts/serve_jwks.py",
+    6,
+    "Use with ngrok to expose publicly for Epic App Orchard registration."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/serve_jwks.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/gateway/test_auth.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "docs/reference/interop/xmltodict.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/gateway/test_auth.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/config_manager/test_config_base.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "healthchain/gateway/soap/fastapiserver.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "healthchain/gateway/clients/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "healthchain/cli.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/reference/interop/mappings.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build_documentation.yml"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "f5d6aacadf01ea90b7c7af193b8120bf9028358b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "mcp/mcp_server/tools/package/os.py",
+    652,
+    "result = eval(compile(parsed, filename=\"<calc>\", mode=\"eval\"), {\"__builtins__\": {}})"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "mcp/mcp_server/tools/package/os.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "evaluation_examples/count_tools.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "osworld/run_multienv_e2e.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "mcp/mcp_server/tools/package/libreoffice_impress.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "osworld/mm_agents/gui_owl_1_5_agent.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "osworld/mm_agents/owl_agent.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evaluation_examples/batch.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "mcp/mcp_server/tools/package/os.py"
+   ]
+  ]
+ }
+]

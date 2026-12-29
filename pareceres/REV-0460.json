@@ -1,0 +1,81 @@
+[
+ {
+  "commit": "1021d39243f6e64d6441ff3891d0c868cea95fec",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "example_data/cdp_samples/network_consolidated_transactions.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bluebox/utils/chrome_utils.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bluebox/cdp/monitors/async_network_monitor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bluebox/agents/bluebox_agent.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bluebox/agents/specialists/js_specialist.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish.yml"
+   ]
+  ],
+  "cobertura": [
+   179,
+   294
+  ],
+  "fora": {
+   "testes": [
+    108,
+    [
+     "tests/unit/agents/__init__.py",
+     "tests/unit/agents/test_abstract_agent_helpers.py",
+     "tests/unit/agents/test_bluebox_agent_execution_counter.py"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "docs/api_indexing.md",
+     "docs/routine_discovery.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "example_data/cdp_samples/interaction_events.jsonl",
+     "uv.lock",
+     "example_data/cdp_samples/storage_events.jsonl"
+    ]
+   ]
+  }
+ }
+]

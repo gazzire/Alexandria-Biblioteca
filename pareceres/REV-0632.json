@@ -1,0 +1,83 @@
+[
+ {
+  "commit": "a9015811dcdc0ebdbc8ca843b646a8523094bb03",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/rea-engine/src/forensics.rs",
+    251,
+    "endpoint: \"/etc/shadow.vuln, /etc/uci-defaults/96\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "crates/rea-engine/src/forensics.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/rea-engine/src/forensics.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/rea-engine/src/asar.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/rea-engine/src/iocs.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/rea-engine/src/decompiler/optimize.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/rea-engine/src/iocs.rs"
+   ]
+  ],
+  "cobertura": [
+   486,
+   518
+  ],
+  "fora": {
+   "testes": [
+    24,
+    [
+     "tests/fixtures/02-view-traversal.sh",
+     "tests/fixtures/04-getcfg-idor.sh",
+     "tests/fixtures/05-setcfg-overflow.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "Reverse-Engineering-Assistant.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "releases/rea-v1.0.0-aarch64-apple-darwin",
+     "releases/rea-v2.0.0-aarch64-apple-darwin",
+     "releases/rea-v1.0.0-x86_64-windows.exe"
+    ]
+   ]
+  }
+ }
+]

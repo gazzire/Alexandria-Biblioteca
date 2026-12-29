@@ -1,0 +1,37 @@
+[
+ {
+  "commit": "d37d7adc87ac1b09aea534269065f8cc3740be80",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/media.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/run.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/redaction_boundary_test.rs"
+   ]
+  ]
+ }
+]

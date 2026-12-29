@@ -1,0 +1,114 @@
+[
+ {
+  "commit": "74447e7e956bb672a9e82ffaca870c918d48f2af",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "electron/helpers/pty_runner.py",
+    54,
+    "os.execvpe(spec[\"argv\"][0], spec[\"argv\"], spec.get(\"env\") or dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "electron/helpers/pty_runner.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "electron/helpers/pty_runner.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "electron/sandboxRun.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/desktopUi.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/buildpc/fl.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "agent/rtl433.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "electron/deeplens/test/phase1.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agent/buildComputer.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/buildComputer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/changesSummary.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/agent.test.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/features/apk-lens/lib/analyzeApk.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "electron/deeplens/core/ownRules.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "agent/packages.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/features/apk-lens/lib/exportUiSnapshot.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "electron/sandboxRun.test.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/core/sqlite.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent/programExtras.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "electron/testdata/frida/two-classes.dex"
+   ]
+  ]
+ }
+]

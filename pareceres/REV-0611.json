@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "fd829618ed7075ca104cbe742e6d5be4f7f31813",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "Code/CortexM0/Firmware_dist_calculation_fast/EWARM/Project.dep"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Code/CortexM0/Firmware_dist_calculation_fast/EWARM/STM32F030/.ninja_deps"
+   ]
+  ],
+  "cobertura": [
+   912,
+   1001
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    6,
+    [
+     "i2c_signal_capture/u85b/power_on.csv",
+     "i2c_signal_capture/b2a/decode/results.csv",
+     "i2c_signal_capture/b2a/init_and_2_measureA.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    35,
+    [
+     "i2c_signal_capture/capture.png",
+     "PC_utility/Screenshot3.png",
+     "PCB_photos/module_U85/shop/x-40_new.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    48,
+    [
+     "Code/CortexM0_STM32G0/Firmware_phase_calculation/Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_rcc.h",
+     "Code/CortexM0_STM32G0/Firmware_raw_capture/Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_rcc.h",
+     "Code/CortexM0_STM32G0/Firmware_dist_calculation_simple/Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_ll_rtc.h"
+    ]
+   ]
+  }
+ }
+]

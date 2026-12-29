@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "8ed737d2b3957897ea01bccc836752899d375951",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/frida_analykit/env/manager.py",
+    120,
+    "dict(os.environ),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/frida_analykit/env/manager.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/frida_analykit/env/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/frida_analykit/env/registry.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/frida_analykit/cli/commands/doctor.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "src/frida_analykit/device/test_app.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/release_assets.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/frida_analykit/device/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/android_test_app/gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+ {
+  "commit": "3b8ae3002ba22cc0e2e7bbef741e201566cbfb06",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp_server/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp_server/updater.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp_server/tools/appeals.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp_server/tools/appeals.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp_server/tools/waf_bypass.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "mcp_server/config.py"
+   ]
+  ],
+  "cobertura": [
+   86,
+   116
+  ],
+  "fora": {
+   "testes": [
+    28,
+    [
+     "mcp_server/tests/__init__.py",
+     "mcp_server/tests/test_errors.py",
+     "mcp_server/tests/test_updater.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "mcp_server/data/law_histories.json",
+     "mcp_server/data/opinions.zip"
+    ]
+   ]
+  }
+ }
+]

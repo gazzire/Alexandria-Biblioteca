@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "d1d11ec545c3baf2f3fc17e2df4247ac4b732d5c",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/compilar.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/perf_guard_test.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/vu1_compiled_cli_test.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/render/pcsx2_ee_reference.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "patches/anteriores/ps2recomp-gs-opengl.patch"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/pruebas.yml"
+   ]
+  ]
+ }
+]

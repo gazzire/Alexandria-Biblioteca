@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "e3dd86e96e18c4cb45d323551c72f70ff59c1cd4",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "internal/mcpbundle/schemas/server-2025-12-11.schema.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/mcp/server_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/parser/http_urls_test.go"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs-site/themes/PaperMod/layouts/_partials/svg.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/cli/hook_guard_strict_test.go"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs-site/themes/PaperMod/.github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/checks.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/gograph/SKILL.md"
+   ]
+  ]
+ }
+]

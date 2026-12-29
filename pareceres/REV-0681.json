@@ -1,0 +1,98 @@
+[
+ {
+  "commit": "80abf5edd1e2184213f4dd6383abcdfbc9947a65",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pdb.py",
+    1416,
+    "statement = \"exec(compile(%r, %r, 'exec'))\" % \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pdb.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pdb.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/pydoc.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "Xcode.app/Contents/Developer/usr/share/git-core/git-prompt.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Xcode.app/Contents/Developer/usr/lib/libssh2.dylib"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/platform.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/base64.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/smtpd.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/cProfile.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Xcode.app/Contents/SharedFrameworks/DVTInstrumentsFoundation.framework/Versions/A/XPCServices/com.apple.dt.instruments.dtsecurity.xpc/Contents/MacOS/com.apple.dt.instruments.dtsecurity"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Xcode.app/Contents/SharedFrameworks/DVTSourceControl.framework/Versions/A/XPCServices/com.apple.dt.Xcode.sourcecontrol.SSHHelper.xpc/Contents/MacOS/com.apple.dt.Xcode.sourcecontrol.SSHHelper"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Xcode.app/Contents/Developer/usr/share/git-core/git-prompt.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".DS_Store"
+   ]
+  ],
+  "cobertura": [
+   1561,
+   1966
+  ],
+  "fora": {
+   "passou do limite de leitura": [
+    405,
+    [
+     "Xcode.app/Contents/SharedFrameworks/DTGraphKit.framework/Versions/A/Resources/DTGraphKitSpriteKitAssets.bundle/Contents/MacOS/DTGraphKitSpriteKitAssets",
+     "Xcode.app/Contents/SharedFrameworks/DVTMacroFoundation.framework/Versions/A/DVTMacroFoundation",
+     "Xcode.app/Contents/SharedFrameworks/IDECodeGenerationIntelligence.framework/Versions/A/IDECodeGenerationIntelligence"
+    ]
+   ]
+  }
+ }
+]

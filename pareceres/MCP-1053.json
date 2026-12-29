@@ -1,0 +1,89 @@
+[
+ {
+  "commit": "acf061f17e5a15760b0f77343cb1c07d6fa5ddc1",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/build123d_mcp/session.py",
+    855,
+    "compiled = compile(code, \"<mcp>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/build123d_mcp/session.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/live_viewer_client.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".devcontainer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/b123d-drawing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/build123d_mcp/_design_audit_subprocess.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".coverage"
+   ]
+  ],
+  "cobertura": [
+   101,
+   194
+  ],
+  "fora": {
+   "testes": [
+    81,
+    [
+     "tests/__init__.py",
+     "tests/test_drawing_evidence.py",
+     "tests/test_sync_server_json.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     ".claude/scheduled_tasks.lock",
+     "uv.lock"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/adr/0001-worker-ipc-concurrency.md",
+     "docs/adr/0002-worker-subprocess-crash-containment.md",
+     "docs/adr/0003-http-cad-session-handles.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "mcp-publisher"
+    ]
+   ]
+  }
+ }
+]

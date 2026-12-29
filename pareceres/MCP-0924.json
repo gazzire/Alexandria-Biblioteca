@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "53d32434481abca1d42d32653f32acf0d02559f5",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "abaqus_mcp_bridge/gui_plugin.py",
+    738,
+    "compiled = compile(expression, filename, \"eval\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "abaqus_mcp_bridge/gui_plugin.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "abaqus_mcp_bridge/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "abaqus_mcp_bridge/gui_plugin.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "abaqus_mcp_bridge/gui_plugin.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "abaqus_mcp_bridge/gui_plugin.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "abaqus_mcp_bridge/gui_plugin.py"
+   ]
+  ]
+ }
+]

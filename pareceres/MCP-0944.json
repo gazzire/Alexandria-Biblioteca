@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "591994be83055310df867b59a04651f0957beb15",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-agent.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/deploy.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "analytics/src/logs_processor.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp/src/av_mcp/cowork_connector/verify_oauth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp/src/av_mcp/cowork_connector/verify_oauth.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp/src/av_mcp/cowork_connector/verify_oauth.py"
+   ]
+  ]
+ }
+]

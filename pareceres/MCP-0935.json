@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "9d52a6513e3fd28da4ad0b49867ba002507c7ecd",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_claims_and_locks.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "codex-mcp.toml.example"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_claims_and_locks.py"
+   ]
+  ]
+ }
+]

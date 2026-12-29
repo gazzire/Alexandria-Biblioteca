@@ -1,0 +1,75 @@
+[
+ {
+  "commit": "4c0367a1e88849acfe80f3d49ba0cfc649d405c5",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "cli/commands/capture/_wireguard.py",
+    16,
+    "s.connect((\"8.8.8.8\", 80))"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "cli/helpers/auth/_generation.py",
+    29,
+    "code = compile(script, \"<auth-acquire>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "cli/commands/capture/_wireguard.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "cli/helpers/auth/_generation.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/commands/android/patch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/seed_demo_app.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/commands/extension/host.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/helpers/catalog_api.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/commands/android/external_tools/adb.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/commands/android/external_tools/adb.py"
+   ]
+  ]
+ }
+]

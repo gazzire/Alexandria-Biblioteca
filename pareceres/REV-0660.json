@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "755efb66586f53fea34926f78a8d2054a8e8e74b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "iocs/Ivanti-CVE-2026-1281-Exploitation.csv",
+    2,
+    "https://d5uv4595pqc65a4i5940px1ahmitepqn3.oast.live,url,Infrastructure used by attacker to test for exploitability"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "iocs/Ivanti-CVE-2026-1281-Exploitation.csv"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "crylock/crylock_20210706.yar"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "darkgate/extractor.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "darkgate/extractor.py"
+   ]
+  ]
+ }
+]

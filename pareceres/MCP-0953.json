@@ -1,0 +1,90 @@
+[
+ {
+  "commit": "3caecfc5072dab09b832728085636fa4fd90e9fc",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/browser-installer.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install/install-chromium-alpine.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-windows-runtime.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "runtime/darwin-arm64/legal/java.datatransfer/ADDITIONAL_LICENSE_INFO"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ib-gateway/clientportal.gw/root/webapps/demo/gateway.demo.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ib-gateway/clientportal.gw/root/webapps/demo/gateway.demo.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "ib-gateway/clientportal.gw/build/lib/runtime/commons-cli-1.2.jar"
+   ]
+  ],
+  "cobertura": [
+   676,
+   1075
+  ],
+  "fora": {
+   "testes": [
+    11,
+    [
+     "test/setup.ts",
+     "test/e2e.test.ts",
+     "test/read-only-mode.test.ts"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "ib-gateway/clientportal.gw/doc/GettingStarted.md",
+     "docs/2FA-TOTP-STRATEGY.md",
+     "ib-gateway/clientportal.gw/doc/RealtimeSubscription.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    94,
+    [
+     "runtime/linux-x64-musl/lib/libjavajpeg.so",
+     "runtime/linux-arm64-musl/lib/security/public_suffix_list.dat",
+     "runtime/linux-x64-musl/lib/security/public_suffix_list.dat"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "IB-MCP.mp4",
+     "IB-MCP.gif"
+    ]
+   ]
+  }
+ }
+]

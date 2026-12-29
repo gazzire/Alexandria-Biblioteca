@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "11c111c0fc54f542db69c0e80e067cab264976dd",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deploy/e2b/sandbox_deploy.py",
+    414,
+    "if key in os.environ and str(os.environ.get(key, \"\")).strip() != \"\":"
+   ],
+   [
+    "Envio de dado para fora",
+    "package-lock.json",
+    17,
+    "\"ngrok\": \"^5.0.0-beta.2\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "deploy/e2b/sandbox_deploy.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "package-lock.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "deploy/e2b/sandbox_deploy.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/e2b/sandbox_deploy.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "deploy/e2b/e2b.Dockerfile"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/server/n8n-mcp-wrapper.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/e2b/e2b.Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "deploy/e2b/sandbox_deploy.py"
+   ]
+  ]
+ }
+]

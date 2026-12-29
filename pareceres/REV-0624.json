@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "1bbfff143065df968c90783f516896974af6a4a7",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/package-linux-ci.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/pulse-desktop/locales/ar-SA.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/pulsedex-vs-smali/build.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/pulse-desktop/src/resources/tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/pulsedex-vs-smali/build.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/rust-desktop-no-emulator.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/package-rust.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Resources/PulseAPK.icns"
+   ]
+  ]
+ }
+]

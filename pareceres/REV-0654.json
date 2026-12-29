@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "7204806d0a99d09cc1b6068e38a7363eb03d868f",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/query-engine/src/audit/detectors.rs",
+    213,
+    "(\"hooks.slack.com/services/T\", \"Slack Webhook\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/query-engine/src/audit/detectors.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-desktop.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/query-engine/src/audit/detectors.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "crates/apk-container/src/rsa_crypto.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/gui/src/utils/crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/gui/src/api/client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/cli/src/args.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-cli.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/query-engine/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/gui/src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

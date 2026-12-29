@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "4319f9f0744f089209081e8c20fc854db7a1a43c",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-to-pypi.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/osm_mcp_server/server.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demo/use-case-meeting.mov"
+   ]
+  ],
+  "cobertura": [
+   11,
+   17
+  ],
+  "fora": {
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "demo/use-case-meeting.gif",
+     "demo/use-case-parking.gif",
+     "demo/use-case-neighborhood.gif"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "demo/use-case-parking.mov",
+     "demo/use-case-neighborhood.mov"
+    ]
+   ]
+  }
+ }
+]

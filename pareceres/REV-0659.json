@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "065f7fd716f54ba8e4b9099f45169df03f4e7be2",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "agamemnon/engine/emit_uarch_db.py",
+    137,
+    "code = compile(src, arch_path, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "agamemnon/engine/emit_uarch_db.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agamemnon/diagnostics.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agamemnon/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/01_roundtrip.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agamemnon/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/mcu_blink_build.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agamemnon/cli.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agamemnon/engine/special_routes.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "agamemnon/chipdb/fabric_default.bin"
+   ]
+  ],
+  "cobertura": [
+   1094,
+   1891
+  ],
+  "fora": {
+   "testes": [
+    392,
+    [
+     "tests/test_physmap.py",
+     "examples/riscv_mcu/crc_self_test.c",
+     "tests/test_docs.py"
+    ]
+   ],
+   "documentação": [
+    82,
+    [
+     "docs/floorplan/render_die.py",
+     "docs/internals/LOCAL_QIN_CANDIDATE.md",
+     "docs/qualification/BRAM_OPTIONAL_SAVED_PATHS_20260905.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    321,
+    [
+     "agamemnon/chipdb/bram_portb_read_ctrl.csv",
+     "agamemnon/chipdb/bram_zero_pip_cfg.csv",
+     "agamemnon/chipdb/bram_rom_ctrl.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "agamemnon/engine/status_overlay_dev_pips.csv.gz",
+     "agamemnon/chipdb/sel_tables.agdb"
+    ]
+   ]
+  }
+ }
+]

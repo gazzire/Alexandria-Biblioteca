@@ -1,0 +1,154 @@
+[
+ {
+  "commit": "6aa0cb8493a63949b3ac553b666054786ced8752",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "reversecore_mcp/prompts/security.py",
+    98,
+    "- Look for configuration files (/etc/shadow, /etc/passwd, .conf)."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "reversecore_mcp/prompts/malware.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "reversecore_mcp/prompts/security.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "reversecore_mcp/core/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.base"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.ja.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/unit/prompts/test_adversarial_prompts.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "reversecore_mcp/prompts/security.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/benchmarks/test_capabilities.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "reversecore_mcp/tools/report/report_tools.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "requirements-runtime.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "mcp-tools.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "reversecore_mcp/core/mitre_mapper.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/e2e/test_mcp_client_e2e.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-core.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "scripts/smoke_test.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "reversecore_mcp/core/memory.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test-mcp-server.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/main.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/benchmarks/targets/ffmpeg_hevc/poc_minimized.bin"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "reversecore_mcp/setup.py"
+   ]
+  ]
+ }
+]

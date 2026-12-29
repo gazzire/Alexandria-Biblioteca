@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "a412a84eb4f9c8f03e108a1f27beb053d83a207d",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/tp_mcp/auth/encrypted.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_server_functional.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/legacy_client_check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_v2_migration.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tp_mcp/auth/encrypted.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/tp_mcp/tools/equipment.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/tp_mcp/auth/encrypted.py"
+   ]
+  ]
+ }
+]

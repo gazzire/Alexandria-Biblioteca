@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "59c35f66562c353cdf93aaf5fdf5a7b939c58ca8",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/.travis.yml",
+    262,
+    "$PY_CMD -m pip install --user --upgrade --extra-index-url https://imaginary.ca/trusty-pypi \\"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/.travis.yml",
+    262,
+    "$PY_CMD -m pip install --user --upgrade --extra-index-url https://imaginary.ca/trusty-pypi \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/.travis.yml"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/.travis.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/docs/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "pylegu/third-party/ucl-1.03.tar.gz!ucl-1.03/B/generic/build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "pylegu/third-party/ucl-1.03.tar.gz!ucl-1.03/examples/Makefile.in"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "pylegu/third-party/pybind11-2.4.3.zip!pybind11-2.4.3/docs/faq.rst"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "pylegu/third-party/ucl-1.03.tar.gz!ucl-1.03/acconfig/shtool"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pylegu/setup.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "pylegu/setup.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "pylegu/third-party/ucl-1.03.tar.gz!ucl-1.03/asm/i086/obj/omf16/cpuid.obj"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pylegu/setup.py"
+   ]
+  ]
+ }
+]

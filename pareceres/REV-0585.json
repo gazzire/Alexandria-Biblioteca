@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "08ed478781ddddb16381c31b9cf6d8946fdf2919",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/brand/dexdec-app-icon-macos.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/version.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dexdec-gui/src-tauri/icons/icon.icns"
+   ]
+  ]
+ }
+]

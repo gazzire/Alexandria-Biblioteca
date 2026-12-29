@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "11bb3f1df61d6a7153ae1338936c03536bed6667",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install-from-git.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "debug_mcp_client.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install-from-git.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml.backup"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "test_interactive/test-app/bun.lockb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "test_interactive/test-app/package.json"
+   ]
+  ]
+ }
+]

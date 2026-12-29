@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "b90a39572b2768f59965a8b8cf4ef708779ea9fa",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-macos-gui.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/runidbg-zygisk/src/android/zygisk.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/scripts/rpc_demo.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "samples/libDexHelper.so"
+   ]
+  ],
+  "cobertura": [
+   150,
+   221
+  ],
+  "fora": {
+   "documentação": [
+    7,
+    [
+     "docs/SKILL.md",
+     "docs/TRACE_ANALYSIS_METHODOLOGY.md",
+     "docs/GUIDE.md"
+    ]
+   ],
+   "testes": [
+    40,
+    [
+     "tests/v05_emulator_facade.rs",
+     "tests/v3_diag_and_apk.rs",
+     "tests/mmkv_compat.rs"
+    ]
+   ],
+   "código de terceiros": [
+    22,
+    [
+     "third_party/zlib/compress.c",
+     "third_party/zlib/uncompr.c",
+     "third_party/zlib/adler32.c"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "samples/libcronet.so"
+    ]
+   ]
+  }
+ }
+]

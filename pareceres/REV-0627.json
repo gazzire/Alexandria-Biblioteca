@@ -1,0 +1,88 @@
+[
+ {
+  "commit": "5b9e40fb6bad2d88b49aedab958199dd67c83c28",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "port/outils/ios/laptop_ios_natif_ipa.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "android/build_apk.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "port/outils/oracle_ps2/sweep.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/fps_sf.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/link_rel.py"
+   ]
+  ],
+  "cobertura": [
+   2029,
+   2373
+  ],
+  "fora": {
+   "código de terceiros": [
+    30,
+    [
+     "runtime/third_party/core_ipc/core_ipc.cpp",
+     "runtime/third_party/core_ipc/core_ipc_client.cpp",
+     "runtime/third_party/imgui/backends/imgui_impl_opengl3.cpp"
+    ]
+   ],
+   "testes": [
+    2,
+    [
+     "src/t_movie/snd_test.cpp",
+     "include/snd_test.h"
+    ]
+   ],
+   "documentação": [
+    16,
+    [
+     "docs/robots.txt",
+     "docs/discord.md",
+     "docs/_config.yml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "android/exports_release.map"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "android/res/mipmap-mdpi/ic_launcher.png",
+     "android/res/mipmap-hdpi/ic_launcher.png",
+     "android/assets/textures_hd/buttons/mobile/24x32_8_cf0c467ddbcfad57.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    239,
+    [
+     "runtime/src/launcher/rmenu.h",
+     "config/G4BE08/modules/wep15/symbols.txt",
+     "config/G4BE08/modules/wep27/sym_map.tsv"
+    ]
+   ]
+  }
+ }
+]

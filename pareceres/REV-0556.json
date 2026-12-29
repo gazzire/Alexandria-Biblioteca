@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "06a40c38d6fcf70fea201868a831e03b34bb93c9",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "idaplugin/rematch/actions/result.py",
+    198,
+    "self.compiled_filter = compile(filter_code, '<input>', 'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "idaplugin/rematch/actions/result.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "idaplugin/rematch/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "idaplugin/rematch/update.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "idaplugin/rematch/actions/result.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tests/interop/requirements.txt"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ]
+ }
+]

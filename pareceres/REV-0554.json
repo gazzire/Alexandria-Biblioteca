@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "4334e5412ae169f6092128a315d8a90ccd18bbb9",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    ".gitea/workflows/deploy-docs.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "clean-dist.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/test/dumps.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/parse-wireshark-dump.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".gitea/workflows/deploy-docs.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".gitea/workflows/deploy-docs.yml"
+   ]
+  ]
+ }
+]

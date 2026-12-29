@@ -1,0 +1,62 @@
+[
+ {
+  "commit": "bb37a9ec54f23b95c0a560c77337ddf74d275e5a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "internal/guard/hygiene.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "steam_release_guard/core.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_godot_m2.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "steam_release_guard/advanced/unreal.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build_godot_launcher.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "internal/guard/hygiene.go"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "steam_release_guard/protection/godot/fast_launch.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/guard/profile.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "steam_release_guard/profile.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "steam_release_guard/protection/godot/native/grg_godot_launcher_win64.exe"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "commit": "6efefab2565b98c0ae122bc667257b3aa46e4896",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/assistantBackend.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-media-tools.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/assistantBackend.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "electron/assistantBackend.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "build/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   389,
+   693
+  ],
+  "fora": {
+   "traduções": [
+    8,
+    [
+     "src/i18n/index.ts",
+     "src/i18n/uiTranslation.ts",
+     "src/i18n/useTranslation.ts"
+    ]
+   ],
+   "testes": [
+    98,
+    [
+     "tests/plugin-harness-client.ts",
+     "tests/export.shutdown.test.ts",
+     "tests/i18n-defaults.test.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    117,
+    [
+     "public/builtin-assets/arrow-left.svg",
+     "public/builtin-assets/title-ribbon.svg",
+     "public/builtin-assets/quote.svg"
+    ]
+   ],
+   "documentação": [
+    79,
+    [
+     "docs/download-macos.svg",
+     "docs/download-windows.svg",
+     "docs/I18N.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "licenses/electron-44.7.0/LICENSES.chromium.html"
+    ]
+   ]
+  }
+ }
+]

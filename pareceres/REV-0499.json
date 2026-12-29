@@ -1,0 +1,99 @@
+[
+ {
+  "commit": "6abc931e37d9c687ef03eb7d73f2ecf081ef236a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/coldstart/session.py",
+    14,
+    "ENV = dict(os.environ, DEV_PREFER_TAILSCALE='1')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "tools/coldstart/session.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/surface/src/server/PresenterActivity.java"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/qemu_app.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/qemu_crawl_all.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gpu/metal-helper/test-layer-scene.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gen/dyld_apis.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/surface/src/server/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "gpu/metal-helper/src/scene_identity/classic-23g90-readback.op20"
+   ]
+  ],
+  "cobertura": [
+   585,
+   1367
+  ],
+  "fora": {
+   "testes": [
+    774,
+    [
+     "tests/apps/ClassicScroll/wait-meta.sh",
+     "tests/apps/TabBarVisual/wait-meta.sh",
+     "tests/host/dyld_sdk_gates_test.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "gpu/backdrop/Cargo.lock",
+     "gpu/metal-helper/Cargo.lock",
+     "gpu/m2v-probe/Cargo.lock"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/app-status.md",
+     "android/surface/docs/research/vulkan-turnip-kgsl.md",
+     "docs/do-it-yourself.md"
+    ]
+   ]
+  }
+ }
+]

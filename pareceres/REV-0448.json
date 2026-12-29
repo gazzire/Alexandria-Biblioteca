@@ -1,0 +1,110 @@
+[
+ {
+  "commit": "dcd753c34f92acd953d164cfcdf284e3d1a714b8",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt",
+    120,
+    ".url(\"https://api.telegram.org/bot$token/$method\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/embedded/monet/tools/gen_monet_tables.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/src/main/java/com/Johnny/wcx/activity/MainActivity.kt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/ReadReceipts.kt"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/funbox_api_probe.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/funbox_api_probe.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "app/src/main/java/bsh/ParserTokenManager.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/src/main/java/bsh/BSHAllocationExpression.java"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "deobf/moduledata/x7_3.0/14e777717682cce8a53cfcb34a22d65_c"
+   ]
+  ],
+  "cobertura": [
+   1905,
+   2279
+  ],
+  "fora": {
+   "testes": [
+    5,
+    [
+     "app/src/main/java/bsh/snapshot/BshSnapshot.java",
+     "libs/common/bsh/src/main/java/bsh/snapshot/BshSnapshot.java",
+     "app/src/main/java/bsh/snapshot/BshSnapshotHelper.java"
+    ]
+   ],
+   "passou do limite de leitura": [
+    113,
+    [
+     "buildSrc/src/main/resources/eruda.js",
+     "app/src/main/java/h/Hchat/ui/miuix/MiuixSettingsPageSections.kt",
+     "app/src/main/java/h/Hchat/ui/miuix/MiuixSettingsPage.kt"
+    ]
+   ],
+   "documentação": [
+    216,
+    [
+     "docs/features/easter_egg/README.md",
+     "docs/features/debug/experiments.md",
+     "docs/features/moments/remove-moments-ads.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    36,
+    [
+     "app/src/main/res/mipmap-mdpi/ic_launcher_monochrome.webp",
+     "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp",
+     "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "app/src/main/rust/wekit-native/Cargo.lock",
+     "Cargo.lock",
+     "contrib/wekit-read-receipts-server/Cargo.lock"
+    ]
+   ]
+  }
+ }
+]

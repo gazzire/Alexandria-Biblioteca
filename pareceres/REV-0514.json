@@ -1,0 +1,174 @@
+[
+ {
+  "commit": "71665a901dca86e11f391bb57812d06b4467108a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "ops/telegram-media.js",
+    32,
+    "try{response=await fetchImpl('https://api.telegram.org/bot'+token+'/'+method,{method:'POST',headers,body,signal:AbortSignal.timeout(timeoutMs)});}"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/ltris-parallel-control.py",
+    105,
+    "return compile(guard_body,loader.path,'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "ops/telegram-media.js"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/perf-release-suite.js"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/ltris-parallel-control.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/recorder.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "lib/cli-child-observation.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "ops/handoffs/save-sync-owned-upload-repair-oct25/existing-offline.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "lib/control-server.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "repair/gfx-equal-pixel-evidence-oct25/supervise.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/agent-pair.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lib/agent-remote.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "tools/ios-selftest-server.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "acceptance/gltron-fixture-integrity-oct29/supervise.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tools/gen-site-pages.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ops/hosting/snapshot.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tools/fetch-candidate-corpus.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "acceptance/gltron-fixture-integrity-oct29/supervise.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "ops/claude-tmux.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/freeware/blobby-volley/settings.dat"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "reports/airstrike-accepted-input-observer-main-integrate-oct27/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2063,
+   25067
+  ],
+  "fora": {
+   "documentação": [
+    13986,
+    [
+     "docs/hot-loop-vocabulary-2026-09/disasm-win98.sh",
+     "docs/block-executor-design/collect-round12-png.sh",
+     "docs/block-executor-design/read-r14-windows.sh"
+    ]
+   ],
+   "testes": [
+    6285,
+    [
+     "test/run-all.sh",
+     "test/test-pointer-lock-release.js",
+     "test/test-pointer-lock-request-failure.js"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "lib/vendor/tweetnacl.js",
+     "lib/vendor/webaudio-tinysynth.js",
+     "third_party/3dfx-logo/README.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2171,
+    [
+     "lib/storage.js",
+     "lib/touch-controls.js",
+     "tools/gen_api_table.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    552,
+    [
+     "icons/apps/warcraft3_demo.png",
+     "icons/ui/readme.png",
+     "icons/apps/herocore_gm5.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "ops/package-lock.json",
+     "re/rct/labels.csv",
+     "acceptance/gltron-registration-oct29/evidence/admissions.jsonl"
+    ]
+   ]
+  }
+ }
+]

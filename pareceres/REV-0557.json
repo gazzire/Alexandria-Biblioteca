@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "e9f1a8aca7938058f42fd521500de45fa57011fd",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "native/tools/check_windows.py",
+    434,
+    "full = dict(os.environ, HOME=str(folder / \"settings\"), APPDATA=str(folder / \"settings\"), **env)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "native/tools/check_windows.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "native/tools/check_windows.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "native/tools/build_ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "native/tools/build_linux.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/pine.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "configure.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "native/tools/build_linux.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "native/tools/compare_models.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "native/math-tests/pcsx2/recorded/pcsx2_2.8.2_results.bin.gz"
+   ]
+  ]
+ }
+]

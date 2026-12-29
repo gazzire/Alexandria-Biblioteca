@@ -1,0 +1,101 @@
+[
+ {
+  "commit": "dad2f4b606d216834985094bed398e9bc8982a18",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".agents/setup.sh",
+    110,
+    "--index-url https://download.pytorch.org/whl/cpu \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".agents/setup.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "serving/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/setup.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    ".agents/setup.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "data_factory/build_full_suite.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "eval/bakeoff.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent_setup.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".agents/setup.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/setup.sh"
+   ]
+  ],
+  "cobertura": [
+   133,
+   171
+  ],
+  "fora": {
+   "testes": [
+    14,
+    [
+     "tests/test_rlcr_grpo.py",
+     "tests/test_e2e_ghidra.py",
+     "tests/test_bakeoff.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "benchmarks/tinyxml2-inference.csv",
+     "data_factory/debug_oracle_rs/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "assets/sweep-time.webp",
+     "assets/field-recovery.webp",
+     "assets/local-inference.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "benchmarks/heldout_o2_cpp_200/box2d_extracted.json",
+     "benchmarks/embedded_suite/mbedtls_riscv64_elf_os_extracted.json",
+     "benchmarks/ghidra_full_suite/rust_pulldown_cmark_x64_msvc_o2_extracted.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "commit": "b4f092cdd1f8001bb20d1d11861ddaf6c6c76ef2",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dbmuxev/database.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "diag/AEE2004.ev/CMM/V345/dtcs.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dbmuxev/_yaml.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/explorer-bundle.yml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "diag/FIAT.full/RBG/SAC_TRW/ecu.yml"
+   ]
+  ],
+  "cobertura": [
+   17090,
+   24509
+  ],
+  "fora": {
+   "testes": [
+    1,
+    [
+     "tests/test_dbmuxev.py"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "dbmuxev/doc/diag_ioctl.yml",
+     "dbmuxev/doc/diag_lid.yml",
+     "dbmuxev/doc/diag_protocol.yml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7387,
+    [
+     "diag/AEE2004.full/CMM/EDC17CP11/ioctls/46_LID.yml",
+     "diag/FIAT.full/CMM/V342/dids/015B.yml",
+     "diag/FIAT.full/CMM/V342/dids/015C.yml"
+    ]
+   ]
+  }
+ }
+]

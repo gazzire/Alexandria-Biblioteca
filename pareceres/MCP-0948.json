@@ -1,0 +1,116 @@
+[
+ {
+  "commit": "af87b27b15f5e56a23df88170df5b72b9248a3f0",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/peerbridge_mcp/appearance.py",
+    128,
+    "canvas.create_text(112, 70, anchor=\"nw\", text=\"codex-main > reviewing diff\\nclaude-code > tests passed\\ngrok > searching sources\\nkimi > waiting\", fill=\"#e8edf2"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/peerbridge_mcp/execution_governance.py",
+    51,
+    "str(os.environ.get(\"ProgramW6432\") or \"\").strip(),"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/peerbridge_mcp/proof_bundle.py",
+    83,
+    "exec(compile(source, VERIFIER_NAME, \"exec\"), namespace)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "src/peerbridge_mcp/execution_governance.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/peerbridge_mcp/appearance.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/peerbridge_mcp/remote.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/peerbridge_mcp/proof_bundle.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/peerbridge_control_room_entry.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/peerbridge_mcp/agent_install.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/release_check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/peerbridge_mcp/acpx_runtime_bridge.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/peerbridge_mcp/acpx_runtime_bridge.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/capture_release_handoff.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/peerbridge_mcp/bridge.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_bridge.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/run_provider_mcp_e2e.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/peerbridge_mcp/bridge.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/peerbridge_control_room_entry.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/peerbridge_mcp/official_agent_runtime.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_official_agent_runtime.py"
+   ]
+  ]
+ }
+]

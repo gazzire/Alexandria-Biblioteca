@@ -1,0 +1,113 @@
+[
+ {
+  "commit": "1778255ea91bceffb3405e862195b1f26b11435e",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/ci/test_jev_check.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tools/ci/test_jev_check.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tools/ci/fetch-resume.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/oracle/runner/revolutions/verify_export.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/maintainer/audit.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".devcontainer/browser-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tools/ci/requirements-olefile.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tools/ci/measured_numbers.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/research/native_rebar.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/install.sh"
+   ]
+  ],
+  "cobertura": [
+   2053,
+   2630
+  ],
+  "fora": {
+   "testes": [
+    217,
+    [
+     "tests/python/conftest.py",
+     "tests/old_save_revit_class.rs",
+     "tests/storeys_at_one_elevation.rs"
+    ]
+   ],
+   "documentação": [
+    116,
+    [
+     "docs/rvt-moat-break-reconnaissance.md",
+     "docs/data/bench-versions.csv",
+     "docs/data/bench-2024.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "viewer/demo-captures/einhoven-2023.png",
+     "viewer/demo-captures/core-interior-2024.png",
+     "research/witness/vitoria-ald26-before-p1-ea-dwg/preview/ald26-before-p1-ea.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "tools/ci/witness-ifc-lite/Cargo.lock",
+     ".devcontainer/tools/package-lock.json",
+     "fuzz/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    236,
+    [
+     "reports/element-framing/RE-180-revit-2019-2022-element-records.md",
+     "reports/element-framing/RE-508-family-types-from-records.md",
+     "reports/element-framing/RE-481-pre-2024-family-rules-do-not-carry-over.md"
+    ]
+   ]
+  }
+ }
+]
