@@ -10,7 +10,7 @@ import leitores
 import porteiro
 from conferir import campo
 
-MINUTOS = 12  # o resto fica para a próxima execução
+MINUTOS = 30  # o resto fica para a próxima execução
 
 
 def resumo(pacote, regras, alertados):

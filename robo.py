@@ -269,6 +269,20 @@ def fila():
     return urgentes + mudaram[:REEXAMES_NA_FRENTE] + novos + mudaram[REEXAMES_NA_FRENTE:]
 
 
+PODE_SOBRAR = 30  # um ou outro que sempre falha não pode travar a busca para sempre
+
+
+def falta_terminar():
+    """Quantas fichas ainda esperam o filtro atual ou, se vermelhas, os três leitores."""
+    n = 0
+    for t in porteiro.fichas():
+        passado = porteiro.historico(campo(t, "CODEX"))
+        if passado and (passado[-1].get("filtro") != contexto.VERSAO
+                        or (passado[-1]["veredito"] == "VERMELHO" and "leitura" not in passado[-1])):
+            n += 1
+    return n
+
+
 def preencher_licencas(limite=LICENCAS_POR_DIA):
     """Fichas antigas sem Licença (criadas antes de gravar_ficha trazer esse dado):
     consulta o GitHub e preenche aos poucos, para não estourar o tempo nem o limite da API."""
@@ -346,8 +360,9 @@ def principal():
         return {campo(t, "Link").lower() for t in porteiro.fichas()}
 
     # cada fonte por si: se uma falhar, as outras continuam
-    if os.environ.get("PAUSAR_ENTRADA"):
-        print("entrada pausada (PAUSAR_ENTRADA): catálogo não cresce, só examina o que já tem")
+    faltam = falta_terminar()
+    if faltam > PODE_SOBRAR:
+        print("entrada pausada: faltam %d fichas; a busca volta sozinha quando terminar" % faltam)
     else:
         for fonte, buscar in (("empresas", oficiais), ("em alta", lambda: em_alta(conhecidos())),
                               ("listas", lambda: das_listas(conhecidos())), ("mais estrelas", novidades)):
