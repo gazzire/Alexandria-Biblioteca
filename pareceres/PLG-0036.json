@@ -408,5 +408,191 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8f7445c0172632c2f727988e6b74df259e6bc64c",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "scripts/pty-conpty-probe.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/repro-model-switch-scrollback.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/probes/claude-auth-pin-probe.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/verify-osc8-sanitize.tsx"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/verify-approval-visibility.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/repro-diff-split.tsx"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "scripts/repro-diff-split.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/verify-update-extract.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/lib/acp-presentation-checks.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/review/scripts/contract-snapshot.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/make-installer-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/verify-clipboard-darwin.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/components/questions/AskUserQuestionPanel.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/backends/codex/rpc/client.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/backends/claude/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/make-installer-bundle.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/lib/acp-resume-cases.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/lib/acp-config-checks.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/lib/acp-agy-mode-checks.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "scripts/verify-hover-details.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/make-installer-bundle.mjs"
+   ]
+  ],
+  "cobertura": [
+   2842,
+   3586
+  ],
+  "fora": {
+   "testes": [
+    163,
+    [
+     "scripts/fixtures/update-process-windows/harness.ps1",
+     "scripts/fixtures/third-party-backend/package.json",
+     "scripts/fixtures/update-process-windows/native-denial.ps1"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "vendor/mathjax-tex-svg/package.json",
+     "vendor/sqlite-island/package.json",
+     "vendor/sqlite-island/index.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/windows/payload-lock.mjs",
+     "scripts/windows/package-lock.json",
+     "standalone/pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    203,
+    [
+     "scripts/verify-skill-commands.mjs",
+     "scripts/verify-migrate.mjs",
+     "scripts/verify-plugin-lifecycle.ts"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "locale/en.json",
+     "locale/zh.json"
+    ]
+   ],
+   "documentação": [
+    76,
+    [
+     "tui-profile/docs/plugins.en.md",
+     "tui-profile/docs/plugins.md",
+     "docs/assets/logo.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    286,
+    [
+     "assets/plugin-icon.svg",
+     "scripts/windows/assets/header.svg",
+     "scripts/windows/assets/icon.svg"
+    ]
+   ]
+  }
  }
 ]

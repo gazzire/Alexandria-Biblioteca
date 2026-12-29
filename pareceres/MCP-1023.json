@@ -145,5 +145,140 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ec69933ef2227df33e052f1c61c0243e23586d6b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "main/xiaozhi-server/core/utils/util.py",
+    73,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "main/xiaozhi-server/core/utils/util.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "main/manager-mobile/.gitignore"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "main/manager-web/public/generator/assets/ft_render-ByO_jG18.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "main/manager-web/public/generator/assets/ft_render-ByO_jG18.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "main/manager-mobile/src/pages/device-config/components/wifi-config.vue"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "main/manager-api/src/main/java/xiaozhi/modules/agent/service/impl/AgentSnapshotServiceImpl.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "main/manager-mobile/scripts/postupgrade.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "docker-setup.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "main/xiaozhi-server/plugins_func/functions/search_from_ragflow.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "main/manager-web/public/generator/static/charsets/deepseek.txt"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "main/manager-mobile/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile-server-base"
+   ]
+  ],
+  "cobertura": [
+   1112,
+   1631
+  ],
+  "fora": {
+   "documentação": [
+    95,
+    [
+     "docs/docker/start.sh",
+     "docs/images/__init__.py",
+     "docs/docker/nginx.conf"
+    ]
+   ],
+   "testes": [
+    122,
+    [
+     "main/xiaozhi-server/tests/__init__.py",
+     "main/xiaozhi-server/tests/config/__init__.py",
+     "main/xiaozhi-server/tests/core/__init__.py"
+    ]
+   ],
+   "traduções": [
+    28,
+    [
+     "main/manager-web/src/i18n/index.js",
+     "main/manager-mobile/src/i18n/index.ts",
+     "main/manager-mobile/src/i18n/zh_CN.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    227,
+    [
+     "main/test-voice/css/bg.png",
+     "main/manager-web/src/assets/login/down-arrow.png",
+     "main/manager-mobile/src/static/images/default-avatar.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    45,
+    [
+     "main/manager-web/public/generator/static/wakenet_model/wn9_hiandy_tts2/wn9_data",
+     "main/manager-web/public/generator/static/wakenet_model/wn9_hifairy_tts2/wn9_data",
+     "main/manager-web/public/generator/static/wakenet_model/wn9_hijolly_tts2/wn9_data"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "main/manager-mobile/pnpm-lock.yaml",
+     "main/manager-web/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

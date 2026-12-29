@@ -120,5 +120,127 @@
     "plugins/waza/skills/health/scripts/scan_skill_security.py"
    ]
   ]
+ },
+ {
+  "commit": "2e4da8393179ad2b6e3a3c4286518e8cabe729dc",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/waza/skills/health/SKILL.md",
+    83,
+    "- **Environment override surface**: flag unjustified API base-URL overrides, auto-trusted project MCP servers, wildcard <U+0060>allowedTools: [\"*\"]<U+0060>, or "
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/waza/skills/health/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/waza/skills/health/scripts/check_agent_context.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/python/test_pipe_hook.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/waza/skills/hunt/references/ime-unicode.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/python/test_health_conversations.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/python/test_health_skill_security_scan.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/python/test_health_prune_distillations.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/waza/skills/read/scripts/fetch_feishu.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/waza/skills/check/scripts/audit_signals.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/waza/skills/health/agents/inspector-context.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/waza/skills/read/references/read-methods.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/waza/skills/health/scripts/check_agent_context.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/python/test_agent_context_effective.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "plugins/waza/skills/health/scripts/conversation_audit.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "plugins/waza/skills/health/scripts/scan_skill_security.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/python/test_health_conversations.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/python/test_agent_context_effective.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "plugins/waza/skills/health/scripts/scan_skill_security.py"
+   ]
+  ]
  }
 ]

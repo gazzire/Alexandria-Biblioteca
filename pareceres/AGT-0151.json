@@ -284,10 +284,10 @@
  },
  {
   "commit": "ba107b303fd5e539f0a7fadb72e378f5bde28f13",
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -308,22 +308,10 @@
     "die \"Failed to install uv. Run manually: pip3 install uv -i https://mirrors.cloud.tencent.com/pypi/simple\""
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/install-octop.sh",
-    305,
-    "--index-url https://pypi.org/simple"
-   ],
-   [
     "Baixa da internet e executa na hora",
     "src/octop/infra/agents/experts/supplements/octop-assistant/SKILL.md",
     131,
     "curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash"
-   ],
-   [
-    "Envio de dado para fora",
-    "src/octop/infra/agents/subagents/library/zh/engineering/engineering-feishu-integration-developer.md",
-    147,
-    "- 部署到公开可访问环境(或用于本地开发使用 ngrok 等隧道工具)"
    ],
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
@@ -350,23 +338,8 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "src/octop/infra/agents/subagents/library/zh/engineering/engineering-feishu-integration-developer.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/octop/infra/agents/plugins/bundled/tailscale/skills/tailscale-reachability/SKILL.md"
-   ],
-   [
-    "alto",
     "Instala pacote direto de um endereço da internet",
     "scripts/install-octop.sh"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/octop/infra/db/repos/sessions.py"
    ],
    [
     "alto",
@@ -377,11 +350,6 @@
     "alto",
     "Permissão ampla ou proteção desligada",
     "AGENTS.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/install-octop.sh"
    ],
    [
     "medio",
@@ -440,6 +408,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/octop/infra/agents/subagents/library/zh/engineering/engineering-feishu-integration-developer.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "desktop/portable/bundle_open_computer_use.py"
    ],
@@ -467,6 +440,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "src/octop/infra/auth/ldap/client.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/octop/infra/db/repos/sessions.py"
    ],
    [
     "medio",
@@ -502,6 +480,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "src/octop/api/routers/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/install-octop.sh"
    ]
   ],
   "cobertura": [

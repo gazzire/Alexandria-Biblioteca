@@ -1,23 +1,11 @@
 [
  {
   "commit": "2a775921812cc1621a104c29adc2a72d0d243b9d",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugin/skills/python-pro/references/packaging.md",
-    300,
-    "pip install --index-url https://test.pypi.org/simple/ myproject"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "plugin/skills/python-pro/references/packaging.md",
-    300,
-    "pip install --index-url https://test.pypi.org/simple/ myproject"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "plugin/skills/security-reviewer/references/penetration-testing.md",
@@ -40,12 +28,7 @@
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "plugin/skills/kubernetes-specialist/references/multi-cluster.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "plugin/skills/python-pro/references/packaging.md"
+    "plugin/skills/security-reviewer/references/penetration-testing.md"
    ],
    [
     "alto",
@@ -56,11 +39,6 @@
     "alto",
     "Ordem escondida para a inteligência artificial",
     "plugin/skills/prompt-engineer/references/evaluation-frameworks.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugin/skills/python-pro/references/packaging.md"
    ],
    [
     "medio",
@@ -114,6 +92,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "plugin/skills/shopify-expert/references/checkout-customization.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "plugin/skills/chaos-engineer/references/infrastructure-chaos.md"
    ],
@@ -126,6 +109,11 @@
     "medio",
     "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
     ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugin/skills/python-pro/references/packaging.md"
    ],
    [
     "medio",
@@ -171,6 +159,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "plugin/runtime/rubric.pyz"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugin/skills/python-pro/references/packaging.md"
    ]
   ]
  }

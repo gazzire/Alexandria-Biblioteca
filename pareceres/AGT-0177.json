@@ -220,5 +220,225 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a678ef734d57c6c60a05ed600ffaac11b29777af",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "client/e2e/kimi-stream-formatting.cjs",
+    63,
+    "exec(compile(payload[\"bridgeSource\"], \"acp_bridge_baseline.py\", \"exec\"), acp_bridge.__dict__)"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hub-backend/app/services/managed_agent_network.py",
+    112,
+    "_DownloadProxyHandler(_proxies(include_macos_system=True), str(os.environ.get(\"SODUWORK_HUB_HTTP_BASE\") or \"\")),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hub-backend/app/services/managed_agent_network.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "hub-backend/app/services/managed_agent_network.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "client/e2e/kimi-stream-formatting.cjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "client/components/panels/panels-skills.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "client/build/prune-versions.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "hub-backend/build-runner.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "hub-backend/installers/runner-install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "hub-backend/smoke/smoke_gitcreds.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_im_international.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "hub-backend/smoke/smoke_script_tool.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "hub-backend/app/services/codex_login_flow.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "client/e2e/account-five-http.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_acp_home_isolation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/components/panels/chat-work-intent.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/e2e/acceptance-report-roundtrip.cjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "hub-backend/app/services/im_transport.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_im_primitives.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "client/build/prune-versions.cjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "hub-backend/installers/runner-install.sh"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "hub-backend/requirements-runner-build.txt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "client/main/access-control/safe-query.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "hub-backend/app/services/managed_delivery_context.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "hub-backend/app/services/connector_document_change.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "client/main/cloud-runner-recovery.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "client/e2e/account-history-lifecycle-http.cjs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "hub-backend/app/services/agent_python_packages.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "hub-backend/test_agent_python_packages.py"
+   ]
+  ],
+  "cobertura": [
+   2873,
+   6079
+  ],
+  "fora": {
+   "testes": [
+    1603,
+    [
+     "client/e2e/fixtures/launcher-swap-audit.ps1",
+     "client/tests/runner-upgrade-history.test.cjs",
+     "client/tests/runner-upgrade-oversized-history.test.cjs"
+    ]
+   ],
+   "traduções": [
+    77,
+    [
+     "client/core/locales/locale-registry.js",
+     "hub-frontend/src/locales/plugin-locales.js",
+     "hub-frontend/src/locales/org-memory.js"
+    ]
+   ],
+   "código de terceiros": [
+    26,
+    [
+     "client/vendor/markdown/hljs-theme.js",
+     "client/vendor/codemirror/mode/yaml/yaml.js",
+     "client/vendor/codemirror/mode/xml/xml.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1194,
+    [
+     "hub-backend/app/services/model_capability_probe.py",
+     "client/e2e/runtime-picker-layout.cjs",
+     "hub-backend/smoke/smoke_acp_runtime.py"
+    ]
+   ],
+   "documentação": [
+    76,
+    [
+     "docs/README.en.md",
+     "docs/index.en.md",
+     "docs/third-party-notices.en.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    223,
+    [
+     "client/assets/agent-brands/opencode.svg",
+     "client/assets/agent-brands/mcode.svg",
+     "client/assets/connector-brands/elevenlabs.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "client/main/platform-connections/providers/dingtalk/upstream-lock.json",
+     "client/main/platform-connections/providers/wecom/upstream-lock.json",
+     "hub-backend/.smoke-codex-data/local-runs/codex-smoke-ref/events.jsonl"
+    ]
+   ]
+  }
  }
 ]

@@ -30,5 +30,42 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "fe8b35af759bf01653a541a92aa8edc6d9040a85",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "AGENTS.md",
+    13,
+    "Run <U+0060>pnpm install<U+0060>, then <U+0060>pnpm dev<U+0060> at http://localhost:3000."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "pnpm-lock.yaml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

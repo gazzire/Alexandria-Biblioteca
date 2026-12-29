@@ -161,5 +161,168 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6e23e8b3ee51c228a1efc25611dafa6339a80dd0",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apps/web/utils/mcp/integrations.ts",
+    340,
+    "serverUrl: \"https://mcp.pipedream.net/v2\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/web/utils/mcp/integrations.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/test-feature/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/desktop-release.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/app/(app)/[emailAccountId]/assistant/examples.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/web/ee/billing/apple/local-testing.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "apps/web/.env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/test-feature/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/image-proxy-aws/src/handler.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/main.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    ".cursor/rules/e2e-testing.mdc"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    ".claude/skills/testing/e2e.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e-flows.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/src/mail-engine/sqlite.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/web/utils/ai/assistant/chat.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/cli/src/setup-aws.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "apps/web/utils/ai/categorize-sender/ai-categorize-senders.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/cloud-dev-environment/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/reviewer.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/web/package.json"
+   ]
+  ],
+  "cobertura": [
+   3395,
+   5345
+  ],
+  "fora": {
+   "testes": [
+    1582,
+    [
+     "apps/web/hooks/useAnalytics.test.ts",
+     "apps/web/hooks/useToggleSelect.test.ts",
+     "apps/web/hooks/useOrganizationMembership.test.ts"
+    ]
+   ],
+   "traduções": [
+    29,
+    [
+     ".claude/skills/i18n/SKILL.md",
+     "apps/web/utils/i18n/locales.ts",
+     "apps/web/utils/i18n/date-fns-locale.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "apps/web/utils/split-inbox/split-lock.ts",
+     "apps/web/utils/mail-engine/owner-lock.ts",
+     "apps/web/utils/redis/owned-lock.ts"
+    ]
+   ],
+   "documentação": [
+    196,
+    [
+     "docs/scripts/build-changelog.mjs",
+     "docs/.gitignore",
+     "docs/api-reference/endpoint/get-rules.mdx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    134,
+    [
+     "apps/web/public/images/microsoft.svg",
+     "apps/web/public/images/new-landing/logos/kw.svg",
+     "apps/web/public/images/google.svg"
+    ]
+   ]
+  }
  }
 ]

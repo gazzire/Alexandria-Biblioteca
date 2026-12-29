@@ -196,5 +196,153 @@
     "test/skills-risk-login.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "46fd7751a9611abd1739b2c3e6783da9fa4f6f58",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".trail/hook.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/blast-pages.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/skills/recall.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/skills/compile.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugin/rooms/server/src/review-skill.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/trace/check-reads.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "relay/src/passes.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugin/rooms/server/src/github.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/trace/check-reads.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".trail/hook.cjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/skills/risk-delta.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/rooms/hooks/check-inbox/for-you.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugin/rooms/server/src/repo.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/cli-meta.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/skills/risk-delta.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/skills/fold-gated.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/graph/grammars/tree-sitter-kotlin.wasm"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/skills/risk-delta.ts"
+   ]
+  ],
+  "cobertura": [
+   876,
+   1681
+  ],
+  "fora": {
+   "testes": [
+    781,
+    [
+     "test/fixtures/skills/rotate-pages/SKILL.md",
+     "test/fixtures/skills/ship-docs/SKILL.md",
+     "test/fixtures/skills/graft/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "docs/superpowers/specs/2026-12-28-decisions-single-pane-design.md",
+     "docs/releasing.md",
+     "docs/superpowers/specs/2026-10-27-valuable-learnings-design.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "plugin/rooms/server/package-lock.json",
+     "relay/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "assets/inbox-demo-still.webp",
+     "assets/share-session-demo-still.webp",
+     "assets/trail-code-banner.png"
+    ]
+   ]
+  }
  }
 ]

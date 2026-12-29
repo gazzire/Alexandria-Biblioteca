@@ -1,24 +1,12 @@
 [
  {
   "commit": "dd5271a3f3302732f7ad9f5c36e9704fff49193f",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "config/regexes.json",
-    49,
-    "\"Slack_Webhook\": \"https://hooks.slack.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "config/regexes.json"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -27,6 +15,11 @@
    [
     "medio",
     "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "config/regexes.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
     "config/regexes.json"
    ],
    [

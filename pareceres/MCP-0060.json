@@ -1,29 +1,12 @@
 [
  {
   "commit": "355e38bfa341099088af3a8e986dbc605a70e6ad",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/mcpo/__init__.py",
-    114,
-    "env_dict.update(dict(os.environ))"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/mcpo/__init__.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/mcpo/__init__.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -43,6 +26,11 @@
     "medio",
     "Baixa da internet e executa na hora (poder sensível)",
     "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/mcpo/__init__.py"
    ],
    [
     "medio",

@@ -185,22 +185,12 @@
  },
  {
   "commit": "6abdf808d784e63b44be63c8b1ad33a5b67088bf",
-  "data": "2026-12-28",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src-tauri/crates/omniget-devtools/src/guard/rules.rs"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src-tauri/omniget-phonechat/src/rules.rs"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -290,6 +280,16 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
     "src-tauri/crates/omniget-devtools/src/guard/semantic.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src-tauri/omniget-phonechat/src/rules.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src-tauri/src/limits_strip/mod.rs"
    ],
    [
     "medio",

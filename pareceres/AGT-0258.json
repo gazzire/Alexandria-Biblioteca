@@ -137,5 +137,169 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "02da369639dff0c73cb224732d09166680d3cc11",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "android/tool/src/native_views/sdk_tests/python.rs",
+    19,
+    "scripts[script] = compile(script, '<string>', 'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "android/tool/src/native_views/sdk_tests/python.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "host/linux/src/desktop/reader/bundle.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "toolchain/api/src/android_sdk.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "android/hybrid/build.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/site/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "engine/core-eval/src/strings_tests.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "engine/core-eval/src/strings_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "cli/src/ops/feedback/redact_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "host/linux/src/desktop/reader_tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "android/tool/src/hybrid_verify/television_tests.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app-library/swift/Sources/ExactApp/HTTP.swift"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "fonts/exchequer-mono/source/relations.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/hybrid/build.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "session/ios/src/resident_tests/borrowed_simulator.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "web/src/address_check.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "cli/src/ops/release/xcode.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/sentry/package.json"
+   ]
+  ],
+  "cobertura": [
+   5803,
+   26961
+  ],
+  "fora": {
+   "testes": [
+    11715,
+    [
+     "modules/packages/maps/tests/places/package.json",
+     "semantics/fixtures/motion/package.json",
+     "semantics/fixtures/location/package.json"
+    ]
+   ],
+   "documentação": [
+    512,
+    [
+     "docs/site/package.json",
+     "docs/site/pages/agents.md",
+     "docs/site/AGENTS.md"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "apple/tool/tests/canvas/workspace/vendor/tides/src/lib.rs",
+     "apple/tool/tests/canvas/workspace/vendor/tides/.cargo-checksum.json",
+     "apple/tool/tests/canvas/workspace/vendor/tides/Cargo.toml"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "modules/packages/translation/swift/Status.swift",
+     "modules/packages/translation/swift/Translate.swift",
+     "modules/packages/translation/swift/Pair.swift"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    43,
+    [
+     "web/src/orientation-lock.js",
+     "web/serve/build-lock.mjs",
+     "js/ibex/sdk-matrix/traces/count.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8702,
+    [
+     "auth/door/src/shared.rs",
+     "layout/block/src/simple_inline/patch.rs",
+     "engine/core-engine/src/style_snapshot/harness.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    93,
+    [
+     "apps/web-fixture/nodes/image.svg",
+     "apps/plant-life/assets/icons/storefront.svg",
+     "apps/duo-lab/assets/icons/split.svg"
+    ]
+   ]
+  }
  }
 ]

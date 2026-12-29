@@ -70,5 +70,82 @@
     "agent-os/hooks/app-store-compliance-guard-test.sh"
    ]
   ]
+ },
+ {
+  "commit": "72edc225b1d535de043de2b6475857edc93998cf",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "agent-os/hooks/app-store-compliance-guard-test.sh",
+    10021,
+    "js_case \"js-256 a single-quoted ngrok host fires\" src/api.js:1 api.js \"export const host = 'abc.ngrok.io';\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/fleet-sweep.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/pull-metadata.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "data/detection-recipes.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-os/hooks/app-store-compliance-guard-test.sh"
+   ]
+  ]
  }
 ]

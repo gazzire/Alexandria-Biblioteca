@@ -1,17 +1,11 @@
 [
  {
   "commit": "f158c66d2ff87efd943b54aca26ff1e82e6bc288",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "desktop/electron/scripts/nsis/test-legacy-environment-faults-native.py",
-    32,
-    "ENV = dict(os.environ, NSISDIR=str(NSIS))"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "src/opensquilla/sandbox/file_policy.py",
@@ -34,11 +28,6 @@
   "riscos": [
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "desktop/electron/scripts/nsis/test-legacy-environment-faults-native.py"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "src/opensquilla/sandbox/file_policy.py"
    ],
@@ -46,11 +35,6 @@
     "alto",
     "Monta e prepara código recebido para executar",
     "src/opensquilla/sandbox/python_code_runner.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/opensquilla/gateway/token_store.py"
    ],
    [
     "alto",
@@ -76,6 +60,11 @@
     "medio",
     "Baixa da internet e executa na hora (poder sensível)",
     "install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "desktop/electron/scripts/nsis/test-legacy-environment-faults-native.py"
    ],
    [
     "medio",
@@ -131,6 +120,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "migrations/V014__meta_skill_run_steps_allow_user_input.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/opensquilla/gateway/token_store.py"
    ],
    [
     "medio",

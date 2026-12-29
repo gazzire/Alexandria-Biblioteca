@@ -189,5 +189,184 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "56d48616c162571e3c6b1cfb363e722e99e69bfe",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/guios/adblock/convert.go"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "internal/session/handoff_adopt.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "trp/sdk/python/tuios_trp/sshsig.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "assets/record-demo.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "internal/risk/builtin.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/tuios/update.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "e2e/tui/testdata/fakecrush/main.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "trp/sdk/typescript/src/keys.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "e2e/tui/kittylive/main.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "internal/fuzz/gen.go"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "sketch/internal/util/unicode.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cmd/guios/hosts_view.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cmd/tuios/daemon_app.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "internal/envvars/page.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cmd/tuios-mobile/devicekey.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/dial/sshlink.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "trp/sdk/typescript/src/keys.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "trp/sdk/python/examples/list_and_read.py"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "cmd/tuios-mobile/livecard/livecard.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/apt-install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "cmd/tuios-mobile/framegen/ask.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "harness/launch.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "trp/testdata/vectors/decode/PaneState/empty-message-field.bin"
+   ]
+  ],
+  "cobertura": [
+   4382,
+   12234
+  ],
+  "fora": {
+   "documentação": [
+    90,
+    [
+     "docs/design/live-handoff-probes/linux/run.sh",
+     "docs/design/live-handoff-probes/measure/daemon_heap.sh",
+     "docs/design/live-handoff-probes/linux/memfd.go"
+    ]
+   ],
+   "testes": [
+    4434,
+    [
+     "scripts/install-cleanup-test.sh",
+     "scripts/install-windows-test.sh",
+     "scripts/install-target-test.sh"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "cmd/guios/locales/doc.go",
+     "cmd/guios/locales/catalog_gen.go",
+     "cmd/guios/locales/zh-Hans.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2027,
+    [
+     "internal/app/crew_line.go",
+     "internal/session/verb_run.go",
+     "cmd/tuios/remote_run.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "e2e/tui/.lock",
+     "internal/transcriptview/testdata/codex-legacy.jsonl",
+     "clienttests/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1278,
+    [
+     "cmd/guios/icons/si-opencode.svg",
+     "cmd/guios2/slot/icons/si-opencode.svg",
+     "internal/guios/fileicons/svg/lang-markdown.svg"
+    ]
+   ]
+  }
  }
 ]

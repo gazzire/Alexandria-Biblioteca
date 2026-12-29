@@ -247,5 +247,248 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "75d432aea0d1bd8e65f5e0d018a5344dfecd1630",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "skills/00-Full-empirical-analysis-skill_StatsPAI/validate_api_claims.py",
+    1036,
+    "code = compile(source, path.name, \"exec\")"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md",
+    218,
+    "- You MUST NEVER run <U+0060>sudo<U+0060>, <U+0060>su<U+0060>, <U+0060>chmod 777<U+0060>, or <U+0060>chmod u+s<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md",
+    219,
+    "- You MUST NEVER pipe downloaded content to a shell (<U+0060>curl ... | bash<U+0060>)"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md",
+    220,
+    "- You MUST NEVER upload local files via <U+0060>curl -d @file<U+0060> or <U+0060>--upload-file<U+0060>"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/17-DAAF-Contribution-Community-daaf/dot-claude/settings.json",
+    48,
+    "\"Bash(rm -rf *)\","
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/33-Galaxy-Dawn-claude-scholar/skills/uv-package-manager/SKILL.md",
+    681,
+    "echo 'export PATH=\"$HOME/.cargo/bin:$PATH\"' >> ~/.bashrc"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/17-DAAF-Contribution-Community-daaf/dot-claude/settings.json"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/33-Galaxy-Dawn-claude-scholar/skills/uv-package-manager/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "skills/00-Full-empirical-analysis-skill_StatsPAI/validate_api_claims.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/12-pedrohcgs-claude-code-my-workflow/dot-claude/hooks/context-monitor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/42-wanshuiyin-ARIS/skills/mermaid-diagram/SKILL.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/48-de-AIGC-skills/scripts/provenance_scrub.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/17-DAAF-Contribution-Community-daaf/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "skills/71-brycewang-lit-review-agent-tools/literature-review-tools/scripts/litrun.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/72-kaggle-research/kaggle-research/scripts/kaggle_runtime/runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/43-wentorai-research-plugins/skills/analysis/dataviz/redash-analytics-guide/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "aers_score/cli.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/ISSUE_TEMPLATE/skill_submission.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "skills/12-pedrohcgs-claude-code-my-workflow/dot-claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/43-wentorai-research-plugins/skills/tools/code-exec/google-colab-guide/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/build-catalog-enrich.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/scan-collections.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/17-DAAF-Contribution-Community-daaf/dot-claude/hooks/bash-safety.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/02-luwill-research-skills/medical-imaging-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/42-wanshuiyin-ARIS/skills/paper-poster-html/scripts/_posterly/verify_final.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/50-brycewang-aer-skills/templates/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2502,
+   4902
+  ],
+  "fora": {
+   "testes": [
+    111,
+    [
+     "skills/72-kaggle-research/kaggle-research/tests/__init__.py",
+     "skills/73-brycewang-p-hacking-skills/tests/conftest.py",
+     "skills/72-kaggle-research/kaggle-research/tests/_support.py"
+    ]
+   ],
+   "documentação": [
+    119,
+    [
+     "skills/50-brycewang-aer-skills/examples/replication-package-skeleton/docs/.gitkeep",
+     "skills/73-brycewang-p-hacking-skills/docs/contributing.md",
+     "docs/badges/rigor-coverage.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    42,
+    [
+     "benchmark/data/sim-bayesian.csv",
+     "demo-StatsPAI-skill/tables/table4_cate_by_black.csv",
+     "demo-notebooks/_python_pipeline_outputs/tables/table3_mechanism.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    163,
+    [
+     "demo-notebooks/_stata_lalonde_outputs_v5.2/figures/het_by_black.pdf",
+     "demo-notebooks/_stata_lalonde_outputs_v5.2/figures/het_by_educ.pdf",
+     "skills/33-Galaxy-Dawn-claude-scholar/skills/ml-paper-writing/templates/icml2026/icml_numpapers.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1965,
+    [
+     "skills/42-wanshuiyin-ARIS/skills/paper-write/templates/ieee_conference.tex",
+     "skills/42-wanshuiyin-ARIS/skills/skills-codex/paper-write/templates/ieee_conference.tex",
+     "skills/33-Galaxy-Dawn-claude-scholar/skills/ml-paper-writing/templates/acl/README.md"
+    ]
+   ]
+  }
  }
 ]

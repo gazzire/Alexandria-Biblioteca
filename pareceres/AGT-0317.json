@@ -223,5 +223,218 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "233e5d51e75c82ee9cb1b40cf22259fdc5cbc838",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "runner/patches/hermes_mcp_breaker.py",
+    86,
+    "compile(out, path, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "runner/patches/hermes_mcp_breaker.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "ui/src/components/hrui/start/recorded.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "runner/cheetahclaws_driver.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "gateway/call_skills.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "protocol/conformance/uhp_conformance/checks.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/hub-cleanup.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "runner/branching.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gateway/conversion_helper.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docker/locks/agentzero.lock.txt"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "docker/locks/npm/minimax/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "gateway/harness_tag/telegram_bot_api.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gateway/conversion_helper.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "ui/src/components/hrui/start/recorded.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/test-check-install-pins.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/conformance-remeasure.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "runner/server.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "gateway/harness_tag/store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "runner/mcp_tool_names.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "runner/dcode_driver.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "runner/acp_turn.py"
+   ]
+  ],
+  "cobertura": [
+   671,
+   1717
+  ],
+  "fora": {
+   "testes": [
+    886,
+    [
+     "scripts/support-matrix/plugins/fixture/mcp.json",
+     "scripts/support-matrix/plugins/fixture/plugin.json",
+     "scripts/support-matrix/plugins/fixture/skills/plugin-probe/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "ui/vendor/no-sharp/package.json",
+     "ui/vendor/no-sharp/index.js",
+     "ui/public/vendor/three.module.min.js"
+    ]
+   ],
+   "documentação": [
+    51,
+    [
+     "ui/src/app/docs/page.tsx",
+     "docs/images/github-readme-star-cta-mobile.svg",
+     "docs/images/2026-09-10-readme-category-banner-desktop.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    95,
+    [
+     "ui/public/plugs/vercel.svg",
+     "ui/public/providers/vercel.svg",
+     "ui/public/plugs/browser.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "docker/locks/npm/codex/package-lock.json",
+     "docker/locks/npm/claude/package-lock.json",
+     "docker/locks/npm/gemini/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

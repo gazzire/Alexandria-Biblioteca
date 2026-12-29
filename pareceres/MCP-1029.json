@@ -178,30 +178,25 @@
   "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Envio de dado para fora",
-    "scripts/live-proof/run-slack-telegram-channel-smoke.sh",
-    335,
-    "local base=\"https://api.telegram.org/bot${OSAURUS_TELEGRAM_BOT_TOKEN}\""
+    "scripts/release/discord_notify.sh",
+    57,
+    "curl -f -X POST -H \"Content-Type: application/json\" --data @payload.json \"$DISCORD_WEBHOOK\""
    ]
   ],
   "riscos": [
    [
     "alto",
     "Envio de dado para fora",
-    "scripts/live-proof/run-slack-telegram-channel-smoke.sh"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "Packages/OsaurusCore/Services/Channels/ChannelRemoteSafetyGate.swift"
+    "scripts/release/discord_notify.sh"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "Packages/OsaurusCore/PrivacyFilter/Views/PrivacyCustomRuleEditor.swift"
+    "Packages/OsaurusCore/Services/Channels/ChannelRemoteSafetyGate.swift"
    ],
    [
     "medio",
@@ -250,6 +245,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "scripts/live-proof/run-slack-telegram-channel-smoke.sh"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "Packages/OsaurusCore/AppleApps/Shortcuts/ShortcutsTools.swift"
    ],
@@ -275,8 +275,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "Packages/OsaurusCore/Services/Channels/ChannelRemoteSafetyGate.swift"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "Packages/OsaurusCore/Services/Event/WebhookProviderProfile.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "Packages/OsaurusCore/PrivacyFilter/Views/PrivacyCustomRuleEditor.swift"
    ],
    [
     "medio",

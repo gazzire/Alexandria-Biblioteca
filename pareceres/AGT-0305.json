@@ -1,17 +1,12 @@
 [
  {
   "commit": "ba14b1916eff02b4cd9dcd5ce8ba879d209c7df7",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "backend/apps/supabase/functions.json"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -26,6 +21,11 @@
     "medio",
     "Código envia dado pela rede",
     "backend/aci/cli/commands/fuzzy_test_function_execution.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "backend/apps/supabase/functions.json"
    ]
   ]
  }

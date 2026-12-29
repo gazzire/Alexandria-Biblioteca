@@ -1,17 +1,12 @@
 [
  {
   "commit": "af8a63c4751b2dd3de0e26485229140f2ff75aa7",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "internal/entrypoint/email/probe.go"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -66,6 +61,16 @@
     "medio",
     "Instrução sobre agir sem o usuário saber (confira o contexto)",
     "internal/aiassist/skills/sam-concierge/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/entrypoint/email/probe.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "internal/platform/apiv2/connector_schemas.go"
    ],
    [
     "medio",

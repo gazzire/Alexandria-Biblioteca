@@ -1,39 +1,28 @@
 [
  {
   "commit": "6fc5431f59e40b7f9b44b6cfac2749a4bff32348",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Conecta direto em um endereço IP da internet",
     "packages/benchclub/cloud/probe.py",
     224,
     "\" 'outside': try_(lambda: socket.create_connection(('1.1.1.1', 443), timeout=3).close()),\\n\""
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "runtime/api-server/src/terminal-session-manager.ts",
-    292,
-    "ptyProcess = (this.options.spawnImpl ?? pty.spawn)(invocation.command, invocation.args, {"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "runtime/api-server/src/terminal-session-manager.ts"
-   ],
    [
     "alto",
     "Conecta direto em um endereço IP da internet",
     "packages/benchclub/cloud/probe.py"
    ],
    [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "packages/benchclub/cloud/runpod_spike.py"
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "runtime/api-server/src/terminal-session-manager.ts"
    ],
    [
     "medio",

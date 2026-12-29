@@ -1,10 +1,10 @@
 [
  {
   "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -29,12 +29,6 @@
     "plugins/sharp-edges/skills/sharp-edges/references/lang-python.md",
     40,
     "code = compile(user_input, '<string>', 'exec')"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/trailmark/skills/taint-trace/scripts/activation.py",
-    35,
-    "\"--index-url\","
    ],
    [
     "Instala algo que continua rodando depois",
@@ -83,11 +77,6 @@
     "alto",
     "Ordem escondida para a inteligência artificial",
     "plugins/trailmark/skills/slicing-code-context/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/trailmark/skills/taint-trace/scripts/activation.py"
    ],
    [
     "medio",
@@ -191,6 +180,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "plugins/sharp-edges/skills/sharp-edges/references/config-patterns.md"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "plugins/constant-time-analysis/skills/constant-time-analysis/README.md"
    ],
@@ -233,6 +227,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
     "plugins/git-cleanup/evals/run-evals.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/trailmark/skills/taint-trace/scripts/activation.py"
    ]
   ]
  }

@@ -1,17 +1,11 @@
 [
  {
   "commit": "7a96ac2b50f2d2c4a59c5ebed3ccb93ac88d6868",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "core/framework/agent_loop/internals/sentinel_tool.py",
-    207,
-    "resp = await client.get(f\"https://api.telegram.org/bot{token}/getMe\")"
-   ],
    [
     "Permissão ampla ou proteção desligada",
     "core/framework/credentials/setup.py",
@@ -25,12 +19,6 @@
     "code = compile(script, \"<playbook>\", \"exec\")"
    ],
    [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "core/framework/loader/mcp_cli.py",
-    116,
-    "saved_environ, saved_argv, saved_cwd = dict(os.environ), sys.argv, os.getcwd()"
-   ],
-   [
     "Lê segredo ou arquivo pessoal",
     "quickstart.sh",
     1155,
@@ -38,16 +26,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "core/framework/loader/mcp_cli.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "core/framework/agent_loop/internals/sentinel_tool.py"
-   ],
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
@@ -120,12 +98,22 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "core/framework/loader/mcp_cli.py"
+   ],
+   [
+    "medio",
     "Código embaralhado",
     ".claude/skills/browser-edge-cases/scripts/test_15_screenshot.py"
    ],
    [
     "medio",
     "Código envia dado pela rede",
+    "core/framework/agent_loop/internals/sentinel_tool.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
     "core/framework/agent_loop/internals/sentinel_tool.py"
    ],
    [

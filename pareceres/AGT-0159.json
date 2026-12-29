@@ -212,5 +212,223 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "39b78982e4e2e69dc27934142e2d6ff2bf84c67d",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "infra/compose/harden-host.sh",
+    166,
+    "\"/etc/shadow identity\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "infra/sandboxes/supervisor/src/egress-probe.ts",
+    64,
+    "<U+0060>timeout ${PROBE_SECONDS_PER_PORT} bash -c 'exec 3<>/dev/tcp/${gateway}/${port}' 2>/dev/null; [ $? -eq 124 ] || exit ${HOST_REACHABLE}<U+0060>,"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/adapters/src/integrations/third-party-connector-emulator.ts",
+    49,
+    "if (url.hostname === \"remote.mcp.pipedream.net\" || url.hostname === \"treg.to\") {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "infra/sandboxes/supervisor/src/egress-probe.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/adapters/src/integrations/third-party-connector-emulator.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/adapters/src/tools/curated-skills.prompt.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/main/page-apps/desktop-entry.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/publish-image/mirror.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "infra/sandboxes/computer/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "infra/compose/install-images.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/integrations/mcp-app.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/adapters/src/payments/purchase-gate.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "infra/compose/check-image.smoke.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/testkit/src/flows/price-watch/price-watch.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "packages/core/src/node/terminal-server.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/bots/bot-avatar-file.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/api/src/integrations/mcp-device-flow.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "infra/compose/host-alert.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr-review-media.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/testkit/src/evals/history-fixtures.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "infra/compose/harden-host.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/adapters/src/billing/spending-gate.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/desktop/src/main/this-computer/companion/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "infra/cloud-init/setup-server.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/www/playwright.config.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/adapters/src/network/proxy-dispatcher.ts"
+   ]
+  ],
+  "cobertura": [
+   4286,
+   9180
+  ],
+  "fora": {
+   "testes": [
+    3083,
+    [
+     "packages/ui-web/src/hooks/use-avatar-gaze.test.ts",
+     "infra/compose/upgrade-postgres.docker-test.sh",
+     "packages/testkit/src/page-browser-bench/fixtures/bench.js"
+    ]
+   ],
+   "traduções": [
+    168,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/catalogs.d.ts",
+     "apps/mobile/lib/i18n/po.d.ts"
+    ]
+   ],
+   "documentação": [
+    148,
+    [
+     "apps/www/src/pages/docs/[...slug].md.ts",
+     "docs/examples/kubernetes/.gitignore",
+     "docs/examples/kubernetes/base/migrate/kustomization.yaml"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "packages/adapters/src/locks/advisory-lock.ts",
+     "packages/core/src/node/desktop-stack-lock.ts",
+     "packages/adapters/src/locks/refresh-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1289,
+    [
+     "packages/core/src/avatars/avatar-life.ts",
+     "apps/web/src/pages/model-settings/use-model-settings.ts",
+     "packages/db/src/database/row-security.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    197,
+    [
+     "apps/www/src/components/brand-logos/wayb.svg",
+     "apps/www/src/components/brand-logos/gmail.svg",
+     "apps/www/src/components/provider-logos/openrouter.svg"
+    ]
+   ]
+  }
  }
 ]

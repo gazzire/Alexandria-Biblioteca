@@ -1,10 +1,10 @@
 [
  {
   "commit": "12ae98542d0355fa86f8f7f5a678d33bb1678c80",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -17,12 +17,6 @@
     "ods/bin/ods-mdns.py",
     122,
     "s.connect((\"8.8.8.8\", 80))"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "ods/bin/pixel_provider/advice_runtime.py",
-    236,
-    "'--index-url','https://pypi.org/simple','--report',str(report),'-r',str(requirements)])"
    ],
    [
     "Monta e prepara código recebido para executar",
@@ -71,18 +65,8 @@
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "ods/extensions/services/dashboard-api/routers/dashboard_session.py"
-   ],
-   [
-    "alto",
     "Monta e prepara código recebido para executar",
     "ods/bin/pixel_source_upgrade.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "ods/bin/pixel_provider/advice_runtime.py"
    ],
    [
     "medio",
@@ -138,6 +122,11 @@
     "medio",
     "Comando envia dado pela rede",
     "ods/.env.example"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "ods/installers/macos/lib/pixel-native-recover.py"
    ],
    [
     "medio",
@@ -201,6 +190,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "ods/extensions/services/dashboard-api/routers/dashboard_session.py"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "ods/extensions/services/token-spy/db.py"
    ],
@@ -233,6 +227,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "ods/extensions/services/dashboard-api/routers/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "ods/bin/pixel_provider/advice_runtime.py"
    ],
    [
     "medio",

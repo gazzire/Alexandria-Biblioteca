@@ -1,17 +1,11 @@
 [
  {
   "commit": "fc74d079a18c8124b2627ca4717f5a9c269267db",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "julep/cli/dev.py",
-    401,
-    "previous = dict(os.environ)"
-   ],
    [
     "Monta e prepara código recebido para executar",
     "julep/execution/_wasm/executor_component.py",
@@ -20,16 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "julep/cli/dev.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "julep/cli/dev.py"
-   ],
    [
     "alto",
     "Monta e prepara código recebido para executar",
@@ -49,6 +33,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "spikes/wasm_pure/runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "julep/cli/dev.py"
    ],
    [
     "medio",

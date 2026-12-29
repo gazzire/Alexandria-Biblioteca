@@ -1,24 +1,12 @@
 [
  {
   "commit": "613c86743cc912c1dbbbf7a8c54ac472184b5b05",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/earshot/SKILL.md",
-    522,
-    "pip install \"earshot @ git+https://github.com/Leonxlnx/earshot\"                 # makes sounds: no model, no GPU"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/earshot/SKILL.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -43,6 +31,11 @@
     "medio",
     "Instala pacote direto de um endereço da internet (só citado: comentário)",
     "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/earshot/SKILL.md"
    ],
    [
     "medio",

@@ -1,17 +1,12 @@
 [
  {
   "commit": "9a3d0c90dd950154589781326798503e772defdd",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "CLAUDE.md"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -61,6 +56,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/integration/sphere-instance-scoping.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "CLAUDE.md"
    ],
    [
     "medio",

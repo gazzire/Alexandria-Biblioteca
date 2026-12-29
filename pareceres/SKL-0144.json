@@ -1,22 +1,22 @@
 [
  {
   "commit": "6082b69f5fc93f713e7a5a59f6a54708e34bb82d",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/nvidia-skills/scripts/lib/compass/detect.py",
-    85,
-    "\"-r\", \"--requirement\", \"-c\", \"--constraint\", \"-e\", \"--editable\", \"-i\", \"--index-url\","
-   ],
    [
     "Abre acesso remoto ao computador (shell reverso)",
     "skills/isaac-mission-control-showcase/scripts/run.sh",
     706,
     "if (echo >\"/dev/tcp/$host/$port\") >/dev/null 2>&1; then"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/jetson-package/SKILL.md",
+    62,
+    "pip install --extra-index-url https://pypi.jetson-ai-lab.io/jp6/cu126/+simple/ onnxruntime-gpu"
    ],
    [
     "Instala pacote direto de um endereço da internet",
@@ -44,11 +44,6 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/launch-nemo-rl/SKILL.md"
-   ],
-   [
-    "alto",
     "Instala pacote direto de um endereço da internet",
     "skills/jetson-package/SKILL.md"
    ],
@@ -60,7 +55,7 @@
    [
     "alto",
     "Troca a fonte de onde os pacotes são baixados",
-    "plugins/nvidia-skills/scripts/lib/compass/detect.py"
+    "skills/jetson-package/SKILL.md"
    ],
    [
     "medio",
@@ -154,6 +149,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/jetson-validate-image/scripts/uart_session.py"
+   ],
+   [
+    "medio",
     "Pede poder de administrador",
     "plugins/nvidia-doca/skills/doca-comch/SKILL.md"
    ],
@@ -176,6 +176,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
     "plugins/nvidia-tao-toolkit/skills/tao-run-on-docker/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/nvidia-skills/scripts/lib/compass/detect.py"
    ],
    [
     "medio",

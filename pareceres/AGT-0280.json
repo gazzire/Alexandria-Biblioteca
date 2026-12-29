@@ -50,5 +50,50 @@
     "apps/web/package.json"
    ]
   ]
+ },
+ {
+  "commit": "dcaa8df4180c01fc4e962174dbfbb803d2bddeaf",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/backend/src/bundler/index.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/app/api/user/profile/route.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/backend/src/server/editor.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "supabase/functions/notify/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/backend/src/video-converter.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/backend/bun.lockb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/web/package.json"
+   ]
+  ]
  }
 ]

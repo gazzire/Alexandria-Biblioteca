@@ -132,5 +132,149 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3b5ff5b8261f376fbd7ac2bf0e0c8b3c1217338b",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin-sdk/src/cli/sign.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "client/ios/App/CapApp-SPM/symlinks/capacitor-ios"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "client/src/components/Assistant/useTypewriterPlaceholder.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/native/sharedFiles.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/e2e/help/fixtures-journey.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "client/src/mobile/screens/admin/MAdminNotificationsSection.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugin-sdk/src/egress-policy.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "client/scripts/generate-android-strings.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "client/src/components/Assistant/AssistantPrivacyBanner.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "client/android/app/src/main/java/com/liketrek/trek/SignInRedirect.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/src/nest/help/help.controller.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "client/ios/scripts/watch-screens.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "server/assets/atlas/admin1/MC.geojson.gz"
+   ]
+  ],
+  "cobertura": [
+   5353,
+   15914
+  ],
+  "fora": {
+   "testes": [
+    4182,
+    [
+     "client/src/hooks/usePlaceLanguage.test.ts",
+     "client/src/hooks/usePlanMapViewport.test.ts",
+     "client/src/hooks/useCopied.test.ts"
+    ]
+   ],
+   "traduções": [
+    2561,
+    [
+     "shared/src/i18n/index.ts",
+     "shared/src/i18n/types.ts",
+     "shared/src/i18n/ar/mobileAtlas.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "server/src/nest/ai-connections/ai-refresh-lock.ts",
+     "plugin-sdk/package-lock.json",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1710,
+    [
+     "shared/src/book/auto/auto-elements.ts",
+     "client/src/mobile/screens/settings/MSettingsGeneral.tsx",
+     "client/src/components/Journey/JourneyEntryCover.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2087,
+    [
+     "client/public/brands/airtrail.svg",
+     "client/android/app/src/main/res/mipmap-ldpi/ic_launcher.png",
+     "client/public/icons/icon.svg"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/logo-trek-dark.svg",
+     "docs/logo-trek-light.svg",
+     "docs/sponsors/dataforest-light.svg"
+    ]
+   ]
+  }
  }
 ]

@@ -1,34 +1,12 @@
 [
  {
   "commit": "e07007faad9e5bd3fdae02473367fd4ccd73ee6a",
-  "data": "2026-12-24",
-  "veredito": "VERMELHO",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "rootfs-init/sandstorm-agent.py",
-    111,
-    "GUEST_ENV = dict(os.environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "rootfs-init/sandstorm-agent.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "rootfs-init/sandstorm-agent.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "crates/sandstorm-core/src/master/api.rs"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -53,6 +31,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "bench/baremetal/setup-gvisor.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "rootfs-init/sandstorm-agent.py"
    ],
    [
     "medio",
@@ -88,6 +71,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "crates/sandstorm-core/src/node/agent.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "crates/sandstorm-core/src/master/api.rs"
    ],
    [
     "medio",

@@ -167,5 +167,182 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "17efba08cc03a2a196e50de00ca800190595b580",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/core/src/repowise/core/generation/page_generator/reuse.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/repowise/cli/_helpers/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/core/src/repowise/core/agents/identity.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/repowise/core/ingestion/lightweight_imports/godot.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/cli/src/repowise/cli/commands/doctor_cmd/_checks/settings.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/web/src/lib/since-marker.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/api-client/src/chat.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/ui/src/workspace/system-map/outside.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/repowise/cli/_helpers/markers.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/claude-code/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/repowise/core/private_paths.py"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "packages/ui/src/dead-code/finding-cells.tsx"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/cli/src/repowise/cli/commands/doctor_cmd/_checks/index_data.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/claude-code/commands/ask.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/core/src/repowise/core/ingestion/git_indexer/line_history/_scratch.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cli/src/repowise/cli/commands/hook_cmd.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/ui/src/health/map/use-area-source.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/core/src/repowise/core/agent_prompts/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "packages/core/src/repowise/core/ingestion/external_systems/pypi.py"
+   ]
+  ],
+  "cobertura": [
+   4015,
+   9893
+  ],
+  "fora": {
+   "testes": [
+    4382,
+    [
+     "tests/unit/agents/__init__.py",
+     "tests/fixtures/coverage_stacks/node_monorepo/packages/b/package.json",
+     "tests/fixtures/coverage_stacks/node_bun/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "tests/fixtures/cpuprofile_js/vendor/tinydep/package.json",
+     "tests/fixtures/cpuprofile_js/vendor/tinydep/index.js",
+     "tests/fixtures/evidence/errors/native_app/third_party/minijson/minijson.cpp"
+    ]
+   ],
+   "documentação": [
+    129,
+    [
+     "docs/design/no-raw-hex-check.sh",
+     "packages/vscode/webview/src/views/docs/main.tsx",
+     "packages/ui/src/docs/index.ts"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "packages/web/src/i18n/fallback.ts",
+     "packages/web/src/i18n/config.ts",
+     "packages/web/src/i18n/time-zone.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/types/src/serve-lock.ts",
+     "package-lock.json",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1300,
+    [
+     "packages/core/src/repowise/core/providers/llm/claude_cli.py",
+     "packages/server/src/repowise/server/mcp_server/_change_health.py",
+     "packages/server/src/repowise/server/mcp_server/tool_answer/withheld.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     ".github/assets/bench/file-coverage-dark.svg",
+     ".github/assets/bench/file-coverage.svg",
+     ".github/assets/bench/agent-output-tokens-dark.svg"
+    ]
+   ]
+  }
  }
 ]

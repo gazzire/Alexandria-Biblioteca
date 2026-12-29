@@ -196,5 +196,104 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e4ea154682f8a9e65160b8cb49fe5661857c5299",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "server/plugin/plg_authenticate_htpasswd/index.go",
+    53,
+    "Description: <U+0060>The list of users who are granted access using either or both the htpasswd file format or the /etc/shadow file format. To generate a passwo"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "server/plugin/plg_authenticate_htpasswd/index.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "server/plugin/plg_authenticate_htpasswd/index.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Jenkinsfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/plugin/plg_backend_nfs/auth_helper.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "server/plugin/plg_backend_perkeep/index.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "public/assets/lib/ajax.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "public/assets/components/sidebar_tags.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "server/plugin/plg_widget_console/assets/commands.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    ".assets/raw/photo.xcf"
+   ]
+  ],
+  "cobertura": [
+   818,
+   1554
+  ],
+  "fora": {
+   "código de terceiros": [
+    632,
+    [
+     "public/assets/lib/vendor/codemirror/bin/authors.sh",
+     "public/assets/lib/vendor/codemirror/package.json",
+     "public/assets/lib/vendor/codemirror/src/codemirror.js"
+    ]
+   ],
+   "testes": [
+    2,
+    [
+     "server/plugin/plg_image_light/deps/src/libtranscode_test.c",
+     "server/plugin/plg_image_light/deps/src/libresize_test.c"
+    ]
+   ],
+   "traduções": [
+    46,
+    [
+     "public/assets/locales/script.js",
+     "public/assets/locales/index.js",
+     "public/assets/locales/_.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    56,
+    [
+     "public/assets/logo/favicon-16x16.png",
+     "public/assets/logo/favicon-32x32.png",
+     "public/assets/logo/favicon.svg"
+    ]
+   ]
+  }
  }
 ]

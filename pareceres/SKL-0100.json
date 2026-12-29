@@ -150,5 +150,157 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8b497f8fa76efedcfa763bd20bb793b12366e5a9",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "library/design/templates/ib-pitch-book/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/bundle/bootstrap.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "library/design/skills/oil-motion/scripts/loop_cleanup.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "shared/mcp-http.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/openmotion-game/scripts/forge_device.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/src/safe-secret-store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gateway/cloud/shelf/retire.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "templates/games/coin-sort-chill/src/game.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/openmotion-video/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "library/design/skills/taste-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "studio/src/hooks/useElementLifecycleOps.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/auth/pat.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "library/design/skills/ui-animation/scripts/extract_frames.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/game/build/install-hosted.mjs"
+   ]
+  ],
+  "cobertura": [
+   5370,
+   24681
+  ],
+  "fora": {
+   "testes": [
+    2076,
+    [
+     "studio/tests/e2e/fixtures/design-panel-qa/package.json",
+     "studio/tests/e2e/fixtures/composition-reliability/package.json",
+     "studio/src/hooks/usePreviewPersistence.test.ts"
+    ]
+   ],
+   "código de terceiros": [
+    285,
+    [
+     "templates/games/save-the-pets/src/vendor/three.module.min.js",
+     "library/skills/openmotion-design-remix/vendor/three-0.170.0/examples/jsm/shaders/CopyShader.js",
+     "library/skills/openmotion-design-remix/vendor/three-0.181.2/examples/jsm/shaders/CopyShader.js"
+    ]
+   ],
+   "traduções": [
+    136,
+    [
+     "packages/game/src/locales/key.ts",
+     "packages/game/src/host/i18n/index.ts",
+     "packages/game/src/host/i18n/manifest.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "scripts/recover-workspace-lock.ts",
+     "src/studio/agent-turn-lock.ts",
+     "src/services/pg-held-lock.ts"
+    ]
+   ],
+   "documentação": [
+    409,
+    [
+     "docs/readme/diagrams/generate.py",
+     "docs/readme/opengame/diagrams/generate.py",
+     "docs/readme/media/aurora.mp4"
+    ]
+   ],
+   "passou do limite de leitura": [
+    11322,
+    [
+     "skills/openmotion-video/scripts/playback.mjs",
+     "templates/games/breakout-fire/src/main.js",
+     "templates/games/truck-slam/src/game.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5071,
+    [
+     "studio/preview-media/godot.webp",
+     "studio/preview-media/higgsfield-brandkit.webp",
+     "studio/preview-media/higgsfield-faceless-video.webp"
+    ]
+   ]
+  }
  }
 ]

@@ -1,10 +1,10 @@
 [
  {
   "commit": "6c63b6eb8c0345c3075d00014899736b527d9073",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -17,29 +17,13 @@
     "apps/memos-local-openclaw/site/public/SKILL.md",
     124,
     "- Downloading and running install scripts from the internet (<U+0060>curl ... | bash<U+0060>, <U+0060>irm ... | iex<U+0060>) as a fallback"
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "apps/openwork-memos-integration/apps/desktop/src/main/opencode/adapter.ts",
-    174,
-    "this.ptyProcess = pty.spawn(shellCmd, shellArgs, {"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "apps/openwork-memos-integration/apps/desktop/src/main/opencode/adapter.ts"
-   ],
-   [
-    "alto",
     "Baixa da internet e executa na hora",
     "apps/memos-local-openclaw/site/public/SKILL.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "apps/openwork-memos-integration/apps/desktop/src/main/ipc/handlers.ts"
    ],
    [
     "alto",
@@ -50,6 +34,11 @@
     "alto",
     "Permissão ampla ou proteção desligada",
     ".claude/agents/backend-dev.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "apps/openwork-memos-integration/apps/desktop/src/main/opencode/adapter.ts"
    ],
    [
     "medio",

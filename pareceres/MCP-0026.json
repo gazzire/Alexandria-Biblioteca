@@ -58,5 +58,35 @@
     "scripts/check_conformance.py"
    ]
   ]
+ },
+ {
+  "commit": "34f979a6387b73f784eea78f6263657f987b44c6",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "client/transport/oauth_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/sse_full_queue_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_conformance.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "client/transport/oauth.go"
+   ]
+  ]
  }
 ]

@@ -65,5 +65,67 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "ede3e3c9619ba541bad4dd722d5d00cb492e8dff",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/pnpm/references/core-config.md",
+    131,
+    "@myorg:registry=https://npm.myorg.com/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/pnpm/references/core-config.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/pnpm/references/core-store.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/pnpm/references/best-practices-migration.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/nitro/references/core-routing.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/cli.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/antfu-repo-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/pnpm/references/core-cli.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/pnpm/references/core-config.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

@@ -1,17 +1,11 @@
 [
  {
   "commit": "336b7f350acc61550cbad85779355df455d55fa8",
-  "data": "2026-12-24",
+  "data": "2026-12-29",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile",
-    6814,
-    "$(UV_BIN) pip install --index-url $(LOCAL_PYPI_URL)/simple/ \\"
-   ],
    [
     "Abre acesso remoto ao computador (shell reverso)",
     "docker-compose.yml",
@@ -24,26 +18,6 @@
     "alto",
     "Abre acesso remoto ao computador (shell reverso)",
     "docker-compose.yml"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "charts/mcp-stack/Makefile"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "mcpgateway/services/a2a_service.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "mcpgateway/services/oauth_manager.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile"
    ],
    [
     "medio",
@@ -73,6 +47,11 @@
    [
     "medio",
     "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/lib/common.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
     "Makefile"
    ],
    [
@@ -152,6 +131,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "mcpgateway/services/a2a_service.py"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     ".env.example"
    ],
@@ -159,6 +143,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "mcpgateway/scripts/migrate_enc_secret.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "mcpgateway/services/oauth_manager.py"
    ],
    [
     "medio",
@@ -184,6 +173,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: comentário)",
     ".pre-commit-config.yaml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Makefile"
    ]
   ],
   "cobertura": [
