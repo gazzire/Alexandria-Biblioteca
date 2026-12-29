@@ -1,0 +1,18 @@
+name: Teste do Sabio
+on:
+  workflow_dispatch:
+permissions:
+  models: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          TOKEN: ${{ github.token }}
+        run: |
+          curl -s -m 60 -D h.txt -o corpo.txt https://models.github.ai/inference/chat/completions \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"Responda so um JSON {\"ok\":1}"}],"response_format":{"type":"json_object"}}' || true
+          echo "CABECALHOS:"; grep -iE '^(HTTP|content-type|content-length|x-ratelimit|deprecat|sunset|location|retry)' h.txt || true
+          echo "CORPO: $(wc -c < corpo.txt) bytes"; head -c 600 corpo.txt; echo
