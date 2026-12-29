@@ -102,3 +102,5 @@ Três leitores (`leitores.py`) varrem o projeto sem IA: **instalação**, **dado
 (`sabio.py`) recebe os trechos e responde **não instale**, **use com cuidado**, **sem sinal de perigo** ou
 **não sei**, com o motivo e o arquivo. Se parte do projeto ficou de fora, ele não pode dizer "sem sinal de perigo".
 É uma segunda opinião sobre os vermelhos: **não muda a cor**.
+
+**Desligado por enquanto:** a IA gratuita usada (GitHub Models) foi desativada.
