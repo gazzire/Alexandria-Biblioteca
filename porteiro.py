@@ -115,6 +115,14 @@ def trechos(achados):
     return [[desc, *v] for desc, v in saida.items()][:8]
 
 
+def manter_sabio(novo, anteriores):
+    """A leitura do Sábio vale para a versão lida: reexaminar a mesma versão não a apaga."""
+    for p in anteriores:
+        if p["commit"] == novo["commit"] and "sabio" in p:
+            novo["sabio"] = p["sabio"]
+    return novo
+
+
 def examinar(codigo, link, commit):
     """Exame estático (nada é executado) e gravação no histórico."""
     m = motor()
@@ -135,7 +143,7 @@ def examinar(codigo, link, commit):
     pasta = RAIZ / "pareceres"
     pasta.mkdir(exist_ok=True)
     (pasta / (codigo + ".json")).write_text(
-        json.dumps([p for p in historico(codigo) if p["commit"] != commit] + [novo], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        json.dumps([p for p in historico(codigo) if p["commit"] != commit] + [manter_sabio(novo, historico(codigo))], ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return novo
 
 

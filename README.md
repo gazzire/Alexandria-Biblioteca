@@ -98,6 +98,7 @@ The robot translates new records on its own (`traduzir.py`, Argos Translate mode
 
 ## O Sábio
 
-Depois de cada passada do robô, o Sábio (`sabio.py`) relê os alertas vermelhos com a IA gratuita do GitHub e
-escreve se parece **alarme falso**, **perigo provável** ou **não dá para saber**, com o motivo.
-É uma segunda opinião: **não muda a cor**, porque o código examinado pode tentar enganar quem o lê.
+Três leitores (`leitores.py`) varrem o projeto sem IA: **instalação**, **dados** e **ordens à IA**. O Sábio
+(`sabio.py`) recebe os trechos e responde **não instale**, **use com cuidado**, **sem sinal de perigo** ou
+**não sei**, com o motivo e o arquivo. Se parte do projeto ficou de fora, ele não pode dizer "sem sinal de perigo".
+É uma segunda opinião sobre os vermelhos: **não muda a cor**.
