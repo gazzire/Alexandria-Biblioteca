@@ -90,7 +90,7 @@ def ameno(f, regras):
             return "frase de ataque citada como exemplo"
         if REGEX_LITERAL.search(texto):
             return "padrão de busca"
-    if rid == "EXF" and not DESTINO.search(texto):
+    if rid == "EXF" and achado and not DESTINO.search(texto):
         return "instrução comum sobre chave, sem destino suspeito"
     if rid == "ENV" and not ORDEM_OU_AUTOMATICO.search(onde) and not COLETOR.search(texto):
         return "integração com serviço de mensagem ou túnel"
