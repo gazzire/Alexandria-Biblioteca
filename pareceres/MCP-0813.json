@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "7fafd7523838fa2627a972869e34815fc461834f",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "binary_ninja_headless_mcp/backend.py",
+    2504,
+    "compiled = compile(code, \"<binary_ninja_headless_mcp>\", \"eval\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "binary_ninja_headless_mcp/backend.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "binary_ninja_headless_mcp/cli_verify_special.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "binary_ninja_headless_mcp/backend.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "tests/fixtures/binja_cli_native.c"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "binary_ninja_headless_mcp/cli_verify.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_binja_cli_docs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "binary_ninja_headless_mcp/backend.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "binary_ninja_headless_mcp/cli_verify_wire.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "binary_ninja_headless_mcp/backend.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "binary_ninja_headless_mcp/managed_cli.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "samples/ls"
+   ]
+  ]
+ }
+]

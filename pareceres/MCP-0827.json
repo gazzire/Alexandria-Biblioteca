@@ -1,0 +1,124 @@
+[
+ {
+  "commit": "85b3ff27863fdf361de179750ab22c96f122f385",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "pkg/pypi/src/codebase_memory_mcp/_cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/headtohead.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/cbm/lsp/php_lsp.c"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/security-fuzz.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/audit-license-provenance.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "graph-ui/src/api/rpc.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/cbm/vendored/grammars/purescript/scanner.c"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/security-audit.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/pipeline/pass_envscan.c"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/security-audit.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/codeql.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "pkg/npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   980,
+   1677
+  ],
+  "fora": {
+   "testes": [
+    101,
+    [
+     "tests/test_parent_watchdog.sh",
+     "tests/smoke_guard.sh",
+     "tests/test_cpp_index_hang.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    586,
+    [
+     "internal/cbm/vendored/grammars/css/parser.c",
+     "internal/cbm/vendored/grammars/racket/parser.c",
+     "internal/cbm/vendored/grammars/linkerscript/parser.c"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/.nojekyll",
+     "docs/sitemap.xml",
+     "docs/robots.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "graph-ui/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

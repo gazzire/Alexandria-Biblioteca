@@ -1,0 +1,213 @@
+[
+ {
+  "commit": "1976365bdab213a1028846efefaf108842c99a97",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/magiscanner/analyzers/suspicious_patterns.rs",
+    372,
+    "pattern: b\"/dev/tcp/\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/magiscanner/analyzers/suspicious_patterns.rs"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src/daemon.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/ai_guardian.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/test_local_persistence.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/demo_partnership.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "completions/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-and-install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CODE_OF_CONDUCT.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/package_i1_release.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/auto_update.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/mem8/i1_nexus.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/package_i1_release.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/decode_m8.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/test_local_persistence.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/demo_smart_edit.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/ai_guardian.rs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/install-auto-update.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/ai_guardian.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/ai_guardian.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/completions.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/memnet.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/security_vigilance.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "src/magiscanner/analyzers/llm_injection.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".forgejo/workflows/chore-release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test_local_persistence.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/quantum_output.txt"
+   ]
+  ],
+  "cobertura": [
+   628,
+   770
+  ],
+  "fora": {
+   "testes": [
+    40,
+    [
+     "tests/test_copilot_guidelines_exists.sh",
+     "tests/run_all_tests.sh",
+     "tests/test_v3.3.1_features.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "test_files/font.ttf",
+     "test_files/image.webp",
+     "test_files/test.jpg"
+    ]
+   ],
+   "documentação": [
+    83,
+    [
+     "docs/Poisoned Packages Brainwash Claude To Suggest Vulnerabilities.mp3",
+     "docs/mem8-proxy.code-workspace",
+     "docs/Room-For-Improvements.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "test_files/test.lock",
+     "test_files/data.csv",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/hub/web/standardgalactic/catalog.json"
+    ]
+   ]
+  }
+ }
+]

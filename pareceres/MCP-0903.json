@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "c244748e9899b27ea41383d0b9b2ebe80e9070ab",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Extensions/dnSpy.Debugger/dnSpy.Debugger/Exceptions/GenerateExceptionsXmlFile.cs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Extensions/dnSpy.BamlDecompiler/Properties/dnSpy.BamlDecompiler.Resources.fa.resx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dnSpy/dnSpy.Contracts.DnSpy/MVVM/RelayCommand.cs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Build/ConvertToNetstandardReferences/ConvertToNetstandardReferences.tasks"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "Extensions/dnSpy.AsmEditor/DnlibDialogs/MemberPickerDlg.xaml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Build/compiled/ConvertToNetstandardReferences.dll"
+   ]
+  ],
+  "cobertura": [
+   4556,
+   4686
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "Extensions/dnSpy.Debugger/dnSpy.Debugger.DotNet.Interpreter/Tests/FakeDebuggerRuntime.cs",
+     "Extensions/dnSpy.Debugger/dnSpy.Debugger.DotNet.Interpreter/Tests/dbgintrptest.il",
+     "Extensions/dnSpy.Debugger/dnSpy.Debugger.DotNet.Interpreter/Tests/InterpreterTest.cs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    123,
+    [
+     "Extensions/dnSpy.Debugger/dnSpy.Debugger.DotNet.CorDebug/Impl/DbgEngineImpl.Evaluation.cs",
+     "Extensions/dnSpy.Debugger/dnSpy.Debugger/ToolWindows/Threads/ThreadsVM.cs",
+     "dnSpy/dnSpy/Documents/TreeView/DocumentTreeView.cs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "dnSpy/dnSpy/Images/dnSpy-x86.ico",
+     "dnSpy/dnSpy/Images/dnSpy.ico",
+     "images/debug-animated.gif"
+    ]
+   ]
+  }
+ }
+]

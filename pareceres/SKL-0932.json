@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "b6ecbcecf8e48a363d0519ed63449e1ccdf9a73b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "advai/skill_sources/skills_sh.py",
+    203,
+    "value = str(os.environ.get(key) or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "advai/skill_sources/skills_sh.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "advai/skill_sources/skills_sh.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "advai/browser_bridge.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "advai/browser_daemon.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "advai/cli.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_browser_daemon.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "advai/browser_bridge.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

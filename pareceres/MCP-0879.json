@@ -1,0 +1,57 @@
+[
+ {
+  "commit": "187b41c991ccef420cb4cc4bc50ce1836dfe9995",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".idea/hotswap_agent.xml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "buildSrc/src/main/groovy/net/minecraftforge/mcpconfig/tasks/CheckAPI.groovy"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ],
+  "cobertura": [
+   19658,
+   20515
+  ],
+  "fora": {
+   "testes": [
+    695,
+    [
+     "versions/snapshot/april/23w13a_or_b/inject/mcp/client/Start.java",
+     "versions/snapshot/1.18/22w03a/inject/mcp/client/Start.java",
+     "versions/snapshot/april/22w13oneblockatatime/inject/mcp/client/Start.java"
+    ]
+   ],
+   "traduções": [
+    18,
+    [
+     "versions/pre/26/26.2-rc-2/patches/shared/net/minecraft/locale/Language.java.patch",
+     "versions/pre/26/26.3-rc-1/patches/shared/net/minecraft/locale/Language.java.patch",
+     "versions/pre/26/26.3-rc-2/patches/shared/net/minecraft/locale/Language.java.patch"
+    ]
+   ],
+   "passou do limite de leitura": [
+    144,
+    [
+     "versions/pre/1.13/1.13-pre1/constructors.txt",
+     "versions/pre/1.13/1.13-pre2/constructors.txt",
+     "versions/pre/1.13/1.13-pre3/constructors.txt"
+    ]
+   ]
+  }
+ }
+]

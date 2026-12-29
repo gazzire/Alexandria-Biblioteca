@@ -1,0 +1,109 @@
+[
+ {
+  "commit": "8c8f2f3a43e027fe711e3ec77191ebf5b163c14b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    79,
+    "- <U+0060>install.sh<U+0060> and <U+0060>install.ps1<U+0060>: one-line installers (curl | bash, and"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/extract_routes.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/muse_cli/tui.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/muse_cli/tui/test/logic.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/muse_cli/tui/test/logic.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/muse_cli/tui.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bridge.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/extract_routes.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/muse_cli/browsers.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_browsers.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/muse-cli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_cli.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "site/assets/media/claude-code-jolly.webm"
+   ]
+  ]
+ }
+]

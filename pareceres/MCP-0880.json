@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "7d54a3afce993c66c07f547c929429b1d135bf2e",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/android_proxy_mcp/cli/start.py",
+    55,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/android_proxy_mcp/cli/start.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/android_proxy_mcp/android/cert_injector.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/test_tools.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "resources/MoveCertificate-v1.5.5.zip!webroot/script.abf6d06c.js.map"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "resources/MoveCertificate-v1.5.5.zip!webroot/script.abf6d06c.js.map"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,105 @@
+[
+ {
+  "commit": "de3bfe33770ea16d28f20f34a36d1730015ae81c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "framework-skills/orchestrations/SKILL.md",
+    56,
+    "3. **No <U+0060>--no-verify<U+0060>, no <U+0060>--no-gpg-sign<U+0060>, no bypassing commit hooks.** If a hook fails, investigate the underlying issue."
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "package.json",
+    41,
+    "\"publish-mcp\": \"mcp-publisher login github -token \\\"$(security find-generic-password -a \\\"$USER\\\" -s mcp-publisher-github-pat -w)\\\" && mcp-publisher publish\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "framework-skills/release-and-publish/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "package.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "framework-skills/orchestrations/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/services/git/working-directory.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/tools/git-clone-submodules.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "framework-skills/field-test/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "framework-skills/security-pass/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "changelog/template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "framework-skills/release-and-publish/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/services/git-runner-and-parsers.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mcp-server/tools/definitions/git-commit.tool.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/services/git/operations/sequencer/pending-commit.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "framework-skills/git-wrapup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/tools/message-lines.test.ts"
+   ]
+  ]
+ }
+]

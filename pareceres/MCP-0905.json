@@ -1,0 +1,54 @@
+[
+ {
+  "commit": "89f3b4ef4663e33b40ee47bda75d16f9b0ade9a8",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/validate.py",
+    129,
+    "exec(compile(_source, _source_path, \"exec\", dont_inherit=True), _namespace)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/validate.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Ableton_Live_MCP/bridge.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/install_remote_script.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent_m4l.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Ableton_Live_MCP/bridge.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Ableton_Live_MCP/bridge.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "m4l/AgentAudioTap.amxd"
+   ]
+  ]
+ }
+]

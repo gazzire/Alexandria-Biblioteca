@@ -1,0 +1,91 @@
+[
+ {
+  "commit": "7f43742a6f59bece1dee046700c4b040db3e024b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "plugins/abaqus/src/sim_plugin_abaqus/driver.py",
+    1017,
+    "exec(compile(user_code, SNIPPET_PATH, \"exec\"), globals(), globals())"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/sim/cli.py",
+    1174,
+    "@click.option(\"--extra-index-url\", \"extra_index_urls\", multiple=True,"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "tools/extract_driver.py",
+    497,
+    "pip install git+https://github.com/svd-ai-lab/sim-plugin-{name}@v0.1.0"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "tools/extract_driver.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "plugins/abaqus/src/sim_plugin_abaqus/driver.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "src/sim/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/autodeskfusion/src/sim_plugin_autodeskfusion/driver.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/flotherm/src/sim_plugin_flotherm/driver.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/starccm/src/sim_plugin_starccm/driver.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/sim/cli.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/abaqus/src/sim_plugin_abaqus/driver.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "uv.lock"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tools/lint-public-corpus.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/abaqus/src/sim_plugin_abaqus/driver.py"
+   ]
+  ]
+ }
+]

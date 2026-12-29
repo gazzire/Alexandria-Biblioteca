@@ -1,0 +1,67 @@
+[
+ {
+  "commit": "7c26e5fc39d2f20926c00b84c2c06b37193c9422",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/auth/utils.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/external-auth.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/download-file.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/auth/team/storeCipher.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/registry-metadata.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "test/integration/cli-args.test.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "test/integration/cli-args.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

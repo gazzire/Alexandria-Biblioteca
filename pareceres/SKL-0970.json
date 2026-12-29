@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "9b1602434b1622a7279e00cc9d8dc6c418e84a28",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "runner/orchestrator.py",
+    145,
+    "s.capabilities = audit_env(dict(os.environ))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "runner/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "runner/state.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_fetch_source.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/search_query.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/fetch_source.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eval/score_run.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "references/plan_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "commit": "789bfc4cd455b9480f97b8782466bac76925051e",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/worker/src/test/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/worker/src/utils/renderMainPage.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "apps/worker/src/test/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/worker/src/utils/apisHandler.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/worker/src/createHostedGtmRuntime.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/worker/worker-configuration.d.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/smoke-cli.mjs"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "4be379b43ebcd72708b13f1f4eec881397015799",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/pylabview/runtime/Lib/PIL/ImageMath.py",
+    297,
+    "compiled_code = compile(expression, \"<string>\", \"eval\")"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/pylabview/runtime/Lib/pty.py",
+    162,
+    "sys.audit('pty.spawn', argv)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/pylabview/runtime/Lib/pty.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tools/pylabview/runtime/Lib/ftplib.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "tools/pylabview/runtime/Lib/poplib.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/pylabview/runtime/Lib/PIL/ImageMath.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "experiments/aixml-without-grpc/alias_props.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/site/build.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".githooks/smoke-cli.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".githooks/run-tests.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "experiments/diagram-edit-sweep/analyze.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "tools/pylabview/runtime/Lib/PIL/ImageFont.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "experiments/aixml-without-grpc/const_calibrate.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/pylabview/runtime/Lib/PIL/ImageFont.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/pylabview/runtime/Lib/ftplib.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "announcements/template/render.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/agents/labview-class-generator.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/pylabview/runtime/Lib/ftplib.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tools/pylabview/runtime/Lib/typing.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/labview-class-generator.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/pylabview/runtime/Lib/_pyrepl/pager.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".githooks/run-tests.ps1"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "experiments/fp-state-measure/State Num Strict.ctl"
+   ]
+  ],
+  "cobertura": [
+   2248,
+   8126
+  ],
+  "fora": {
+   "testes": [
+    1458,
+    [
+     ".claude/agents/labview-vitester-unit-test.md",
+     "plugin/agents/labview-vitester-unit-test.md",
+     ".claude/agents/labview-lunit-unit-test.md"
+    ]
+   ],
+   "código de terceiros": [
+    20,
+    [
+     "tools/pylabview/vendor/pylabview/__init__.py",
+     "tools/pylabview/vendor/pylabview/readRSRC.py",
+     "tools/pylabview/vendor/pylabview/LVcode.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     ".claude/metrics/boundary-events.jsonl.lock",
+     ".claude/metrics/boundary-events.jsonl"
+    ]
+   ],
+   "documentação": [
+    187,
+    [
+     "docs/diagrams/Prompt1.txt",
+     "docs/unsupported-primitives.md",
+     "docs/cold-build-atm-pc-oo-36.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "scripts/aixml-pylabview/parts/skeleton/skeleton_ICON.png",
+     "scripts/aixml-pylabview/parts/skeleton/skeleton_icl8.png",
+     "experiments/panel-graft/renders/panel-after-graft.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4197,
+    [
+     "scripts/aixml-pylabview/parts/invoke__LV_AbsTime__GetPropertyCallData.xml",
+     "scripts/aixml-pylabview/parts/invoke__LV_ColorBox__GetPropertyCallData.xml",
+     "scripts/aixml-pylabview/parts/invoke__LV_FlatSequenceOuterTunnel__ObjHighlight.xml"
+    ]
+   ]
+  }
+ }
+]

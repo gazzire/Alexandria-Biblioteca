@@ -1,0 +1,46 @@
+[
+ {
+  "commit": "f983f9ff0b64b03edb6a910eb1847f6b31f7d2df",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/apktool/server.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "zip/apktool-mcp-server-v3.0.0.zip!apktool-mcp-server/test.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apkmcp.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tools/bin/AdbWinApi.dll"
+   ]
+  ],
+  "cobertura": [
+   186,
+   193
+  ],
+  "fora": {
+   "passou do limite de leitura": [
+    7,
+    [
+     "tools/jadx/server.jar",
+     "zip/jadx-ai-mcp-6.3.0.jar",
+     "tools/bin/jre/bin/server/jvm.dll"
+    ]
+   ]
+  }
+ }
+]

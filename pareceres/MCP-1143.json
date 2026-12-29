@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "cbecb51606c927c9e1ed0db6f9f1cb216d967147",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/Equibles.Web/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/Equibles.Migrations/Migrations/20260911230419_RetargetIssuerIngestionCheckpoints.cs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/Equibles.Web/Views/EquiblesAccount/Index.cshtml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Directory.Build.props"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   3651,
+   8089
+  ],
+  "fora": {
+   "testes": [
+    4005,
+    [
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/DETR-posttrade-2026-12-08T00_00.json.gz",
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/excerpt/DETR-posttrade-2026-12-07T07_02.json.gz",
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/excerpt/DETR-posttrade-2026-12-07T07_03.json.gz"
+    ]
+   ],
+   "documentação": [
+    95,
+    [
+     "docs/README.md",
+     "docs/guide/how-to-enable-authentication.md",
+     "docs/guide/how-to-view-proposed-sales.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "src/Equibles.Web/wwwroot/favicon/favicon/favicon-16x16.png",
+     "src/Equibles.Web/wwwroot/favicon/favicon/safari-pinned-tab.svg",
+     "src/Equibles.Web/wwwroot/favicon/favicon/favicon-32x32.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/Equibles.EquityMarkets.BusinessLogic/Directory/Reference/mic-lei-20261214.csv",
+     "src/Equibles.Web/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    329,
+    [
+     "src/Equibles.Migrations/Migrations/20260616001057_RemoveIrContentEntities.Designer.cs",
+     "src/Equibles.Migrations/Migrations/20260616183857_AddInstitutionalFilingSortIndex.Designer.cs",
+     "src/Equibles.Migrations/Migrations/20260616195326_AddFilingDateToHolderCoveringIndex.Designer.cs"
+    ]
+   ]
+  }
+ }
+]

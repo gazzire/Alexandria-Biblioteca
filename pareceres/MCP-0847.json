@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "feec9dcd4859c27dcce002da6ee237a074870c0c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "addon.py",
+    58,
+    "\"--index-url\", index_url,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "addon.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/itasca_mcp/knowledge/resources/_common/fish_docs/struct.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/test_addon.py"
+   ]
+  ]
+ }
+]

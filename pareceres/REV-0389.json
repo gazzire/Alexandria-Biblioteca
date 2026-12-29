@@ -1,0 +1,95 @@
+[
+ {
+  "commit": "41159e7a6555296467f767c3bb0bb3d713722416",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apiscout/cli.py",
+    1467,
+    "os.dup2(sink.fileno(), sys.stdout.fileno())"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "apiscout/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apiscout/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apiscout/FingerprintCrawler.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apiscout/db_builder/ThreadedCommand.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apiscout/db_builder/DllBaseChecker/DllBaseChecker32.exe"
+   ]
+  ],
+  "cobertura": [
+   68,
+   107
+  ],
+  "fora": {
+   "testes": [
+    21,
+    [
+     "tests/__init__.py",
+     "tests/context.py",
+     "tests/testImportTableLoader.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "apiscout/data/icon_filter.png",
+     "apiscout/data/icon_annotated.png",
+     "apiscout/data/icon_reference.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "dbs/collection_example.csv",
+     "uv.lock",
+     "apiscout/data/winapi_contexts.csv"
+    ]
+   ],
+   "documentação": [
+    6,
+    [
+     "docs/images/apiqr.png",
+     "docs/databases.md",
+     "docs/integrations.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3,
+    [
+     "dbs/win10_prof_1803_example.json",
+     "dbs/win2022_server_21h2_example.json",
+     "dbs/win11_pro_26h2_example.json"
+    ]
+   ]
+  }
+ }
+]

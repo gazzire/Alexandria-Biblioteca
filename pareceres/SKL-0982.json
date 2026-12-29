@@ -1,0 +1,194 @@
+[
+ {
+  "commit": "fff0682f29dadd7cd804b232e726709341d4cdc8",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/bioskills/heritability-partitioning/SKILL.md",
+    408,
+    "pip install popcorn-stats   # OR git clone https://github.com/brielin/Popcorn"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/bioskills/sra-data/SKILL.md",
+    227,
+    "# rm -rf ~/ncbi/sra/${SRR}.sra"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/kdense/literature-review/SKILL.md",
+    659,
+    "curl -fsSL https://parallel.ai/install.sh | bash"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/kdense/optimize-for-gpu/SKILL.md",
+    259,
+    "uv add --extra-index-url=https://pypi.nvidia.com cudf-cu12  # For CUDA 12.x"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/kdense/scikit-bio/SKILL.md",
+    285,
+    "- Support for stdin/stdout piping with <U+0060>verify=False<U+0060>"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/bioskills/sra-data/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/kdense/literature-review/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/claude-science/remote-compute-ssh/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/bioskills/heritability-partitioning/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/kdense/scikit-bio/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/kdense/optimize-for-gpu/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/kdense/tiledbvcf/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/bioskills/alignment-amplicon-clipping/examples/ampliconclip_workflow.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "skills/openclaw/lobster-bioinformatics/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/nobel/linda-b-buck/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/adaptyv/foldseek/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/labclaw/scientific-diagram-generation/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/adaptyv/pdb/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "skills/openclaw/biomni-general-agent/repo/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/adaptyv/foldseek/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/claude-science/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/claude-science/customize/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/claude-science/remote-compute-ssh/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/bioskills/local-blast/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/kdense/bgpt-paper-search/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/openclaw/universal-single-cell-annotator/cellidentifierdx-main/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2096,
+   7267
+  ],
+  "fora": {
+   "documentação": [
+    191,
+    [
+     "skills/openclaw/biomaster-workflows/repo/docs/Makefile",
+     "skills/openclaw/biomni-general-agent/repo/docs/make.bat",
+     "skills/openclaw/biomaster-workflows/repo/docs/make.bat"
+    ]
+   ],
+   "testes": [
+    273,
+    [
+     "skills/bioclaw/sec-report/tests/run_test.sh",
+     "skills/clawbio/archaic-introgression/tests/__init__.py",
+     "skills/clawbio/claw-ancestry-pca/tests/__init__.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4572,
+    [
+     "skills/kdense/scientific-slides/SKILL.md",
+     "skills/openclaw/tooluniverse-precision-medicine-stratification/SKILL.md",
+     "skills/openclaw/tooluniverse-network-pharmacology/SKILL.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    35,
+    [
+     "skills/bioskills/categorical-tests/examples/categorical_test_results.csv",
+     "skills/clawbio/rnaseq-de/examples/demo_metadata.csv",
+     "skills/clawbio/diff-visualizer/examples/demo_bulk_metadata.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    100,
+    [
+     "skills/openclaw/biomaster-workflows/repo/source/Biomaster.svg",
+     "skills/openclaw/STAgent/repo/src/tmp/plots/plot_20250524_231021_978237.png",
+     "skills/openclaw/spatial-transcriptomics-agent/repo/src/tmp/plots/plot_20250524_231021_978237.png"
+    ]
+   ]
+  }
+ }
+]

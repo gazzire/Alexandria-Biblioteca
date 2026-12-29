@@ -1,0 +1,221 @@
+[
+ {
+  "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/web/src/app/blog/posts/garak-llm-vulnerability-scanner-guide-2026.ts",
+    59,
+    "python -m pip install -U git+https://github.com/NVIDIA/garak.git@main"
+   ],
+   [
+    "Envio de dado para fora",
+    "packages/web/src/app/blog/posts/webhook-testing-complete-guide-2026.ts",
+    35,
+    "- **Tunnels:** ngrok or cloudflared expose localhost to the provider. Fast, but every developer gets a different URL and secrets pass through a third party."
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "seed-skills/gauge-testing/SKILL.md",
+    541,
+    "curl -SsL https://downloads.gauge.org/stable | sh"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "seed-skills/negative-test-generator/SKILL.md",
+    545,
+    "{ value: '/etc/shadow', category: 'Path traversal' },"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "seed-skills/gauge-testing/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/web/src/app/blog/posts/webhook-testing-complete-guide-2026.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "seed-skills/negative-test-generator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/web/src/app/blog/posts/garak-llm-vulnerability-scanner-guide-2026.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "seed-skills/negative-test-generator/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/web/src/app/blog/posts/domain-specific-ai-red-team-playbook-guide.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/web/src/app/blog/posts/bruno-api-testing-complete-guide.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/commands/add.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/e2e/e2e.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/web/src/app/blog/posts/playwright-mcp-cursor-mcp-json-troubleshooting-2026.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/web/src/app/blog/posts/gauge-testing-complete-guide.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/web/src/app/blog/posts/mcp-tool-poisoning-testing-guide-2026.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/web/src/app/blog/posts/jazzer-java-fuzzing-guide.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/publish-seo-batch/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: frase de proibição ou bloqueio)",
+    "packages/web/src/app/blog/posts/pytest-monkeypatch-environment-variable-restoration.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/web/src/app/blog/posts/playwright-client-certificate-authentication-testing.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/lib/api-client.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/web/src/app/blog/posts/github-copilot-qa-engineers-deep-guide.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "packages/web/src/app/blog/posts/pactflow-contract-testing-broker-guide.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/e2e/e2e.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/web/src/app/blog/posts/domain-specific-ai-red-team-playbook-guide.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/web/src/app/blog/posts/junit4-to-junit5-migration-guide.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/web/src/app/blog/posts/mcp-tool-poisoning-testing-guide-2026.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/web/src/app/blog/posts/mcp-tool-poisoning-testing-guide-2026.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/web/src/app/blog/posts/testing-guardrail-false-negative-jailbreaks.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/web/src/app/blog/posts/function-calling-regression-suite-guide.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/web/src/app/blog/posts/detox-react-native-e2e-testing-guide-2026.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packs/qa-essentials/skills/pytest-patterns/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   1507,
+   2639
+  ],
+  "fora": {
+   "testes": [
+    30,
+    [
+     "packages/web/src/app/robots.test.ts",
+     "packages/web/src/db/seed-playwright-cli.test.ts",
+     "packages/web/src/lib/fallback-skills.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1024,
+    [
+     "packages/web/src/app/blog/posts/golden-dataset-llm-evaluation-guide.ts",
+     "packages/web/src/app/blog/posts/playwright-ai-agents-vs-ai-native-platforms-2026.ts",
+     "packages/web/src/app/blog/posts/playwright-1-58-speedboard-timeline-report-guide.ts"
+    ]
+   ],
+   "documentação": [
+    33,
+    [
+     "docs/audit/broken-skills.txt",
+     "docs/product/REGRESSION-GAPS-2026-07.md",
+     "docs/seo/article-factory-2026-07-18/discovery.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    44,
+    [
+     "packages/web/public/logo.svg",
+     "packages/web/src/app/icon.svg",
+     "packages/web/public/blog/pillars/mcp-testing.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

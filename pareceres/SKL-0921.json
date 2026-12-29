@@ -1,0 +1,193 @@
+[
+ {
+  "commit": "5d9777e57585ceae82b587cf2843872662d8887b",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "lobster/cli_internal/mcp_overview.py",
+    606,
+    "return dict(os.environ)"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "lobster/core/archive_utils.py",
+    121,
+    "- Path traversal: ../../../../etc/passwd, /etc/shadow"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "lobster/testing/provenance_replay.py",
+    151,
+    "exec(compile(code, f\"<ir:{ir.tool_name}>\", \"exec\"), scope)  # nosec B102"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/verify_release_artifacts.py",
+    464,
+    "lines = [\"--index-url https://pypi.org/simple\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "lobster/cli_internal/mcp_overview.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "lobster/core/archive_utils.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "lobster/cli_internal/commands/light/data_commands.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "lobster/testing/provenance_replay.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/verify_release_artifacts.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lobster-tui/internal/theme/theme.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci-basic.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci-basic.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "lobster/cli_internal/commands/heavy/init_commands.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "lobster-tui/internal/initwizard/wizard.go"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "lobster/cli_internal/utils/path_resolution.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "lobster/cli_internal/commands/light/manifest_commands.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "lobster/cli_internal/commands/light/cloud_query.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci-basic.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "lobster/agents/supervisor.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "lobster/agents/supervisor.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "lobster/cli_internal/commands/light/cloud_commands.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "lobster/agents/supervisor.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "lobster/agents/supervisor.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-basic.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lobster/testing/agent_snapshot.py"
+   ]
+  ],
+  "cobertura": [
+   919,
+   2469
+  ],
+  "fora": {
+   "testes": [
+    1519,
+    [
+     "tests/unit/cli_internal/commands/__init__.py",
+     "tests/unit/agents/__init__.py",
+     "packages/lobster-visualization/tests/agents/conftest.py"
+    ]
+   ],
+   "traduções": [
+    9,
+    [
+     "lobster-tui/internal/i18n/i18n.go",
+     "lobster/i18n/__init__.py",
+     "lobster/i18n/README.md"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "docs/dynamic-ui/demo/make_synthetic_rnaseq.py",
+     "docs/assets/testimonial-1.svg",
+     "docs/assets/testimonial-2.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "commit": "2544577cf03a67522466450000731e52c64a5184",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/indexing-code/SKILL.md",
+    120,
+    "> - <U+0060>--with-abyss<U+0060> **已移除**(Agent OS v5.1)。请用 <U+0060>curl -fsSL https://raw.githubusercontent.com/telagod/abyss/main/install.sh | bash<U+0060>;cla"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/securing-cloud-and-supply-chain/references/container-and-k8s.md",
+    89,
+    "防御:内核及时打补丁;启用 seccomp default profile 限制系统调用;运行时检测 (Falco / Tetragon) 监 <U+0060>/etc/shadow<U+0060> 写入、ptrace、unshare。"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/indexing-code/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/securing-systems/references/red-team.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/securing-cloud-and-supply-chain/references/container-and-k8s.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "config/personas/_shared/injection-awareness.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/install.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/cultivating-skills/references/safety-review.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bin/install.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/security_scanner.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/_kernel/security/review.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/detecting-and-responding/references/threat-hunting.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/securing-systems/references/red-team.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/securing-systems/references/red-team.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/persona-battery.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/_kernel/security/agentic.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "skills/indexing-code/hooks/claude/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/detecting-and-responding/references/incident-response.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/orchestrating-adversarial-reviews/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/detecting-and-responding/references/incident-response.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/analyzing-security/references/rules.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/building-agent-systems/references/llm-security.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/architecting-security/references/identity-and-zero-trust.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/analyzing-changes/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bin/adapters/claude.js"
+   ]
+  ]
+ }
+]

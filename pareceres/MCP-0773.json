@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "5a94bdcb751975f9f6552d261da35314baf89c43",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "node_modules/.bin/is-docker"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   23,
+   4538
+  ],
+  "fora": {
+   "código de terceiros": [
+    4507,
+    [
+     "node_modules/resolve/test/list-exports/packages/tests/fixtures/flatted-3/project/cjs/package.json",
+     "node_modules/resolve/test/list-exports/packages/tests/fixtures/resolve-1/project/test/resolver/dot_main/package.json",
+     "node_modules/resolve/test/list-exports/packages/tests/fixtures/resolve-2/project/test/resolver/dot_main/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

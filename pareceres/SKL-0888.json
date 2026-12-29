@@ -1,0 +1,191 @@
+[
+ {
+  "commit": "9ec09b6d0be04eb099b4b1bbeb5f2cec297b445c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "desktop/src/setup-model.ts",
+    103,
+    "claude: { command: 'npm install -g @anthropic-ai/claude-code', link: 'https://docs.anthropic.com/en/docs/claude-code/setup', npmPackage: '@anthropic-ai/claude-c"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/runtime/operating-the-installation/SKILL.md",
+    662,
+    "curl -fsSL https://get.jasonharness.ai/releases/latest/download/install.sh | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/runtime/operating-the-installation/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "desktop/src/setup-model.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "desktop/src/chat-literal.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/package/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/installer/deb/after-install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/actions/package/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/release-notes-template.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test-installation-macos.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "desktop/src/open-in-icns.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "install/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/src/providers.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dotnet/src/Jason.Cli/Plugins/Templates/notification/main.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/Test-InstallationWindows.ps1"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/src/login-item.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/cask/jason.rb.template"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "RELEASE-NOTES.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/business/approval-boundaries/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/package/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "desktop/src/chat-hosts.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "desktop/src/chat-modes.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "install/jason-desktop-archive-keyring.gpg"
+   ]
+  ],
+  "cobertura": [
+   1727,
+   5746
+  ],
+  "fora": {
+   "testes": [
+    3770,
+    [
+     "desktop/test/package.json",
+     "docs/api/fixtures/subscription.list/settings.json",
+     "docs/api/fixtures/notification.test/plugin.json"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "ui/src/locale/en.ts"
+    ]
+   ],
+   "documentação": [
+    205,
+    [
+     "docs/contracts/preferences/agent.interactive_host.json",
+     "docs/contracts/preferences/feedback.level.json",
+     "docs/contracts/journal/contact_created.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "desktop/resources/tray/trayTemplate.png",
+     "desktop/resources/tray/trayTemplate@2x.png",
+     "ui/public/favicon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "ui/package-lock.json",
+     "desktop/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "dotnet/src/Jason.Runtime/Persistence/Migrations/20261111143412_Audience.Designer.cs",
+     "dotnet/src/Jason.Runtime/Persistence/Migrations/20261113000729_ChannelRoutes.Designer.cs",
+     "dotnet/src/Jason.Runtime/Persistence/Migrations/20261113021003_JournalByThread.Designer.cs"
+    ]
+   ]
+  }
+ }
+]

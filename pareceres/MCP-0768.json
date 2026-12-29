@@ -1,0 +1,39 @@
+[
+ {
+  "commit": "77d8b7aa21c96b705a4e7860fc239388e83aee32",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "iida_core/tools.py",
+    1262,
+    "return int(eval(compile(expr, '<enum>', 'eval'), {\"__builtins__\": {}}, {}))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "iida_core/tools.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "iida_core/protocol.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "iida_core/kdriver.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "driver/iida-mcp-ioctl.sys"
+   ]
+  ]
+ }
+]

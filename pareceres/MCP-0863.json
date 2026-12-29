@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "e8003cb922dccdc81b0aa6c1ad2fec10aa05215f",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "cmd/mcp-victoriametrics/resources/vm/content/victoriametrics/vmalert.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/update-blog.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "cmd/mcp-victoriametrics/resources/vm/content/victorialogs/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/lint-all.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "cmd/mcp-victoriametrics/resources/vm/content/victoriametrics/integrations/zabbixconnector.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "cmd/mcp-victoriametrics/resources/vm/content/victoriametrics/integrations/zabbixconnector.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "cmd/mcp-victoriametrics/resources/vm/content/operator/resources/vmcluster.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "cmd/mcp-victoriametrics/resources/vm/content/guides/connecting-vm-components-to-cloud-storage/README.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "cmd/mcp-victoriametrics/resources/vm/content/victoriametrics/victoria_metrics_common_flags.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "cmd/mcp-victoriametrics/resources/vm/content/victoriametrics/changelog/CHANGELOG_2022.md"
+   ]
+  ],
+  "cobertura": [
+   756,
+   3751
+  ],
+  "fora": {
+   "código de terceiros": [
+    2979,
+    [
+     "vendor/github.com/klauspost/compress/gen.sh",
+     "vendor/github.com/blevesearch/bleve/v2/index/upsidedown/benchmark_all.sh",
+     "vendor/github.com/RoaringBitmap/roaring/v2/Makefile"
+    ]
+   ],
+   "testes": [
+    13,
+    [
+     "cmd/mcp-victoriametrics/prompts/utils_test.go",
+     "cmd/mcp-victoriametrics/tools/test_rules_test.go",
+     "cmd/mcp-victoriametrics/prompts/documentation_test.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "web/public/logo.png",
+     "ui.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "web/package-lock.json"
+    ]
+   ]
+  }
+ }
+]

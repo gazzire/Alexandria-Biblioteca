@@ -76,5 +76,83 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "9d4af46580c0574ff04e5062e514dd971b17f202",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Ghidra/Features/BSim/support/make-postgres.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Ghidra/Features/Decompiler/src/decompile/cpp/Makefile"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Ghidra/Debug/Debugger-rmi-trace/src/main/py/src/ghidratrace/util.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Ghidra/Debug/Debugger-rmi-trace/src/main/py/src/ghidratrace/merge_xml.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Ghidra/Debug/Debugger-agent-drgn/data/debugger-launchers/kernel-drgn.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "Ghidra/Features/PyGhidra/src/main/py/setup.py"
+   ]
+  ],
+  "cobertura": [
+   9579,
+   20724
+  ],
+  "fora": {
+   "testes": [
+    1566,
+    [
+     "Ghidra/Features/PyGhidra/src/main/py/tests/data/import_test_script.py",
+     "Ghidra/Features/PyGhidra/src/main/py/tests/data/projectless_script.py",
+     "Ghidra/Features/PyGhidra/src/main/py/tests/data/programless_script.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8177,
+    [
+     "Ghidra/Features/Base/src/main/java/ghidra/app/plugin/core/disassembler/ProcessorStateDialog.java",
+     "Ghidra/Features/FileFormats/src/main/java/ghidra/file/formats/zstd/ZstdFileSystemFactory.java",
+     "Ghidra/Features/PDB/src/main/java/ghidra/app/util/bin/format/pdb2/pdbreader/type/Interface19MsType.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1378,
+    [
+     "Ghidra/Framework/Gui/src/main/resources/images/EmptyIcon.gif",
+     "Ghidra/Framework/Gui/src/main/resources/images/EmptyIcon16.gif",
+     "Ghidra/Framework/Docking/src/main/resources/images/menu16.gif"
+    ]
+   ],
+   "documentação": [
+    24,
+    [
+     "Ghidra/Framework/Graph/src/main/docs/README.txt",
+     "Ghidra/Features/Decompiler/src/main/doc/commonprofile.xsl",
+     "Ghidra/Features/FunctionID/src/main/doc/commonprofile.xsl"
+    ]
+   ]
+  }
  }
 ]

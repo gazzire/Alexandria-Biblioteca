@@ -1,0 +1,102 @@
+[
+ {
+  "commit": "4765df0e64ee2b95a2a4b245da704e51d4a2569a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/tools/count_rows.go"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "examples/claude-try-it/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".claude/testing-expert/writing-tests.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/claude-try-it/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "examples/claude-try-it/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pkg/scripts/common-functions.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/claude-try-it/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/mcp/origin_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci-docker.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/oauth/persist_sqlite.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/dev/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "pkg/deb/debian/rules"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/oauth/login.html"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "examples/pgedge-postgres-mcp-custom.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/dev/devcontainer.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".devcontainer/dev/devcontainer.json"
+   ]
+  ]
+ }
+]

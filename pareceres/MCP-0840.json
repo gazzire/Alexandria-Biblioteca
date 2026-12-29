@@ -1,0 +1,82 @@
+[
+ {
+  "commit": "6e0d379b18b8b519c913622c4d22ed8f05f5566e",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-helper.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "extension/background.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "test/stable-browser-epoch.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/file-path-policy.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "extension/background.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "extension/background.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/unreleased-age.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "safari.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "test/file-path-policy.test.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/contract-clipboard-restore.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "safari.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/file-path-policy.test.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "safari-helper"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
+ }
+]

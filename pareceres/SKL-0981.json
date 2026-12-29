@@ -1,0 +1,160 @@
+[
+ {
+  "commit": "1f16badc834abbd829d3cb7e9f8fcb5b2d57f443",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "backend/leagent/cli/env_cmd.py",
+    127,
+    "all_vars = dict(os.environ)"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "backend/leagent/code/runner.py",
+    376,
+    "exec(compile(source, \"<sandbox>\", \"exec\"), globals_env)  # noqa: S102"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "backend/leagent/cli/env_cmd.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/leagent/cli/env_cmd.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "backend/leagent/code/runner.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "backend/leagent/agent/subagent.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/leagent/api/v1/chat/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/leagent/api/v1/files.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/scripts/build-win.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/leagent/project/binaries.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docs.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/tests/test_canvas_html_paths.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontend/src/modals/ApiModal/index.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/leagent/project/runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/leagent/agent/deps.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/leagent/channels/weixin/client.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "frontend/public/pet-presets/rabbit-motion.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/leagent/cli/cron_cmd.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/leagent/tools/auto_review.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_path_sandbox.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/leagent/tools/integration/configure_settings.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/leagent/api/v1/pet_space.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "backend/leagent/utils/validators.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_utils.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/leagent/cli/env_cmd.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/tests/fixtures/_cache/excel_sample.xlsx"
+   ]
+  ]
+ }
+]

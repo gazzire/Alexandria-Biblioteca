@@ -1,0 +1,127 @@
+[
+ {
+  "commit": "44ccefbbe7132ffbb3b45c6f6778be0804929243",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/zabbix_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/zabbix_mcp/admin/views/settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/install-user.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/installer/Dockerfile.zabbix80-coexist"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_wizard_server_key.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/zabbix_mcp/admin/static/grapes.min.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_data_dir_1461.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_audit_evidence_1461.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/zabbix_mcp/reporting/engine.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_install_health_host.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_graph_render_image_content.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/zabbix_mcp/reporting/delivery.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_secret_masking.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit_api_frontend.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "deploy/install-user.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/installer/Dockerfile.zabbix80-coexist"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/zabbix_mcp/admin/templates/audit.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_secret_masking.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_restore_trigger_macros.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "config.example.toml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_oauth_e2e.py"
+   ]
+  ]
+ }
+]

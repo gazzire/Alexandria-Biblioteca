@@ -1,0 +1,49 @@
+[
+ {
+  "commit": "30f80b5034656eb90c5b4d649282780439317862",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc-github",
+    2,
+    "@kiliczsh:registry=https://npm.pkg.github.com"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc-github"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/pagination.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/connections.e2e.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-github-packages.yml"
+   ]
+  ]
+ }
+]

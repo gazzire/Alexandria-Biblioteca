@@ -1,0 +1,143 @@
+[
+ {
+  "commit": "6787257a75085cc715564393332e1a0e6e36cdaa",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/scan-skill-safety.py",
+    139,
+    "\"reverse-shell\": (\"/dev/tcp/\", \"/dev/udp/\", (\"nc\", \"-e\")),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crew/adapters/codex/install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/pages.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CURATION.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "tools/build_safety_report.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/check-repo.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "crew/scripts/crew.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "assets/poster/build_poster.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/scan-skill-safety.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/scan-skill-safety.py"
+   ]
+  ],
+  "cobertura": [
+   1381,
+   1562
+  ],
+  "fora": {
+   "documentação": [
+    47,
+    [
+     "docs/launch/video/package.json",
+     "docs/launch/report/stats.py",
+     "docs/launch/report/.gitignore"
+    ]
+   ],
+   "testes": [
+    19,
+    [
+     "tests/__init__.py",
+     "tests/test_codex_adapter.py",
+     "tests/test_check_frontmatter.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    63,
+    [
+     "gallery/ss-card-proximity/replication-history.jsonl",
+     "gallery/ss-ca-fastfood-wage/replication-history.jsonl",
+     "gallery/ss-ca-fastfood-wage/runs/describe/table.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    51,
+    [
+     "site/favicon.svg",
+     "assets/brand/copaper-qrcode.png",
+     "gallery/cs-calibration/paper/figures/fig_intervals.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "catalog/skills.json"
+    ]
+   ]
+  }
+ }
+]

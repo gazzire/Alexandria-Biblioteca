@@ -1,0 +1,79 @@
+[
+ {
+  "commit": "7fa7e7571a22de10dc2af5d63d8874d7d682c2fa",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "signatures/deterministic/file-path-validator.js",
+    20,
+    "'/etc/shadow',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "signatures/deterministic/file-path-validator.js"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "signatures/deterministic/file-path-validator.js"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "signatures/deterministic/PROTOCOL.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "signatures/deterministic/file-path-validator.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/services/settings/service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/defender/transports/http-sse-transport.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "forge.config.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/utils/security-alert-handler.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "signatures/deterministic/file-path-validator.js"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/assets/1024x1024_logo.icns"
+   ]
+  ]
+ }
+]

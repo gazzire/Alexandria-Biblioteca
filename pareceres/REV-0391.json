@@ -1,0 +1,32 @@
+[
+ {
+  "commit": "04029aa91b8a57ee8e18cfc60a82f21233977a44",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/tests/test_release_git.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/tests/test_release.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/release.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/tests/test_release.py"
+   ]
+  ]
+ }
+]

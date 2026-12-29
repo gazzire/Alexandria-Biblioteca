@@ -1,0 +1,141 @@
+[
+ {
+  "commit": "38d8609862124f134171108e6ab719acb3515356",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/research-starter-paper/resources/research-engine/academic-paper-reviewer/agents/devils_advocate_reviewer_agent.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/install_skills.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/research-engine-runtime.patch"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/research-starter-paper/resources/research-engine/scripts/check_tools_allowlist.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/research-starter-paper/resources/research-engine/shared/contracts/audit/cross_document_source_manifest.schema.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/research-starter-paper/resources/research-engine/scripts/cross_model_codex_transport.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "evals/integration-v2/sources.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "evals/integration-v21/sources.json"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "skills/research-starter-paper/resources/research-engine/source-manifest.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/integration-v2/sources.json"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-analysis.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/research-starter-paper/resources/research-engine/academic-paper-reviewer/agents/devils_advocate_reviewer_agent.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "skills/research-starter-paper/resources/research-engine/scripts/ars_update_check.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/research-starter-paper/resources/research-engine/scripts/check_data_flows.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/research-starter-paper/resources/research-engine/scripts/dispatch_panel_claim_audit.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/rsk-research-workflow/references/claude-snapshot.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "evals/guided/expressions-sources.json"
+   ]
+  ],
+  "cobertura": [
+   1162,
+   1490
+  ],
+  "fora": {
+   "testes": [
+    218,
+    [
+     "skills/research-starter-paper/resources/research-engine/scripts/cross_model_smoke_test.sh",
+     "tests/test_prose_capabilities.py",
+     "tests/test_research_screening_returns.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "skills/research-starter-paper/resources/research-engine/scripts/adapters/examples/folder_scan/input_fixture/Chen2024_AIAssessment.pdf",
+     "skills/research-starter-paper/resources/research-engine/scripts/adapters/examples/folder_scan/input_fixture/Wang_2023_formative_feedback.pdf",
+     "skills/research-starter-paper/resources/research-engine/scripts/adapters/examples/folder_scan/input_fixture/paper1.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "examples/worked/thermal.csv",
+     "examples/worked/allocation.csv",
+     "examples/research-presentation/results.csv"
+    ]
+   ],
+   "documentação": [
+    93,
+    [
+     "docs/images/presentation-native.source.md",
+     "docs/README.md",
+     "docs/atlas/zh.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "skills/rsk-research-workflow/resources/presentation-engine/resources.json"
+    ]
+   ]
+  }
+ }
+]

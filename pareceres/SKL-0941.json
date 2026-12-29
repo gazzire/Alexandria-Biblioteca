@@ -1,0 +1,139 @@
+[
+ {
+  "commit": "86bf279ad90c180f0ba696755620dd7d6661465e",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "poirot/backend/agents/skill/builtin_skills/research/blogwatcher/SKILL.md",
+    109,
+    "echo \"0 8 * * * blogwatcher-cli scan\" | crontab -"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "poirot/backend/agents/skill/builtin_skills/software-development/github-auth/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "poirot/backend/agents/skill/builtin_skills/research/blogwatcher/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "poirot/backend/agents/mcp/guards/description_scanner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "poirot/backend/agents/multiagent/credentials/claude_credential.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "poirot/backend/agents/sandbox/guards/audit_guard.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "poirot/backend/agents/skill/hub/hub_store.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "poirot/backend/agents/sandbox/guards/audit_guard.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "poirot/backend/tests/v1/unit/multiagent/test_result_summarizers.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "poirot/backend/tests/v1/unit/sandbox/test_audit_guard.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "poirot/backend/tests/v1/unit/mcp/test_audit_selfcheck.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "poirot/backend/agents/multiagent/summarizers/result/base.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "poirot/backend/agents/skill/builtin_skills/core/github-code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "poirot/backend/agents/skill/builtin_skills/research/github-deep-research/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "poirot/backend/agents/multiagent/eval/adapters/programmatic.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "poirot/backend/agents/skill/builtin_skills/core/requesting-code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "poirot/backend/agents/middlewares/tagged_context_middleware.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "poirot/backend/agents/skill/builtin_skills/software-development/github-auth/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "poirot/backend/agents/multiagent/metrics.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "poirot/backend/tests/v1/unit/mcp/test_guards_selfcheck.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "poirot/backend/tests/v1/unit/sandbox/test_audit_guard.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "poirot/backend/agents/mcp/guards/env_filter.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "poirot/backend/agents/sandbox/guards/audit_guard.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "poirot/backend/tests/v1/unit/sandbox/test_audit_guard.py"
+   ]
+  ]
+ }
+]

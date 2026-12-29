@@ -1,0 +1,125 @@
+[
+ {
+  "commit": "3bd80d2dc3cf0ca6c5c74a6286a52082a4448dc6",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "governance/cases/recognition.json",
+    219,
+    "{\"id\": \"secret-slack-webhook-url\", \"text\": \"Post to https://hooks.slack.com/services/{{key:generic}} on deploy.\", \"mode\": \"content\", \"talk\": false, \"expect\": {\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugins/kite/hooks/handoff.test.tsx",
+    742,
+    "['key location', 'Bash', { command: 'cat ~/.aws/credentials' }, 'file', 'Name only'],"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Chave ou senha escrita dentro do arquivo",
+    "plugins/kite/hooks/fixtures/mask-cases.ts"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "governance/cases/recognition.json"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "governance/cases/recognition.json"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugins/kite/hooks/handoff.test.tsx"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/memoket_kite/agent/hosts/agents.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/ci/wheel-smoke.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/agent/test_secret_offers.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/kite/hooks/handoff-check.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "governance/cases/decisions.json"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/governance/test_secret_detection.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/kite-codex/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "governance/cases/decisions.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/agent/test_shared_memory.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/memoket_kite/agent/storage/accounts/index.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/agent/test_guide.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/common/manifest.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/memoket_kite/agent/hosts/setup.py"
+   ]
+  ]
+ }
+]

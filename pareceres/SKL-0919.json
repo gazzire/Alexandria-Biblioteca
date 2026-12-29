@@ -1,0 +1,85 @@
+[
+ {
+  "commit": "471e833f4d507caf62f3ae00ac88ce335057bd49",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skilllens/benchmarks/spreadsheetbench/code_exec_docker/Dockerfile.executor",
+    10,
+    "RUN pip install torch --index-url https://download.pytorch.org/whl/cpu"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skilllens/benchmarks/spreadsheetbench/code_exec_docker/Dockerfile.executor",
+    10,
+    "RUN pip install torch --index-url https://download.pytorch.org/whl/cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skilllens/benchmarks/spreadsheetbench/code_exec_docker/Dockerfile.executor"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skilllens/benchmarks/swebench/minisweagent/config/benchmarks/swebench.yaml"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skilllens/benchmarks/spreadsheetbench/code_exec_docker/Dockerfile.executor"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skilllens/benchmarks/bfcl/bfcl_eval/_llm_response_generation.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skilllens/benchmarks/bfcl/bfcl_eval/eval_checker/multi_turn_eval/func_source_code/web_search.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "skilllens/benchmarks/bfcl/bfcl_eval/data/BFCL_v4_multi_turn_base.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skilllens/benchmarks/bfcl/bfcl_eval/data/BFCL_v4_live_parallel.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "skilllens/benchmarks/bfcl/bfcl_eval/model_handler/local_inference/bitagent.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skilllens/benchmarks/spreadsheetbench/evaluation/open_spreadsheet.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skilllens/inference/bfcl/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skilllens/inference/spreadsheetbench/run.py"
+   ]
+  ]
+ }
+]

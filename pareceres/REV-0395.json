@@ -1,0 +1,56 @@
+[
+ {
+  "commit": "5216ab1d4da5d3842ddf2b8567fdb74f06f4678b",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/src/main/java/jmp0/util/CommandUtils.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "patch-jvm/src/main/java/jmp0/patchjvm/patch/impl/osx/OSXPatch.kt"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/agent/apdbg-agent.jar"
+   ]
+  ],
+  "cobertura": [
+   583,
+   642
+  ],
+  "fora": {
+   "testes": [
+    31,
+    [
+     "patch-jvm/src/test/java/TestClassLoader.kt",
+     "test-app/src/main/java/jmp0/test/testapp/FileTest.kt",
+     "core/src/test/java/TestBase.kt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "test-app/src/main/res/mipmap-mdpi/ic_launcher.png",
+     "test-app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+     "test-app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "core/src/main/resources/mtools/apktool_2.6.1",
+     "libs/android-all-6.0.0_r1-robolectric-0.jar"
+    ]
+   ]
+  }
+ }
+]

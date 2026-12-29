@@ -1,0 +1,118 @@
+[
+ {
+  "commit": "5c98d08bb52095dca3b9eb9503f2918a162de20d",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/mcpp-usage/SKILL.md",
+    19,
+    "<U+0060>curl -fsSL https://github.com/mcpp-community/mcpp/releases/latest/download/install.sh | bash<U+0060>."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/mcpp-usage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/pypi/build_wheels.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/e2e-cases/action.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "modules/upgrade/src/upgrade.cppm"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci-aarch64-fresh-install.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/tools/check_aarch64_llvm_payload.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/actions/repo-mirror/repo_mirror.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/bug.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "modules/toolchain-model/src/target_rows.cppm"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/canaries.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/actions/repo-mirror/repo_mirror.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/tools/termux_fresh_install.sh"
+   ]
+  ],
+  "cobertura": [
+   768,
+   1876
+  ],
+  "fora": {
+   "testes": [
+    560,
+    [
+     "tests/e2e/_llvm_env.sh",
+     "tests/e2e/30_dev_binary_home.sh",
+     "tests/e2e/705_cxx_identity_across_pe_images.sh"
+    ]
+   ],
+   "documentação": [
+    546,
+    [
+     "docs/mcpp-skills/mcpp-version/SKILL.md",
+     "docs/mcpp-skills/mcpp-resolve/SKILL.md",
+     "docs/mcpp-skills/mcpp-remove/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "examples/14-cps/third_party/prefix/include/greeting/greeting.h",
+     "examples/14-cps/third_party/prefix/lib/cps/Greeting/Greeting.cps"
+    ]
+   ]
+  }
+ }
+]

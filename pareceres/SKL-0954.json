@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "4055d9c8a065b687c4b13b04f3094d6c14545db4",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/verify-and-repair-algebra/references/interface.md",
+    12,
+    "python -m pip install 'https://github.com/1105216375-alt/resimind/archive/refs/tags/v0.16.0.tar.gz'"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/verify-and-repair-algebra/references/interface.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/resimind/integrations/lean.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/resimind/domains/lifelong_math.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/run_lifelong_eval.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/external_benchmark_preflight.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/resimind/integrations/lean.py"
+   ]
+  ],
+  "cobertura": [
+   174,
+   502
+  ],
+  "fora": {
+   "testes": [
+    57,
+    [
+     "tests/test_general_architecture_example.py",
+     "tests/test_agent_demo.py",
+     "tests/test_mcp_bundle.py"
+    ]
+   ],
+   "documentação": [
+    270,
+    [
+     "docs/evidence/chinatravel-pilot-v1/manifest.sha256",
+     "docs/evidence/chinatravel-repair-v1/guarded-live-development/manifest.sha256",
+     "docs/evidence/chinatravel-repair-v1/guarded-replay/manifest.sha256"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "distribution/mcpb/uv.lock"
+    ]
+   ]
+  }
+ }
+]

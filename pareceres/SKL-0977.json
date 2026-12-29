@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "4dda25cd9457b44496a38d9b9b3c981751bd3366",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/claude-skill/SKILL.md",
+    22,
+    "- **Choose the least-permissive mode that still fits the task.** <U+0060>acceptEdits<U+0060> is the usual starting point for coding automation. For a truly unat"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/github-review-pr/references/review-criteria.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/claude-skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/gpt-image-skill/gpt_image.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "rules/default.rules"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/nanobanana-skill/tests/test_nanobanana.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/gpt-image-skill/gpt_image.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/brainstorming/scripts/server.cjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "rules/default.rules"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/claude-skill/references/examples.md"
+   ]
+  ]
+ }
+]

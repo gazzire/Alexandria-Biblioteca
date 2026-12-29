@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "8058cc6f137f8fc0633ae68af35409f7f22595de",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/kicad_mcp_server/tools/parts_registry.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/kicad_mcp_server/utils/kicad_cli.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/kicad_mcp_server/utils/kicad_cli.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_tools/locale_env.py"
+   ]
+  ]
+ }
+]

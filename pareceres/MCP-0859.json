@@ -1,0 +1,59 @@
+[
+ {
+  "commit": "c532f26f9d2fa2fc386ba0d746f73bfb5ab04c94",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "ida_mcp/api_python.py",
+    146,
+    "compile(exec_tree, \"<string>\", \"exec\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "ida_mcp/api_python.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "ida_mcp/api_modify.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "ida_mcp/api_modify.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "ida_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "test/fixtures/complex_baseline.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ida_mcp/api_python.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "ida_mcp/lifecycle.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "test/samples/complex.exe"
+   ]
+  ]
+ }
+]

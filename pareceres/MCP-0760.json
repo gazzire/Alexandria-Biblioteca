@@ -1,0 +1,72 @@
+[
+ {
+  "commit": "b334708959cbb7523f50ca2548e5a408140a9374",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/stata_mcp/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/mcp-smoke-test/scripts/cleanup.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/guard/test_validator.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.es.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/stata-toolbox/skills/stata-skill/references/installation.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.command"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/guard/test_validator_data_commands.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/rfc-impl-generator/references/rfc-example.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-binaries.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/stata-toolbox/agents/stata-code-generator.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/stata_mcp/stata/stata_do/do.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/stata_mcp/observability/setup.py"
+   ]
+  ]
+ }
+]

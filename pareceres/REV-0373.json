@@ -1,0 +1,71 @@
+[
+ {
+  "commit": "e867254261d19775710e3fec00ee20af5481adac",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "regression/docker.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ninjadroid/aapt/aapt.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "regression/docker.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "ninjadroid/aapt/aapt"
+   ]
+  ],
+  "cobertura": [
+   88,
+   119
+  ],
+  "fora": {
+   "testes": [
+    24,
+    [
+     "tests/__init__.py",
+     "tests/utils/__init__.py",
+     "tests/utils/popen.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Pipfile.lock"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/images/ninjadroid_extract.png",
+     "docs/images/ninjadroid_json.png",
+     "docs/images/ninjadroid_all.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "ninjadroid/apktool/apktool.jar"
+    ]
+   ]
+  }
+ }
+]

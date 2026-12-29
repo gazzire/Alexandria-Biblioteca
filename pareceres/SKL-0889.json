@@ -1,0 +1,120 @@
+[
+ {
+  "commit": "63c229f7c2179c0e0557e1557914c16e20c55b4c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugin/studio/approval_hook.py",
+    272,
+    "decision, reason = decide(event, dict(os.environ))"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugin/tools/unimate.py",
+    190,
+    "if not line or line.startswith(\"--extra-index-url\") or line.startswith(\"bpy\"):"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "plugin/studio/approval_hook.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "plugin/tools/unimate.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/publish.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/drive.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "plugin/studio/test_worker.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "plugin/studio/test_worker.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugin/studio/test_studio.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/drive.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugin/studio/test_worker.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugin/studio/server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugin/studio/static/app.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/drive.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "site/src/components/Header.astro"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugin/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/blender.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/run.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bench/fixtures/studio/iron-lantern/iron-lantern.blend"
+   ]
+  ]
+ }
+]

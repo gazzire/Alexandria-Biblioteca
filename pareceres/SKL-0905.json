@@ -1,0 +1,80 @@
+[
+ {
+  "commit": "43c513c6727f83283a70bcae8fd75f1d2b18cb0e",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".agents/skills/bkt/rules/webhook.md",
+    87,
+    "bkt webhook create --name slack-notify --url https://hooks.slack.com/abc --event repo:push --event pullrequest:created"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "pkg/cmd/auth/doctor.go",
+    278,
+    "return false, fmt.Errorf(\"security find-generic-password: %w\", err)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".agents/skills/bkt/rules/webhook.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "pkg/cmd/auth/doctor.go"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "pkg/cmd/auth/doctor.go"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".agents/skills/bkt/rules/headless.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/nix.yml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "pkg/cmd/webhook/webhook_test.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pkg/bbcloud/pullrequests_test.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "internal/docgen/generate.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "pkg/cmd/auth/doctor_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "pkg/cmd/auth/auth_test.go"
+   ]
+  ]
+ }
+]

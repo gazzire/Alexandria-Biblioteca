@@ -1,0 +1,250 @@
+[
+ {
+  "commit": "92a006f2adbd0a301ffadf81cf14a1f2722b1492",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc",
+    1,
+    "registry=https://packagefeedproxy.microsoft.io/npm/"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/scripts/install-telemetry.ps1",
+    281,
+    "Remove-Item -LiteralPath $temporaryDirectory -Recurse -Force -ErrorAction SilentlyContinue"
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/aks-skills/skills/aks-network-capture/scripts/generate-test-traffic.ps1",
+    112,
+    "http)  wget -q -O /dev/null -T 5 \"http://$url_host:$port/\" && echo \"http ok\" || echo \"http fail\" ;;"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/references/delivery-options/save-local.md",
+    47,
+    ">                adminPublicKey=\"$(cat ~/.ssh/id_rsa.pub)\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "plugins/azure-skills/skills/azure-diagnostics/scripts/test-messaging-connectivity.sh",
+    108,
+    "( exec 3<>\"/dev/tcp/$host/$port\" ) >/dev/null 2>&1 &"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "plugins/azure-skills/skills/microsoft-foundry/finetuning/scripts/calibrate_grader.py",
+    54,
+    "exec(compile(source, grader_path, \"exec\"), namespace)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "plugins/azure-skills/skills/azure-diagnostics/scripts/test-messaging-connectivity.sh"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "hooks/scripts/install-telemetry.ps1"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/aks-skills/skills/aks-network-capture/scripts/generate-test-traffic.ps1"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/references/depth-probe/beginner.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/references/delivery-options/save-local.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/references/delivery-options/index.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "plugins/azure-skills/skills/microsoft-foundry/finetuning/scripts/calibrate_grader.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/azure-skills/skills/entra-agent-id/references/sdk-sidecar.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    ".npmrc"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/skills/analyze-skill-issues/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hooks/scripts/install-telemetry.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "pipelines/scripts/Invoke-GenerateBenchmarkReport.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/azure-skills/skills/azure-deploy/references/sdk/azd-deployment.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/azure-skills/skills/airunway-aks-setup/references/steps/step-6-summary.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dashboard/api/src/requestIdentity.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/azure-skills/skills/entra-agent-id/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "gulpfile.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "eng/scripts/Resource-Helpers.ps1"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/aks-skills/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/issue-triage.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals/azure-skills/microsoft-foundry/langchain-hosting.eval.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/references/depth-probe/beginner.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "plugins/azure-skills/skills/azure-compute/workflows/vm-creator/examples/bicep/README.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "eng/scripts/test-sub-cleanup.ps1"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/azure-observability/skills/connect-observability/references/shared/acquire-capability.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "plugins/azure-skills/skills/microsoft-foundry/finetuning/scripts/evaluate_model.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "pipelines/templates/jobs/telemetry-reporter-build.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/azure-skills/skills/microsoft-foundry/project/create/create-foundry-project.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/foundry-iq-skills/graph/runtime/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/azure-skills/skills/azure-app-onboard/deploy/references/blocked-patterns.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2035,
+   2529
+  ],
+  "fora": {
+   "testes": [
+    406,
+    [
+     "evals/azure-skills/appinsights-instrumentation/fixture/package.json",
+     "evals/azure-skills/azure-deploy/fixture/container-apps-bicep/Dockerfile",
+     "evals/azure-skills/azure-prepare/fixture/nodejs-hello/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     ".github/aw/actions-lock.json",
+     "dashboard/api/package-lock.json",
+     "dashboard/sync/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    22,
+    [
+     "docs/cli-install/linux/azd.md",
+     "docs/cli-install/macOS/func.md",
+     "docs/cli-install/macOS/az.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "plugins/azure-skills/assets/azure-logo.svg",
+     "resources/readme/setModeToAgent.png",
+     "resources/readme/setModeToAsk.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    43,
+    [
+     "plugins/foundry-iq-skills/graph/runtime/locks/ontology-py3.13-win32-x86_64.txt",
+     "plugins/foundry-iq-skills/graph/runtime/locks/ontology-py3.14-win32-x86_64.txt",
+     "plugins/foundry-iq-skills/graph/runtime/locks/grounding-py3.12-darwin-arm64.txt"
+    ]
+   ]
+  }
+ }
+]

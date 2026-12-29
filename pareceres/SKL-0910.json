@@ -1,0 +1,56 @@
+[
+ {
+  "commit": "398597a3d45d603e3dca36b843d4e894790e19f5",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dev/pack-clawhub.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "md_exporter/assets/fonts/NotoSansCJK-Regular.ttc"
+   ]
+  ],
+  "cobertura": [
+   128,
+   194
+  ],
+  "fora": {
+   "testes": [
+    44,
+    [
+     "test/cli/test_cli_md_to_md.sh",
+     "test/cli/test_cli_md_to_jira.sh",
+     "test/cli/test_cli_md_to_pdf.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    20,
+    [
+     "_assets/icon.png",
+     "_assets/screenshots/md_to_csv_1.png",
+     "_assets/screenshots/md_to_svg_1.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "md_exporter/assets/fonts/NotoSansCJK-Bold.ttc"
+    ]
+   ]
+  }
+ }
+]

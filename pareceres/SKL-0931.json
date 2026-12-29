@@ -1,0 +1,69 @@
+[
+ {
+  "commit": "5fda5740853969c3dcb690b5b386dd1acc4c5f02",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "skills/web-design-director/references/interaction-design.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/install_skill.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install_skill.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check_skill_suite.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experimental/whitebox-previs-executor/scripts/render_previs.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/repository_safety.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "experimental/whitebox-previs-executor/scripts/run_blender_previs.py"
+   ]
+  ],
+  "cobertura": [
+   254,
+   623
+  ],
+  "fora": {
+   "testes": [
+    22,
+    [
+     "tests/__init__.py",
+     "tests/test_render_assets.py",
+     "tests/test_frontmatter.py"
+    ]
+   ],
+   "documentação": [
+    347,
+    [
+     "docs/.nojekyll",
+     "docs/research/skill-overhaul/frozen-packages/方案A_无Jev.zip.sha256",
+     "docs/research/skill-overhaul/frozen-packages/方案B_Jev辅助复核.zip.sha256"
+    ]
+   ]
+  }
+ }
+]

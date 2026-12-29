@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "b3ac9e724e785a4b6a7442e74ce643cb27f09f07",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/factpack/deliver.py",
+    78,
+    "base = f\"https://api.telegram.org/bot{target['token']}\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/factpack/reader/__init__.py",
+    366,
+    "s.connect((\"192.0.2.1\", 9))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/factpack/reader/__init__.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/factpack/deliver.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "deploy/macos/install_launchd.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/daily-brief.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_safety.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/factpack/text.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".gitleaks.toml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_archive.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_safety.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deploy/macos/install_launchd.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/factpack/deliver.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_safety.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/macos/install_launchd.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/macos/install_launchd.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/factpack/process.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/factpack/ops.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/factpack/SKILL.md"
+   ]
+  ]
+ }
+]

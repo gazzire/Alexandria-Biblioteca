@@ -1,0 +1,115 @@
+[
+ {
+  "commit": "c1aabaded143fc0eb7c739d53b9b1f4cab0fa56d",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/mcp-core/src/mcp_core/runtime_cli.py",
+    199,
+    "merged = dict(os.environ if env is None else env)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/mcp-core/src/mcp_core/runtime_cli.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "work/v2-research/security.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".dockerignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/ozon-connector/src/ozon_connector/server.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/mcp-core/src/mcp_core/domtest.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_live_budget.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/mcp-core/src/mcp_core/transport/chrome_cdp.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cian-connector/src/cian_connector/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "scripts/test_build_mcpb.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/mcp-core/src/mcp_core/testing/capture_mutation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/mcp-core/src/mcp_core/process.py"
+   ]
+  ],
+  "cobertura": [
+   793,
+   1861
+  ],
+  "fora": {
+   "testes": [
+    998,
+    [
+     "packages/apteka-connector/tests/conftest.py",
+     "packages/eapteka-connector/tests/conftest.py",
+     "packages/kns-connector/tests/conftest.py"
+    ]
+   ],
+   "documentação": [
+    66,
+    [
+     "docs/releases/RELEASE_NOTES_v2.0.1.md",
+     "docs/releases/RELEASE_NOTES_v3.1.1.md",
+     "docs/releases/RELEASE_NOTES_v3.1.2.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     ".claude-plugin/icon.svg",
+     ".claude-plugin/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
+ }
+]

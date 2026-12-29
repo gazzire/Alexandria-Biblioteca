@@ -1,0 +1,215 @@
+[
+ {
+  "commit": "8f9a2ee1909a372b131ba1fcc73f24500f37978a",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    22,
+    "curl -fsSL https://raw.githubusercontent.com/agenticmail/agenticmail/main/install.sh | bash"
+   ],
+   [
+    "Envio de dado para fora",
+    "AGENTS.md",
+    297,
+    "The chat id is the operator's own Telegram numeric id — restricts who can DM the bot. Find it by DMing the new bot once then visiting <U+0060>https://api.telegr"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/core/src/phone/manager.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agenticmail/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agenticmail/scripts/ensure-pm2-startup.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agenticmail/scripts/uninstall.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "PRIVACY.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "agenticmail/scripts/uninstall.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/core/src/setup/installer.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "packages/api/src/__tests__/integration-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/outbound-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/api/src/__tests__/media-routes.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agenticmail/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/api/src/routes/inbound.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agenticmail/src/anthropic-token.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "agenticmail/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "agenticmail/src/shell.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/outbound-guard.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agenticmail/scripts/ensure-pm2-startup.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/api/src/routes/sms.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugin-codex/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agenticmail/scripts/ensure-pm2-startup.cjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/codex/src/codex-config-toml.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/api/public/index.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/mail/outbound-guard.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/core/src/media/manager.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/core/src/__tests__/media-manager.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "agenticmail/src/shell.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/core/src/gateway/relay.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "packages/claudecode/src/__tests__/dispatcher.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/skills/install/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agenticmail/telegram-bridge/lib/claude-runner.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/core/src/host-bridge.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "agenticmail/package.json"
+   ]
+  ]
+ }
+]

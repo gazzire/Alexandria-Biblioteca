@@ -1,0 +1,74 @@
+[
+ {
+  "commit": "2037f79a171524eafcf40a1d641b16da14667a64",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "installer/build_installer.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "port/tools/regress.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "installer/build_installer.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "port/fuzz/mods/seed-order"
+   ]
+  ],
+  "cobertura": [
+   1037,
+   1647
+  ],
+  "fora": {
+   "testes": [
+    442,
+    [
+     "port/tests/plugins/static_plugin.c",
+     "tools/hd/tests/cart_languages_test.py",
+     "studio/tests/test_strings.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    137,
+    [
+     "sdk/examples/CharacterForms/characters/twin/model/twin.png",
+     "sdk/examples/CharacterForms/characters/twin/model/twin_dual.png",
+     "sdk/examples/CustomCharacter/characters/block/model/block.png"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/examples/kh2-portraits.json",
+     "sdk/docs/README.md",
+     "docs/KH2_PORTRAITS.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "port/host/render/generated/raster3d_cs.h",
+     "port/host/render/generated/compose2d_cs.h"
+    ]
+   ]
+  }
+ }
+]

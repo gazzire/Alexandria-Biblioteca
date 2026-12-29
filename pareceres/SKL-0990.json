@@ -1,0 +1,77 @@
+[
+ {
+  "commit": "3dd8a77bcf2d6c415a30e8d2093d3b09823ea136",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "prototypes/crypto-onchain-trading-master/intake.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/cli_writer.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "prototypes/llm-agent-infra-master/output/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/update_skill.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "prototypes/crypto-onchain-trading-master/intake.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   1666,
+   1968
+  ],
+  "fora": {
+   "testes": [
+    3,
+    [
+     "tools/self_test.py",
+     "prototypes/_fixtures/blacklist-test.md",
+     "references/cli-spec.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "prototypes/study-camp-education-master/references/research/seeds/regulator.jsonl",
+     "prototypes/study-camp-education-master/references/research/seeds/associations.jsonl",
+     "prototypes/study-camp-education-master/references/research/seeds/jd.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    285,
+    [
+     "prototypes/scriptwriting-master/references/research/03-workflows.md",
+     "prototypes/web-novel-writing-master/references/research/03-workflows.md",
+     "prototypes/ad-agency-performance-master/references/research/01-figures.md"
+    ]
+   ]
+  }
+ }
+]

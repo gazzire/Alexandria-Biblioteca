@@ -1,0 +1,267 @@
+[
+ {
+  "commit": "30fc4b6157594ce6cf5fc933a573254eeab8048d",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/macos-acceptance/ui-setup.sh",
+    191,
+    "tmo 30 security find-generic-password -s conduit-mcp -a \"${SERVER_ID:-x}::MOCK_API_TOKEN\" >/dev/null 2>\"$EVIDENCE/logs/login-keychain-lookup-$LABEL.err\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "src-tauri/src/catalog.rs"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/macos-acceptance/ui-setup.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/check-locales.mjs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src-tauri/src/downstream.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/client-conformance-support.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-cache.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-cache.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src-tauri/src/teams.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/src/cli/manifest.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/src/catalog.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src-tauri/src/linux_native/tools.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/test-uninstall-hooks.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmark/bench-sweep.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src-tauri/src/pii.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src-tauri/src/integrity.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "src-tauri/examples/secret-redact-false-positives.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/ci-policy.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src-tauri/src/integrity.rs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/macos-acceptance/common.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/macos-acceptance/leftovers.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src-tauri/Entitlements.plist"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src-tauri/src/integrity.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/src/catalog.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src-tauri/src/clients.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src-tauri/src/clients/paths_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "src-tauri/src/downstream.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src-tauri/.cargo/audit.toml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src-tauri/src/oauth.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src-tauri/src/cli/project_secrets.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/lib/executionReview.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-cache.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmark/cold-start.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src-tauri/src/cli/project_secrets.rs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: padrão de busca)",
+    "src-tauri/src/client_process.rs"
+   ]
+  ],
+  "cobertura": [
+   533,
+   1092
+  ],
+  "fora": {
+   "traduções": [
+    54,
+    [
+     "src/locales/de.ts",
+     "src/locales/es.ts",
+     "src/locales/fr.ts"
+    ]
+   ],
+   "testes": [
+    210,
+    [
+     "src-tauri/tests/repro_npx_bat_launcher_base.rs",
+     "src/lib/serverOrder.test.ts",
+     "src-tauri/tests/rate_limits_double_count.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    228,
+    [
+     "src/assets/server-logos/vercel.svg",
+     "src/assets/server-logos/neon.svg",
+     "src/assets/client-logos/opencode.svg"
+    ]
+   ],
+   "documentação": [
+    49,
+    [
+     "docs/upgrading-to-2.md",
+     "docs/demo.srt",
+     "docs/screenshots/README.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    15,
+    [
+     "README.md",
+     "src-tauri/Cargo.toml",
+     "SECURITY.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src-tauri/Cargo.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,129 @@
+[
+ {
+  "commit": "f6d32c0df7473867e3cfe580f83e4322f4fa4d73",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "packages/pypi/anywhere_agents/composer/skills/prun/SKILL.md",
+    240,
+    "- <U+0060>--mode<U+0060> defaults to <U+0060>accept-edits<U+0060> with <U+0060>--dangerously-skip-permissions<U+0060>, the same unattended"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/pypi/anywhere_agents/composer/scripts/packs/auth.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/pypi/anywhere_agents/composer/skills/implement-review/references/codex-backend.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "packages/pypi/anywhere_agents/composer/skills/prun/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bootstrap/bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bootstrap/bootstrap.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bootstrap/bootstrap.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_bootstrap_preflight.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/pypi/anywhere_agents/composer/skills/readme-polish/references/patterns.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/pypi/anywhere_agents/composer/scripts/render_banner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/pypi/anywhere_agents/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_models.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/npm/bin/anywhere-agents.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "user/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/remote-smoke.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_packs_auth_methods.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/real-agent-smoke.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/pypi/anywhere_agents/composer/skills/implement-review/scripts/dispatch-gemini.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/pypi/anywhere_agents/composer/skills/implement-review/references/agy-backend.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_dispatch_claude.py"
+   ]
+  ]
+ }
+]

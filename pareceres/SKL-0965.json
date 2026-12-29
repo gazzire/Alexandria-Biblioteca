@@ -1,0 +1,55 @@
+[
+ {
+  "commit": "29902901468fe848719c85b04d60de8f21a59959",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código embaralhado",
+    "src/data-signing.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-data-compat.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "data/docs.db"
+   ]
+  ],
+  "cobertura": [
+   176,
+   696
+  ],
+  "fora": {
+   "testes": [
+    42,
+    [
+     "src/__tests__/football-data-columns.test.ts",
+     "src/__tests__/opta-sample-fields.test.ts",
+     "metrics/tests/test_reference.py"
+    ]
+   ],
+   "documentação": [
+    477,
+    [
+     "docs/sportmonks/overview.md",
+     "docs/floodlight/utils-types.md",
+     "docs/thesportsdb/data-provenance.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,97 @@
+[
+ {
+  "commit": "b35547e2f0954f20477bfbce1f76d0143393e800",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "powermcp/registry.py",
+    239,
+    "\"(pip install \\\"plexosdb-mcp @ git+https://github.com/NatLabRockies/plexosdb.git\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "powermcp/registry.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "ANDES/andes_mcp.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "PowerFactory/evidence/scripts/decode_round_rotor_capture.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "GenX/tool_logic/slurm.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "powermcp/solver_case.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "HOPE/src/hope_mcp_server/core.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "PSLF/psec-1.sav"
+   ]
+  ],
+  "cobertura": [
+   2898,
+   3037
+  ],
+  "fora": {
+   "testes": [
+    115,
+    [
+     "PowerFactory/tests/conftest.py",
+     "PLEXOSDB/tests/conftest.py",
+     "PSCAD/tests/test_concurrency.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "OpenDSS/13Bus/IEEE13Node_BusXY.csv",
+     "HOPE/uv.lock"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/WEIGHTED_SCENARIO_RISK.md",
+     "docs/TELEMETRY_QUALITY_SCREENING.md",
+     "docs/DC_SENSITIVITY_FACTORS.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    16,
+    [
+     "PowerFactory/evidence/FT-60_local/results/loaded_io_stop.json.gz",
+     "PowerFactory/evidence/FT-57_lossy_fault_response_lab_pc.json.gz",
+     "PowerFactory/evidence/FT-59_low_loss_fault_lab_pc.json.gz"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "PowerMCP_Tutorial.pdf"
+    ]
+   ]
+  }
+ }
+]

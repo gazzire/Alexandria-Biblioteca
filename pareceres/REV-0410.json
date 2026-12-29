@@ -1,0 +1,98 @@
+[
+ {
+  "commit": "76ae672e303f0f227c6ad5095389ddb170ff39a0",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-cpp.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/python/src/openskp/dataset.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/python/src/openskp/codegen.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci-fuzz.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/dotnet/OpenSkpExample.csproj"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci-cpp.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/workflows/ci-fuzz.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/web-viewer/samples/chair_and_table.skp"
+   ]
+  ],
+  "cobertura": [
+   663,
+   2089
+  ],
+  "fora": {
+   "testes": [
+    1380,
+    [
+     "packages/cpp/tests/consumer/main.cpp",
+     "packages/python/tests/test_py_typed.py",
+     "packages/python/tests/test_vff_writer_exports.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/rust/Cargo.lock",
+     "packages/rust/viewer/Cargo.lock",
+     "packages/typescript/package-lock.json"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "packages/cpp/third_party/stb/README.md",
+     "packages/cpp/third_party/stb/stb_image_write.h",
+     "packages/cpp/third_party/stb/stb_image.h"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "assets/users/drawpull.svg",
+     "assets/users/modlumi-dark.svg",
+     "assets/users/modlumi-light.svg"
+    ]
+   ],
+   "documentação": [
+    29,
+    [
+     "docs/USD.md",
+     "docs/QUANTITIES.md",
+     "docs/FACE_GRAPH_AND_POINT_CLOUDS.md"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "commit": "af39c14f93215444e672bca53951c0d5d7c59afc",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "experimental/skills/daily-retro/SKILL.md",
+    45,
+    "- **macOS launchd:** <U+0060>automation/daily-retro.plist<U+0060> runs <U+0060>claude -p \"/daily-retro\"<U+0060> in the HQ folder at 21:30. Load it once: <U+0060"
+   ],
+   [
+    "Envio de dado para fora",
+    "experimental/skills/tg-bot-ops/SKILL.md",
+    84,
+    "with urllib.request.urlopen(f\"https://api.telegram.org/bot{token}/{method}\") as response:"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "experimental/skills/tg-bot-ops/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "experimental/skills/daily-retro/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "experimental/skills/avatar/avatar.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/benchmark/examples/adapter_example.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "scripts/test_core_skills.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/bench-audit/scripts/discover_env.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/benchmark/scripts/asr.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "scripts/test_core_skills.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experimental/skills/avatar/avatar.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/corp-doctor/templates/corp-it/skills/device-inventory/scripts/snapshot-macos.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/corp-doctor/templates/corp-it/skills/device-inventory/scripts/snapshot-linux.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/corp-doctor/templates/corp-it/skills/device-inventory/scripts/snapshot-linux.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/blind-critic.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/benchmark/scripts/claude_step.py"
+   ]
+  ]
+ }
+]

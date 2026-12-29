@@ -1,0 +1,161 @@
+[
+ {
+  "commit": "a848b6c595d4811ead067c473e82630d8c0fb48c",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/ui/src/lib/settings/builtin-page-metadata.ts",
+    80,
+    "spec({ slug: 'remote-access', title: 'Remote access', titleKey: 'settings.page.remoteAccess.title', group: 'connections', kind: 'single', icon: 'qr-code', order"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/ui/src/lib/settings/builtin-page-metadata.ts"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "packages/ui/src/hooks/useServerTTS.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/computer-driver/linux/browser_session.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/computer-driver/linux/artifact.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/computer-driver/linux/desktop.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/application-client/src/thread-media.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "kernel/crates/varin-runtime/src/providers/auth.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/external-access/validate.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/computer-driver/linux/guest-init.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/mobile/ios/App/VarinWidget/VarinWidget.entitlements"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/docker-entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/ui/src/lib/desktopRelayRestore.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/computer-driver/linux/install-components.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "deploy/external-access/validate.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3212,
+   5766
+  ],
+  "fora": {
+   "traduções": [
+    65,
+    [
+     "packages/ui/src/lib/i18n/messages/en.settings.ts",
+     "packages/ui/src/lib/i18n/messages/es.settings.ts",
+     "packages/ui/src/lib/i18n/messages/fr.settings.ts"
+    ]
+   ],
+   "código de terceiros": [
+    52,
+    [
+     "kernel/vendor/fuser/src/ll/flags/copy_file_range_flags.rs",
+     "kernel/vendor/fuser/src/ll/flags/getattr_flags.rs",
+     "kernel/vendor/fuser/src/ll/flags/read_flags.rs"
+    ]
+   ],
+   "documentação": [
+    281,
+    [
+     "scripts/docs/engineering-docs.mjs",
+     "scripts/docs/check-engineering-docs.mjs",
+     "scripts/docs/validate-docs.mjs"
+    ]
+   ],
+   "testes": [
+    9,
+    [
+     "kernel/crates/varin-runtime/src/catalog_message_delivery_test.rs",
+     "packages/web/application-host/lib/knowledge/knowledge-upgrade.test.ts",
+     "packages/ui/src/components/companion/artwork-hit-test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "packages/web/application-host/lib/relay/host-lock.ts",
+     ".github/workflows/cloud-runtime-lock.yml",
+     "packages/mobile/ios/App/Podfile.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    860,
+    [
+     "packages/ui/src/apps/MobileFilesSurface.tsx",
+     "packages/web/application-host/lib/knowledge/store-contract.ts",
+     "packages/ui/src/lib/extensions/workbench-shell-transition.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1276,
+    [
+     "packages/electron/resources/icons/tray/status/blank.png",
+     "packages/electron/resources/icons/tray/status/blank@2x.png",
+     "packages/ui/src/assets/icons/file-types/vercel.svg"
+    ]
+   ]
+  }
+ }
+]

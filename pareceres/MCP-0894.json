@@ -1,0 +1,152 @@
+[
+ {
+  "commit": "04ce01f1c609bceb39b43886a09779e8163895af",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "venv/lib/python3.11/site-packages/cffi/setuptools_ext.py",
+    24,
+    "code = compile(src, filename, 'exec')"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "venv/lib/python3.11/site-packages/pip/_vendor/rich/ansi.py",
+    229,
+    "pty.spawn(sys.argv[1:], read)"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "venv/lib/python3.11/site-packages/setuptools/command/develop.py",
+    37,
+    "+ ['--index-url', self.index_url] * bool(self.index_url)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "venv/lib/python3.11/site-packages/pip/_vendor/rich/ansi.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "venv/lib/python3.11/site-packages/pygments/lexers/asc.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "venv/lib/python3.11/site-packages/cffi/setuptools_ext.py"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "venv/lib/python3.11/site-packages/setuptools/command/develop.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "venv/lib/python3.11/site-packages/_plotly_utils/files.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "venv/bin/python"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "venv/lib/python3.11/site-packages/PIL/ImageGrab.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "venv/lib/python3.11/site-packages/authlib/oauth1/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/health_check.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/setup_maintenance_cron.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "venv/lib/python3.11/site-packages/pygments/lexers/asc.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "venv/lib/python3.11/site-packages/pip/_internal/utils/filesystem.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "venv/lib/python3.11/site-packages/cffi/ffiplatform.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "venv/lib/python3.11/site-packages/numpy/lib/_ufunclike_impl.py"
+   ]
+  ],
+  "cobertura": [
+   17194,
+   25795
+  ],
+  "fora": {
+   "testes": [
+    2385,
+    [
+     "venv/lib/python3.11/site-packages/numpy/_core/tests/examples/limited_api/setup.py",
+     "venv/lib/python3.11/site-packages/numpy/_core/tests/examples/cython/setup.py",
+     "venv/lib/python3.11/site-packages/numpy/distutils/tests/__init__.py"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "venv/lib/python3.11/site-packages/numpy/doc/ufuncs.py",
+     "docs/code_review_checklist.md",
+     "docs/exception_handling_standards.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6115,
+    [
+     "venv/lib/python3.11/site-packages/fontTools/unicodedata/Mirrored.py",
+     "venv/lib/python3.11/site-packages/scipy/ndimage/_delegators.py",
+     "venv/lib/python3.11/site-packages/pip/_vendor/platformdirs/api.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/sample_data/data_x_x2_x3.csv",
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/sample_data/msft.csv",
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/sample_data/Stocks.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    92,
+    [
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/images/forward.png",
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/images/back.png",
+     "venv/lib/python3.11/site-packages/matplotlib/mpl-data/images/qt4_editor_options.png"
+    ]
+   ]
+  }
+ }
+]

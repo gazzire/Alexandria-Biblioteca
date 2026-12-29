@@ -1,0 +1,145 @@
+[
+ {
+  "commit": "9551b5591c1d1cca8d8d82b2a6406005e93d9eaf",
+  "data": "2026-12-29",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "arkana/data/malware_signatures.yaml",
+    283,
+    "- api.telegram.org/bot"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "run.sh",
+    74,
+    "\"$_TIMEOUT_CMD\" 1 bash -c \"exec 3<>/dev/tcp/127.0.0.1/$port\" 2>/dev/null || rc=$?"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "run.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "arkana/data/malware_signatures.yaml"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    ".claude/skills/arkana-learn/concepts/capabilities-mapping.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "arkana/data/malware_signatures.yaml"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/arkana-analyze/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/arkana-analyze/search-patterns.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "arkana/dashboard/static/cytoscape.min.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".claude/skills/arkana-learn/concepts/strings-analysis.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_cache.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/arkana-analyze/online-research.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "arkana/dashboard/static/artifacts.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "userdb.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/arkana-learn/concepts/data-flow.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/arkana-analyze/tooling-reference.md"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".claude/skills/arkana-learn/concepts/strings-analysis.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "docs/demos/demo-asyncrat.cast"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "arkana/data/malware_signatures.yaml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_parametrized.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "arkana/mcp/_bsim_features.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_export_scripts.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "arkana/data/malware_signatures.yaml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_review_fixes.py"
+   ]
+  ]
+ }
+]

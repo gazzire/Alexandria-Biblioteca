@@ -1,0 +1,47 @@
+[
+ {
+  "commit": "3424cf7bfa531f99f18cddd94895c70176ed4e26",
+  "data": "2026-12-29",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 4,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/wps_mcp/native/discovery.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/wps_mcp/native/linux.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/ci/check_wheel.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/wps_mcp/native/process.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/wps_mcp/native/transport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/ci/check_wheel.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/ci/check_wheel.py"
+   ]
+  ]
+ }
+]
