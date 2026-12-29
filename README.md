@@ -95,3 +95,9 @@ Being in the catalog is not a recommendation: every item still goes through the 
 ## Translation
 
 The robot translates new records on its own (`traduzir.py`, Argos Translate models). It is machine translation and may contain errors.
+
+## O Sábio
+
+Depois de cada passada do robô, o Sábio (`sabio.py`) relê os alertas vermelhos com a IA gratuita do GitHub e
+escreve se parece **alarme falso**, **perigo provável** ou **não dá para saber**, com o motivo.
+É uma segunda opinião: **não muda a cor**, porque o código examinado pode tentar enganar quem o lê.

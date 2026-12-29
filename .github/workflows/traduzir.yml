@@ -6,25 +6,31 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  models: read
 concurrency:
   group: traducao
 jobs:
   traduzir:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - run: pip install ctranslate2 sentencepiece
       - run: python3 traduzir.py
+      - name: O Sábio relê os vermelhos
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 sabio.py
       - name: Gravar
         run: |
           python3 conferir.py --gravar
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add fichas indice.csv
+          git add fichas indice.csv pareceres
           git diff --cached --quiet && exit 0
-          git commit -m "Robo: traduz fichas novas"
+          git commit -m "Robo: traducao e leitura do Sabio"
           git pull --rebase origin main
           git push origin HEAD:main
