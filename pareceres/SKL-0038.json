@@ -585,6 +585,55 @@
     "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
     "tests/integration/test_graph.py"
    ]
-  ]
+  ],
+  "leitura": {
+   "lidos": 643,
+   "total": 645,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "src/skillspector/dependency_sources.py",
+      787
+     ],
+     [
+      "README.md",
+      809
+     ],
+     [
+      "docs/B.3.2-mcp-tool-poisoning.md",
+      199
+     ]
+    ],
+    "dados": [
+     [
+      "src/skillspector/nodes/analyzers/pattern_defaults.py",
+      374
+     ],
+     [
+      "src/skillspector/nodes/analyzers/static_yara.py",
+      948
+     ],
+     [
+      "src/skillspector/nodes/analyzers/bundled_execution_surface.py",
+      51
+     ]
+    ],
+    "ordens": [
+     [
+      "src/skillspector/nodes/analyzers/pattern_defaults.py",
+      53
+     ],
+     [
+      "contrib/batch_scan/gap_fill.py",
+      141
+     ],
+     [
+      "src/skillspector/nodes/analyzers/mcp_tool_poisoning.py",
+      759
+     ]
+    ]
+   }
+  }
  }
 ]
