@@ -1,24 +1,12 @@
 [
  {
   "commit": "476591ac058f58cae810cc775e50b51f8d3d757c",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "launch/launch_mcp_tunnel.sh",
-    10,
-    "DOMAIN=${MCP_DOMAIN:-\"mazie-nonmodificatory-noncontemporaneously.ngrok-free.app\"}"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "launch/launch_mcp_tunnel.sh"
-   ],
    [
     "medio",
     "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
@@ -38,6 +26,11 @@
     "medio",
     "Código embaralhado",
     "ros_mcp/utils/websocket.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "launch/launch_mcp_tunnel.sh"
    ],
    [
     "medio",

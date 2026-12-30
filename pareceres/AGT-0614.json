@@ -1,16 +1,16 @@
 [
  {
   "commit": "6ea1aa47b2ea3a439c224370fe1b4b2bc26ad6d8",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Envio de dado para fora",
-    "api/quota_manager.py",
-    260,
-    "url = f\"https://api.telegram.org/bot{telegram_bot_token}/sendMessage\""
+    "app/src/utils/code_sanitizer.ts",
+    79,
+    "sendDiscord: '\"https://discord.com/api/webhooks/1234/id\"',"
    ],
    [
     "Conecta direto em um endereço IP da internet",
@@ -28,7 +28,7 @@
    [
     "alto",
     "Envio de dado para fora",
-    "api/quota_manager.py"
+    "app/src/utils/code_sanitizer.ts"
    ],
    [
     "medio",
@@ -79,6 +79,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "app/src/utils/contactInfo.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "api/quota_manager.py"
    ],
    [
     "medio",

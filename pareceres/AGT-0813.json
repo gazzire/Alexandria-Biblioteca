@@ -1,10 +1,10 @@
 [
  {
   "commit": "b84ab1de85fe816e519bf4d80ec996a156dc92d6",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -16,18 +16,13 @@
   "riscos": [
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/agents.rs"
-   ],
-   [
-    "alto",
     "Manda vazar ou revelar segredo",
-    "templates/bundle-packs/.claude/skills/moai-ref-llm-security/SKILL.md"
+    "templates/bundle-packs/.claude/skills/moai-ref-secops/modules/devsecops.md"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "src/update_keys.rs"
+    "templates/bundle-packs/.claude/skills/moai-ref-llm-security/SKILL.md"
    ],
    [
     "alto",
@@ -113,6 +108,16 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: comentário)",
     "src/hook_guards.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "templates/bundle-packs/.claude/skills/moai-ref-llm-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/update_keys.rs"
    ],
    [
     "medio",

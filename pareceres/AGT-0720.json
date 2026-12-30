@@ -1,22 +1,12 @@
 [
  {
   "commit": "9382bc16b7591d23b6583b21a6243e066cdc7ce8",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "helpers/config.dev.yaml"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "view/lib/i18n/locales/en/settings.json"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -101,6 +91,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "api/internal/config/config_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "view/lib/i18n/locales/en/settings.json"
    ],
    [
     "medio",

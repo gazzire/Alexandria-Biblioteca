@@ -129,5 +129,136 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "22849aa261cf0192f1d4fc6fa9de5864471ffd6e",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/eval_hard60_and_refusal.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "windows/build_patched_engine.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/test_modchip_cluster.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "benchmarks/results/dsv4_maxq_ref_logits.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/preflight_release_check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_llama_modchip_launch.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check_flake_lock.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "gateway/sse_gateway.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/eval_hard60_and_refusal.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "scripts/modchip_cluster.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/preflight.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "gateway/test_sse_gateway.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "modchip"
+   ]
+  ],
+  "cobertura": [
+   185,
+   207
+  ],
+  "fora": {
+   "testes": [
+    2,
+    [
+     "apple-silicon/bench_spec.sh",
+     "apple-silicon/agent_loop_test.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "flake.lock"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "docs/CLUSTER_AND_ECOSYSTEM.md",
+     "docs/assets/readme/header-light.svg",
+     "docs/assets/readme/header-dark.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "paper/figures/fig3_routecrack2_speedup.pdf",
+     "paper/figures/fig1_routecrack2_architecture.pdf",
+     "paper/figures/fig2_pareto_frontier.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "patches/llama-modchip-v4.2.0.patch"
+    ]
+   ]
+  }
  }
 ]

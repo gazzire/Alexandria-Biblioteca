@@ -176,5 +176,177 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e5210f0e6c578e8a626c17598c8caa40aa4cdfc9",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "crates/core/python/site/PIL/ImageMath.py",
+    297,
+    "compiled_code = compile(expression, \"<string>\", \"eval\")"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "scripts/reference-cli.py",
+    32,
+    "with socket.create_connection(('1.1.1.1', 443), timeout=1):"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "scripts/reference-cli.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "crates/core/python/site/PIL/ImageMath.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/uphill/metrics/build.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/uphill/metrics/build.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bin/nanocode/src/update.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/core/sys/src/unix/host.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    ".agents/uphill/metrics/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".agents/uphill/metrics/build.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/core/python/site/PIL/ImageGrab.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/uphill/metrics/build.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/nanocode-sim/cfo.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/patches/rustpython-vm/src/vm/limit.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/integrations/computer/src/macos/mod.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "crates/integrations/sandbox/src/egress/sandbox.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build-cli.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/uphill/metrics/harness.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/core/python/site/numpy/lib/_ufunclike_impl.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/patches/rustls-pki-types/src/data/alg-ecdsa-p256k1.der"
+   ]
+  ],
+  "cobertura": [
+   3972,
+   10826
+  ],
+  "fora": {
+   "documentação": [
+    24,
+    [
+     "crates/core/python-capi/ext/numpy._core._multiarray_umath/common/pythoncapi-compat/docs/Makefile",
+     "crates/core/python-capi/ext/numpy._core._multiarray_umath/common/pythoncapi-compat/docs/make.bat",
+     "crates/patches/psh/crates/psh-utils/src/rg/flags/doc/mod.rs"
+    ]
+   ],
+   "código de terceiros": [
+    755,
+    [
+     "vendor/cargo/libc/src/new/sgx/mod.rs",
+     "vendor/cargo/libc/src/solid/aarch64.rs",
+     "vendor/cargo/libc/src/solid/arm.rs"
+    ]
+   ],
+   "testes": [
+    11,
+    [
+     "crates/patches/psh/crates/psh/tests/bp_depth.rs",
+     "crates/patches/psh/crates/psh/tests/bp_dev_fd_reopen.rs",
+     "crates/patches/psh/crates/psh/tests/bp_read_offset.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6006,
+    [
+     "crates/backends/codex/client/src/tower/middleware/retry.rs",
+     "bin/nanocode-sim/src/naming.rs",
+     "crates/core/python-capi/ext/PIL._imaging/libImaging/GetBBox.c"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "bin/nanocode-front/Cargo.lock",
+     "crates/patches/rustpython-ruff_python_ast/generate.py.lock",
+     "flake.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    49,
+    [
+     "crates/core/python/site/matplotlib/mpl-data/fonts/ttf/STIXSizTwoSymBol.ttf",
+     "crates/core/python/site/matplotlib/mpl-data/fonts/ttf/STIXSizThreeSymBol.ttf",
+     "crates/core/python/site/matplotlib/mpl-data/fonts/ttf/STIXSizFourSymBol.ttf"
+    ]
+   ]
+  }
  }
 ]

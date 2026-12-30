@@ -180,5 +180,181 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "acd5a68a7dd44ccbe2c55472322ecf379311d2cc",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/build_native_wheel.py",
+    64,
+    "raw = str(os.environ.get(\"SOURCE_DATE_EPOCH\") or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/build_native_wheel.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "resources/capability_skills/source-driven-development/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/cccc-cli/src/commands/actor.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/cccc-cli/src/daemon_lifecycle_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "crates/cccc-cli/src/daemon_lifecycle_tests.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/cccc-cli/src/commands/update.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "crates/cccc-cli/src/tui/update_view_tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/cccc-session-node/src/relay_tests/proxy-test-only.pem"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/cccc-daemon/src/ops/codex_voice_analyst/native_acp/v3_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check_inbox_memory.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "web/src/features/codexVoice/grokVoiceAudio.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/cccc-cli/src/commands/update_running.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/cccc-cli/resources/native/omp.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/cccc-daemon/src/ops/capabilities/credentials/tests.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "crates/cccc-daemon/src/ops/voice_secretary/structured_fixture.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "crates/cccc-cli/src/commands/actor.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "crates/cccc-daemon/src/ops/actor_runtime/untrusted_workspace_tests.rs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "crates/cccc-cli/src/commands/update_check.rs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "crates/cccc-cli/src/commands/update_check_tests.rs"
+   ]
+  ],
+  "cobertura": [
+   2340,
+   3939
+  ],
+  "fora": {
+   "documentação": [
+    173,
+    [
+     "docs/package.json",
+     "docs/.vitepress/theme/index.ts",
+     "docs/.vitepress/config.ts"
+    ]
+   ],
+   "testes": [
+    1194,
+    [
+     "web/src/hooks/globalEventFallback.test.ts",
+     "web/tests/hooks/useAppTabState.test.ts",
+     "web/tests/hooks/useActorActions.test.ts"
+    ]
+   ],
+   "traduções": [
+    21,
+    [
+     "web/src/i18n/locales/zh/settings.json",
+     "web/src/i18n/locales/en/settings.json",
+     "web/src/i18n/locales/ja/settings.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    162,
+    [
+     "crates/cccc-core/src/im_state.rs",
+     "crates/cccc-core/src/ledger.rs",
+     "crates/cccc-mcp/src/router.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    42,
+    [
+     "web/public/logos/pi.svg",
+     "web/public/logos/grok.svg",
+     "web/public/logos/omp.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "crates/cccc-daemon/src/ops/codex_voice_analyst/pi_rpc/captured_length_stop_empty.jsonl",
+     "crates/cccc-daemon/src/ops/codex_voice_analyst/claude/transcript_queued_interrupt.jsonl",
+     "crates/cccc-daemon/src/ops/codex_voice_analyst/pi_rpc/captured_length_stop_thinking.jsonl"
+    ]
+   ]
+  }
  }
 ]

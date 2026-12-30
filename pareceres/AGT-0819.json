@@ -1,40 +1,12 @@
 [
  {
   "commit": "a409135b724f989319e488ede824be57f026922c",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "dc3-web/Dockerfile",
-    42,
-    "|| npm install -g pnpm@12.6.0 --registry=https://registry.npmmirror.com"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "dc3-web/Dockerfile",
-    42,
-    "|| npm install -g pnpm@12.6.0 --registry=https://registry.npmmirror.com"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "dc3-web/Dockerfile"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "dc3-cli/src/commands/auth.ts"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "dc3-web/Dockerfile"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -77,8 +49,18 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "dc3-web/Dockerfile"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "dc3-mq/dc3-mq-tck/pom.xml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "dc3-cli/src/commands/auth.ts"
    ],
    [
     "medio",
@@ -89,6 +71,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "dc3-web/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "dc3-web/Dockerfile"
    ]
   ],
   "cobertura": [

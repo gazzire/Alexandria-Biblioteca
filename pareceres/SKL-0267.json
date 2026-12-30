@@ -1,10 +1,10 @@
 [
  {
   "commit": "feb68abe397acc14f32b34984975c48fedba2b33",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
@@ -35,12 +35,6 @@
     "library/specializations/software-architecture/skills/c4-diagram-generator/SKILL.md",
     222,
     "curl -X POST https://kroki.io/plantuml/svg --data-binary @diagram.puml -o diagram.svg"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "packages/kradle/web/app/components/artifact-registry-helpers.jsx",
-    12,
-    "return <U+0060>pip install ${name}==${version} --index-url ${base}/pip/${feed}/simple<U+0060>;"
    ]
   ],
   "riscos": [
@@ -66,11 +60,6 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "library/methodologies/claudekit/skills/file-guard/SKILL.md"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "library/specializations/cryptography-blockchain/skills/node-operations/SKILL.md"
    ],
@@ -82,12 +71,7 @@
    [
     "alto",
     "Manda vazar ou revelar segredo",
-    "library/specializations/mobile-development/skills/push-notifications/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "packages/kradle/web/app/components/artifact-registry-helpers.jsx"
+    "packages/babysitter-sdk/src/cli/commands/session/iterationMessage.ts"
    ],
    [
     "medio",
@@ -151,6 +135,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "library/specializations/mobile-development/skills/push-notifications/SKILL.md"
+   ],
+   [
+    "medio",
     "Pede poder de administrador",
     "library/specializations/cryptography-blockchain/skills/certora-prover/SKILL.md"
    ],
@@ -178,6 +167,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "packages/kradle/web/app/components/artifact-registry-helpers.jsx"
    ]
   ],
   "cobertura": [

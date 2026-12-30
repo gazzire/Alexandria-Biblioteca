@@ -134,5 +134,141 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a261cacbb1933e01b9cba8c23f193ee7c5bfdd2d",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/tiny-engineer-play/cues.md",
+    143,
+    "curl -X POST http://tiny-engineer.local/play -H 'Content-Type: audio/wav' --data-binary @clip-cued.wav"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/tiny-engineer-play/cues.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".cursor/skills/easyeda-to-kicad/scripts/import_lcsc.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/ISSUE_TEMPLATE/firmware.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/gpt-live-mic-extension/src/live.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/tiny-engineer-antigravity/src/post.js"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "scripts/assembly/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".cursor/skills/easyeda-to-kicad/scripts/import_lcsc.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/tiny-engineer-cli/src/daemon/install.js"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/opsx/apply.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/park_servos_before_upload.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "3d_models/emblem/EmblemBlank.stl"
+   ]
+  ],
+  "cobertura": [
+   1287,
+   2127
+  ],
+  "fora": {
+   "documentação": [
+    124,
+    [
+     "scripts/docs/package.json",
+     "scripts/docs/serial-html.js",
+     "scripts/docs/websocket-html.js"
+    ]
+   ],
+   "testes": [
+    123,
+    [
+     "packages/tiny-engineer-antigravity/test/respond.test.js",
+     "examples/gpt-live-mic-extension/test/socket_fault.test.js",
+     "packages/tiny-engineer-claude-code/test/map.test.js"
+    ]
+   ],
+   "código de terceiros": [
+    40,
+    [
+     "web/vendor/esp-web-tools/esp32c6-DolpfL0e.js",
+     "web/vendor/esp-web-tools/esp32c2-CQ3ns5Nm.js",
+     "web/vendor/esp-web-tools/esp32h2-L0n5WuSo.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    206,
+    [
+     ".playwright-mcp/emblem-fixtures/ok.svg",
+     ".playwright-mcp/emblem-fixtures/overflow.svg",
+     ".playwright-mcp/emblem-fixtures/hairline.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "partitions_ota.csv",
+     "partitions.csv",
+     "examples/gpt-live-mic-extension/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    341,
+    [
+     "3d_models/parts/sg90/stl/DeskTop.stl",
+     "mods/magnetic_hats/3d_models/parts/es9051/stl/MagneticHat.stl",
+     "3d_models/parts/sg90/3mf/ForearmLeft.3mf"
+    ]
+   ]
+  }
  }
 ]

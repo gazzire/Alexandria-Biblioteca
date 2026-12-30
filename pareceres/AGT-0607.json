@@ -63,5 +63,65 @@
     "tests/content-review.test.mjs"
    ]
   ]
+ },
+ {
+  "commit": "6c7514be5410d49241343cd6dbc2cdf3e12db1d2",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lib/languages.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/ses-events.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/o/[token]/route.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/(site)/docs/authentication/page.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/helpers/mongo.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "lib/content-review.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "lib/image-storage.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "lib/content-review.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/content-review.test.mjs"
+   ]
+  ]
  }
 ]

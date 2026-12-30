@@ -1,10 +1,10 @@
 [
  {
   "commit": "8af464db1719d78007b18bb60079f805ab857739",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -34,11 +34,6 @@
     "alto",
     "Lê segredo ou arquivo pessoal",
     "engineering/docker-development/scripts/compose_validator.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    ".claude/hooks/pre_tool_secret_scan.py"
    ],
    [
     "alto",
@@ -134,6 +129,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
     "engineering/skill-security-auditor/scripts/prompt_injection_scanner.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    ".claude/hooks/pre_tool_secret_scan.py"
    ],
    [
     "medio",

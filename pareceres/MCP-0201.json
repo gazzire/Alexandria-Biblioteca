@@ -65,5 +65,72 @@
     "README.md"
    ]
   ]
+ },
+ {
+  "commit": "d88cced66f821f8b0a219a1eabf0c289bc5e70ef",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/graph-tools.ts",
+    1743,
+    "note: 'PUT the raw file bytes with a Content-Length (e.g. curl -T <file> \"<uploadUrl>\"). Served by this server; valid for one upload until it expires.',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/graph-tools.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/audit-log.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/lib/bounded-file-transport.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "test/attachment-tickets.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/__tests__/blob-output.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/__tests__/graph-client.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/modules/generate-mcp-tools.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/lib/microsoft-auth.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "test/audit-log.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ]
+  ]
  }
 ]

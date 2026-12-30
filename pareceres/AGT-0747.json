@@ -188,5 +188,195 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "102e421de8c0d0db4e963270aa58662f128e3d7c",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml",
+    171,
+    "test: [\"CMD\", \"bash\", \"-c\", \"exec 3<>/dev/tcp/127.0.0.1/9222\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "blog/crw-v0-7-0-llm-release.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/run_pool_bench.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/crw-cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "crates/crw-cli/src/commands/setup/agents.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/crw-mcp-proto/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/crw-core/src/web_bot_auth.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/crw-browse/src/tools/goto.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/google-indexing.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/release/test_guards.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/answer.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "sdks/python/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "crates/crw-core/src/public_suffix_list.dat"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/bump-saas-pin.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/orchestrate.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/crw-extract/src/table_normalize.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "mcp/crw-mcp/skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/crw-server/src/routes/search.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/crw-search/src/safety.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "mcp/crw-mcp/skills/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "sdks/python/src/crw/client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/release/publish_crate.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/crw-renderer/data/autoconsent/autoconsent.playwright.js.gz"
+   ]
+  ],
+  "cobertura": [
+   513,
+   943
+  ],
+  "fora": {
+   "documentação": [
+    240,
+    [
+     "docs/AGENTS.md",
+     "docs/agent-onboarding/SKILL.md",
+     "docs/demo_search.py"
+    ]
+   ],
+   "testes": [
+    173,
+    [
+     "sdks/python/tests/__init__.py",
+     "sdks/python/tests/conftest.py",
+     "crates/crw-server/tests/cdp_constants_test.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "sdks/typescript/bun.lock",
+     "sdks/typescript/package-lock.json",
+     "fuzz/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     ".github/benchmarks/logos/firecrawl.png",
+     ".github/benchmarks/logos/crawl4ai.png",
+     ".github/benchmarks/logos/exa.png"
+    ]
+   ]
+  }
  }
 ]

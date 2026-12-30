@@ -1,17 +1,12 @@
 [
  {
   "commit": "d7b2d97f6d5eeef0730709d3237969e94f0692c5",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/report/markdown.ts"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -56,6 +51,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "src/untrusted.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/report/markdown.ts"
    ],
    [
     "medio",

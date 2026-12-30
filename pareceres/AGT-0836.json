@@ -193,5 +193,205 @@
     ".github/scripts/test_block_commit_format.py"
    ]
   ]
+ },
+ {
+  "commit": "0517cccdff1e50e83ab06385ea5108cc6f142ea6",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/CLAUDE.md",
+    80,
+    "- Simple terms, no jargon, no <U+0060>--no-verify<U+0060>, never stage <U+0060>.github/pr-assets/<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/settings.json",
+    238,
+    "\"Code from External: Downloading and executing code from external sources — e.g. curl | bash, deserializing external data via formats that can execute code (eva"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/onepassword-skills/skills/setup/SKILL.md",
+    59,
+    "GUI apps on macOS inherit <U+0060>launchd<U+0060> environment variables instead of zsh dotfiles, so save <U+0060>~/Library/LaunchAgents/com.example.op-service-a"
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/openobserve-skills/skills/openobserve-api/SKILL.md",
+    279,
+    "curl $AUTH -X POST \"$BASE/<stream>/_multi\" --data-binary @file.ndjson"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/openobserve-skills/skills/openobserve-api/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/onepassword-skills/skills/setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/modern-web-guidance/skills/modern-web-guidance/guides/security/security.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/agent-browser/skills/agent-browser/references/trust-boundaries.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/_helpers.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "plugins/capture/tests/terminal-cirro-recorder.test.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/output-styles/adhd-explanatory.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "INSTALL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/supabase-skills/skills/supabase-cli/references/overview.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "plugins/capture/tests/cdp-cirro-recorder.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".github/scripts/test_antigravity.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/scripts/sync-openobserve-skills.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/zendriver/skills/zendriver/scripts/zd_browse.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "plugins/zendriver/tests/test_zd_browse.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/sync-openship-skills.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/cloudflare-skills/skills/basin/references/sql/patterns.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/antigravity.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/modern-web-guidance/skills/modern-web-guidance/guides/forms/animated-select-picker.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/mongodb-skills/skills/mongodb-search-and-ai/references/hybrid-search.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/hetzner-skills/skills/hetzner-deploy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "plugins/redalert/skills/redalert/scripts/audit.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/sync-hetzner-skills.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "site/src/lib/catalog-seo.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/sync-hetzner-skills.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/agent-browser/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/scripts/antigravity.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/github-dev/hooks/scripts/block_commit_format.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_block_commit_format.py"
+   ]
+  ]
  }
 ]

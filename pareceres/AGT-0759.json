@@ -195,5 +195,191 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3e67896b286c2026e4c90cb05b06a93e0f4b8b41",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "packages/desktop/src/main/linux-backend/managed-node.ts",
+    44,
+    "'  elif command -v wget > /dev/null 2>&1; then wget -q -T 30 -O \"$tmp\" \"$url\" 2> /dev/null || continue',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "packages/desktop/src/main/linux-backend/managed-node.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "packages/daemon/src/pty-session.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/src/agent-cli-target.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/core/src/agents/antigravity/antigravity-account.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/core/src/agents/antigravity/antigravity-runtime.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/core/src/agents/codearts/codearts-cli.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/core/src/channel-cards.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/core/src/source-rework.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core/src/agents/openharmony-user-info.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/core/src/agents/cursor/cursor-cli-transcripts.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/src/agents/antigravity/antigravity-credentials.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "packages/desktop/src/renderer/src/components/AnnualStory.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/core/src/bridge-install.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/core/src/backend-autostart.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core/src/channel-tools/project.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/core/src/github-remote.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/desktop/src/renderer/src/components/McpSettingsSection.tsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/core/src/devices/ios.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/core/src/agents/dsh/dsh-cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/core/src/agents/antigravity/antigravity-adapter.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/core/src/agents/codearts/codearts-cli.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2764,
+   4572
+  ],
+  "fora": {
+   "testes": [
+    1587,
+    [
+     "packages/core/src/agents/cli-version-check.test.ts",
+     "packages/core/src/agents/lockdown.test.ts",
+     "packages/core/src/agents/openharmony-user-info.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "packages/core/src/core-home-lock.ts",
+     "packages/harmony-pc/src/host/host-lock.ts",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    68,
+    [
+     "packages/harmony/entry/src/main/resources/base/media/agent_hermes.svg",
+     "packages/harmony/entry/src/main/resources/base/media/agent_trae.svg",
+     "packages/harmony/entry/src/main/resources/base/media/agent_mcode.svg"
+    ]
+   ],
+   "documentação": [
+    121,
+    [
+     "docs/assets/agents/mcode.svg",
+     "docs/assets/agents/gemini.svg",
+     "docs/assets/agents/hermes.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "packages/desktop/src/renderer/src/components/pet-companion.css",
+     "packages/harmony-pc/entry/src/main/ets/browser/BrowserStage.ets",
+     "packages/harmony/entry/src/main/ets/pages/Agent.ets"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "packages/desktop/src/shared/locales/zh-CN.json",
+     "packages/desktop/src/shared/locales/en.json",
+     "packages/desktop/src/shared/locales/pt-BR.json"
+    ]
+   ]
+  }
  }
 ]

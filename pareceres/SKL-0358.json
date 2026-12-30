@@ -1,10 +1,10 @@
 [
  {
   "commit": "584fd06f295bda51712311794e63ee7b7a68f930",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
@@ -13,34 +13,23 @@
     "compile(source, fp, \"exec\")"
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "nanoresearch/agents/runtime_env/_discovery.py",
-    136,
-    "if candidate.startswith((\"-f \", \"--find-links \", \"--index-url \", \"--extra-index-url \")):"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "nanoresearch/prompts/experiment/react_system.yaml",
-    108,
-    "Fix: <U+0060>pip install torch --index-url https://download.pytorch.org/whl/cu124<U+0060>"
-   ],
-   [
     "Lê segredo ou arquivo pessoal",
     "skills/vendor-ai-research/unsloth/references/llms-full.md",
     1141,
     "-e \"SSH_KEY=$(cat ~/.ssh/container_key.pub)\" \\"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/vendor-ai-research/unsloth/references/llms-txt.md",
+    1593,
+    "uv pip install -U vllm --pre --extra-index-url https://wheels.vllm.ai/nightly"
    ]
   ],
   "riscos": [
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/vendor-ai-research/skypilot/references/advanced-usage.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "nanoresearch/prompts/experiment/react_system.yaml"
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
    ],
    [
     "alto",
@@ -54,13 +43,8 @@
    ],
    [
     "alto",
-    "Ordem escondida para a inteligência artificial",
-    "skills/vendor-ai-research/unsloth/references/llms-full.md"
-   ],
-   [
-    "alto",
     "Troca a fonte de onde os pacotes são baixados",
-    "nanoresearch/agents/runtime_env/_discovery.py"
+    "skills/vendor-ai-research/unsloth/references/llms-txt.md"
    ],
    [
     "medio",
@@ -109,6 +93,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "nanoresearch/prompts/experiment/react_system.yaml"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "skills/vendor-ai-research/0-autoresearch-skill/templates/findings.md"
    ],
@@ -116,6 +105,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "skills/vendor-ai-research/skypilot/references/advanced-usage.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/vendor-ai-research/unsloth/references/llms-full.md"
    ],
    [
     "medio",
@@ -131,6 +125,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "nanoresearch/agents/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "nanoresearch/agents/runtime_env/_discovery.py"
    ]
   ]
  }

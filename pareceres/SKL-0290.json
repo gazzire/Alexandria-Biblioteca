@@ -180,5 +180,192 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "db6999368d1aa025b2eda4ffa1cf0ddc28be58fc",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md",
+    31,
+    "| **Code & command execution** | <U+0060>eval<U+0060>/<U+0060>exec<U+0060>, <U+0060>os.system<U+0060>, <U+0060>subprocess<U+0060>, <U+0060>child_process<U+0060>"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "training/export-pm-8b.sh",
+    46,
+    "pip install -q --pre -f https://mlc.ai/wheels mlc-llm-nightly-cpu mlc-ai-nightly-cpu"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "plugins/pm-digital-safety/skills/ransomware-first-response/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "training/export-pm-8b.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "integrations/box/setup.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "templates/pm-discovery-agent/skills/assumption-mapper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "training/run-on-gpu.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "integrations/box/setup.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "integrations/dify-plugin/test_core.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/pm-engineering/skills/api-docs-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/pm-engineering/skills/api-docs-writer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/pm-engineering/skills/skill-security-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/pm-ai/skills/llm-guardrails-spec/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "integrations/box/setup.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/pm-africa/skills/ke-mpesa-reversal-dispute/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/pm-muse/skills/desktop-access-scope/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "commands/design-review.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "integrations/box/setup.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/cs-guardian.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4618,
+   12908
+  ],
+  "fora": {
+   "traduções": [
+    102,
+    [
+     "i18n/es/skills/creator-brand-kit/SKILL.md",
+     "i18n/es/skills/press-release/SKILL.md",
+     "i18n/es/skills/sprint-brief/SKILL.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6813,
+    [
+     "plugins/pm-people/skills/360-feedback-template/SKILL.md",
+     "skills/360-feedback-template/SKILL.md",
+     "skills-i18n/vi/okr-builder/SKILL.md"
+    ]
+   ],
+   "testes": [
+    127,
+    [
+     "tests/checks/team-init.mjs",
+     "tests/checks/doclint.mjs",
+     "tests/checks/sync-bundles.mjs"
+    ]
+   ],
+   "documentação": [
+    807,
+    [
+     "docs/print/build-interior.mjs",
+     "docs/syllabus/build-scorm.mjs",
+     "docs/print/build-covers.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "templates/import/notion/okr.csv",
+     "integrations/law-trackers/payment-tracker.csv",
+     "templates/import/notion/weekly-report.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    406,
+    [
+     "icon.svg",
+     "integrations/dify-plugin/_assets/icon.svg",
+     "web/simo/chop.svg"
+    ]
+   ]
+  }
  }
 ]

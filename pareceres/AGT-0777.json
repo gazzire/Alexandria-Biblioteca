@@ -1,17 +1,11 @@
 [
  {
   "commit": "f83b859a173802a73d978197e92328ab2bf57a6e",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "install.sh",
-    274,
-    "die \"npm install failed. Re-run with --verbose to see details, or report at https://github.com/Prismer-AI/PrismerCloud/issues\""
-   ],
    [
     "Baixa da internet e executa na hora",
     "sdk/cloud/catalog/skills/prismer-computer-use/SKILL.md",
@@ -19,30 +13,13 @@
     "| <U+0060>blocked pattern in type text<U+0060> | You tried to <U+0060>type<U+0060> a shell command matching the dangerous-pattern block list (<U+0060>curl ... \\"
    ],
    [
-    "Envio de dado para fora",
-    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/troubleshooting.md",
-    44,
-    "preview, ngrok/cloudflared tunnel, staging domain)? Public DNS isn't"
-   ],
-   [
     "Lê segredo ou arquivo pessoal",
     "sdk/cloud/catalog/skills/prismer-himalaya/references/configuration.md",
     51,
     "# backend.auth.cmd = \"security find-generic-password -a user@example.com -s imap -w\""
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "sdk/prismer/src/daemon/terminal-sessions/session-manager.ts",
-    147,
-    "term = this.pty.spawn(this.config.shell, [], {"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "sdk/prismer/src/daemon/terminal-sessions/session-manager.ts"
-   ],
    [
     "alto",
     "Baixa da internet e executa na hora",
@@ -50,28 +27,13 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/troubleshooting.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "sdk/cloud/catalog/skills/prismer-github/references/repo-management.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "install.sh"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "sdk/cloud/catalog/skills/prismer-himalaya/references/configuration.md"
    ],
    [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "sdk/cloud/skill/Skill.md"
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "sdk/prismer/src/daemon/terminal-sessions/session-manager.ts"
    ],
    [
     "medio",
@@ -135,6 +97,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "sdk/cloud/catalog/skills/prismer-hermes-agent/references/troubleshooting.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "sdk/aip/scripts/verify-conformance-negative.mjs"
    ],
@@ -147,6 +114,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "sdk/cloud/python/prismer/daemon.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "install.sh"
    ],
    [
     "medio",
@@ -167,6 +139,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "sdk/cloud/catalog/skills/codebase-design/references/requesting-code-review/GUIDE.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "sdk/cloud/skill/Skill.md"
    ],
    [
     "medio",

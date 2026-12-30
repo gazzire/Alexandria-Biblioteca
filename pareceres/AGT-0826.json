@@ -185,5 +185,192 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "29f22b3699db000fb95a643d54f652d4689df3ae",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev/docker-compose.dev.yml",
+    46,
+    "test: [\"CMD-SHELL\", \"bash -c 'exec 3<>/dev/tcp/127.0.0.1/6333'\"]"
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/self-host-smoke.sh",
+    73,
+    "etag=$(curl -fsS \"${trust[@]}\" -X PUT \"$url\" -H \"Content-Type: $content_type\" --data-binary \"@$work/part\" -D - -o /dev/null \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/dev/docker-compose.dev.yml"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/self-host-smoke.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/mirabase-engine/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/mirabase-engine/src/adapters/parsers.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/developer-console/src/file-read.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/mirabase-engine/src/paths/normalize.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/ISSUE_TEMPLATE/bug_report.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/langgraph-to-openai-agents/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/mirabase-engine/src/adapters/context-tokenizer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/developer-console/src/access-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/developer-console/scripts/check-installer-pin.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "examples/subagent-handoff/project/.claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "clients/mirabase-cli/internal/ignore/ignore.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/mirabase-engine/Dockerfile"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "clients/mirabase-cli/internal/api/client.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "integrations/python/hermes/src/mirabase_hermes/_outbox.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "clients/mirabase-cli/internal/web/open.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "integrations/migrate/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ]
+  ],
+  "cobertura": [
+   2434,
+   4035
+  ],
+  "fora": {
+   "testes": [
+    1317,
+    [
+     "integrations/migrate/test/fixtures/claude-code/my-project/.claude/commands/deploy.md",
+     "integrations/migrate/test/fixtures/claude-code/my-project/AGENTS.md",
+     "integrations/migrate/test/fixtures/claude-code/my-project/.claude/settings.json"
+    ]
+   ],
+   "documentação": [
+    148,
+    [
+     "docs/assets/record-demo.sh",
+     "docs/community/open-issues.sh",
+     "scripts/docs/gen-agent-guide.mjs"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "apps/developer-console/src/locales/eager.ts",
+     "apps/developer-console/src/locales/lazy.ts",
+     "apps/developer-console/src/locales/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    22,
+    [
+     "apps/mirabase-engine/src/db/advisory-lock.ts",
+     "apps/mirabase-engine/src/starter/single-replica-lock.ts",
+     "templates/spaces/agent-team/files/sources/workshop-battery-log.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    93,
+    [
+     "sdk/src/developer/generated/schema.ts",
+     "apps/developer-console/src/pages/activity/activity.css",
+     "templates/spaces/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "apps/developer-console/src/cursor-ibeam.png",
+     "apps/developer-console/src/cursor-arrow.png",
+     "apps/developer-console/src/cursor-hand.png"
+    ]
+   ]
+  }
  }
 ]

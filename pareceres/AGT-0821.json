@@ -1,10 +1,10 @@
 [
  {
   "commit": "d0af34a68472921bd7e1689a67d2e2a1702800aa",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
@@ -32,18 +32,8 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".claude/settings.json"
-   ],
-   [
-    "alto",
     "Manda vazar ou revelar segredo",
     "openapi.yaml"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "cli/commands/alerts.js"
    ],
    [
     "medio",
@@ -84,6 +74,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "client/src/lib/types.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "server/lib/webhook-providers.js"
    ],
    [
     "medio",
@@ -144,6 +139,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "cli/commands/monitor.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "cli/commands/alerts.js"
    ],
    [
     "medio",

@@ -274,5 +274,303 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e94b58ea0a0e47b18d658dfbcdce6ca0c72ba1c5",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "packages/flow/deploy/on-prem/bin/test-container.sh",
+    225,
+    "probe='import socket; socket.create_connection((\"1.1.1.1\", 443), timeout=5).close()'"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "packages/flow/scripts/avd_lab/provision_avd_lab.sh",
+    21,
+    "ADMIN_PW=\"${ADMIN_PW:-$(security find-generic-password -s openadapt-avd-lab -a azureadmin -w)}\""
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "packages/kernel/src/openadapt_kernel/digital_twin.py",
+    508,
+    "exec(compile(sym_code_str, \"<twin_symbolic_repair>\", \"exec\"), ns)  # noqa: S102"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "packages/flow/deploy/on-prem/bin/test-container.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/flow/scripts/avd_lab/provision_avd_lab.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "packages/flow/scripts/avd_lab/provision_avd_lab.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "packages/kernel/src/openadapt_kernel/digital_twin.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "packages/flow/examples/claude-code-demo/demo.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "legacy/openadapt/build_utils.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/flow/scripts/desktop/qualify_local_state.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "legacy/install/install_openadapt.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/flow/scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/flow/openadapt_flow/reconcile/x12.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/desktop/src-tauri/src/commands.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "packages/flow/openadapt_flow/onprem_service.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "packages/agent/scripts/smoke_client.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/flow/benchmark/a2a_interop/run_interop.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "extensions/openadapt-guard/receipt.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "legacy/deploy/deploy/models/omniparser/client.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/flow/benchmark/effectbench/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/stwebagentbench/analyze.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "benchmarks/browsergym/wrapper.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/flow/deploy/on-prem/install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "packages/flow/deploy/on-prem/bin/install-macos.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "packages/flow/scripts/avd_lab/setup_client.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "packages/flow/benchmark/harness/harness2/adapter.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/build_results_table.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "openadapt/quickstart/everyday.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "openadapt/support_bundle.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/flow/openadapt_flow/cloud_prepare_bridge.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".github/actions/diff-card/action.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "packages/capture/openadapt_capture/storage.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "packages/flow/benchmark/lifecycle/arms/scripts.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "packages/flow/chrome_extension/network_redact.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/flow/openadapt_flow/extension_evidence.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "packages/flow/openadapt_flow/intake/llm_triage.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "benchmarks/osworld_v2/metrics.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "benchmarks/stwebagentbench/remote_run.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/stwebagentbench/claude_code_backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/flow/benchmark/dup_check/live.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "legacy/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2542,
+   15400
+  ],
+  "fora": {
+   "documentação": [
+    870,
+    [
+     "packages/flow/docs/commands/01-record-and-build/skill.md",
+     "packages/flow/docs/commands/README.md",
+     "packages/flow/docs/showcase/bundle/workflow.py"
+    ]
+   ],
+   "testes": [
+    2731,
+    [
+     "packages/flow/benchmark/rdp_multiapp/fixture/Dockerfile",
+     "packages/flow/benchmark/rdp_multiapp/fixture/run_fixture.sh",
+     "packages/flow/benchmark/canvas_ladder/fixture/run_fixture.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6394,
+    [
+     "packages/flow/openadapt_flow/admitted_composition.py",
+     "packages/capture/openadapt_capture/authentication.py",
+     "packages/flow/openadapt_flow/shadow_db.py"
+    ]
+   ],
+   "código de terceiros": [
+    37,
+    [
+     "packages/flow/benchmark/choice_widgets/vendor/chosen.jquery.min.js",
+     "packages/flow/benchmark/choice_widgets/vendor/flatpickr.min.js",
+     "packages/flow/benchmark/choice_widgets/vendor/tom-select.complete.min.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    314,
+    [
+     "packages/flow/benchmark/scoreboard/raw/openemr_referral/certified/2026-10-20/1-r3-ines-carvalho/engine/.durable_state.lock",
+     "packages/flow/benchmark/scoreboard/raw/openemr_referral/certified/2026-10-20/2-r4-theo-lindqvist/engine/.durable_state.lock",
+     "packages/flow/benchmark/scoreboard/raw/openemr_referral/certified/2026-10-20/3-r5-grace-adeyemi/engine/.durable_state.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2512,
+    [
+     "packages/tray/assets/mark.svg",
+     "packages/desktop/src-tauri/icons/brand/openadapt-mark.svg",
+     "packages/flow/public-demo/evidence-packs/mockmed-triage-v1/artifacts/bundle/templates/step_003.png"
+    ]
+   ]
+  }
  }
 ]

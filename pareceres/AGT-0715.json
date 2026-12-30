@@ -96,5 +96,103 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "35b31b66680a2a9884370d46e93880d63b244755",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "web/dashboard/src/pages/models/virtualModels.svelte.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/pr-size.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "web/dashboard/src/pages/usage/CacheOverviewCards.svelte"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/httpclient/client.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/providers/config.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "internal/plugins/builtin/llmaltering/prompt.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docs.yml"
+   ]
+  ],
+  "cobertura": [
+   1577,
+   3573
+  ],
+  "fora": {
+   "documentação": [
+    565,
+    [
+     "docs/server.json",
+     "docs/install/install.sh",
+     "docs/install/install.ps1"
+    ]
+   ],
+   "testes": [
+    1425,
+    [
+     "tests/e2e/test-masterkey-disabled.sh",
+     "tests/e2e/test-clientip.sh",
+     "tests/e2e/test-iac-virtualmodels.sh"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "web/dashboard/src/lib/i18n/locale.js",
+     "web/dashboard/src/lib/i18n/README.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "web/dashboard/public/favicon.svg",
+     "web/dashboard/public/fonts/inter-latin.woff2",
+     "web/dashboard/public/fonts/inter-latin-ext.woff2"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "web/dashboard/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

@@ -1,28 +1,21 @@
 [
  {
   "commit": "b88c0de3f706f4f07337c9eda7133c736d1c9524",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "go.mod",
-    20,
-    "golang.ngrok.com/ngrok/v2 v2.1.1"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "go.mod"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
     "Makefile"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "go.mod"
    ],
    [
     "medio",

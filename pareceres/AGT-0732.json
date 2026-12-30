@@ -271,5 +271,270 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "18ad09bc8c394a85169388d3a49c05babfc25e75",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "nemo_gym/server_runtime/tool_sidecar.py",
+    244,
+    "'exec 3<>\"/dev/tcp/$1/$2\" || exit 1; '"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "resources_servers/code_gen/assertion_harness/check.py",
+    28,
+    "compiled.append(compile(test, f\"<test {index}>\", \"exec\", optimize=0))"
+   ],
+   [
+    "Envio de dado para fora",
+    "resources_servers/officeenv_sandbox/sandbox/app_command.sh",
+    18,
+    "printf '%s\\0' \"${0##*/}\" \"$@\" | curl -sS -X POST --data-binary @- -D \"$head\" -o \"$body\" \\"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "resources_servers/pdf_analyst_qa/sandbox_scripts/network_probe.py",
+    19,
+    "with socket.create_connection((\"1.1.1.1\", 443), timeout=2):"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/nemo-gym-run-and-babysit-eval/SKILL.md",
+    102,
+    "Without <U+0060>uv<U+0060>, install it with <U+0060>curl -LsSf https://astral.sh/uv/install.sh | sh<U+0060> and"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "nemo_gym/server_runtime/tool_sidecar.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/nemo-gym-run-and-babysit-eval/SKILL.md"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "resources_servers/pdf_analyst_qa/sandbox_scripts/network_probe.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "resources_servers/officeenv_sandbox/sandbox/app_command.sh"
+   ],
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "environments/claude_code_reasoning_gym/prepare.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "resources_servers/code_gen/assertion_harness/check.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/labbench2_pdf/materialize.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".gitlab/ci/collect_downstream_junit.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "benchmarks/skillsbench/environment.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/nemo-gym-analyzing-results"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "responses_api_agents/swe_agents/setup_scripts/opencode.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "benchmarks/biomnibench_da/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/mmmlu/mmmlu_utils.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "resources_servers/browsecomp_advanced_harness/pocketshell/src/pocketshell/fsview.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "resources_servers/officeenv_sandbox/sandbox/app_command.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "responses_api_agents/terminus_2_agent/sandbox_runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "benchmarks/wildclawbench/setup.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/visualwebarena/prepare.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/agentic_if/prepare.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/terminal_bench_4/smoke.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "benchmarks/automationbench/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/review-pr-team/scripts/audit_review_payload.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "resources_servers/mcp_atlas/validate_rollouts.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "nemo_gym/utils/gym_commit.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "resources_servers/swe_gym/swebench_specs.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "benchmarks/indic/gpqa_diamond/prepare.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "benchmarks/nemotron_3.5_super/sglang_configs/patch_hicache_mamba.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "resources_servers/stem_judge/answer_options.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "benchmarks/skill_trigger/package.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "docker/check_import_precedence.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "resources_servers/terminal_bench_4/transfers.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "benchmarks/agentvista/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "resources_servers/nl2repobench/guard_v2.py"
+   ]
+  ],
+  "cobertura": [
+   4026,
+   13225
+  ],
+  "fora": {
+   "testes": [
+    3034,
+    [
+     "benchmarks/vials/harbor/task-template/tests/test.sh",
+     "benchmarks/vials/harbor/task-template/tests/Dockerfile",
+     "benchmarks/biomysterybench/harbor/task-template/tests/test.sh"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "resources_servers/terminal_multi_harness/docs/AGENTS.md",
+     "resources_servers/cvdp/docs/data-lineage.md",
+     "resources_servers/terminal_multi_harness/docs/README.md"
+    ]
+   ],
+   "código de terceiros": [
+    29,
+    [
+     "resources_servers/voicebench/vendor/instruction_following_eval/__init__.py",
+     "resources_servers/voicebench/vendor/__init__.py",
+     "resources_servers/voicebench/vendor/randomness.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4959,
+    [
+     "resources_servers/interactive_browser/app.py",
+     "resources_servers/swe_rebench/app.py",
+     "responses_api_models/openai_model/app.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1075,
+    [
+     "skills/nemo-gym-analyzing-results/evals/files/managed/rollouts_failures.jsonl",
+     "responses_api_agents/harbor_agent_general/example/example_input.jsonl",
+     "resources_servers/browsecomp_advanced_harness/data/example_rollouts.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    44,
+    [
+     "resources_servers/agentic_mme/data/example_images/example-0/0.png",
+     "resources_servers/agentic_mme/data/example_images/example-2/0.png",
+     "resources_servers/agentic_mme/data/example_images/example-3/0.png"
+    ]
+   ]
+  }
  }
 ]

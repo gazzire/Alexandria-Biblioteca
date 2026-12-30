@@ -1,10 +1,10 @@
 [
  {
   "commit": "4592e1e91d4274a87102d5a6e187f0e81839f664",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Envio de dado para fora",
@@ -18,11 +18,6 @@
     "alto",
     "Envio de dado para fora",
     "src/i18n/locales/ar/settings.json"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src-tauri/src/services/ai.rs"
    ],
    [
     "alto",
@@ -78,6 +73,11 @@
     "medio",
     "Instrução sobre agir sem o usuário saber (confira o contexto)",
     "src/components/download/QueueItem.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src-tauri/src/services/ai.rs"
    ],
    [
     "medio",

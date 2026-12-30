@@ -1,17 +1,11 @@
 [
  {
   "commit": "07cfc4e3c7c3f9ee1fb9ceab2c89fe8715ad4254",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "apps/api/src/claudeUsage.ts",
-    512,
-    "const term = pty.spawn(binary, [\"--allowed-tools\", \"\"], {"
-   ],
    [
     "Envio de dado para fora",
     "apps/api/src/terminalRuntime/hookProcessor.ts",
@@ -22,13 +16,13 @@
   "riscos": [
    [
     "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "apps/api/src/claudeUsage.ts"
-   ],
-   [
-    "alto",
     "Envio de dado para fora",
     "apps/api/src/terminalRuntime/hookProcessor.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "apps/api/src/claudeUsage.ts"
    ],
    [
     "medio",

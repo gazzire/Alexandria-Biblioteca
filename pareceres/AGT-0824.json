@@ -125,5 +125,137 @@
     "docs/assets/hero.avif"
    ]
   ]
+ },
+ {
+  "commit": "7b2e89b14d3e5baa54d166f9afad468e7a5bb1ce",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/app-check/src/flags.rs",
+    11,
+    "\"webhook.site\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/app-check/src/flags.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/core/src/self_install/tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/core/src/manifest.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/core/src/manifest.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/app-check/src/collect.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "site/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "registry/index.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/rustyard/src/gui/apps.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/app-check/src/kept.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/triage/checks.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/api/src/mcp.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "registry/apps/bore.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/triage/suggestion.test.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/app-check/src/flags.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/app-check/src/collect.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/review-recheck.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/app-check/src/collect.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "registry/claims/openbitfun.toml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/release-hooks/pre-push"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/assets/hero.avif"
+   ]
+  ]
  }
 ]

@@ -1,17 +1,11 @@
 [
  {
   "commit": "4867390a63fcdb3be2abbddf5ed85e79004a3d47",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/virtuoso_bridge/profile_inventory.py",
-    35,
-    "values = dict(os.environ)"
-   ],
    [
     "Monta e prepara código recebido para executar",
     "src/virtuoso_bridge/transport/tunnel.py",
@@ -30,11 +24,6 @@
     "alto",
     "Conecta direto em um endereço IP da internet",
     "src/virtuoso_bridge/virtuoso/basic/resources/ramic_bridge_daemon.py"
-   ],
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/virtuoso_bridge/profile_inventory.py"
    ],
    [
     "alto",
@@ -65,6 +54,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "tests/test_bridge_audit_regressions.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/virtuoso_bridge/profile_inventory.py"
    ],
    [
     "medio",

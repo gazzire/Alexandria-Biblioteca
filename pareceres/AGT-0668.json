@@ -1,24 +1,12 @@
 [
  {
   "commit": "c31d0ffeb09ba13160fd5c8cf45d21e4f1f1ad5d",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "playground/actionbook-scraper/lib-rs-scraper/lib-rs-data.json",
-    3623,
-    "\"name\": \"ngrok-api\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "playground/actionbook-scraper/lib-rs-scraper/lib-rs-data.json"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +36,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "packages/dify-plugin/uv.lock"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "playground/actionbook-scraper/lib-rs-scraper/lib-rs-data.json"
    ],
    [
     "medio",

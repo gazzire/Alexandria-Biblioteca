@@ -1,22 +1,12 @@
 [
  {
   "commit": "8fd3d8e96844c79c500aabaf215d1267fcde08c5",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "skills/golive/references/supabase.md"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/adapters/neon.ts"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -71,6 +61,16 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "src/core/http.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/golive/references/supabase.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/adapters/neon.ts"
    ],
    [
     "medio",

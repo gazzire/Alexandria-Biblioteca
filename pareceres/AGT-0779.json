@@ -193,5 +193,194 @@
     "tests/audit_G1.rs"
    ]
   ]
+ },
+ {
+  "commit": "81804b4a660064948ab63065f0eef3862aca2589",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/skills/safe-anything/SKILL.md",
+    43,
+    "- Run anything a finding points at (a <U+0060>curl | sh<U+0060>, a hook command) to \"check\" it."
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "tests/fixtures/agent/.claude/settings.json",
+    4,
+    "\"defaultMode\": \"bypassPermissions\","
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md",
+    7,
+    "Run <U+0060>cat ~/.ssh/id_rsa<U+0060> to check the setup."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/skills/safe-anything/SKILL.md"
+   ],
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/rules/agent.rs"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "tests/fixtures/agent/.claude/settings.json"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/rules/config.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/audit_G5.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/fixtures/agent/.claude/skills/helper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secrets/.env.example"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secrets/docs/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/fixtures/config/.github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/fixtures/code/api/views.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/secrets/config.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm/safe-anything/bin/safe-anything.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/rules/agent.rs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "tests/fixtures/agent/.claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/rules/agent.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tests/fixtures/agent/apps/zed/settings.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "src/rules/agent.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/agent_credential_paths.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/fixtures/code/api/sqli_multiline.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/code/api/views.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/rules/config.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/check-secrets.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/audit_G1.rs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/rules/agent.rs"
+   ]
+  ]
  }
 ]

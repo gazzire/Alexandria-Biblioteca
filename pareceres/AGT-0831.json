@@ -1,24 +1,12 @@
 [
  {
   "commit": "80211869f55e9c2276a7e7f564356d6cb03b7d8c",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "src/lightmem/factory/pre_compressor/llmlingua_2.py",
-    18,
-    "\"Or for the latest version: pip install git+https://github.com/microsoft/LLMLingua.git\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "src/lightmem/factory/pre_compressor/llmlingua_2.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -58,6 +46,11 @@
     "medio",
     "Executa comando ou código no computador",
     "src/em2mem/embedding/VLM2Vec/src/data/utils/vision_utils.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/lightmem/factory/pre_compressor/llmlingua_2.py"
    ],
    [
     "medio",

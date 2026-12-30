@@ -1,24 +1,12 @@
 [
  {
   "commit": "9d407c5827e7ad3ffdd76f2bd939ff972e2d2e12",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "scripts/ts-trace-analysis.sh",
-    128,
-    "curl -s -X POST \"https://api.telegram.org/bot${TG_TOKEN}/sendMessage\" \\"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "scripts/ts-trace-analysis.sh"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -63,6 +51,11 @@
     "medio",
     "Código envia dado pela rede",
     "bin/ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "scripts/ts-trace-analysis.sh"
    ],
    [
     "medio",

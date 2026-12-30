@@ -221,5 +221,222 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6451aa4200e892a57570cbf1457c4373c2ae3738",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-mcp-registry.sh",
+    21,
+    "REGISTRY=https://registry.modelcontextprotocol.io"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Texto invisível revelado",
+    "backend/controllers/reactionController.ts"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "scripts/publish-mcp-registry.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/scripts/staging-seed.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/bwrap-bind-fd.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/controllers/reactionController.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "backend/controllers/reactionController.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cli/src/lib/sandbox/seatbelt.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "frontend/src/v2/landing/V2LandingPage.tsx"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/litellm-guard-check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/routes/discord.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/controllers/oauthController.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "backend/scripts/encrypt-discord-webhook-url.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/models/DiscordIntegration.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/middleware/sharedRateLimitStore.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/routes/pods.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/src/lib/daemon-service.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/index.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cli/src/lib/adapters/codex.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "cli/scripts/codex-private-linux-probe.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/services/outboundUrlGuard.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "backend/services/podMemoryFrame.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "cli/src/lib/sandbox/microsandbox-mcp-bridge.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "cli/src/commands/agent.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/agent-computer-steel-probe.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/vm-two-workers/ci/run.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1871,
+   4801
+  ],
+  "fora": {
+   "documentação": [
+    655,
+    [
+     "docs/agents/provider-error-text.md",
+     "docs/agents/pod-size-and-goal.md",
+     "docs/agents/session-recycle.md"
+    ]
+   ],
+   "testes": [
+    2188,
+    [
+     "frontend/src/i18n/__tests__/zh-task-board-term.test.ts",
+     "cli/__tests__/jest-home-cleanup.fixture.mjs",
+     "backend/__tests__/unit/routes/registry.helpers.normalize-instance-id.test.js"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "backend/__tests__/unit/vendor/seatsRecordVendor.test.js",
+     "backend/vendor/seats/src/failures.js",
+     "backend/vendor/seats/src/record/otel.js"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "frontend/src/i18n/cjkGap.ts",
+     "frontend/src/i18n/index.ts",
+     "frontend/src/i18n/locales/en.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "cli/src/lib/daemon-lock.js",
+     "packages/sdk-js/package-lock.json",
+     "packages/provider-proxy/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    60,
+    [
+     "docs-site/logo/commonly-mark-dark.svg",
+     "docs-site/logo/commonly-mark-light.svg",
+     "frontend/design-system/assets/commonly-mark.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "frontend/src/content/guides.json"
+    ]
+   ]
+  }
  }
 ]

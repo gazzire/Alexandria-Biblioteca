@@ -1,24 +1,12 @@
 [
  {
   "commit": "e0c63f4b6e53c51e4867bdab0148b42d7e7a8d38",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/fpf_query_token_gate.sh",
-    113,
-    "--index-url=https://pypi.org/simple \\"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/fpf_query_token_gate.sh"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -68,6 +56,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: comentário)",
     "lefthook.yml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/fpf_query_token_gate.sh"
    ]
   ],
   "cobertura": [

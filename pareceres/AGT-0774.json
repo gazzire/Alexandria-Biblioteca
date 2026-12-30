@@ -129,5 +129,136 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "78bbab7d1f4e9cc8831476432d767ffbc7cd4a79",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "Dockerfile",
+    228,
+    "CMD bash -c 'if [ \"${DONSETCH_TRANSPORT:-stdio}\" = \"http\" ]; then </dev/tcp/127.0.0.1/${DONSETCH_HTTP_PORT:-8765}; else donsetch --version >/dev/null; fi' || ex"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/h2h_tavily.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/save-cache/action.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bench/regression.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/fetch/src/engine_tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/battle.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_dev.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/fetch/src/engine_host.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/fetch/src/challenge.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/npm-publish.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/gates.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/cli/settings/schema.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/build/action.yml"
+   ]
+  ],
+  "cobertura": [
+   344,
+   1958
+  ],
+  "fora": {
+   "código de terceiros": [
+    1538,
+    [
+     "crates/fetch/vendor/btls-sys/deps/boringssl/util/ar/testdata/sample/foo.c",
+     "crates/fetch/vendor/wreq/src/client/layer.rs",
+     "crates/fetch/vendor/wreq/src/conn/net/uds.rs"
+    ]
+   ],
+   "testes": [
+    50,
+    [
+     "tests/it/disk_state.rs",
+     "tests/it/rules_off_switch.rs",
+     "tests/it/state_sandbox.rs"
+    ]
+   ],
+   "documentação": [
+    11,
+    [
+     "docs/benchmarks/fetch-2026-11-18.json",
+     "docs/brightdata.md",
+     "docs/rules-architecture.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "assets/readme/fetch-route.svg",
+     "assets/byok-keys.png",
+     "assets/readme/masthead.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

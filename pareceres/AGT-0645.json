@@ -1,29 +1,12 @@
 [
  {
   "commit": "6ae6e5a19fb8259ba7489e0f45100b62621f3113",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "src/hearth/adapters/telegram.ts",
-    185,
-    "return <U+0060>https://api.telegram.org/bot${this.token}/${method}<U+0060>;"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "src/hearth/adapters/telegram.ts"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/hearth/telegram-api.ts"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -81,6 +64,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/hearth/adapters/telegram.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "scripts/build.ts"
    ],
@@ -123,6 +111,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "src/core/prompts/modes/index.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/hearth/telegram-api.ts"
    ],
    [
     "medio",

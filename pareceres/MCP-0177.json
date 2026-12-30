@@ -159,5 +159,153 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f32dc3b1d8dca7103af52ebf84bbe51f3d1bf278",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/unifi-mcp-shared/src/unifi_mcp_shared/console_settings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/access/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/smoke-plugin-setup.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "apps/worker/README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/api/src/unifi_api/static/admin/pico.min.css"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/smoke-api-image.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "packages/unifi-mcp-shared/src/unifi_mcp_shared/bootstrap.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "apps/api/src/unifi_api/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/python/programmatic_client.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/api/src/unifi_api/db/crypto.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/home/src/unifi_mcp_home/connections.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/test-pruning/scripts/mutdiff.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/network/src/unifi_network_mcp/tools/stats.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/unifi-access/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/unifi-protect/skills/unifi-protect-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/home/AGENTS.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/add-integration-api-tool/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/api/src/unifi_api/config.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/check_pin_alignment.py"
+   ]
+  ],
+  "cobertura": [
+   1230,
+   2468
+  ],
+  "fora": {
+   "testes": [
+    1126,
+    [
+     "apps/api/tests/__init__.py",
+     "apps/api/tests/graphql/__init__.py",
+     "apps/api/tests/graphql/fixtures/__init__.py"
+    ]
+   ],
+   "documentação": [
+    67,
+    [
+     "docs/explore.js",
+     "docs/app.js",
+     "docs/.nojekyll"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    42,
+    [
+     "packages/unifi-mcp-shared/src/unifi_mcp_shared/assets/icons/innerspace-48.png",
+     "apps/home/src/unifi_mcp_home/page/files/icon.svg",
+     "assets/favicon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "apps/worker/package-lock.json",
+     "apps/worker/worker/package-lock.json",
+     "uv.lock"
+    ]
+   ]
+  }
  }
 ]

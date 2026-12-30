@@ -1,28 +1,21 @@
 [
  {
   "commit": "f03c23bb4d0176b958f54c62d4cb23a5e1a65a39",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/grade_long.py",
-    33,
-    "e = dict(os.environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/grade_long.py"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
     "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/grade_long.py"
    ],
    [
     "medio",

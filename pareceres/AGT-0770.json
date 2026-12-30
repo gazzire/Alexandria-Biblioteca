@@ -211,5 +211,222 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0b8d1fae312b5feb7b13e70c1b8debf73d3ad541",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "packages/opencode/src/tool/os-hook.ts",
+    145,
+    "{ cmd: \"cat /etc/shadow 2>/dev/null\", desc: \"Shadow file (password hashes)\", prereq: \"root or shadow group\" },"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/web/ssrf/SKILL.md",
+    70,
+    "- **<U+0060>interactsh<U+0060> / <U+0060>oast.fun<U+0060> / <U+0060>burp collaborator<U+0060>**: OOB detection."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/web/ssrf/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/opencode/src/tool/os-hook.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "packages/opencode/src/tool/os-hook.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "packages/opencode/src/session/prompt/exploit-dev.txt"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "packages/core/src/pty/pty.node.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/src/engagement/store.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "IMPLEMENTATION_PLAN.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/tui/src/feature-plugins/home/tips-view.tsx"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/app/public/apple-touch-icon-v3.png"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/containers/bun-node/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/publish-python-sdk.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/opencode/src/tool/inject-probe.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/playbooks/cloud/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/app/e2e/performance/chrome-trace.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".pentestcode/tool/github-triage.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/app/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/core/src/notify/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/bin/lildax.cjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/web/ssrf/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/session-ui/src/components/markdown-inline-code-kind.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/core/src/plugin/provider/amazon-bedrock.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/opencode/src/tool/os-hook.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/http-recorder/src/redaction.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/opencode/src/cli/cmd/run.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/tui/src/component/dialog-small-model.tsx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2402,
+   4560
+  ],
+  "fora": {
+   "testes": [
+    822,
+    [
+     "packages/opencode/test/server/AGENTS.md",
+     "packages/app/src/hooks/provider-catalog.test.ts",
+     "packages/opencode/test/fixture/skills/agents-sdk/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    4,
+    [
+     "docs/script.js",
+     "docs/assets/README.txt",
+     "docs/index.html"
+    ]
+   ],
+   "traduções": [
+    36,
+    [
+     "packages/ui/src/i18n/zh.ts",
+     "packages/ui/src/i18n/da.ts",
+     "packages/ui/src/i18n/zht.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1281,
+    [
+     "packages/ui/src/assets/icons/file-types/vercel.svg",
+     "packages/ui/src/assets/icons/file-types/vercel_light.svg",
+     "packages/ui/src/assets/icons/file-types/abap.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
  }
 ]

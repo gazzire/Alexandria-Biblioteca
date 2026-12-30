@@ -1,45 +1,12 @@
 [
  {
   "commit": "4b5180c5ba8e1b456c53b36b7f90f17964131a16",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "pkg/catalog/registry_to_catalog.go",
-    251,
-    "command = append(command, \"--index-url\", pkg.RegistryBaseURL)"
-   ],
-   [
-    "Envio de dado para fora",
-    "pkg/secretsscan/rules.go",
-    131,
-    "expression: <U+0060>https:\\/\\/hooks.slack.com\\/services\\/[A-Za-z0-9+\\/]{44,48}<U+0060>,"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "pkg/secretsscan/rules.go"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "pkg/gateway/docker_binds.go"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "pkg/secretsscan/rules.go"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "pkg/catalog/registry_to_catalog.go"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -67,8 +34,23 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "pkg/secretsscan/rules.go"
+   ],
+   [
+    "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "pkg/gateway/docker_binds.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "pkg/secretsscan/rules.go"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "pkg/catalog/registry_to_catalog.go"
    ]
   ],
   "cobertura": [

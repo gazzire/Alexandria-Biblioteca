@@ -1,29 +1,12 @@
 [
  {
   "commit": "691c1d0ef1e775c114896b70669569426c241bef",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills-catalog/image-processing-and-computer-vision/matlab-integrate-pytorch-vision/SKILL.md",
-    71,
-    "- If it needs <U+0060>pip install git+<url><U+0060>: use <U+0060>MPyReq.pipPackage(\"git+<url>\", Name=\"<ProjectName>\")<U+0060>"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills-catalog/matlab-data-import-and-analysis/matlab-secure-credentials/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills-catalog/image-processing-and-computer-vision/matlab-integrate-pytorch-vision/SKILL.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -43,6 +26,11 @@
     "medio",
     "Executa comando ou código no computador",
     "skills-catalog/matlab-software-development/matlab-modernize-code/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills-catalog/image-processing-and-computer-vision/matlab-integrate-pytorch-vision/SKILL.md"
    ],
    [
     "medio",

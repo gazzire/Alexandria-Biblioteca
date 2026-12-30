@@ -121,5 +121,122 @@
     "electron/env-check.cjs"
    ]
   ]
+ },
+ {
+  "commit": "784e4515cc8b3e0a1da60912c29a54aabf628a03",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "proxima-agent/proxima_agent/mcp_server/tools/_common.py",
+    103,
+    "compile(source, path, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "proxima-agent/proxima_agent/mcp_server/tools/_common.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/agent/remote-agent.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "proxima-agent/tests/test_mcp_policy.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "proxima-agent/proxima_agent/mcp_server/policy.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "proxima-agent/tests/test_mcp_policy.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/utils/secrets.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/mcp/helpers.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "proxima-agent/tests/test_audit_fixes.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "proxima-agent/proxima_agent/tools/snapshots.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "proxima-agent/tests/test_agent_tool_fixes.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/api/byok/keys.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "electron/api/pages/apikey.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "electron/agent/remote-agent.cjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "proxima-agent/proxima_agent/mcp_server/runtime.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "proxima-agent/proxima_agent/mcp_server/tools/files.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "proxima-agent/proxima_agent/mcp_server/serve.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/architecture.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "electron/env-check.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "proxima-agent/proxima_agent/tools/system/proc_tree.py"
+   ]
+  ]
  }
 ]

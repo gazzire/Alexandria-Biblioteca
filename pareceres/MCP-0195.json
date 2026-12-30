@@ -1,40 +1,12 @@
 [
  {
   "commit": "f2e5d99a27668a47fc3942c028350e5b5f0b3cdb",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "integrations/tunnels/tunnel-common.sh",
-    76,
-    "if ! prompt_install ngrok; then"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/publish-pypi.sh",
-    156,
-    "--index-url https://test.pypi.org/simple/"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "integrations/tunnels/tunnel-common.sh"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "scripts/publish-pypi.sh"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/publish-pypi.sh"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -77,13 +49,8 @@
    ],
    [
     "medio",
-    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
-    "benchmarks/mcp_http.py"
-   ],
-   [
-    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
-    "tests/compliance/test_dogfood_runner.py"
+    "benchmarks/mcp_http.py"
    ],
    [
     "medio",
@@ -94,6 +61,11 @@
     "medio",
     "Código envia dado pela rede",
     "infra/cloudflare/sandbox-control/src/index.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "integrations/tunnels/tunnel-common.sh"
    ],
    [
     "medio",
@@ -149,6 +121,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "apps/desktop-client/mcp_desktop_client/locales/app_zh_CN.qm"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/publish-pypi.sh"
    ]
   ]
  }

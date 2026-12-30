@@ -94,5 +94,106 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "cebf3b5ef81552807b9db7a55de7bc97ef8e8197",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/build_gold.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_domain_bench.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/oa-convert/src/archive.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/direction_bench.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/provider/ollama.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "datasets/open/cassettes/03f0bf09db63360b4fd1a0300f8427c82741af4888412385045337d51420f2ab.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/plugins/claude_cli.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/build_gold_extended.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "datasets/gold/dev/files/adv_d1.txt"
+   ]
+  ],
+  "cobertura": [
+   15711,
+   20441
+  ],
+  "fora": {
+   "testes": [
+    1140,
+    [
+     "crates/oa-convert/tests/pdf-gold/build.sh",
+     "tests/common/catalog.rs",
+     "crates/oa-convert/tests/pdf-gold/src/quartz-cid.swift"
+    ]
+   ],
+   "documentação": [
+    34,
+    [
+     "docs/agents.md",
+     "docs/assets/how-it-works.sha256",
+     "docs/verifier-bench.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "examples/catalog/assignments.csv",
+     "examples/inventory.csv",
+     "examples/team.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3533,
+    [
+     "datasets/gold/cassettes/efae6c33011d537490fbe4c7b3348a3870a5b901f3670df61878bbcdd5da3cb7.json",
+     "datasets/open/cassettes/d8f7d1087656cd09cc66c9671dfd5391b3a17211546176d65f1ab8f4b6fc57e6.json",
+     "datasets/open/cassettes/1c115a61864a472ab511a0b15dceb39e3d7a6c38041cb70f4e83b12342389fc4.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "datasets/sample/files/architecture_diagram.png",
+     "datasets/figures/offline_table.pdf",
+     "datasets/sample/files/highres_board.png"
+    ]
+   ]
+  }
  }
 ]

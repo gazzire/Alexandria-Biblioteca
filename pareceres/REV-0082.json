@@ -1,10 +1,10 @@
 [
  {
   "commit": "0fabdefb7eb966c1f342b95c2b09f48bdad52f9f",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
@@ -17,29 +17,13 @@
     "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/persisted/aot.py",
     270,
     "code = compile(source, \"<source>\", \"exec\")"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/python/compat.py",
-    693,
-    "return dict(os.environ)"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/python/compat.py"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/conch/checkers.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/protocols/ftp.py"
    ],
    [
     "alto",
@@ -78,6 +62,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/python/compat.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
     "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/conch/test/test_recvline.py"
    ],
@@ -110,6 +99,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/conch/test/test_checkers.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "自动化篇/selenium/Twisted-20.3.0-cp39-cp39-win_amd64.whl!twisted/protocols/ftp.py"
    ],
    [
     "medio",

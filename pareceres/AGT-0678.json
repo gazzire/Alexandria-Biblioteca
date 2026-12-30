@@ -1,34 +1,12 @@
 [
  {
   "commit": "74d0491b06f479184eafb075b5f04138c36c60b5",
-  "data": "2026-12-26",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "assets/completions/pip.json",
-    1,
-    "\":[],\"generators\":[]}],\"required\":false,\"repeatable\":false,\"hidden\":false},{\"names\":[\"--abi\"],\"description\":\"Only use wheels compatible with Python abi <abi>, e"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/terminal/generator.rs"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "crates/tty7-cli/src/keys.rs"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "assets/completions/pip.json"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -101,6 +79,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "crates/tty7-cli/src/keys.rs"
+   ],
+   [
+    "medio",
     "Pede poder de administrador",
     ".github/workflows/ci.yml"
    ],
@@ -118,6 +101,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "assets/tty7.icns"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "assets/completions/pip.json"
    ]
   ],
   "cobertura": [

@@ -65,5 +65,72 @@
     "library/models/face_landmarker.task"
    ]
   ]
+ },
+ {
+  "commit": "ec1047b07e37a4a292b13f73a548fa1e11c7838c",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/zernio/SKILL.md",
+    62,
+    "<U+0060>curl -sf -X PUT -H \"Content-Type: video/mp4\" --data-binary @\"<final.mp4>\" \"$UPLOAD_URL\"<U+0060> (expect an empty 200)."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/zernio/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "recipes/caption-news/captionnews.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "recipes/seoul-list/build.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/zernio/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/finals.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/tts_elevenlabs.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/lib/ai-tag.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "recipes/caption-news/captionnews.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "templates/agents/reel-helper.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "library/models/face_landmarker.task"
+   ]
+  ]
  }
 ]

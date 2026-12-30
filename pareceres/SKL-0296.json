@@ -212,5 +212,204 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6742e382a804bb1907568db6d88486b89d620c5b",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/minutes/minutes-cleanup/SKILL.md",
+    77,
+    "rm -f ~/.minutes/recording.pid"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".agents/skills/minutes/minutes-cleanup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/core/src/copilot/ollama_provider.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/minutes/minutes-video-review/scripts/video_review.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/apt-install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/apt-install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/archive-convert/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/smoke_voice_continuity.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_dev_app_signing.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "crates/mcp/src/autoInstall.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/core/src/voice_live/artifact_host.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/minutes/minutes-video-review/scripts/video_review.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/sdk/src/reader.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/plugins/minutes/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".devcontainer/setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tauri/src-tauri/src/commands.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/core/src/voice_live/mod.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/core/src/scoped_room.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "crates/archive-core/src/retrieval.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/setup.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/plugins/minutes/agents/meeting-analyst.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".agents/skills/minutes/minutes-video-review/scripts/video_review.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/seal_apple_speech_worker_hash.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/setup-hooks.sh"
+   ]
+  ],
+  "cobertura": [
+   988,
+   1725
+  ],
+  "fora": {
+   "documentação": [
+    230,
+    [
+     "docs/demo-video/package.json",
+     "docs/demo/package.json",
+     "docs/demo-video/remotion.config.ts"
+    ]
+   ],
+   "testes": [
+    257,
+    [
+     "scripts/make-archive-qa-fixtures.test.sh",
+     "scripts/verify-archive-pilot-artifact.test.sh",
+     "tauri/src-tauri/tests/cli_install_detection.rs"
+    ]
+   ],
+   "código de terceiros": [
+    5,
+    [
+     "tauri/src/vendor/xterm/xterm-addon-fit.js",
+     "tauri/src/vendor/xterm/minutes-theme.js",
+     "tauri/src/vendor/marked.min.js"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "tauri/src/locales/zh-CN.js",
+     "tauri/src/locales/pt-BR.js",
+     "tauri/src/locales/zh-TW.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    40,
+    [
+     "site/public/favicon.svg",
+     "tauri/src-tauri/icons/icon-tray.png",
+     "tauri/src-tauri/icons/icon-recording-dark.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    186,
+    [
+     ".claude/plugins/minutes/packs/founder-weekly.json",
+     "LICENSE",
+     "crates/mcp/LICENSE"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "tooling/skills/package-lock.json",
+     "crates/transcribe-plugin/Cargo.lock",
+     "tooling/minutes-tui/package-lock.json"
+    ]
+   ]
+  }
  }
 ]
