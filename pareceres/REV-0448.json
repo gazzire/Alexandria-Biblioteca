@@ -1,24 +1,12 @@
 [
  {
   "commit": "dcd753c34f92acd953d164cfcdf284e3d1a714b8",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt",
-    120,
-    ".url(\"https://api.telegram.org/bot$token/$method\")"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +36,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "app/src/main/java/bsh/ParserTokenManager.java"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt"
    ],
    [
     "medio",

@@ -58,5 +58,35 @@
     ".azure-pipelines/publish-docker.yml"
    ]
   ]
+ },
+ {
+  "commit": "75f4181ec2bb2517c8483f28540f4d7805a589e8",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "update-readme.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/testserver/key.pem"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "roll.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".azure-pipelines/publish-docker.yml"
+   ]
+  ]
  }
 ]

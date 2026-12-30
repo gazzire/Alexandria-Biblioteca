@@ -1,24 +1,12 @@
 [
  {
   "commit": "7204806d0a99d09cc1b6068e38a7363eb03d868f",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "crates/query-engine/src/audit/detectors.rs",
-    213,
-    "(\"hooks.slack.com/services/T\", \"Slack Webhook\"),"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "crates/query-engine/src/audit/detectors.rs"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -43,6 +31,11 @@
     "medio",
     "Código envia dado pela rede",
     "apps/gui/src/api/client.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "crates/query-engine/src/audit/detectors.rs"
    ],
    [
     "medio",

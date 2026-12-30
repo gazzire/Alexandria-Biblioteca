@@ -41,5 +41,48 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "66aaa13255f75014d0e822afe4c6f4987b6807b6",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "brut.apktool/apktool-lib/src/main/resources/prebuilt/android-framework.jar"
+   ]
+  ],
+  "cobertura": [
+   131,
+   383
+  ],
+  "fora": {
+   "testes": [
+    248,
+    [
+     "brut.apktool/apktool-lib/src/test/java/brut/androlib/meta/MaliciousYamlTest.java",
+     "brut.apktool/apktool-lib/src/test/java/brut/androlib/res/AaptVersionTest.java",
+     "brut.apktool/apktool-lib/src/test/java/brut/androlib/ExternalEntityTest.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     ".github/assets/sponsors/emerge-tools-vertical-black.svg",
+     ".github/assets/sponsors/emerge-tools-vertical-white.svg",
+     ".github/assets/sponsors/sourcetoad-horizontal.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "brut.apktool/apktool-lib/src/main/resources/prebuilt/macosx/aapt2"
+    ]
+   ]
+  }
  }
 ]

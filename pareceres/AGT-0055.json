@@ -18,5 +18,35 @@
     "agents/21-pii-sanitization-agent/agent.py"
    ]
   ]
+ },
+ {
+  "commit": "80884d079b69e5abbf105125b2a2eb28c0dcbc6e",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/star-history.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/21-pii-sanitization-agent/agent.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "images/use-cases/banking-lending/1.svg"
+   ]
+  ]
  }
 ]

@@ -1,29 +1,12 @@
 [
  {
   "commit": "b6c41453be8e590729d2bc04ff229b08a27e3bb2",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Mac/VPN_split.sh",
-    16,
-    "pip3 install git+https://github.com/dlenski/vpn-slice.git"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "Virtualization/kvm-qemu.sh"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Mac/VPN_split.sh"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -43,6 +26,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "Virtualization/kvm-qemu.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Mac/VPN_split.sh"
    ],
    [
     "medio",

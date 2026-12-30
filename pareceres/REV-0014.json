@@ -80,5 +80,87 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "711734d0227012723dd8d74f5a9352f939fccad4",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bindings/ocaml/Makefile"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bindings/ocaml/test_arm.ml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bindings/const_generator.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/CITest.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bindings/python/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1996,
+   3991
+  ],
+  "fora": {
+   "testes": [
+    1938,
+    [
+     "suite/auto-sync/src/autosync/cpptranslator/Tests/Patches/template_src.c",
+     "suite/auto-sync/src/autosync/cpptranslator/Tests/Differ/old_src/diff_test_file_patching_new.c",
+     "tests/integration/compat_header/src/test_riscv_compatibility_header.c"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "suite/auto-sync/vendor/README.md"
+    ]
+   ],
+   "documentação": [
+    9,
+    [
+     "docs/README.md",
+     "docs/html/syntax_flags_table.html",
+     "docs/html/details_flags_table.html"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "bindings/vb6/screenshot.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    46,
+    [
+     "arch/ARM/ARMGenAsmWriter.inc",
+     "arch/TriCore/TriCoreGenCSMappingInsnOp.inc",
+     "arch/Mips/MipsGenInstrInfo.inc"
+    ]
+   ]
+  }
  }
 ]

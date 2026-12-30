@@ -185,5 +185,187 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "cce872644fbcdf7a1c7bf21997943f48e696fb7c",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/src/main/java/me/zhanghai/android/files/provider/root/ShellScriptAuditor.kt",
+    777,
+    "if (path.startsWith(\"/dev/tcp/\") || path.startsWith(\"/dev/udp/\")) {"
+   ],
+   [
+    "Envio de dado para fora",
+    "tools/remote-terminal-e2e.sh",
+    3692,
+    "up=$(curl -s -o /dev/null -w \"%{http_code}\" -H \"X-OM-Key: $WEB_CODE\" -T \"$OUT/from_pc.txt\" \"$B/api/up?p=/Download&n=from_pc.txt\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "app/src/main/java/me/zhanghai/android/files/provider/root/ShellScriptAuditor.kt"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "tools/remote-terminal-e2e.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "TestCompiledScript/src/main.cpp"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "app/src/main/java/me/zhanghai/android/files/provider/root/ShellScriptAuditor.kt"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: frase de proibição ou bloqueio)",
+    "app/src/main/java/me/zhanghai/android/files/provider/root/CommandGuard.kt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/main/java/me/zhanghai/android/files/extensions/OmExtensionModels.kt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "app/src/main/java/me/zhanghai/android/files/extensions/OmPackageSecurity.kt"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "app/src/main/java/me/zhanghai/android/files/terminal/remote/SshKeys.kt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "native/om-box/src/applets/tar.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tools/remote-terminal-e2e.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "native/krakatau2/src/lib/disassemble/string.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/connect-proxy.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "tools/remote-terminal-e2e.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/src/main/java/me/zhanghai/android/files/appmanager/running/RunningAppsLoader.kt"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "native/om-sentinel/tools/evasion-tests.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "native/om-box/src/applets/linux.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/remote-terminal-e2e.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "app/src/main/java/me/zhanghai/android/files/terminal/remote/SshKeys.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/src/main/java/me/zhanghai/android/files/terminal/remote/RemoteProfileEditActivity.kt"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "app/src/main/java/me/zhanghai/android/files/filelist/ScriptRunnerHelper.kt"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "app/src/main/java/me/zhanghai/android/files/provider/root/CommandGuard.kt"
+   ]
+  ],
+  "cobertura": [
+   2516,
+   4765
+  ],
+  "fora": {
+   "testes": [
+    293,
+    [
+     "native/om-box/tests/netbox-tests.sh",
+     "native/om-box/tests/netbox-android.sh",
+     "tools/java-tools/test/device.sh"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/mcp-agent/SKILL.md",
+     "docs/licenses/flaticon.txt",
+     "docs/licenses/cli-kit.txt"
+    ]
+   ],
+   "traduções": [
+    14,
+    [
+     "app/src/main/java/me/zhanghai/android/files/viewer/translation/TranslationSelection.kt",
+     "app/src/main/java/me/zhanghai/android/files/viewer/translation/TranslationRun.kt",
+     "app/src/main/java/me/zhanghai/android/files/viewer/translation/TranslationMatcher.kt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1749,
+    [
+     "TestCompiledScript/imgui/imgui_tables.cpp",
+     "TestCompiledScript/imgui/imgui_draw.cpp",
+     "TestCompiledScript/imgui/imgui_widgets.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    174,
+    [
+     "app/src/main/res/drawable-nodpi/ic_root_kernelsu.webp",
+     "app/src/main/res/drawable/ic_root_kernelsu.webp",
+     "app/src/main/res/mipmap-mdpi/downloads_shortcut_icon.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "native/om-fw/Cargo.lock",
+     "native/om-mem/Cargo.lock",
+     "native/om-sentinel/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

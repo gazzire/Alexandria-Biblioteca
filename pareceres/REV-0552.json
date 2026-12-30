@@ -1,24 +1,12 @@
 [
  {
   "commit": "8ed737d2b3957897ea01bccc836752899d375951",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/frida_analykit/env/manager.py",
-    120,
-    "dict(os.environ),"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/frida_analykit/env/manager.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -28,6 +16,11 @@
     "medio",
     "Apaga arquivo ou pasta",
     "src/frida_analykit/env/registry.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/frida_analykit/env/manager.py"
    ],
    [
     "medio",

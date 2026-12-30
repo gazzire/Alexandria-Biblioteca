@@ -53,5 +53,60 @@
     ".github/workflows/npm-rust-publish.yml"
    ]
   ]
+ },
+ {
+  "commit": "1ae103d23028b426071f324f21be1f3be3b8c9b0",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/npm-rust-publish.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "fixtures/follow-symlinks-demo/root/corpus"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/crates/basta/src/lang/javascript.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "fixtures/semantic-demo/frontend/src/lib/components/SignupForm.svelte"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rust/basta/run-basta.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "FORMATS.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/npm-rust-publish.yml"
+   ]
+  ]
  }
 ]

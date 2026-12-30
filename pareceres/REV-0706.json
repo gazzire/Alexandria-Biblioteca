@@ -1,0 +1,42 @@
+[
+ {
+  "commit": "6d97e5a1f293c82012da61372691519a4362af58",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "installer/linux/package_appimage.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "installer/linux/package_deb.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "installer/linux/check_linux_bundle.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "installer/linux/check_linux_bundle.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/CppBins/cpp_dll.dll"
+   ]
+  ]
+ }
+]

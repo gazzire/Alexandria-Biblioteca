@@ -1,24 +1,12 @@
 [
  {
   "commit": "e8380d18555a694080a79fb6246838f4f5100aa5",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/verify_recall.py",
-    20,
-    "ENV = dict(os.environ, XT_HOME=_XT_TMP)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/verify_recall.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -78,6 +66,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "native/xtforge-go/internal/guard/guard_test.go"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/verify_recall.py"
    ],
    [
     "medio",

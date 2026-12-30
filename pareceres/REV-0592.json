@@ -111,5 +111,111 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "fd767c0399a84c9cec79c6368f23e4ba1084ff54",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/client-next/tools/perf/core/raw-cdp.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/client-next/tools/execution/facts-store.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/client-next/src/engine/foundation/ui/stall-network-categories.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/client-next/tools/beta/verify.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/re/revtool/test_revtool_paths.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/client-next/src/engine/foundation/assets/base64.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/client-next/tools/perf/bench/presentation-time-bench.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apps/client-next/tools/dev/edge.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/client-next/tools/audit/harness.mjs"
+   ]
+  ],
+  "cobertura": [
+   4414,
+   12009
+  ],
+  "fora": {
+   "documentação": [
+    116,
+    [
+     "docs/agents/persistence.md",
+     "docs/agents/README.md",
+     "docs/agents/native-evidence.md"
+    ]
+   ],
+   "testes": [
+    5360,
+    [
+     "scripts/test/suites/cif.mjs",
+     "apps/server/internal/data/store/race_detector_off_test.go",
+     "apps/server/internal/domain/bodystatus_cos_test.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "apps/client-next/src/engine/foundation/gameplay/cast-motion-lock.ts",
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2113,
+    [
+     "apps/server/internal/game/quest/goria7.go",
+     "apps/server/internal/game/world/simulation/monsterpending_recheck.go",
+     "scripts/core/native_texture.py"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "apps/client-next/tools/types/third_party/webgpu-types-0.1.71/index.d.ts",
+     "apps/client-next/tools/types/third_party/webgpu-types-0.1.71/LICENSE"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "scripts/build/shared/art/guide/gd_control.png",
+     "scripts/build/shared/art/guide/pvp_duel.png"
+    ]
+   ]
+  }
  }
 ]

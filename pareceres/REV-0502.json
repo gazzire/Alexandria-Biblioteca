@@ -1,10 +1,10 @@
 [
  {
   "commit": "96197b022e3e38f7ac28a3a1a29a51ca5d23b6a4",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
@@ -24,16 +24,6 @@
     "alto",
     "Abre acesso remoto ao computador (shell reverso)",
     "corpus/shell/bash/megafile/edge_cases.sh"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "corpus/python/freezers/pex/extracted/.bootstrap/pex/fetcher.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "editors/binja/__init__.py"
    ],
    [
     "alto",
@@ -109,6 +99,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "corpus/python/freezers/pex/extracted/.bootstrap/pex/auth.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "editors/binja/__init__.py"
    ],
    [
     "medio",

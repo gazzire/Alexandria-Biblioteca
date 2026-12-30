@@ -38,5 +38,45 @@
     "apps/extension/package.json"
    ]
   ]
+ },
+ {
+  "commit": "e0b98f3dac85e32fdf10557d812cc4853ef96794",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/extension/scripts/smoke-browser-control.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/extension/extension-key.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/mcp/src/commands/testing/hard-fixtures.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/extension/scripts/smoke-browser-control.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/extension/package.json"
+   ]
+  ]
  }
 ]

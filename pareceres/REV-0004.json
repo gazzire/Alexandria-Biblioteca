@@ -107,5 +107,114 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7370aefb891765cedd91bc06beb74f2447352e53",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "binr/blob/Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "dist/docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "libr/syscall/d/darwin-arm-32.sdb.txt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libr/main/rafs2.c"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "libr/egg/p/egg_exec.c"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "shlr/www/p/panels.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dist/pip/setup.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "dist/netbsd/guest/install.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "binr/radare2/Makefile"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "dist/pip/setup.py"
+   ]
+  ],
+  "cobertura": [
+   2100,
+   5533
+  ],
+  "fora": {
+   "testes": [
+    1620,
+    [
+     "test/unit/legacy_unit/util/diff/Makefile",
+     "test/unit/legacy_unit/config/Makefile",
+     "test/unit/legacy_unit/reg/Makefile"
+    ]
+   ],
+   "documentação": [
+    137,
+    [
+     "doc/3D/Makefile",
+     "doc/sandbox/Makefile",
+     "doc/pdb/package.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1663,
+    [
+     "libr/arch/p/mips_gnu/micromips-opc.c",
+     "libr/core/visual.c",
+     "libr/arch/p/x86/plugin_cs.c"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "dist/nix/flake.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "shlr/www/icon.png",
+     "shlr/www/m/images/icon.png",
+     "shlr/www/old/rlogo2.png"
+    ]
+   ]
+  }
  }
 ]

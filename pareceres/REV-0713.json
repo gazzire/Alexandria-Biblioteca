@@ -1,0 +1,64 @@
+[
+ {
+  "commit": "5bcffb98c016c8069367df19168ac73b7c7c3e8a",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docker/pins/pwn-report-ropper.json",
+    23,
+    "\"description\": \"Ropper\\n================\\n[![Build Status](https://travis-ci.org/sashs/Ropper.svg?branch=master)](https://travis-ci.org/sashs/Ropper)\\n\\nYou can"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docker/pins/pwn-report-ropper.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/analysis_smoke.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_offline_analysis.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docker/pins/pwn-report-pwntools.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ctf-check.yml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/pins/pwn-report-pwntools.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile.ctf"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
+   ]
+  ]
+ }
+]

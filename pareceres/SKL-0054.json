@@ -68,5 +68,70 @@
     "evals/results/iteration-25.json"
    ]
   ]
+ },
+ {
+  "commit": "7e14f322ed0a9a42a2dbee53eb53cc3bd3cc025c",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "extensions/patches/detection.patch"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmarks/proofs.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "crates/editing/assets/breaks/ja_word.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "npm/build.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/proofs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/changed.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/once.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/ffmpeg/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/compare_batch.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/senses/assets/faces/yunet-2023mar.onnx"
+   ]
+  ]
  }
 ]

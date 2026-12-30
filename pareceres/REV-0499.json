@@ -1,24 +1,12 @@
 [
  {
   "commit": "6abc931e37d9c687ef03eb7d73f2ecf081ef236a",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "tools/coldstart/session.py",
-    14,
-    "ENV = dict(os.environ, DEV_PREFER_TAILSCALE='1')"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "tools/coldstart/session.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -28,6 +16,11 @@
     "medio",
     "Apaga arquivo ou pasta",
     "Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/coldstart/session.py"
    ],
    [
     "medio",

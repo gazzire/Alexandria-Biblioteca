@@ -1,0 +1,104 @@
+[
+ {
+  "commit": "6ffbfb211c703d21f8684b727ef3a8a8504b4c00",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/smoke.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "fresh-port/20-touchHLE-src/touchHLE/android/app/src/main/assets/touchHLE_default_options.txt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "fresh-port/20-touchHLE-src/touchHLE/CODE_OF_CONDUCT.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "fresh-port/01-cracked/Payload/MoleWorld.app/en.lproj/mole_help.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "fresh-port/20-touchHLE-src/touchHLE/src/frameworks/foundation/ns_string/path_algorithms.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-release.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fresh-port/01-cracked/Payload/MoleWorld.app/113_0.dat"
+   ]
+  ],
+  "cobertura": [
+   878,
+   7316
+  ],
+  "fora": {
+   "código de terceiros": [
+    4550,
+    [
+     "fresh-port/20-touchHLE-src/touchHLE/vendor/stb/tools/mr.bat",
+     "fresh-port/20-touchHLE-src/touchHLE/vendor/dynarmic/externals/xbyak/test/set_opt.bat",
+     "fresh-port/20-touchHLE-src/touchHLE/vendor/SDL/src/hidapi/testgui/start.sh"
+    ]
+   ],
+   "testes": [
+    33,
+    [
+     "fresh-port/20-touchHLE-src/touchHLE/tests/make-ipa.sh",
+     "fresh-port/20-touchHLE-src/touchHLE/tests/TestApp_source/main.c",
+     "fresh-port/20-touchHLE-src/touchHLE/tests/TestApp_source/CppVirtualInheritance.cpp"
+    ]
+   ],
+   "documentação": [
+    63,
+    [
+     "docs/archive/oldver-reports/parse_methods_v243.py",
+     "docs/archive/oldver-reports/diff540/SUMMARY_5.4.0对比.md",
+     "docs/archive/issue-留言板NSDateFormatter崩溃.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1760,
+    [
+     "fresh-port/20-touchHLE-src/touchHLE/res/icon_unofficial.png",
+     "fresh-port/01-cracked/Payload/MoleWorld.app/TaomeeMore.bundle/Point_iphone.png",
+     "fresh-port/01-cracked/Payload/MoleWorld.app/PunchBoxAdRes.bundle/punchbox_browser_back@2x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "fresh-port/20-touchHLE-src/touchHLE/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    23,
+    [
+     "fresh-port/01-cracked/Payload/MoleWorld.app/zh-Hant.lproj/registeriPad.pvr.ccz",
+     "fresh-port/01-cracked/Payload/MoleWorld.app/buttonsiPhone-hd.pvr.ccz",
+     "fresh-port/01-cracked/Payload/MoleWorld.app/BanchNodeResource.pvr.ccz"
+    ]
+   ]
+  }
+ }
+]

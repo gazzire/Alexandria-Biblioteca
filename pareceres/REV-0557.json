@@ -1,24 +1,12 @@
 [
  {
   "commit": "e9f1a8aca7938058f42fd521500de45fa57011fd",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "native/tools/check_windows.py",
-    434,
-    "full = dict(os.environ, HOME=str(folder / \"settings\"), APPDATA=str(folder / \"settings\"), **env)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "native/tools/check_windows.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -28,6 +16,11 @@
     "medio",
     "Apaga arquivo ou pasta",
     "native/tools/build_ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "native/tools/check_windows.py"
    ],
    [
     "medio",

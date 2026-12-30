@@ -74,5 +74,86 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "be559f988bb6f46134d199ba865d2df65f42a708",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/audio/mix_master.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/runtime/repo-payload.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/audio/openspeaker-tts.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "styles/border-microcartography/demo/index.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/audio/mix_master.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "styles/glb-3d-showcase/demo/assets/orbital-relay.glb"
+   ]
+  ],
+  "cobertura": [
+   456,
+   1285
+  ],
+  "fora": {
+   "documentação": [
+    809,
+    [
+     "docs/guides/copy.js",
+     "docs/guide.js",
+     "docs/runtime/player.js"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "docs/vendor/jsm/environments/RoomEnvironment.js",
+     "docs/vendor/jsm/geometries/RoundedBoxGeometry.js",
+     "docs/vendor/jsm/loaders/DRACOLoader.js"
+    ]
+   ],
+   "testes": [
+    6,
+    [
+     "core/tests/repo-ingest.test.mjs",
+     "skills/explainer-video/scripts/thumbnail.test.mjs",
+     "core/tests/run-all-tests.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

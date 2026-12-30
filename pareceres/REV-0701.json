@@ -1,0 +1,171 @@
+[
+ {
+  "commit": "1b930624c63d707e5ca63559c1ec8d358ab6b67e",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/dis.py",
+    38,
+    "c = compile(source, name, 'eval')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/dis.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/pty.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/ctypes/macholib/dyld.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/contextlib.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "buildEOP.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/docutils/languages/fa.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/setuptools/_distutils/spawn.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/ctypes/util.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/base64.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/asyncio/trsock.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/_osx_support.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/distutils/_msvccompiler.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/netrc.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/poplib.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/pip/_internal/utils/filesystem.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/distutils/_msvccompiler.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/pip/_internal/network/session.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sphinx/util/requests.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/pip/_internal/index/collector.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/pip/_internal/build_env.py"
+   ]
+  ],
+  "cobertura": [
+   3065,
+   14875
+  ],
+  "fora": {
+   "testes": [
+    485,
+    [
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/pkg_resources/tests/data/my-test-package-source/setup.py",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/lib2to3/tests/data/fixers/myfixes/__init__.py",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sqlite_bro/tests/__init__.py"
+    ]
+   ],
+   "documentação": [
+    138,
+    [
+     "docs/_static/documentation_options.js",
+     "docs/searchindex.js",
+     "docs/_static/doctools.js"
+    ]
+   ],
+   "traduções": [
+    673,
+    [
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sphinx/locale/bg/LC_MESSAGES/sphinx.js",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sphinx/locale/pt/LC_MESSAGES/sphinx.js",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sphinx/locale/ta/LC_MESSAGES/sphinx.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10405,
+    [
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/winpython/disthelpers.py",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/trace.py",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/~ip/_internal/operations/install/wheel.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    108,
+    [
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/docutils/writers/s5_html/themes/default/blank.gif",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/Lib/site-packages/sphinx/themes/pyramid/static/transparent.gif",
+     "documentationGenerator/EOPDocs/WPy32-3890/python-3.8.9/tcl/tix8.4.3/bitmaps/minus.gif"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "M2TWEOP Code/3rd/sintra/include/sintra/detail/third_party/getopt.h"
+    ]
+   ]
+  }
+ }
+]
