@@ -537,6 +537,55 @@
      "deployment/helm/vendor/mongodb/templates/extra-list.yaml"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 27751,
+   "total": 27861,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "backend/python/harness_core/sandbox/mcp_runner/bridge_program.py",
+      71
+     ],
+     [
+      "backend/python/app/agent_loop_lib/sandbox/coding/docker.py",
+      205
+     ],
+     [
+      "backend/python/app/agent_loop_lib/sandbox/rpc.py",
+      78
+     ]
+    ],
+    "dados": [
+     [
+      "deployment/docker-compose/bootstrap-first-run.sh",
+      293
+     ],
+     [
+      "Dockerfile",
+      85
+     ],
+     [
+      "Dockerfile.base",
+      97
+     ]
+    ],
+    "ordens": [
+     [
+      "backend/nodejs/apps/src/modules/auth/controller/userAccount.controller.ts",
+      209
+     ],
+     [
+      "backend/python/app/agents/agent_loop/sub_agent_prompt.py",
+      45
+     ],
+     [
+      "backend/python/app/connectors/core/base/user_access.py",
+      471
+     ]
+    ]
+   }
   }
  }
 ]
