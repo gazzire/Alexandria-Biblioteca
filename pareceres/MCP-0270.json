@@ -43,5 +43,50 @@
     "tests/auth-setup-unit.mjs"
    ]
   ]
+ },
+ {
+  "commit": "4328b6eb986f67a21b1be6e6ae40433edbdb5c51",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-mcpb.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test-unit.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test-integration.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/post-images-unit.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/rate-limit-tester.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/rate-limit-tester.cjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/auth-setup-unit.mjs"
+   ]
+  ]
  }
 ]

@@ -38,5 +38,45 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "3502a15cd6c71e823077c8e642f15499727c22fb",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/emails.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/transports/http.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/tools/domains.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/tools/securityChecks.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

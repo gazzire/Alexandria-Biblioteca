@@ -43,5 +43,50 @@
     "internal/import/d1/convert_test.go"
    ]
   ]
+ },
+ {
+  "commit": "d9c60bc8450c056ebaeefff933b669f72bb304f5",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "script/bootstrap"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/cmdutil/browser_test.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/cmd/completion.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/cmd/completion.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/planetscale/client.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "internal/import/d1/convert_test.go"
+   ]
+  ]
  }
 ]

@@ -88,5 +88,147 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "01ea8bd4d895e35a8fe966f29217c20204ed30d4",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dingo/model/llm/repository_code_quality/common/rules_malware.py",
+    22,
+    "_BASH_TCP = \"/dev/tcp/\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dingo/model/llm/repository_code_quality/common/rules_malware.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "dingo/model/rule/repository_code_quality/rules/malware_rules.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dingo/model/rule/repository_code_quality/rule_code_validator.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/dingo-verify/scripts/fact_check.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "dingo/model/llm/repository_code_quality/common/main_qc_model_policy.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/mcp/config_api_llm.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dingo/utils/image_loader.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dingo/model/llm/agent/tools/mineru_ocr_tool.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "dingo/model/llm/repository_code_quality/common/rules_sensitive.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".cursor/rules/project-architecture.mdc"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "dingo/model/rule/repository_code_quality/rules/malware_rules.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "dingo/model/rule/repository_code_quality/rules/config/malware_rules.yar"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dingo/model/rule/repository_code_quality/rules/validate_records.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "dingo/model/rule/repository_code_quality/rules/malware_rules.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "dingo/model/rule/repository_code_quality/rules/validate_records.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/dingo-verify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   442,
+   763
+  ],
+  "fora": {
+   "documentação": [
+    102,
+    [
+     "docs/zh/Makefile",
+     "docs/zh/make.bat",
+     "docs/zh/conf.py"
+    ]
+   ],
+   "testes": [
+    214,
+    [
+     "test/scripts/skills/__init__.py",
+     "test/__init__.py",
+     "test/scripts/model/llm/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "examples/custom/llm_custom_metric_data.jsonl",
+     "examples/open_eval/sample_queries.jsonl",
+     "examples/media_link/data/media_link_sample.jsonl"
+    ]
+   ]
+  }
  }
 ]

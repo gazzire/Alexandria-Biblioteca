@@ -38,5 +38,45 @@
     ".github/workflows/test.yml"
    ]
   ]
+ },
+ {
+  "commit": "d3f0c66c780d24adb70b1aa1ebb660919fa89645",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/install_flat_host_shims.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_v250_analysis_audit_gate.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/academic-writing-skills-zh-cn/scripts/run_scoped_manuscript_pass.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals/paper-review.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/build_adapter_bundle.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ]
+  ]
  }
 ]

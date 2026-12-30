@@ -98,5 +98,55 @@
     "tests/test_bake.py"
    ]
   ]
+ },
+ {
+  "commit": "74c84855c0a9f1cc4be1c150b27368db3d2b08d2",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/test_bake.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/conftest.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "wheel_backend/go_wheel.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/_mcp_http_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_session_transport.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_bake.py"
+   ]
+  ]
  }
 ]

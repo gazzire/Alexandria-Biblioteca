@@ -33,5 +33,40 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7ff41ca6288c31ba2296f0645461d5fc3d3734e0",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "firmware/mios-tft.bin"
+   ]
+  ],
+  "cobertura": [
+   14,
+   45
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    30,
+    [
+     "themes/ktm_track_big/fonts/10.woff2",
+     "themes/ktm_track_big/fonts/6.woff2",
+     "themes/ktm_track_big/fonts/2.woff2"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "apk/miosflasher.apk"
+    ]
+   ]
+  }
  }
 ]

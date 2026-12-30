@@ -402,5 +402,180 @@
     ]
    }
   }
+ },
+ {
+  "commit": "5168d4939bd95bb18c1d9342841e8c51a6c5e7cf",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/ai-task/SKILL.md",
+    39,
+    "> Run <U+0060>box new -n data<U+0060> (first time: <U+0060>npm i -g @abuaboud/box<U+0060> and <U+0060>box login --server https://box.abuaboud.me<U+0060>). It op"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/triage-security-advisories/SKILL.md",
+    181,
+    "- **<U+0060>NODE_TLS_REJECT_UNAUTHORIZED='0'<U+0060>** set anywhere — a process-wide, persistent TLS-verification"
+   ],
+   [
+    "Envio de dado para fora",
+    "smoke-test/verify-graceful-stop.sh",
+    96,
+    "}' | curl -s --fail-with-body \"$API_URL/flows/$FLOW_ID\" -H \"Content-Type: application/json\" -H \"$AUTH\" -d @- > /dev/null"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "smoke-test/verify-graceful-stop.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    ".agents/skills/ai-task/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/triage-security-advisories/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/reset-dev.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/ai-task/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "benchmark/setup-math.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/pieces/community/browserless/src/lib/common/values.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/lib/commands/benchmark.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli/src/lib/commands/generate-translation-file-for-piece.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/server/api/src/app/mcp/platform-admin/admin-change/admin-change.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/skills/debug-failed-run/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/pieces/community/writesonic-bulk/src/lib/common/auth.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/codespaces.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   14041,
+   39640
+  ],
+  "fora": {
+   "código de terceiros": [
+    2,
+    [
+     "packages/server/engine/test/resources/codes/flowVersionId/hello_world_npm/node_modules/hello-world-npm/package.json",
+     "packages/server/engine/test/resources/codes/flowVersionId/hello_world_npm/node_modules/hello-world-npm/index.js"
+    ]
+   ],
+   "documentação": [
+    552,
+    [
+     "docs/CLAUDE.md",
+     "packages/pieces/community/monday/src/lib/actions/ai/docs/delete-doc.ts",
+     "packages/pieces/community/monday/src/lib/actions/ai/docs/delete-doc-block.ts"
+    ]
+   ],
+   "testes": [
+    2903,
+    [
+     "packages/web/test/hooks/use-element-size.test.ts",
+     "packages/pieces/community/ai/src/lib/actions/agents/run-agent.test.ts",
+     "packages/core/execution/test/automation/agents/mcp-tool-name-util.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "packages/web/src/hooks/use-resource-lock.ts",
+     "packages/server/api/src/app/authentication/lib/email-change-lock.ts",
+     "packages/web/src/features/platform-admin/lib/worker-groups-lock.ts"
+    ]
+   ],
+   "traduções": [
+    8105,
+    [
+     "tools/i18n/translatable-text-by-json-path.ts",
+     "tools/i18n/crowdin-project-api.ts",
+     "tools/i18n/rename-journal.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    13923,
+    [
+     "packages/pieces/community/coda/src/lib/actions/ai/resolve-browser-link.ts",
+     "packages/pieces/community/mistral-ai/src/lib/actions/moderate-chat.ts",
+     "packages/pieces/community/woocommerce/src/lib/actions/ai/list-coupons.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    92,
+    [
+     "packages/web/public/client-logos/claude-code.svg",
+     "packages/web/src/assets/img/custom/auth/saml.svg",
+     "packages/web/public/chat-suggestions/icon-plan-crm.svg"
+    ]
+   ]
+  }
  }
 ]

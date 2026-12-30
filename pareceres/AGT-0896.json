@@ -113,5 +113,120 @@
     "src-tauri/embedded.provisionprofile"
    ]
   ]
+ },
+ {
+  "commit": "ea544762b5ab7d2b6d8261527caf426428a052cb",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docs/agents.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-ios.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src-tauri/crates/broker/src/ssh/fixtures.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "src-tauri/crates/core/src/ssh.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/kinds/apikey/keyInfo.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/crates/cli/src/keys.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "extension/rowel/background/nacl-util.min.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src-tauri/crates/broker/src/agents/tests.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src-tauri/crates/core/src/cards.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "extension/build.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src-tauri/src/commands/import.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "extension/tests/agent-mode.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src-tauri/src/commands/env.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src-tauri/crates/broker/src/grant.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/test/agents.test.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/components/Main/BrowserConsent/GrantDialog/title.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/test/agentGrant.test.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src-tauri/crates/cli/src/keys.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/nearby-sync-design.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/ci-apt-install.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src-tauri/embedded.provisionprofile"
+   ]
+  ]
  }
 ]

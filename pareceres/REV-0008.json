@@ -218,5 +218,95 @@
     "ordens": []
    }
   }
+ },
+ {
+  "commit": "b934642fc331e61dfc74a2b8cb7394d73e011abe",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Fala em sequestrar arquivos e cobrar resgate",
+    "yara_rules/malware_analisys.yar"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "db/PE/__GenericHeuristicAnalysis_By_DosX.7.sg"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "changelog.txt"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "autotools/dbcompiler/node_modules/uglify-js/lib/minify.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/deepseek-review.cjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "db/PE/__GenericHeuristicAnalysis_By_DosX.7.sg"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "yara_rules/malware_analisys.yar"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "autotools/dbcompiler/node_modules/uglify-js/lib/ast.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "yara_rules/malware_analisys.yar"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "yara_rules/malware_analisys.yar"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "db/PE/__GenericHeuristicAnalysis_By_DosX.7.sg"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/create_beta.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "dbs_special/db_native_and_net_sort.db"
+   ]
+  ]
  }
 ]

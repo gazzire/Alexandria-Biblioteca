@@ -50,5 +50,58 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c5733cbb9fde7a893188a6e15e002ed128f69b0d",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "hbctool/hasm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hbctool/update_definitions.py"
+   ]
+  ],
+  "cobertura": [
+   62,
+   117
+  ],
+  "fora": {
+   "testes": [
+    51,
+    [
+     "tests/__init__.py",
+     "tests/test_util.py",
+     "tests/test_bundles.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "poetry.lock"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/new-version.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "image/hbctool_example.mp4",
+     "image/hbctool_example.gif"
+    ]
+   ]
+  }
  }
 ]

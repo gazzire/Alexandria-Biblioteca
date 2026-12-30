@@ -58,5 +58,35 @@
     "opendbc/car/tests/car_diff.py"
    ]
   ]
+ },
+ {
+  "commit": "992f4c6c641f5d0ccb9e2de442d2e2436fbd59ac",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "opendbc/dbc/generator/generator.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "setup.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "opendbc/car/mazda/fingerprints.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "opendbc/car/tests/car_diff.py"
+   ]
+  ]
  }
 ]

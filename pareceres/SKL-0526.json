@@ -43,5 +43,50 @@
     "scripts/test_scan_gate.py"
    ]
   ]
+ },
+ {
+  "commit": "5bc93a8b847b7281dd4c699fc705031038e8b57d",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "eval/gen_modern_slop.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "eval/corpus/modern/haiku_product_course.txt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "extension/vendor/scan-rules.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/scan-rules.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "eval/llm_backend.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/test_scan_gate.py"
+   ]
+  ]
  }
 ]

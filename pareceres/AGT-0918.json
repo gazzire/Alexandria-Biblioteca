@@ -101,5 +101,108 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "816c23823f9033b697a283b21a0535a923a6a58e",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/engine/src/crash_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/decks/src/openfoam/mod.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packaging/windows/package.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/fieldcraft-web/src/main.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/cooling/make.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/explicit/src/elements.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/explicit/src/system.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/update/src/install.rs"
+   ]
+  ],
+  "cobertura": [
+   793,
+   2752
+  ],
+  "fora": {
+   "testes": [
+    1357,
+    [
+     "crates/lbm-gpu/tests/verification/channel_start.rs",
+     "crates/lbm/tests/common/pressure_zone.rs",
+     "crates/lbm/tests/statistical_replay.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    111,
+    [
+     "crates/engine/src/cmd/define.rs",
+     "crates/solver/src/constraints.rs",
+     "crates/ui-egui/src/form.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    136,
+    [
+     "assets/icons/ui.blank.svg",
+     "assets/icons/solve.run.svg",
+     "assets/icons/model.info.svg"
+    ]
+   ],
+   "documentação": [
+    349,
+    [
+     "docs/recipes/vtu-bending-strip/bending.pvd",
+     "docs/book.toml",
+     "docs/introduction.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "crates/ui-egui/locales/en.json",
+     "crates/ui-egui/locales/fr.json",
+     "crates/ui-egui/locales/ko.json"
+    ]
+   ]
+  }
  }
 ]

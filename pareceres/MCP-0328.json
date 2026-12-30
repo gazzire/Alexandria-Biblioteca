@@ -38,5 +38,45 @@
     "mcp/scripts/smoke-mcpb.mjs"
    ]
   ]
+ },
+ {
+  "commit": "59e9a8b211c766b105b227f3e949c0fb51336ac7",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/src/sdk-lease.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp/scripts/bench-shared.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "mcp/src/sdk-bridge.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp/acceptance/run-matrix.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mcp/acceptance/run-matrix.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mcp/scripts/smoke-mcpb.mjs"
+   ]
+  ]
  }
 ]

@@ -58,5 +58,65 @@
     "skills/fde/references/runbook.md"
    ]
   ]
+ },
+ {
+  "commit": "7ff62aaa8613fc88bed0bcb7a819c111381b49a0",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/fde.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/fde.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "PRIVACY.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "test/context-masking.test.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bin/fde.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "evals/local-model/check.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/check.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "bin/fde.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/fde/references/runbook.md"
+   ]
+  ]
  }
 ]

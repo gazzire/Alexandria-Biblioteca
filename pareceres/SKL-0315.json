@@ -38,5 +38,45 @@
     ".github/ubuntu-apt.sh"
    ]
   ]
+ },
+ {
+  "commit": "b34d1085e1b55f0c73a6f2447196b7630eb8a825",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/check_tidal_inlet.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/evals.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/benchmark_forest_lod.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/shader-art-coding/scripts/glsl_tools.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "worlds/landscape-engine/crates/solstice-world/src/game.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/ubuntu-apt.sh"
+   ]
+  ]
  }
 ]
