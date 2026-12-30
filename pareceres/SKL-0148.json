@@ -38,5 +38,45 @@
     "test/opencode-dual-smoke.test.mjs"
    ]
   ]
+ },
+ {
+  "commit": "d1e2763192997de45c39035b3de173b2ce64bf95",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".hermes-plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".hermes-plugin/runtime/stop-that-shit.cjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "codex-plugin/src/runtime.cjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".hermes-plugin/__init__.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "test/opencode-dual-smoke.test.mjs"
+   ]
+  ]
  }
 ]

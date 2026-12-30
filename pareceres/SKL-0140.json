@@ -469,5 +469,212 @@
     ]
    }
   }
+ },
+ {
+  "commit": "cd7ceed44b4969596ee4c5a3ffd00ade7caa42d5",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "android/src/android/app/src/main/java/com/openminis/app/agent/SoulStore.kt"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "android/scripts/symbolicate_hang.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "android/deps/build_ffmpeg.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "android/scripts/prepare_rootfs.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "android/src/android/app/src/main/java/io/github/nanomuse/guard/Risk.kt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "android/src/android/app/src/main/java/com/openminis/app/agent/SoulIcon.kt"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "android/deps/prepare_alpine_rootfs.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "android/scripts/gen_debug_skill_android.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "android/src/android/app/src/main/assets/default_mount/usr/local/lib/minis-mcp-cli/transport/stdio.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "android/src/android/app/src/main/assets/default_mount/usr/local/lib/minis-mcp-cli/daemon.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cloud/nanomuse_cloud/catalog.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "android/src/android/app/src/main/assets/default_mount/usr/local/lib/minis-mcp-cli/daemon.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "android/deps/lame-3.100/ltmain.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cloud/deploy/nanomuse-hk/deploy.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/deps/lame-3.100/ACM/tinyxml/tinyxmlparser.cpp"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "android/src/android/app/src/main/java/io/github/nanomuse/feed/FeedPreparation.kt"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "harness/desktop/scripts/prepare-dsh.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "demo/showcase/gateway/showcase_gateway/app.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "android/src/android/app/src/main/java/com/openminis/app/debug/DebugServer.kt"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "demo/showcase/gateway/showcase_gateway/logs.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "cloud/nanomuse_cloud/admin_auth.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "android/src/android/app/src/main/java/com/openminis/app/tools/VisionGroupResolver.kt"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "android/src/android/app/src/main/assets/default_mount/usr/local/lib/minis-mcp-cli/main.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "nanomuse/persona_docs.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "android/scripts/optimize_rootfs.sh"
+   ]
+  ],
+  "cobertura": [
+   2124,
+   4202
+  ],
+  "fora": {
+   "testes": [
+    739,
+    [
+     "harness/desktop/mac/computer-use/Tests/BuildIdentity.sh",
+     "demo/showcase/gateway/tests/__init__.py",
+     "web/src/cloud-config.test.ts"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "android/src/android/app/src/main/java/com/openminis/app/i18n/LocaleAwareCase.kt",
+     "android/src/android/app/src/main/java/com/openminis/app/i18n/LocaleWrap.kt",
+     "web/src/i18n/index.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    863,
+    [
+     "android/src/ios/Views/Chat/WebPreviewSheet.swift",
+     "android/src/ios/Providers/ModelsDevAPI.swift",
+     "web/src/api.ts"
+    ]
+   ],
+   "código de terceiros": [
+    39,
+    [
+     "android/src/shared/public-watches/vendor/sax.js",
+     "android/src/ios/Vendor/cppjieba/include/SegmentTagged.hpp",
+     "android/src/ios/Vendor/cppjieba/include/cppjieba/SegmentTagged.hpp"
+    ]
+   ],
+   "documentação": [
+    202,
+    [
+     "android/deps/lame-3.100/doc/Makefile.am",
+     "android/deps/lame-3.100/doc/man/Makefile.am",
+     "docs/images/community/x-dark.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    224,
+    [
+     "android/deps/lame-3.100/dshow/elogo.ico",
+     "harness/desktop/resources/icons/16x16.png",
+     "android/deps/lame-3.100/ACM/lame.ico"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "website/package-lock.json",
+     "cloud/console/package-lock.json",
+     "web/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

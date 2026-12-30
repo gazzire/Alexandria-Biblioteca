@@ -65,5 +65,81 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "aa2c6fc8b5fe24382296ab4a03938de47866155a",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/hook.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "cli/install.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "rust/app-cases/install-dir.out/skills-out/unslop-anything/scripts/detect.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rust/compat/bridge.js"
+   ]
+  ],
+  "cobertura": [
+   1642,
+   2296
+  ],
+  "fora": {
+   "testes": [
+    90,
+    [
+     "rust/app-cases/files/test/fixtures/package.json",
+     "test/fixtures/package.json",
+     "rust/app-cases/files/test/fixtures/clean-web/package.json"
+    ]
+   ],
+   "documentação": [
+    102,
+    [
+     "website/pages/docs/agents.md",
+     "website/components/docs/Contents.tsx",
+     "website/components/docs/Pager.tsx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    415,
+    [
+     "rust/app-cases/trap-293-dir.out/ılık ırmak/unslop-anything/scripts/detect.js",
+     "skills/unslop-anything/scripts/detect.js",
+     "rust/app-cases/trap-254-dir.out/İstanbul/unslop-anything/reference/stacks.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    44,
+    [
+     "website/public/img/down.svg",
+     "website/public/img/check.svg",
+     "website/public/img/copy.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "rust/compat/app-inputs.jsonl",
+     "rust/Cargo.lock",
+     "website/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

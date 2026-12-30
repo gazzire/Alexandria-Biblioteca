@@ -33,5 +33,40 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "66cf4b9163ccf2e3a0878f1a37219b69c2de196d",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "chrome-extension/package.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "chrome-extension/src/background/firebase-remote-config-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/module-manager/lib/runModuleManager.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "pages/content/src/components/sidebar/Instructions/instructionGenerator.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

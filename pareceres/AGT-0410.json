@@ -141,5 +141,158 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6981435590bade94f3d3e95cb9ff2a957ac52764",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/go-cache-trim/go-cache-trim"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/install.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "website/hugo.toml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "serv/web/build/assets/DocumentSheet-CLrakdy1.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "website/content/configure/database.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/env-image-smoke.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "serv/web/build/assets/DocumentSheet-CLrakdy1.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/agent-first-routine-eval.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "training/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/deeporg.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "serv/fstable_s3.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/lib/smoke-auth.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1637,
+   2711
+  ],
+  "fora": {
+   "testes": [
+    887,
+    [
+     "tests/hostedemu/snowflake/internal/sfparser/regenerate.sh",
+     "serv/mcp_db_readiness_test.go",
+     "serv/mcp_js_runtime_test.go"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "website/static/vendor/tabler-icons/NOTICE.txt",
+     "website/static/vendor/tabler-icons/tabler-icons.woff2"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    103,
+    [
+     "website/public/logos/yugabytedb.svg",
+     "website/static/logos/yugabytedb.svg",
+     "website/public/logos/oracle.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "package-lock.json",
+     "website/package-lock.json",
+     "serv/web/package-lock.json"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "docs/proposals/thread-summary-deduction.md",
+     "docs/proposals/ax-training-hooks.md",
+     "docs/proposals/thread-summary-exclusion-review.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    42,
+    [
+     "website/content/benchmarks/deeporg/runs/20260826t032918-55570119.md",
+     "website/content/benchmarks/deeporg/runs/20260818t021049-ab21692a.md",
+     "website/content/benchmarks/deeporg/runs/20260817t101800-73745472.md"
+    ]
+   ]
+  }
  }
 ]

@@ -93,5 +93,55 @@
     "src/components/admin/api/ApiAuthenticationApp.tsx"
    ]
   ]
+ },
+ {
+  "commit": "8b275da7f8d82f38d2adb62f8f41f9effe4b3697",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/unit/cli/cloudflared.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "manage-cli/commands.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "manage-cli/commands.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "manage-cli/lib/process.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/shared/ProbePaths.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/deploy-microfeed/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/components/admin/api/ApiAuthenticationApp.tsx"
+   ]
+  ]
  }
 ]

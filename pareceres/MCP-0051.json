@@ -43,5 +43,50 @@
     "scripts/ensure-rosetta.sh"
    ]
   ]
+ },
+ {
+  "commit": "caff406da71ec7a78c29cde158e3131cbd9523b6",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/deed-page/save-token.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/chrome-devtools-relay-proxy.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/oauth-token-refresh.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-bun.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/ensure-rosetta.sh"
+   ]
+  ]
  }
 ]

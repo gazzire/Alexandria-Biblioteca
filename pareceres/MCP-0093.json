@@ -53,5 +53,60 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "41bb47e842ac9cfc84bd7110d0cece693e69e308",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/shared/runtime.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "preinstall.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/git-repo-conversion/git-repo-conversion.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cli/docker.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cli/e2e/http-driver.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/sample-data/test.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

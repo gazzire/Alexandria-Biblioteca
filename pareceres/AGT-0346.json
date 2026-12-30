@@ -28,5 +28,35 @@
     "courses/agent-rules-single-source/verify.py"
    ]
   ]
+ },
+ {
+  "commit": "0dc928a68408d89f2f06c0058c0ddcf5e788c8f0",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/verify_courses.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "courses/secure-ai-generated-code/starter/notes_app.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "catalog.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "courses/agent-rules-single-source/verify.py"
+   ]
+  ]
  }
 ]

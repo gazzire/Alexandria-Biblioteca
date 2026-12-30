@@ -33,5 +33,40 @@
     "scripts/check-durable-state.mjs"
    ]
   ]
+ },
+ {
+  "commit": "83b7989cbe623c7148531da6fe027b33978029f5",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/commands/install-skill.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile.canvas"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check-render.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "frontend/src/App.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-durable-state.mjs"
+   ]
+  ]
  }
 ]

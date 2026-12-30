@@ -33,5 +33,40 @@
     ".github/workflows/triage.yml"
    ]
   ]
+ },
+ {
+  "commit": "3a97846e4ba8dca27885c67f5f8a87767feb4e4f",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "crates/rmcp-macros/LICENSE"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/rmcp/src/transport/auth.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/servers/src/simple_auth_streamhttp.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/rmcp/src/transport.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/triage.yml"
+   ]
+  ]
  }
 ]

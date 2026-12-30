@@ -117,5 +117,129 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "117985b06d7d843bc767f55ce7b5d2861347cfd1",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "perf/layerfs-project-510-copy/count.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/develop-in-layerfs/examples/rust_build.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/machine_image_guest/prepare.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".agents/skills/develop-in-layerfs/examples/rust_build.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "control/crates/layerfs-inspect/src/files/roots.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    ".agents/skills/contribute-to-layerfs/scripts/evidence.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/run_tests.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/develop-in-layerfs/examples/rust_build.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "engine/crates/layerfs-overlay/src/open/journal.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/contribute-to-layerfs/scripts/evidence.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/machine_image_guest/prepare.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "engine/crates/layerfs-persistence/examples/storage_gate_bench/pg_copy_probe.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/nightly.yml"
+   ]
+  ],
+  "cobertura": [
+   2552,
+   4707
+  ],
+  "fora": {
+   "documentação": [
+    419,
+    [
+     "docs/plugins/template/plugin.json",
+     "docs/versioned/2.0.0/examples/cli-flow.sh",
+     "docs/release-notes/0.1.4/check_artifact_helper.py"
+    ]
+   ],
+   "testes": [
+    1718,
+    [
+     "engine/crates/layerfs-overlay/tests/support/device_fixture.sh",
+     "control/crates/layerfs-store/tests/minio_service.sh",
+     "core/crates/layerfs-telemetry/tests/timer/main.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "plugins/pi-layerfs/logo.svg",
+     "plugins/cursor-agents/logo.svg",
+     "plugins/herdr-layerfs/logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "perf/layerfs-project-470/shared-pinned.csv",
+     "perf/layerfs-project-508/tail.csv",
+     "tools/substitution-proof/arms/c1-only/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "api/cli/bin/layerfs"
+    ]
+   ]
+  }
  }
 ]
