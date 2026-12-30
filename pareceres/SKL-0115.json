@@ -371,6 +371,51 @@
      "resources/dim-plugin-runtime/pnpm-lock.yaml"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 4769,
+   "total": 4826,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "Dockerfile.build.linux",
+      3
+     ],
+     [
+      "package.json",
+      17
+     ]
+    ],
+    "dados": [
+     [
+      "scripts/ci/smoke-linux-deb.sh",
+      36
+     ],
+     [
+      "src/main/agent/dim/review/jevPermissionQuestions.ts",
+      46
+     ],
+     [
+      "src/main/remote/channels/telegram/telegramClient.ts",
+      174
+     ]
+    ],
+    "ordens": [
+     [
+      "src/cli/args.ts",
+      889
+     ],
+     [
+      "src/main/memory/core/directiveContribution.ts",
+      18
+     ],
+     [
+      "src/main/skill/index.ts",
+      181
+     ]
+    ]
+   }
   }
  }
 ]

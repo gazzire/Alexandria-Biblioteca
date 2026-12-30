@@ -343,6 +343,55 @@
      ".github/assets/bench/agent-output-tokens-dark.svg"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 9830,
+   "total": 9893,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "docker/Dockerfile",
+      51
+     ],
+     [
+      "packages/core/src/repowise/core/agents/identity.py",
+      234
+     ],
+     [
+      "packages/core/src/repowise/core/evidence/profile_command.py",
+      124
+     ]
+    ],
+    "dados": [
+     [
+      "packages/cli/src/repowise/cli/agent_adapters/base.py",
+      79
+     ],
+     [
+      "packages/cli/src/repowise/cli/commands/augment_cmd/decision_capture.py",
+      58
+     ],
+     [
+      "packages/cli/src/repowise/cli/commands/doctor_cmd/_checks/settings.py",
+      318
+     ]
+    ],
+    "ordens": [
+     [
+      "packages/core/src/repowise/core/generation/page_generator/reuse.py",
+      77
+     ],
+     [
+      "packages/ui/src/dead-code/finding-cells.tsx",
+      198
+     ],
+     [
+      "packages/ui/src/dead-code/findings-table.tsx",
+      100
+     ]
+    ]
+   }
   }
  }
 ]
