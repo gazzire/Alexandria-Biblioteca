@@ -86,5 +86,93 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "baccf46fbf2ab484eb086e41d77fb7a8e63b4c08",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "utils/buildactions/install_cef.lua"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Client/game_sa/CGameSA.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "utils/buildactions/utils.lua"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Server/mods/deathmatch/editor.conf"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Client/loader/resource/color-strip.bmp"
+   ]
+  ],
+  "cobertura": [
+   2248,
+   9160
+  ],
+  "fora": {
+   "código de terceiros": [
+    6157,
+    [
+     "vendor/libpng/contrib/pngminus/test_pngminus.bat",
+     "vendor/libpng/contrib/pngminus/test_pngminus.sh",
+     "vendor/libpng/contrib/pngexif/pngexifinfo.bat"
+    ]
+   ],
+   "testes": [
+    26,
+    [
+     "Tests/client/main.cpp",
+     "Tests/client/SharedUtil_Impl.cpp",
+     "utils/localization/tests/test_build_gettext_catalog.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    117,
+    [
+     "Shared/data/MTA San Andreas/MTA/cgui/images/mta_filler.png",
+     "Shared/data/MTA San Andreas/MTA/cgui/images/chat.png",
+     "Shared/data/MTA San Andreas/MTA/cgui/images/chatinput.png"
+    ]
+   ],
+   "traduções": [
+    516,
+    [
+     "Shared/data/MTA San Andreas/MTA/locale/lv_LV/menu_quit.png",
+     "Shared/data/MTA San Andreas/MTA/locale/ko_KR/menu_quit.png",
+     "Shared/data/MTA San Andreas/MTA/locale/ko_KR/menu_about.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "utils/localization/generate-translators/package-lock.json",
+     "utils/localization/generate-images/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    94,
+    [
+     "Client/sdk/multiplayer/CMultiplayer.h",
+     "Shared/installer/mta_install_header.bmp",
+     "Shared/installer/mta_install_header_rtl.bmp"
+    ]
+   ]
+  }
  }
 ]

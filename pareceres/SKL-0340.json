@@ -33,5 +33,40 @@
     "solidity-auditor/references/assemble.sh"
    ]
   ]
+ },
+ {
+  "commit": "2281485d8c54123b521ef08b5d16de487f7d154c",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "fizz/scripts/fizz_sync.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "fizz/scripts/ensure_foundry.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "fizz/scripts/select_functions.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "fizz/scripts/fizz_sync.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "solidity-auditor/references/assemble.sh"
+   ]
+  ]
  }
 ]

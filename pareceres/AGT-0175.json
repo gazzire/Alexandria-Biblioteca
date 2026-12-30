@@ -694,5 +694,163 @@
     ]
    }
   }
+ },
+ {
+  "commit": "c84ade699ee9394b2699438b7aca5e5efecc7a2a",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "release/superplane-single-host-tarball/templates/install.sh",
+    88,
+    "(echo >/dev/tcp/127.0.0.1/\"${port}\") >/dev/null 2>&1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "release/superplane-single-host-tarball/templates/install.sh"
+   ],
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    ".agents/skills/ui-copy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "web_src/src/pages/factories/pages/settings/account-profile-redesign/AccountProfileRedesignState.tsx"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "release/superplane-helm-chart/helm/Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "pkg/integrations/semaphore/integration_secrets.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "web_src/src/lib/webhookRequestExample.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "pkg/grpc/actions/factories/pr_feedback_reply.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "forge/bitbucket/src/frontend/setup.jsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "pkg/integrations/github/common/metadata.go"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "pkg/integrations/digitalocean/alert_configuration.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "pkg/components/runner/fetch_task_attachments.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "release/fleet-manager/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/refine-task-scoring/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "pkg/integrations/daytona/sandbox_secrets.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "pkg/integrations/slack/client.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "pkg/integrations/honeycomb/honeycomb.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "release/fleet-manager/install.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "release/superplane-cli-npm/package.json"
+   ]
+  ],
+  "cobertura": [
+   5834,
+   11535
+  ],
+  "fora": {
+   "testes": [
+    3404,
+    [
+     "web_src/src/hooks/useRevealAfterPending.spec.ts",
+     "web_src/src/hooks/useCanvasFactoryScope.spec.ts",
+     "release/superplane/verify_prepared_archive_test.sh"
+    ]
+   ],
+   "documentação": [
+    131,
+    [
+     "pkg/docs/generator.go",
+     "docs/components/Customprovider.mdx",
+     "docs/contributing/cursor-cloud.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2031,
+    [
+     "web_src/src/pages/factories/pages/settings/FactorySettingsAccountCursorPage.tsx",
+     "web_src/src/pages/factories/pages/onboarding/first-run/FirstRunAgentScreen.tsx",
+     "pkg/cli/credentials.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    129,
+    [
+     "pkg/components/runner/testdata/media/misleading.mp4",
+     "pkg/components/runner/testdata/media/malformed.mp4",
+     "web_src/src/assets/icons/integrations/vercel.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "package-lock.json",
+     "rbac/rbac_org_policy.csv",
+     "release/cursor-login/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

@@ -91,5 +91,98 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3e549c1beeb569fffba00b71783ccd244dddf804",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/cli/src/main.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/playground.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/core/src/unpacker/webpack4.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "playground/src/lib/share.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "docs-site/examples/shop-demo/src/checkout.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/core/src/driver/single_file.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/rust-ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "scripts/repro/lib/exec-harness.mjs"
+   ]
+  ],
+  "cobertura": [
+   518,
+   1649
+  ],
+  "fora": {
+   "testes": [
+    904,
+    [
+     "crates/core/tests/bundles/esbuild-gen/package.json",
+     "crates/core/tests/bundles/webpack-gen/package.json",
+     "crates/core/tests/bundles/vite-gen/package.json"
+    ]
+   ],
+   "documentação": [
+    196,
+    [
+     "docs-site/app/llms.mdx/docs/[[...slug]]/route.ts",
+     "docs-site/app/og/docs/[...slug]/route.tsx",
+     "docs-site/content/docs/project/meta.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "playground/public/icon.svg",
+     "design/icon.svg",
+     "docs-site/app/icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "testcases/webpack5/dist/index.js.map",
+     "scripts/repro/closure-compiler-matrix/toolchains/20250226.0.0/package-lock.json",
+     "scripts/repro/closure-compiler-matrix/toolchains/20260629.0.0/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

@@ -92,5 +92,99 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "71ff7170364d150e7024962a090f235513341748",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/chrome.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/mygo/internal/compare/compare.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/nsh/compare.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/nsh/compare.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/submission-preview.yml"
+   ]
+  ],
+  "cobertura": [
+   3002,
+   4568
+  ],
+  "fora": {
+   "testes": [
+    69,
+    [
+     "tests/dart-names.test.tsx",
+     "tests/rust-names.test.tsx",
+     "tests/vue.test.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    18,
+    [
+     "icons/combination-lock.js",
+     "icons/smart-lock.js",
+     "icons-duotone/cloud-lock.json"
+    ]
+   ],
+   "documentação": [
+    88,
+    [
+     "site/src/components/docs/prose.tsx",
+     "site/src/app/(content)/docs/solid/page.tsx",
+     "site/src/app/zh/(content)/docs/solid/page.tsx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1174,
+    [
+     "packages/nsgo/line/icons_gen.go",
+     "icons-line/circle-arrow-down.json",
+     "icons-line/circle-arrow-left.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    174,
+    [
+     "site/public/showcase/mono/lovern.svg",
+     "site/public/showcase/teletidy.svg",
+     "site/public/showcase/artideck.svg"
+    ]
+   ],
+   "traduções": [
+    43,
+    [
+     "site/src/i18n/zh-hant/ui.json",
+     "site/src/i18n/id/ui.json",
+     "site/src/i18n/it/ui.json"
+    ]
+   ]
+  }
  }
 ]

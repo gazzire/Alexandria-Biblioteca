@@ -33,5 +33,45 @@
     "docs/docs/mcp-transports/streamable-http/index.mdx"
    ]
   ]
+ },
+ {
+  "commit": "238192a0f2eb5eaf9cf9c62b83d9f236d23cdf2d",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_absolute_notebook_paths_stay_under_root.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_download_file.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "jupyter_mcp_server/cli/commands/connect.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/cli/conftest.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/docs/mcp-transports/streamable-http/index.mdx"
+   ]
+  ]
  }
 ]

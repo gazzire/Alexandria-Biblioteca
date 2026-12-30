@@ -129,5 +129,136 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1781c2c4d6edf1e19cc0e7e41d9c020440f4df72",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/mex-statechart/upstream/scripts/render.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "native/check/setup_guard.go"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release-performance.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/knowledge/gates.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/upgrade/marker.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/graph-engine-bench/parity.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/hub-contracts/src/setup-contact.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evaluate/agent-e2e-model.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release-performance.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evaluate/arm/lib/arms.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "native/internal/adapter/codex/codex.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "native/internal/shellparse/handin.go"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2169,
+   3480
+  ],
+  "fora": {
+   "testes": [
+    1164,
+    [
+     "test/fixtures/wiki/scaffold/AGENTS.md",
+     "test/fixtures/wiki-migration/tier1/AGENTS.md",
+     "src/graph/__tests__/fixtures/python-package/__init__.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "scripts/delivery-replay/fixture.jsonl",
+     "flake.lock",
+     ".mex/events/decisions.jsonl"
+    ]
+   ],
+   "documentação": [
+    95,
+    [
+     "docs/design/graph-engine-adding-a-language.md",
+     "docs/design/settings-route-js-calibration.json",
+     "docs/design/settings-heap-calibration.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "mascot/mex-ascii.svg",
+     "mascot/mex-mascot.svg",
+     "screenshots/mex-check1.jpg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    35,
+    [
+     "README.ja.md",
+     "native/output/testdata/outputs/grep-numbered.txt",
+     "native/output/testdata/outputs/rg-context.txt"
+    ]
+   ]
+  }
  }
 ]

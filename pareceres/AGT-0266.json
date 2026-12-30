@@ -158,5 +158,85 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "141622afb5af2f3026218ec91f6dd57c4c24c8d3",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Scripts/test_aphrodite_text_editor_inset.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "OnlySwitch/GoogleService-Info.plist"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Modules/Sources/WebBrowser/Resources/DarkReader.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Modules/Sources/WebBrowser/Resources/DarkReader.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Modules/Sources/AppFeature/Features/Settings/Evolution/AgentEvolutionClient+App.swift"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "Scripts/test_sound_mixer_eq.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "OnlySwitch/Resource/mixkit-alert-bells-echo-765.wav"
+   ]
+  ],
+  "cobertura": [
+   1535,
+   2211
+  ],
+  "fora": {
+   "documentação": [
+    71,
+    [
+     "doc/skills/app-store-review/.claude-plugin/plugin.json",
+     "doc/skills/app-store-review/.codex-plugin/plugin.json",
+     "doc/skills/swiftui-pro/SKILL.md"
+    ]
+   ],
+   "testes": [
+    468,
+    [
+     "Modules/Tests/Integration/AphroditeAppFixture.swift",
+     "Modules/Tests/OnlyRemoteFeatureTests/RemoteTestValues.swift",
+     "Modules/Tests/AppFeatureTests/KeyboardShortcutsDefineTests.swift"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    137,
+    [
+     "StreamDeck/com.jacklandrin.onlyswitch.sdPlugin/imgs/action.png",
+     "OnlySwitch/Assets.xcassets/AppIcon.appiconset/icon_16x16.png",
+     "StreamDeck/com.jacklandrin.onlyswitch.sdPlugin/imgs/category.png"
+    ]
+   ]
+  }
  }
 ]

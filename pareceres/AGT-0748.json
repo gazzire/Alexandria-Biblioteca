@@ -78,5 +78,85 @@
     "src/server/approval-policy.ts"
    ]
   ]
+ },
+ {
+  "commit": "543c2348249b93531f0452cc282fa5977b331dd4",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/package-lock.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "src/server/approval-policy.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "SECURITY.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/launch-pillars.test.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "experiments/parallel-eval/tasks.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "experiments/parallel-eval/tasks.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/server/git.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/src/App.vue"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experiments/parallel-eval/report.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "desktop/src/App.vue"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/core/patch-audit.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/launch-pillars.test.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/server/approval-policy.ts"
+   ]
+  ]
  }
 ]

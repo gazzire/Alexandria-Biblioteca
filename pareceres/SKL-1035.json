@@ -73,5 +73,122 @@
     "src/update/update.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "7bcc4653399b53040c1653e78e480f4999b0be2b",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md",
+    148,
+    "file; <U+0060>git push --no-verify<U+0060> goes past it."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "src/update/shell-quote.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/commands/self-update.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/rules/htmlval/htmlval.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "src/reporters/llm-reporter.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/rules/security/leaked-secrets.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/dashboard/audit-session.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/release-assets.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/crawler/scope.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/assets/desktop-demo.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/shared/errors.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "src/reporters/llm-reporter.test.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-push"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/net/proxy.test.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/storage/audits-db/fixtures/audits-8.1.0.db.gz"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "src/update/update.test.ts"
+   ]
+  ]
  }
 ]

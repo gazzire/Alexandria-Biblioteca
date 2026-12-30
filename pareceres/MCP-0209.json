@@ -58,5 +58,65 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "a88dcd4d720259ef3e05207818824259f3596c2d",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tests/update-check.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/test-all-mcp-tools.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/test-ui-auth.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/logo.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-mcpb.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "site/.vitepress/theme/components/Landing.vue"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/prompts/instructions.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/ui/agent/mcp-transport.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/ui/agent/claude-account.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

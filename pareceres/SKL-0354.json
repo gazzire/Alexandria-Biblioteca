@@ -110,5 +110,137 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e6da909de2977459155783903d22e8d71506a24e",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/isolated-agent-eval/provider-config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/isolated-agent-eval/run.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".opencode/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ios-testflight.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/daemon.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ios/Artideck/Resources/DocumentViewer/katex-CqFkwjhI.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "ios/Artideck/Resources/DocumentViewer/katex-CqFkwjhI.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "ios/Artideck/Resources/DocumentViewer/app-host-G3QMSdww.css"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ios/Artideck/Resources/DocumentViewer/default-C1LfhID8.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ios/Packages/ArtideckKit/Sources/ArtideckKit/Auth/AppSignIn.swift"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/writing-skills/render-graphs.js"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/daemon.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   462,
+   7216
+  ],
+  "fora": {
+   "testes": [
+    170,
+    [
+     "docs/ryugi/skill-evals/2026-12-08-codex-route-inject/fixtures/bug/package.json",
+     "docs/ryugi/skill-evals/2026-12-08-route-small-changes/fixtures/shared/package.json",
+     "tests/kimi/run-tests.sh"
+    ]
+   ],
+   "documentação": [
+    6415,
+    [
+     "docs/ryugi/skill-evals/2026-11-27-brief-contract/run-codex.sh",
+     "docs/ryugi/skill-evals/tally.sh",
+     "docs/ryugi/skill-evals/2026-12-06-doc-read-outline/run.sh"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    167,
+    [
+     "assets/logo/artideck-mark.svg",
+     "assets/artideck-small.svg",
+     "assets/app-icon.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "hook/Cargo.lock",
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

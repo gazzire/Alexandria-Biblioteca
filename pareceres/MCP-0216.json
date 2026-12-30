@@ -73,5 +73,80 @@
     "src/services/ssh-connection-manager.ts"
    ]
   ]
+ },
+ {
+  "commit": "0ef3307cc5165e0de81b8deb33db22077af9f68a",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/command-line-parser.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/services/ssh-connection-manager.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/remote-jobs.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/ssh-connection-manager.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "test/ssh-connection-manager.test.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/config-crypto.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "test/http-transport.test.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "test/ssh-connection-manager.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/ssh-mcp-helper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/cli/command-line-parser.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/command-line-parser.test.js"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/services/ssh-connection-manager.ts"
+   ]
+  ]
  }
 ]

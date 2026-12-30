@@ -98,5 +98,105 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1a42b5bf47fd5f78710979ed03891a3d2d218e38",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/edit-timeline-studio/scripts/run-host-python.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/i18nCompletion.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/plugins/generation/host.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/host/instance.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/host/instance.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/components/ClaudeChat.jsx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/assets/effects/models/face-attachments/face_landmarker-v1.task"
+   ]
+  ],
+  "cobertura": [
+   743,
+   1143
+  ],
+  "fora": {
+   "código de terceiros": [
+    53,
+    [
+     "scripts/verify-jianying-draft/vendor/pyJianYingDraft/exceptions.py",
+     "scripts/verify-jianying-draft/vendor/pyJianYingDraft/metadata/mask_meta.py",
+     "scripts/verify-jianying-draft/vendor/pyJianYingDraft/metadata/speech_to_song.py"
+    ]
+   ],
+   "testes": [
+    40,
+    [
+     "src/lib/voiceCaptionSegmentation.test.js",
+     "src/plugins/generation/providers/magichour/adapter.test.js",
+     "src/lib/studioTabs.test.js"
+    ]
+   ],
+   "documentação": [
+    50,
+    [
+     "docs/model-licenses/practical-rife-MIT.txt",
+     "docs/scene-segmentation-LICENSE",
+     "skills/edit-timeline-studio/docs/claude-code-video-editing.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    255,
+    [
+     "public/icons/timeline-studio-icon.svg",
+     "public/assets/sound-effects/step-concrete-1.mp3",
+     "public/assets/sound-effects/step-concrete-2.mp3"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/assets/ort-wasm-simd-threaded.wasm"
+    ]
+   ]
+  }
  }
 ]

@@ -43,5 +43,50 @@
     "src/mcp_windbg/tests/dumps/DemoCrash1.exe.7088.dmp"
    ]
   ]
+ },
+ {
+  "commit": "50cbeb510abab2e354f80951f53f736df3788314",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/kernel-target/build-target.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/kernel-target/dbg-setup.ps1"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-mcp.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_signing_http.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/mcp-windbg-skills/skills/debug-remote/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/kernel-target/host-setup.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/mcp_windbg/tests/dumps/DemoCrash1.exe.7088.dmp"
+   ]
+  ]
  }
 ]

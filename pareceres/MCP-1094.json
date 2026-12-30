@@ -109,5 +109,116 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f0cbde90fff8f177ad6e882ebd334eb558e972fd",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/check-release-credentials.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "engine/src/main/java/com/arcadedb/index/fulltext/FullTextLengthSignature.java"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "native/scripts/build-native-docker.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/npm-lock-to-cdx.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/check-release-credentials.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/check-action-pin-comments.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "engine/src/main/java/com/arcadedb/query/sql/parser/BackupDatabaseStatement.java"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "bench/src/main/java/com/arcadedb/bench/gate/IssueText.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "ha-raft/src/main/java/com/arcadedb/server/ha/raft/PostCapabilitiesHandler.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/check-maven-wrapper.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "studio/package.json"
+   ]
+  ],
+  "cobertura": [
+   3215,
+   10576
+  ],
+  "fora": {
+   "testes": [
+    6524,
+    [
+     "server/src/test/resources/query.sh",
+     "e2e/src/test/resources/readonly/disc.sh",
+     "e2e/src/test/resources/readonly/smb.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    657,
+    [
+     "engine/src/main/java/com/arcadedb/query/opencypher/executor/operators/CartesianProduct.java",
+     "server/src/main/java/com/arcadedb/server/security/SecurityBackupDocument.java",
+     "engine/src/main/java/com/arcadedb/query/sql/executor/ColumnarGroupByAggregator.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "studio/src/main/resources/static/images/social/stack-overflow.svg",
+     "studio/src/main/resources/static/images/social/bluesky.svg",
+     "studio/src/main/resources/static/images/social/youtube.svg"
+    ]
+   ],
+   "documentação": [
+    162,
+    [
+     "grpc-client/docs/Readme.txt",
+     "docs/superpowers/plans/2026-12-23-split-lsmvectorindex-8-graph-loader.md",
+     "docs/superpowers/plans/2026-12-23-split-lsmvectorindex-7-graph-builder.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "e2e-studio/package-lock.json",
+     "studio/package-lock.json",
+     "e2e-js/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

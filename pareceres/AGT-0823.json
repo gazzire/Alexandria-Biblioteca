@@ -88,5 +88,95 @@
     "frontend/package.json"
    ]
   ]
+ },
+ {
+  "commit": "544fbbe0f9ef5649816abf75717d73f590054b60",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/fastapi/bench.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/code-scanning-report.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "plugins/magic.node/magic.node.extensions/hyperlambda/helpers/FastParser.cs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "plugins/magic.lambda.auth/magic.lambda.auth.tests/Rs256Tests.cs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/magic.data.common/magic.data.common.tests/ExecutorTests.cs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/create-release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/fastapi/bench.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/files/etc/system/web-designer/magic-widgets.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/files/etc/system/web-designer/magic-widgets.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/fastapi/bench.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/magic.lambda.puppeteer/magic.lambda.puppeteer/slots/Goto.cs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    ".do/cloud-init.yaml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Directory.Build.props"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/files/system/auth/can-reset-password.get.hl"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/sqlite-plugins/vector-arm64.dylib"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "frontend/package.json"
+   ]
+  ]
  }
 ]

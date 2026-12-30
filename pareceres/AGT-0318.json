@@ -139,5 +139,73 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a0b320f9b1aafc91fb0c13dfc31553ad10246c41",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/tools/uiconform/reference.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/uiconform/reference.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/engine/systems/animation/curve.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/soloud/testdata/drflac/craft_const_verbatim_s8_mono.flac"
+   ]
+  ],
+  "cobertura": [
+   3331,
+   6312
+  ],
+  "fora": {
+   "documentação": [
+    295,
+    [
+     "docs/examples/extensions/markers/plugin.json",
+     "docs/examples/extensions/stairs/plugin.json",
+     "docs/examples/automation/mesh_terrain_compare.ps1"
+    ]
+   ],
+   "testes": [
+    1539,
+    [
+     "src/engine/visibility/internal/packet/packet_amd64_test.go",
+     "src/engine/ui/markup/document/export_motion_test.go",
+     "src/tinybvh/internal/simd/query_amd64_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1057,
+    [
+     "src/box3d/replay.go",
+     "src/box3d/recording_ops.go",
+     "src/soloud/decoders/drwav.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    90,
+    [
+     "src/integration_testing/html/nes/checker.png",
+     "src/editor/editor_embedded_content/editor_content/textures/pbr_default_metallic_roughness.png",
+     "src/editor/editor_embedded_content/editor_content/textures/pbr_default_normal.png"
+    ]
+   ]
+  }
  }
 ]

@@ -38,5 +38,60 @@
     "tests/data/asus-tuf-lc3-lcd.pcap.gz"
    ]
   ]
+ },
+ {
+  "commit": "4e9bb4f3dae7a3c2bdc411efdb88853cd3d1fefd",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/usb_rea/update_check.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/usb_rea/udev.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_update_check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/gadget_e2e.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/usb_rea/ui/control.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/usb_rea/capture.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_case_asus_ryujin.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/data/asus-tuf-lc3-lcd.pcap.gz"
+   ]
+  ]
  }
 ]

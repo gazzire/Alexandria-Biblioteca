@@ -38,5 +38,50 @@
     "tests/e2e/test_server_e2e.py"
    ]
   ]
+ },
+ {
+  "commit": "f1df0500dd5d233b5077a260cc21f6073f666798",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "example.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "example.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_auth_cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/garmin_mcp/courses.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/garmin_mcp/activity_management.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/docker_smoke_test.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/e2e/test_server_e2e.py"
+   ]
+  ]
  }
 ]

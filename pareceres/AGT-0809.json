@@ -375,5 +375,193 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4882d19ffcb0b031c8be41e5b84a3cffe98fa26f",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    ".ai/scripts/test-env-up.sh",
+    376,
+    "wget -T 30 -t 3 -O \"$TMP\" \"$URL\" || { BROWSER_NOTES=\"download failed: $URL\"; rm -f \"$TMP\"; return 0; }"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    ".ai/scripts/test-env-up.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/cezar/src/automations/prepare.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "packages/cezar/src/core/process-launch.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cezar/src/core/agent-install.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".ai/scripts/test-env-down.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packages/cezar/src/server-install/platforms/ubuntu-vps.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/web/src/routes/task-thread/run-actions.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/e2e"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/cezar/src/core/agent-install.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packages/cezar/src/core/claude-bin.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/cezar/src/relay/computer-name.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cezar/src/managers/store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cezar/src/automations/automation-cli.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "packages/cezar/src/server-install/platforms/macosx-ngrok.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/cezar/src/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".ai/scripts/test-env-up.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/cezar/src/server-install/platforms/macosx-ngrok.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/desktop/src-tauri/Entitlements.plist"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/cezar/src/handoff.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/cezar/src/core/secret-redaction.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".ai/scripts/test-env-up.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/cezar/src/server/terminal/sessions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/cezar/src/core/antigravity-runner.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/cezar/src/bypass-permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "packages/cezar/src/server/project-context.ts"
+   ]
+  ],
+  "cobertura": [
+   2191,
+   5921
+  ],
+  "fora": {
+   "documentação": [
+    334,
+    [
+     "docs/site/AGENTS.md",
+     "docs/site/package.json",
+     "docs/site/lib/cn.ts"
+    ]
+   ],
+   "testes": [
+    1721,
+    [
+     ".ai/browsers/fixtures/agent-browser-rootless-fallback.test.sh",
+     "packages/web/design/fixtures/opt-out-flagged.mjs",
+     "packages/web/design/fixtures/opt-out-mentioned.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "packages/cezar/src/runtime/data-dir-lock.ts",
+     ".ai/runs/2026-09-16-automation-stale-poll-lock.md",
+     "packages/desktop/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    917,
+    [
+     "packages/cezar/src/managers/manager-cli.ts",
+     "packages/web/src/api/queries.ts",
+     "packages/cezar/src/runs/store.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    749,
+    [
+     "packages/desktop/ui/icon.svg",
+     "packages/web/public/icon.svg",
+     "packages/desktop/src-tauri/icons/cezar.icon/Assets/mark.svg"
+    ]
+   ]
+  }
  }
 ]
