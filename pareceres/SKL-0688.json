@@ -1,24 +1,12 @@
 [
  {
   "commit": "209dcd667fe937d23a153c88fd8fff97bdadc242",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "dm/tools/d2rm_pack.py",
-    40,
-    "e = dict(os.environ, DM_ROOT=ROOT, PYTHONUTF8='1', PYTHONPATH=os.pathsep.join(filter(None, [WINLF, os.environ.get('PYTHONPATH')]))); e.update(env or {})   # 子脚本"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "dm/tools/d2rm_pack.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -38,6 +26,11 @@
     "medio",
     "Atalho (symlink) dentro do pacote",
     ".agents/skills/d2r-mobile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "dm/tools/d2rm_pack.py"
    ],
    [
     "medio",

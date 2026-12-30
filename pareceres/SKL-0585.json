@@ -191,5 +191,198 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a55fba94d9b83a0036baf5f453dcdb6da564b7f5",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/desktop/src-tauri/src/remote.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src-tauri/src/card_drop.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/fixture_index.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".claude/release-v1.0.1.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/blurt/scripts/agents.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "site/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/blurt/scripts/_common.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/desktop/src-tauri/src/items.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "crates/blurt-capture/ci/check_overlays.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/release-desktop-update.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/blurt/scripts/dictation_lab.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/e2e/run.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/src-tauri/src/onboarding.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "apps/android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/blurt/reference/setup-models.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/blurt/recorder/macos/Sources/BlurtCore/AgentSetup.swift"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/blurt/scripts/index.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "tools/remote-relay/bench-public.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "apps/desktop/src-tauri/src/dictation/secret_linux.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/remote-relay/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/capture.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/copy-judge.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/blurt/scripts/doctor.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/android/app/src/androidTest/assets/refresh-h264-skip.bin"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/blurt/scripts/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1274,
+   2905
+  ],
+  "fora": {
+   "traduções": [
+    15,
+    [
+     "web/packages/i18n/package.json",
+     "web/packages/i18n/src/index.ts",
+     "web/packages/i18n/tsconfig.json"
+    ]
+   ],
+   "testes": [
+    458,
+    [
+     "web/packages/ui/src/casing.test.ts",
+     "web/apps/desktop/src/movepopover.test.ts",
+     "skills/blurt/recorder/macos/Tests/BlurtCoreTests/AppIdentityTests.swift"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1080,
+    [
+     "apps/desktop/src-tauri/icons/tray-paused-light-16.png",
+     "apps/desktop/src-tauri/icons/tray-paused-dark-16.png",
+     "apps/desktop/src-tauri/icons/tray-paused-light-20.png"
+    ]
+   ],
+   "documentação": [
+    69,
+    [
+     "docs/design/linux-port/1227-10-name.png",
+     "docs/design/feedback.md",
+     "docs/contracts/index-schema.sql"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "crates/blurt-remote/Cargo.lock",
+     "apps/desktop/src-tauri/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "apps/desktop/src-tauri/icons/installer-sidebar.bmp",
+     "apps/android/app/src/androidTest/assets/refresh-h264-ltr.bin",
+     "skills/blurt/scripts/review.html"
+    ]
+   ]
+  }
  }
 ]

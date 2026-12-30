@@ -1,23 +1,11 @@
 [
  {
   "commit": "71cb0478549fc9fc85d21637050dcee77f89fde9",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/core/engine/context/layers.py",
-    298,
-    "source = dict(os.environ)"
-   ],
-   [
-    "Envio de dado para fora",
-    "src/core/modules/atomic/http/webhook_wait.py",
-    5,
-    "Start a temporary HTTP server, optionally create a public tunnel via ngrok,"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "workflows/pentests/file_misconfig.yaml",
@@ -28,23 +16,8 @@
   "riscos": [
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/core/engine/context/layers.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "src/core/modules/atomic/http/webhook_wait.py"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "workflows/pentests/file_misconfig.yaml"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "security/advisories.json"
    ],
    [
     "alto",
@@ -93,6 +66,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/core/engine/context/layers.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "src/core/safe_env.py"
    ],
@@ -115,6 +93,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "src/core/modules/atomic/notification/send.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/core/modules/atomic/http/webhook_wait.py"
    ],
    [
     "medio",
@@ -165,6 +148,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/core/test_reported_advisories_2026_08_19.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "security/advisories.json"
    ],
    [
     "medio",

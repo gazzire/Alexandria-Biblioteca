@@ -88,5 +88,95 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "1096dbe8ce0d432ff01102501f869ce5834f75b3",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "src/shared/security/spotlighting.spec.unit.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cli/client-config.spec.unit.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/update-skills.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/shared/security/spotlighting.spec.unit.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/features/pure-cores.spec.prop.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/shared/events/webhook-normalizer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/bench-mcp.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/skills/skill-creator/eval-viewer/generate_review.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".github/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/e2e-suite/tier3-combinations/security-governance-pairs.test.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/shared/events/webhook-normalizer.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/shared/security/spotlighting.spec.unit.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/configuration.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "setup_env.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".github/skills/skill-creator/scripts/improve_description.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

@@ -1,29 +1,11 @@
 [
  {
   "commit": "ce9c22279828161464650122cd1e0d1954e64fa6",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/vendor-check.py",
-    94,
-    "ENV = dict(os.environ,"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/agent-lightning/SKILL.md",
-    21,
-    "pip install --upgrade --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --pre agentlightning"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/agent-lightning/SKILL.md",
-    21,
-    "pip install --upgrade --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --pre agentlightning"
-   ],
    [
     "Instala algo que continua rodando depois",
     "skills/doc-sync/SKILL.md",
@@ -56,11 +38,6 @@
    ],
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/vendor-check.py"
-   ],
-   [
-    "alto",
     "Envio de dado para fora",
     "systems/reverse-skill/skills/malware-analysis/references/sandbox-orchestration.md"
    ],
@@ -71,28 +48,13 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "scripts/vendor-check.py"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "skills/doc-sync/SKILL.md"
    ],
    [
     "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/agent-lightning/SKILL.md"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
     "agents/PROMPT-DEFENSE.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/agent-lightning/SKILL.md"
    ],
    [
     "medio",
@@ -156,6 +118,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/vendor-check.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "scripts/build-delivery-index.py"
    ],
@@ -188,6 +155,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "commands/eng/local-llm.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/agent-lightning/SKILL.md"
    ],
    [
     "medio",
@@ -263,6 +235,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "skills/coco-ads/assets/sfx/casino/card-place-1.ogg"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/agent-lightning/SKILL.md"
    ]
   ],
   "cobertura": [

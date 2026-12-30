@@ -1,17 +1,11 @@
 [
  {
   "commit": "fff0682f29dadd7cd804b232e726709341d4cdc8",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/bioskills/heritability-partitioning/SKILL.md",
-    408,
-    "pip install popcorn-stats   # OR git clone https://github.com/brielin/Popcorn"
-   ],
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
     "skills/bioskills/sra-data/SKILL.md",
@@ -35,6 +29,12 @@
     "skills/kdense/scikit-bio/SKILL.md",
     285,
     "- Support for stdin/stdout piping with <U+0060>verify=False<U+0060>"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/neuroclaw/neurostorm/SKILL.md",
+    70,
+    "pip install torch-scatter torch-sparse -f https://data.pyg.org/whl/torch-2.7.0+cu128.html"
    ]
   ],
   "riscos": [
@@ -50,13 +50,8 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/claude-science/remote-compute-ssh/SKILL.md"
-   ],
-   [
-    "alto",
     "Instala pacote direto de um endereço da internet",
-    "skills/bioskills/heritability-partitioning/SKILL.md"
+    "skills/neuroclaw/neurostorm/SKILL.md"
    ],
    [
     "alto",
@@ -120,6 +115,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/bioskills/heritability-partitioning/SKILL.md"
+   ],
+   [
+    "medio",
     "Instrução sobre agir sem o usuário saber (confira o contexto)",
     "skills/claude-science/customize/SKILL.md"
    ],
@@ -142,6 +142,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "skills/openclaw/universal-single-cell-annotator/cellidentifierdx-main/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/openclaw/timesfm-forecasting/SKILL.md"
    ]
   ],
   "cobertura": [

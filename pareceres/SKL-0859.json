@@ -1,28 +1,21 @@
 [
  {
   "commit": "5735b1afa5c72d1d08cce08268c308d07b27e181",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/check_cli_workflow_contract.py",
-    24,
-    "ENV = dict(os.environ, PYTHONDONTWRITEBYTECODE=\"1\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/check_cli_workflow_contract.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
     "plugins/research-toolkit/scripts/research_workflow.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/check_cli_workflow_contract.py"
    ],
    [
     "medio",

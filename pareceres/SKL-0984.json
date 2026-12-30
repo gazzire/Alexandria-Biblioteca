@@ -80,5 +80,80 @@
     ".github/workflows/build.yml"
    ]
   ]
+ },
+ {
+  "commit": "12acb1a7d6febec19227a56bdb138e491a00a9f8",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/pr-review.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".codex/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/agent-setup.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/trigger-docs-sync.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/commands/actions/api.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/commands/webhooks/api.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/commands/actions/api.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/actions/main.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/cx-alerts/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/macos_security.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/olly/rules.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ]
+  ]
  }
 ]

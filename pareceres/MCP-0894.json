@@ -1,50 +1,28 @@
 [
  {
   "commit": "04ce01f1c609bceb39b43886a09779e8163895af",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "venv/lib/python3.11/site-packages/cffi/setuptools_ext.py",
     24,
     "code = compile(src, filename, 'exec')"
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "venv/lib/python3.11/site-packages/pip/_vendor/rich/ansi.py",
-    229,
-    "pty.spawn(sys.argv[1:], read)"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "venv/lib/python3.11/site-packages/setuptools/command/develop.py",
-    37,
-    "+ ['--index-url', self.index_url] * bool(self.index_url)"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "venv/lib/python3.11/site-packages/pip/_vendor/rich/ansi.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "venv/lib/python3.11/site-packages/pygments/lexers/asc.py"
-   ],
    [
     "alto",
     "Monta e prepara código recebido para executar",
     "venv/lib/python3.11/site-packages/cffi/setuptools_ext.py"
    ],
    [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "venv/lib/python3.11/site-packages/setuptools/command/develop.py"
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "venv/lib/python3.11/site-packages/pip/_vendor/rich/ansi.py"
    ],
    [
     "medio",
@@ -100,6 +78,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (poder sensível)",
     "venv/lib/python3.11/site-packages/numpy/lib/_ufunclike_impl.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "venv/lib/python3.11/site-packages/setuptools/command/develop.py"
    ]
   ],
   "cobertura": [

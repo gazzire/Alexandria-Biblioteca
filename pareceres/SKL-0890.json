@@ -1,10 +1,10 @@
 [
  {
   "commit": "f6d32c0df7473867e3cfe580f83e4322f4fa4d73",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -14,11 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "packages/pypi/anywhere_agents/composer/scripts/packs/auth.py"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -93,6 +88,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: comentário)",
     "scripts/remote-smoke.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/pypi/anywhere_agents/composer/scripts/packs/auth.py"
    ],
    [
     "medio",

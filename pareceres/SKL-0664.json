@@ -1,22 +1,16 @@
 [
  {
   "commit": "cf6891a952c9dff7c6d102fc4fcedac8947bb90c",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
     "agents/roblox-asset-anim.md",
     90,
     "python $S/to_roblox.py <specs...> --folder ReplicatedStorage.<Game>.Animations --no-verify > <game>/work/anim/build.lua"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/roblox-3d-model/scripts/kaggle_flux.py",
-    123,
-    "\"--index-url https://download.pytorch.org/whl/cu121\")"
    ]
   ],
   "riscos": [
@@ -24,11 +18,6 @@
     "alto",
     "Permissão ampla ou proteção desligada",
     "agents/roblox-asset-anim.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/roblox-3d-model/scripts/kaggle_flux.py"
    ],
    [
     "medio",
@@ -79,6 +68,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (poder sensível)",
     "skills/create-roblox-game/references/pipeline.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/roblox-3d-model/scripts/kaggle_flux.py"
    ]
   ]
  }

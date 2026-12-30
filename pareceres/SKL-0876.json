@@ -192,5 +192,193 @@
     "tests/test_routing_snapshot.py"
    ]
   ]
+ },
+ {
+  "commit": "f2aad0c2fd3f21e5469c4d0a2ec1bfdc1538bc26",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/content_security_rules.py",
+    152,
+    "r\"(?i)/etc/shadow\","
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/grok_auth.py",
+    62,
+    "override = str(os.environ.get(AUTH_ENV_OVERRIDE) or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/grok_auth.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/grok_auth.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/content_security_rules.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "references/usage.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/argo"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "AGENT_INSTALL_GUIDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bin/argo.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_install_script_contract.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_breaker_and_attribution_arch.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/dsh-plugin/test/workbench.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/test_engine_probe_adapt.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "sub-skills/argo-search/scripts/kaze_adapter.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "sub-skills/local-seek/tests/test_seek_astgrep_structural.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/dsh-plugin/test/wide-research-industry.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bin/argo"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/argo"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/content_security.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "sub-skills/local-seek/scripts/seek_multihop.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_alternating_fix_audit_20261229.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_content_security.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/adaptive.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_python_probe.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "scripts/content_security_rules.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/test_content_security.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bin/argo"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/pre-commit"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_routing_snapshot.py"
+   ]
+  ]
  }
 ]

@@ -1,29 +1,12 @@
 [
  {
   "commit": "7cb07bbddc0884946f3c990286c3b200a9015c22",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/skillshield/ci.py",
-    630,
-    "sys.exit(run(dict(os.environ)))"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/skillshield/ci.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/skillshield/rules.py"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -98,6 +81,11 @@
     "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
     "src/skillshield/rules.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/skillshield/ci.py"
    ],
    [
     "medio",
@@ -183,6 +171,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/fixtures/mcp/malicious/tool-poisoning.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/skillshield/rules.py"
    ],
    [
     "medio",

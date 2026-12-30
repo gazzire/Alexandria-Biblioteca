@@ -1,17 +1,11 @@
 [
  {
   "commit": "5fed550c3f1e292fd823c03288eb121792e0a7fc",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "skills/antigravity/vbs-scan-security/rules/generic/15-cors-misconfig.md",
-    26,
-    "- Whitelist cố định nhiều domain bao gồm cả test domain (<U+0060>localhost<U+0060>, <U+0060>*.ngrok.io<U+0060> còn trong production)"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "skills/antigravity/vbs-scan-security/rules/generic/21-command-injection.md",
@@ -33,11 +27,6 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "skills/antigravity/vbs-scan-security/rules/generic/15-cors-misconfig.md"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
     "skills/antigravity/vbs-scan-security/rules/generic/21-command-injection.md"
    ],
@@ -49,12 +38,7 @@
    [
     "alto",
     "Manda vazar ou revelar segredo",
-    "skills/antigravity/vbs-scan-security/rules/generic/10-path-traversal.md"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "skills/antigravity/vbs-scan-security/rules/languages/dart/01-hardcoded-secret.md"
+    "skills/antigravity/vbs-scan-security/rules/generic/22-vulnerable-dependency.md"
    ],
    [
     "medio",
@@ -113,6 +97,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/antigravity/vbs-scan-security/rules/generic/15-cors-misconfig.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "skills/antigravity/vbs-scan-security/references/data-flow-classification.md"
    ],
@@ -138,8 +127,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/antigravity/vbs-scan-security/rules/generic/10-path-traversal.md"
+   ],
+   [
+    "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "skills/antigravity/vbs-scan-security/references/data-flow-classification.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/antigravity/vbs-scan-security/rules/languages/dart/01-hardcoded-secret.md"
    ],
    [
     "medio",

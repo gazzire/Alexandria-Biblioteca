@@ -237,5 +237,253 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "cb4f1b4401f0e0fd1dad00a36a61d3a7df9de4a9",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills-imported/azure-cosmos-db-py/SKILL.md",
+    72,
+    "connection_verify=False"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills-imported/blog-multilingual/SKILL.md",
+    32,
+    "> This port removes the original <U+0060>curl | bash<U+0060> installer and credential"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills-imported/environment-setup-guide/SKILL.md",
+    164,
+    "echo 'export PATH=~/.npm-global/bin:$PATH' >> ~/.bashrc"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills-imported/ethical-hacking-methodology/SKILL.md",
+    386,
+    "dd if=kali-linux.iso of=/dev/sdb bs=512k status=progress"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills-imported/inference-serving-sglang/SKILL.md",
+    43,
+    "pip install sglang[all] flashinfer -i https://flashinfer.ai/whl/cu121/torch2.4/"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills-imported/progressive-web-app/SKILL.md",
+    310,
+    "- Use a tool like <U+0060>mkcert<U+0060> or <U+0060>ngrok<U+0060> if you need HTTPS locally with a custom hostname."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills-imported/ethical-hacking-methodology/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills-imported/blog-multilingual/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills-imported/progressive-web-app/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills-imported/environment-setup-guide/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills-imported/inference-serving-sglang/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/spring-pro/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills-imported/browser-testing-with-devtools/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills-imported/azure-cosmos-db-py/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills-imported/blog-notebooklm/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills-imported/artifacts-builder/scripts/bundle-artifact.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills-imported/ethical-hacking-methodology/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills-imported/answers/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills-imported/azure-ai-voicelive-py/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills-imported/adaptyv/SKILL.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "skills-imported/stripe-integration-expert/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills-imported/telegram-bot-builder/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills-imported/agents-crewai/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills-imported/blog-discourse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills-imported/supply-chain-guard/scripts/scan-python.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills-imported/geniml/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills-imported/gmaps-scraper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills-imported/account-context/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills-imported/blog-discourse/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills-imported/postgres/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills-imported/x-twitter-scraper/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills-imported/getsentry-skills-code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "skills-imported/github-ops/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills-imported/azure-appconfiguration-java/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills-imported/blog-audio/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills-imported/ai-release-hunter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills-imported/model-architecture-rwkv/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   3166,
+   9866
+  ],
+  "fora": {
+   "documentação": [
+    9,
+    [
+     "skills-imported/doc/SKILL.md",
+     "skills-imported/doc/scripts/render_docx.py",
+     "skills-imported/doc/assets/doc.png"
+    ]
+   ],
+   "testes": [
+    41,
+    [
+     "skills-imported/gmaps-scraper/scripts/helpers_test.sh",
+     "skills-imported/gmaps-scraper/scripts/status-local.test.mjs",
+     "skills-imported/taste-application/tests/test_providers.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6581,
+    [
+     "skills-imported/financial-statements/SKILL.md",
+     "skills-imported/interview-me/SKILL.md",
+     "skills-imported/cold-email-salesblink/SKILL.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    42,
+    [
+     "skills-imported/diffdock/assets/batch_template.csv",
+     "skills-imported/security-compliance/examples/risks.csv",
+     "skills-imported/executing-marketing-campaigns/examples/campaigns_sample.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "skills-imported/speech/assets/speech-small.svg",
+     "skills-imported/transcribe/assets/transcribe-small.svg",
+     "skills-imported/playwright/assets/playwright-small.svg"
+    ]
+   ]
+  }
  }
 ]

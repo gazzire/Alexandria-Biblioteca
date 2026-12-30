@@ -129,5 +129,119 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "15f114d2ad97c3cb8849e7386ede0233211c910e",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "catalog/agents-workflows.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/host-market/test.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "catalog/agents-workflows-g-m.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "catalog/developer-tools-g-m.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/readme-install.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "catalog/agents-workflows.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/host-market/audit-github.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/await-npm-mirror-sync.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/audit-description-drift.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/host-market/git.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "scripts/apply-mapping-review.mjs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/publish-npm-feed.mjs"
+   ]
+  ],
+  "cobertura": [
+   265,
+   298
+  ],
+  "fora": {
+   "testes": [
+    14,
+    [
+     "scripts/host-market/quality.test.mjs",
+     "scripts/host-market/candidates.test.mjs",
+     "scripts/host-market/git.test.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    7,
+    [
+     "scripts/host-market/vendor/files.ts",
+     "scripts/host-market/vendor/packages.ts",
+     "scripts/host-market/vendor/metadata.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "scripts/host-market/package-lock.json",
+     "data/review/subscription/evidence-2026-10.jsonl",
+     "data/review/subscription/evidence-2026-11.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "reports/2026-11-dsh-ecosystem-report-zh.pdf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "data/approved.json",
+     "data/curated.json",
+     "data/dsh-market-index.report.json"
+    ]
+   ]
+  }
  }
 ]

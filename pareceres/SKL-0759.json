@@ -1,22 +1,16 @@
 [
  {
   "commit": "8dc687df5fe2507a76600999e46a823b2198fcc7",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
     "skills/mobile-testing/SKILL.md",
     123,
     "curl -Ls \"https://get.maestro.mobile.dev\" | bash"
-   ],
-   [
-    "Envio de dado para fora",
-    "skills/payment-testing/references/webhooks-and-clocks.md",
-    9,
-    "Do **not** expose your endpoint publicly with ngrok and do **not** poll the API for"
    ]
   ],
   "riscos": [
@@ -24,11 +18,6 @@
     "alto",
     "Baixa da internet e executa na hora",
     "skills/mobile-testing/SKILL.md"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "skills/payment-testing/references/webhooks-and-clocks.md"
    ],
    [
     "alto",
@@ -84,6 +73,11 @@
     "medio",
     "Envio de dado para fora (só citado: frase de proibição ou bloqueio)",
     "skills/payment-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/payment-testing/references/webhooks-and-clocks.md"
    ],
    [
     "medio",

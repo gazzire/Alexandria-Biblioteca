@@ -63,5 +63,70 @@
     "tests/test-caller-policy.mjs"
    ]
   ]
+ },
+ {
+  "commit": "1b6a68a8e25ca090f0388c66d423e1bacf626994",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/test-cli-tty.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test-callout-editing.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test-blob-upload-contract.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/documentSnapshot.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/auth.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/pack-release.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/sse.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test-config-cli-consistency.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test-caller-policy.mjs"
+   ]
+  ]
  }
 ]

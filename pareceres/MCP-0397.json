@@ -1,17 +1,11 @@
 [
  {
   "commit": "0df6c42717f2a618d34f5b271efd05be462b9e4d",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "mcpuniverse/benchmark/task.py",
-    79,
-    "params = dict(os.environ)"
-   ],
    [
     "Monta e prepara código recebido para executar",
     "mcpuniverse/mcp/servers/research_primitives/runner.py",
@@ -20,11 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "mcpuniverse/benchmark/task.py"
-   ],
    [
     "alto",
     "Monta e prepara código recebido para executar",
@@ -52,8 +41,18 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "mcpuniverse/evaluator/evaluator.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "mcpuniverse/extensions/mcpplus/tools/proxy_server.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "mcpuniverse/benchmark/task.py"
    ],
    [
     "medio",

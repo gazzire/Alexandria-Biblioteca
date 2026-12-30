@@ -1,27 +1,20 @@
 [
  {
   "commit": "b37b38882767105a730c34dbcbdf43ebbe94ed5d",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/agentbridge/paths.py",
-    124,
-    "environ = env if env is not None else dict(os.environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
    [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
     "src/agentbridge/paths.py"
    ],
    [
     "medio",
-    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
     "src/agentbridge/paths.py"
    ],
    [

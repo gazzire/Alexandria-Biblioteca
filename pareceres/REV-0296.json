@@ -1,29 +1,12 @@
 [
  {
   "commit": "ae642adc5266b36935370de156f7f8203fd68658",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    ".ci/gitlab-ci.yml",
-    457,
-    "if pip3 install --extra-index-url=$EXTRA_INDEX_URL \"gtirb>$NEW_VERSION\" 2>/dev/null; then"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".ci/gitlab-ci.yml"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    ".ci/gitlab-ci.yml"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -43,6 +26,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "python/tests/hello.gtirb"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".ci/gitlab-ci.yml"
    ]
   ]
  }

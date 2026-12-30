@@ -1,24 +1,12 @@
 [
  {
   "commit": "2eabdbe551741734e0172dcc998e9e42715912fe",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "Makefile",
-    31,
-    "@echo \"  15. serve-http - Start HTTP server for ChatGPT integration (use with ngrok)\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "Makefile"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +36,11 @@
     "medio",
     "Código envia dado pela rede",
     "examples/mem_agent_cli.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "Makefile"
    ],
    [
     "medio",

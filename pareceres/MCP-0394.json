@@ -111,5 +111,117 @@
     "tests/mcp_server/test_a_host_that_opens_the_browser.py"
    ]
   ]
+ },
+ {
+  "commit": "df939046ab8c4d01e13418db04208dbc1b7302f8",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/setup/SKILL.md",
+    13,
+    "powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-wiki.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/check_content.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_a_step_asks_the_network_more_than_once.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_cli_surface.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/bundle_speaks_mcp.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/mcp_server/_stdio_helpers.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/invisible_playwright_mcp/link.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/invisible_playwright_mcp/ui/js/04-composer.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_content.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/invisible_playwright_mcp/ui/js/01-markdown.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/invisible_playwright_mcp/ui/page.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/mcp_server/test_a_file_is_uploaded_through_its_chooser.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/mcp_server/test_the_server_says_its_state_as_data.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/mcp_server/test_a_host_that_opens_the_browser.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/ci_index_wait.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "tests/test_release_lock.py"
+   ]
+  ]
  }
 ]

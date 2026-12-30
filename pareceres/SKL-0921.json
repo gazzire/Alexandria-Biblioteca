@@ -1,17 +1,11 @@
 [
  {
   "commit": "5d9777e57585ceae82b587cf2843872662d8887b",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "lobster/cli_internal/mcp_overview.py",
-    606,
-    "return dict(os.environ)"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "lobster/core/archive_utils.py",
@@ -23,20 +17,9 @@
     "lobster/testing/provenance_replay.py",
     151,
     "exec(compile(code, f\"<ir:{ir.tool_name}>\", \"exec\"), scope)  # nosec B102"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/verify_release_artifacts.py",
-    464,
-    "lines = [\"--index-url https://pypi.org/simple\"]"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "lobster/cli_internal/mcp_overview.py"
-   ],
    [
     "alto",
     "Lê segredo ou arquivo pessoal",
@@ -44,18 +27,8 @@
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "lobster/cli_internal/commands/light/data_commands.py"
-   ],
-   [
-    "alto",
     "Monta e prepara código recebido para executar",
     "lobster/testing/provenance_replay.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/verify_release_artifacts.py"
    ],
    [
     "medio",
@@ -104,6 +77,11 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "lobster/cli_internal/mcp_overview.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "lobster/cli_internal/commands/light/manifest_commands.py"
    ],
@@ -139,6 +117,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "lobster/config/endpoint_policy.py"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
     "lobster/agents/supervisor.py"
    ],
@@ -151,6 +134,11 @@
     "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "lobster/testing/agent_snapshot.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/verify_release_artifacts.py"
    ]
   ],
   "cobertura": [

@@ -160,5 +160,167 @@
     "npm/package.json"
    ]
   ]
+ },
+ {
+  "commit": "3eac4e048ee7c6a7351640d851d2db5d4f8b4f85",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "uninstall-mirroir.sh",
+    146,
+    "while security find-generic-password -s \"$RELAY_KEYCHAIN_SERVICE\" >/dev/null 2>&1; do"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "uninstall-mirroir.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "uninstall-mirroir.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "npm/install-cmd.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/install.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "uninstall-mirroir.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "crates/mirroir-run/docs/judge-profiles.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "get-mirroir.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/runner.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "plugins/openclaw/approval.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Tests/MCPServerTests/AgentNotesTests.swift"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Sources/mirroir-mcp/Resources/viewer/oauth.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Sources/mirroir-mcp/DominatorTree.swift"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Sources/mirroir-mcp/InstallAgentCommand.swift"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "Sources/mirroir-mcp/SystemProtocols.swift"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "Tests/MCPServerTests/AgentLaunchTests.swift"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/mirroir-run/samples/web-fixture/public/parity.html"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "Sources/mirroir-mcp/OAuthClientAuthentication.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "Sources/mirroir-mcp/SystemPrompts.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "Sources/mirroir-mcp/RelayPairingRequest.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-embacle/action.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Sources/mirroir-mcp/CLIDispatch.swift"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Sources/HelperLib/PermissionPolicy.swift"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "npm/package.json"
+   ]
+  ]
  }
 ]

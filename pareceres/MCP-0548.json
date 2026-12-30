@@ -1,35 +1,12 @@
 [
  {
   "commit": "8df3eb56773fdbb71eb3b7e509fefa312b16793b",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile",
-    40,
-    "source /tmp/test-$(PROJECT)/bin/activate && uv pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --index-strategy"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Makefile",
-    40,
-    "source /tmp/test-$(PROJECT)/bin/activate && uv pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --index-strategy"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Makefile"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -42,8 +19,18 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Makefile"
+   ],
+   [
+    "medio",
     "Programa ou binário que não dá para ler por dentro",
     "tests/Chinook_Sqlite.sqlite"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Makefile"
    ]
   ]
  }

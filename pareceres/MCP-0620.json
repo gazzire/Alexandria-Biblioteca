@@ -1,22 +1,12 @@
 [
  {
   "commit": "d3d40297c478d2680d315399b6aaf317e5aa15b8",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "research/techniques/SAF-T1401/traceability-ledger.yml"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "techniques/SAF-T1001/test-logs.json"
-   ],
    [
     "medio",
     "Chave ou senha escrita dentro do arquivo (poder sensível)",
@@ -51,6 +41,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/SAF-T1802/fixtures.jsonl"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "techniques/SAF-T1001/test-logs.json"
    ],
    [
     "medio",

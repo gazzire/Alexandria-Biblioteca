@@ -1,29 +1,12 @@
 [
  {
   "commit": "b74161f06791a8521f6b3b2276ad8a0e3ee4c48b",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/kindly_web_search_mcp_server/scrape/universal_html.py",
-    313,
-    "env = _maybe_add_src_to_pythonpath(dict(os.environ))"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/kindly_web_search_mcp_server/scrape/universal_html.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/kindly_web_search_mcp_server/scrape/universal_html.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +31,11 @@
     "medio",
     "Caractere invisível (pode esconder ordem)",
     ".github/review/tests/test_review_scripts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/kindly_web_search_mcp_server/scrape/universal_html.py"
    ],
    [
     "medio",

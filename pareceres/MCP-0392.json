@@ -1,17 +1,12 @@
 [
  {
   "commit": "60bc2ec95cafa741aefeca5743c70407ba34ad7d",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/ucr/study-fixtures.mjs"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -71,6 +66,11 @@
     "medio",
     "Instrução escondida em comentário",
     "src/hooks-core/agent-brief.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/ucr/study-fixtures.mjs"
    ],
    [
     "medio",

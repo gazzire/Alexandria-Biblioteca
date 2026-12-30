@@ -1,24 +1,12 @@
 [
  {
   "commit": "8c61da913b8a0d905f365d7766c970eee37628c1",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "engine/launcher/linux/launcher_linux.py",
-    138,
-    "base = dict(os.environ if environ is None else environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "engine/launcher/linux/launcher_linux.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -27,6 +15,11 @@
    [
     "medio",
     "Apaga arquivo ou pasta",
+    "engine/launcher/linux/launcher_linux.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
     "engine/launcher/linux/launcher_linux.py"
    ],
    [

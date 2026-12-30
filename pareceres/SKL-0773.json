@@ -1,35 +1,12 @@
 [
  {
   "commit": "4862c172432a041a7003640298c561c82942ba9b",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile",
-    3,
-    "RUN npm install -g pnpm@9 --registry=https://registry.npmmirror.com"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile",
-    3,
-    "RUN npm install -g pnpm@9 --registry=https://registry.npmmirror.com"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile"
-   ],
    [
     "medio",
     "Cita arquivo de usuários do sistema",
@@ -47,6 +24,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "tests/lib/generate-route.test.js"
    ],
@@ -59,6 +41,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "artifacts/tools-expansion-plan.xlsx"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
    ]
   ]
  }

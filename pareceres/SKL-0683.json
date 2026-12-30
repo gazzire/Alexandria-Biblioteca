@@ -1,24 +1,12 @@
 [
  {
   "commit": "f97bca7f009eb50255a9fddbb63a81c6e432c7d2",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "plugins/2d-generalist/skills/paint-with-code/SKILL.md",
-    16,
-    "uv tool install git+https://github.com/codepawl/paintkit   # or: pip install git+https://github.com/codepawl/paintkit"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "plugins/2d-generalist/skills/paint-with-code/SKILL.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -43,6 +31,11 @@
     "medio",
     "Executa comando ou código no computador",
     "plugins/2d-generalist/skills/2d-generalist/scripts/check_render.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/2d-generalist/skills/paint-with-code/SKILL.md"
    ],
    [
     "medio",

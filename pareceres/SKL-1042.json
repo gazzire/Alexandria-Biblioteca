@@ -1,60 +1,28 @@
 [
  {
   "commit": "1623337e04cb1666a33e10c13729741e5fff1574",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "research/benchmark-deberta-vs-probe.py",
-    14,
-    "pip install \"transformers>=4.40\" torch --index-url https://download.pytorch.org/whl/cpu"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "research/benchmark-deberta-vs-probe.py",
-    14,
-    "pip install \"transformers>=4.40\" torch --index-url https://download.pytorch.org/whl/cpu"
-   ],
-   [
     "Envio de dado para fora",
-    "research/datasets/family_curated_v0.json",
-    752,
-    "behavior.\\n6. **Comment only what adds signal.**\\n   - Prefer clear code and docstrings over dense inline comments.\\n   - Use comments to explain *why*, not res"
+    "src/security-scanner.mjs",
+    272,
+    "regex: /\\b(webhook\\.site|ngrok\\.(io|com|app)|requestbin\\.com|pipedream\\.net|hookbin\\.com|burpcollaborator\\.net|interactsh\\.(com|sh)|beeceptor\\.com|canarytokens\\"
    ]
   ],
   "riscos": [
    [
     "alto",
     "Envio de dado para fora",
-    "research/datasets/family_curated_v0.json"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "research/datasets/family_curated_v0.json"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "research/benchmark-deberta-vs-probe.py"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "research/datasets/mcptox_poisoned_descriptions_labeled.json"
+    "src/security-scanner.mjs"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
     "research/SCANNER_PIPELINE.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "research/benchmark-deberta-vs-probe.py"
    ],
    [
     "medio",
@@ -68,7 +36,7 @@
    ],
    [
     "medio",
-    "Baixa da internet e executa na hora (poder sensível)",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
     "research/datasets/mcptox_poisoned_descriptions_labeled.json"
    ],
    [
@@ -93,6 +61,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "research/datasets/family_curated_v0.json"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "bin/cli.mjs"
    ],
@@ -108,18 +81,33 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "research/benchmark-deberta-vs-probe.py"
+   ],
+   [
+    "medio",
     "Instrução sobre agir sem o usuário saber (confira o contexto)",
     "research/datasets/family_curated_v0.json"
    ],
    [
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
-    "research/datasets/adversarial_poisoned.json"
+    "research/reproduce-experiments.ipynb"
    ],
    [
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "research/scanner_static.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "research/benchmarks/family_labels.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "research/datasets/mcptox_poisoned_descriptions_labeled.json"
    ],
    [
     "medio",
@@ -128,7 +116,7 @@
    ],
    [
     "medio",
-    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
     "research/benchmarks/family_labels.py"
    ],
    [
@@ -140,6 +128,11 @@
     "medio",
     "Pede terminal sem restrição ou todas as ferramentas",
     "skills/organize/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "research/benchmark-deberta-vs-probe.py"
    ]
   ],
   "cobertura": [

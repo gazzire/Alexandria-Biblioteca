@@ -1,10 +1,10 @@
 [
  {
   "commit": "0df47c0d51c67c81feefc10c1e003de2d5ea5c93",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
@@ -20,27 +20,15 @@
    ],
    [
     "Troca a fonte de onde os pacotes são baixados",
-    ".cursor/agents/siem-validator.md",
-    183,
-    "pip install --force-reinstall --index-url https://pypi.org/simple/ \\"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    ".cursor/agents/siem-validator.md",
-    183,
-    "pip install --force-reinstall --index-url https://pypi.org/simple/ \\"
+    "scripts/release/publish-artifact.mjs",
+    20,
+    "if (dryRun) args.push('--dry-run', '--offline', '--json', '--registry=http://127.0.0.1:9');"
    ],
    [
     "Lê segredo ou arquivo pessoal",
     "src/db/procedure-reference.ts",
     10372,
     "\"/etc/shadow\","
-   ],
-   [
-    "Envio de dado para fora",
-    "src/db/procedure-reference.ts",
-    35151,
-    "\"*.ngrok.com\","
    ]
   ],
   "riscos": [
@@ -56,23 +44,13 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "src/db/procedure-reference.ts"
-   ],
-   [
-    "alto",
     "Fala em sequestrar arquivos e cobrar resgate",
     "src/db.ts"
    ],
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".claude/skills/supply-chain-analyst/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    ".cursor/agents/siem-validator.md"
+    "src/db/procedure-reference.ts"
    ],
    [
     "alto",
@@ -82,7 +60,7 @@
    [
     "alto",
     "Troca a fonte de onde os pacotes são baixados",
-    ".cursor/agents/siem-validator.md"
+    "scripts/release/publish-artifact.mjs"
    ],
    [
     "medio",
@@ -116,6 +94,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/db/procedure-reference.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     ".claude/skills/supply-chain-analyst/SKILL.md"
    ],
@@ -128,6 +111,11 @@
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
     "src/db/procedure-reference.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".cursor/agents/siem-validator.md"
    ],
    [
     "medio",
@@ -158,6 +146,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "web/tests/fixtures/cql-blocked-batch.json.gz"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".cursor/agents/siem-validator.md"
    ]
   ]
  }

@@ -1,17 +1,12 @@
 [
  {
   "commit": "44ccefbbe7132ffbb3b45c6f6778be0804929243",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/zabbix_mcp/config.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -106,6 +101,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "tests/test_secret_masking.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/zabbix_mcp/config.py"
    ],
    [
     "medio",

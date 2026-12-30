@@ -28,5 +28,40 @@
     "tests/auth.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "2cffd6407b7fc767bb687cbd098a296b873b5ad0",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package-lock.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/pet-store-sse/public/mcp-client.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/auth.test.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/generator/toolguard.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/generator/cloudflare-worker.ts"
+   ]
+  ]
  }
 ]

@@ -1,29 +1,12 @@
 [
  {
   "commit": "c55973b860c427ef9469fd5e38448fa086c4de1c",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "patches/binary-patches.json",
-    83,
-    "\"probe\": \"  - Reverse shells or remote access tools (ssh -R, ngrok, serveo)\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "patches/binary-patches.json"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "patches/binary-patches.json"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -68,6 +51,11 @@
     "medio",
     "Código envia dado pela rede",
     "assets/armor-hud-inject.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "patches/binary-patches.json"
    ],
    [
     "medio",

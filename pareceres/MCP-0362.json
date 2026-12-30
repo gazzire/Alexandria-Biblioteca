@@ -85,5 +85,85 @@
     "tests/test_check_ruff_pick.py"
    ]
   ]
+ },
+ {
+  "commit": "cfb3598833c95b35ba30e2dd0719916ed9880ae8",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/check_grading_folder.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check_benchmark_compare.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/data/guard_functions.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_grading_folder.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/auto_ontology_mcp/journal.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_mcp.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/auto_ontology_mcp/__main__.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/knowledge_mutations.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "benchmarks/fleet_builder.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check_scout_copy.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_check_ruff_pick.py"
+   ]
+  ]
  }
 ]

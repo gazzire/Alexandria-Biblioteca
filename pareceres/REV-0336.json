@@ -99,5 +99,89 @@
     ".claude/skills/re-automotive/SKILL.md"
    ]
   ]
+ },
+ {
+  "commit": "f609720c47b2ea5850c93ff4a8fb48e0de6f0f81",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    ".claude/skills/re-behavior/SKILL.md",
+    58,
+    "- Linux: <U+0060>ps -ef --forest<U+0060>、<U+0060>ss -tnp<U+0060>、<U+0060>cat /etc/crontab<U+0060>、<U+0060>systemctl list-unit-files --state=enabled<U+0060>"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/skills/re-blockchain/SKILL.md",
+    30,
+    "- 官方安装器(全平台,装到 <U+0060>~/.foundry/bin<U+0060>,含 forge/cast/anvil/chisel): <U+0060>curl -L https://foundry.paradigm.xyz | bash && foundryup<U+0060>"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/re-mips/SKILL.md",
+    88,
+    "- **配置与密码哈希提取**:/etc/passwd、/etc/shadow、/etc/config 配置目录(开源路由系统常见)与 web 备份配置;密码哈希常见 <U+0060>$1$<U+0060>(MD5-crypt)、<U+0060>$5$<U+0060> / <U+0060>$6$<U+0060>(SHA"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/skills/re-blockchain/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    ".claude/skills/re-behavior/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    ".claude/skills/re-mips/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dsh.patch.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/re-mips/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/re-python/references/examples.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/re-angr/references/commands.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".claude/skills/re-ai-model/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/re-fw-rootfs/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/re-automotive/SKILL.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".claude/skills/re-ai-model/SKILL.md"
+   ]
+  ]
  }
 ]

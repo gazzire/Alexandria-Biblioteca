@@ -1,29 +1,12 @@
 [
  {
   "commit": "5774f4b1d733a3a2e1193ada184a96bdf90adfdd",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile",
-    42,
-    "pip install git+https://github.com/OEvortex/LLM4Free.git#egg=llm4free[api]; \\"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "llm4free/browser_requests/_http/netconfig.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -63,6 +46,11 @@
     "medio",
     "Executa comando ou código no computador",
     "llm4free/Extra/YTToolkit/YTdownloader.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
    ],
    [
     "medio",

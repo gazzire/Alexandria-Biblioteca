@@ -1,29 +1,12 @@
 [
  {
   "commit": "47036640f38e06095a97fa35ffefb699df76288b",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "benchmarks/run_agent_handoff_benchmark.py",
-    21,
-    "ENV = dict(os.environ, PYTHONIOENCODING=\"utf-8\", PYTHONDONTWRITEBYTECODE=\"1\", RIGORPILOT_LESSONS=\"0\")"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "benchmarks/run_agent_handoff_benchmark.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "benchmarks/run_agent_handoff_benchmark.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -57,7 +40,7 @@
    [
     "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
-    "scripts/test_bootstrap_env.py"
+    "benchmarks/run_agent_handoff_benchmark.py"
    ],
    [
     "medio",

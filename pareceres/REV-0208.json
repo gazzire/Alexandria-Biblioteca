@@ -1,17 +1,12 @@
 [
  {
   "commit": "f02f270c378b652dcfaca8a88f7d65bd4a95347b",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "crates/binlex_tools/binlex-web/src/assets/js/features/two_factor.js"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -41,6 +36,11 @@
     "medio",
     "Executa comando ou código no computador",
     "bindings/python/docs.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "crates/binlex_tools/binlex-web/src/assets/js/features/two_factor.js"
    ],
    [
     "medio",

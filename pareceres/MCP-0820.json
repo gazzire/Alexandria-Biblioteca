@@ -1,40 +1,12 @@
 [
  {
   "commit": "29e50d1de1bef3eafa765c6c5011931b5504011b",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile",
-    43,
-    "source /tmp/test-$(PROJECT)/bin/activate && uv pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --index-strategy"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Makefile",
-    43,
-    "source /tmp/test-$(PROJECT)/bin/activate && uv pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ --index-strategy"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Makefile"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "mcp_redmine/server.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Makefile"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -47,8 +19,23 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "mcp_redmine/server.py"
+   ],
+   [
+    "medio",
     "Permissão ampla ou proteção desligada (poder sensível)",
     "mcp_redmine/server.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Makefile"
    ]
   ]
  }

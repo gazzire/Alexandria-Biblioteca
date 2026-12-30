@@ -1,24 +1,12 @@
 [
  {
   "commit": "1a8c3415a83bfdbfd491211fb30ffc43b16c291e",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "doctor.py",
-    556,
-    "saved = dict(os.environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "doctor.py"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
@@ -41,13 +29,18 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "doctor.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
-    "benchmarks/perf_com.py"
+    "scripts/check_doc_numbers.py"
    ],
    [
     "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
-    "tests/test_doctor.py"
+    "benchmarks/perf_com.py"
    ],
    [
     "medio",

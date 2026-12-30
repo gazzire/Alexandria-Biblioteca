@@ -134,5 +134,146 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ae4b3a4ba2a9d76f2e124f76824944461d8548e4",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "core/ai/pi/engine.js"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "core/ai/untrusted.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/ai/mask/guard/coreml_gen.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/src/components/Home.astro"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/reader_ai.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "mcpserver/views/cleanup.html"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "core/ai/mask/guard/testdata/tokens.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/ai/pi/engine.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "core/ai/pi/engine.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/mail_list.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "core/openpgp_read.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/gpg/gpg.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/ews/autodiscover.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "app/onboarding.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/ai/mask/guard/coreml.mlmodel"
+   ]
+  ],
+  "cobertura": [
+   913,
+   1713
+  ],
+  "fora": {
+   "documentação": [
+    78,
+    [
+     "docs/agents/triage-labels.md",
+     "docs/agents/domain.md",
+     "docs/agents/issue-tracker.md"
+    ]
+   ],
+   "testes": [
+    679,
+    [
+     "core/norace_test.go",
+     "internal/richtext/race_test.go",
+     "internal/richtext/norace_test.go"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "internal/i18n/i18n.go",
+     "internal/i18n/zh-Hans.json",
+     "internal/i18n/zh-Hant.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "assets/AppIcon.icon/Assets/logo.svg",
+     "assets/logo.svg",
+     "site/src/assets/logo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "core/testdata/labeleval/ja.jsonl",
+     "core/testdata/labeleval/negation.jsonl",
+     "core/testdata/labeleval/zh.jsonl"
+    ]
+   ]
+  }
  }
 ]

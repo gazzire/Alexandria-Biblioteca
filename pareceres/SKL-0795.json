@@ -129,5 +129,126 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6feb96dc42ce28e1daf5e8ec7dcb69bd328fc8cc",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/en/skill-engineering/skill-security-review/prompts/skill-security-review.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/check_skills_cli_compatibility.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install-skills-windows.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/project-quality.yml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/en/skill-engineering/skill-security-review/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/codex_eval_shim.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_skill_quality_profile.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/en/testing-types/agent-untrusted-context-testing/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/en/testing-types/evaluation-failure-taxonomy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/en/skill-engineering/skill-security-review/references/threat-review-checklist.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "skills/en/testing-types/agent-untrusted-context-testing/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/en/testing-types/agent-untrusted-context-testing/evals/cases/basic-success.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/zh/testing-types/performance-testing/quick-start.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "skills/en/testing-types/test-case-reviewer-plus/examples/testcase-sample.review.docx"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "skills/en/testing-workflows/tdd-quality-workflow/evals/graders/setup.py"
+   ]
+  ],
+  "cobertura": [
+   8891,
+   9970
+  ],
+  "fora": {
+   "testes": [
+    667,
+    [
+     "skills/en/testing-types/acceptance-criteria-review/evals/fixtures/check-domain-decisions.sh",
+     "skills/en/testing-types/accessibility-testing/evals/fixtures/check-domain-decisions.sh",
+     "skills/en/testing-types/agent-failure-recovery-testing/evals/fixtures/check-domain-decisions.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    214,
+    [
+     "skills/en/testing-types/automation-testing/examples/cart.csv",
+     "skills/zh/testing-types/automation-testing/examples/cart.csv",
+     "skills/en/testing-types/requirements-analysis/output-templates/template-csv.csv"
+    ]
+   ],
+   "documentação": [
+    197,
+    [
+     "docs/examples/skill-eval.prompts.csv",
+     "docs/skill-quality-engineering/WORKED_EXAMPLE.md",
+     "docs/skill-quality-engineering/WORKED_EXAMPLE_EN.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "social-preview.jpg"
+    ]
+   ]
+  }
  }
 ]

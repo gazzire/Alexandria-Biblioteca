@@ -88,5 +88,95 @@
     "apps/desktop-mac/Sources/DesktopApp/Resources/AppIcon.icns"
    ]
   ]
+ },
+ {
+  "commit": "c47a997ae1429c7abc1785656c3e1dbff9379e13",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/core-engine/src/services/security-scanner.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/cli/src/tests/target-definitions.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/cli/src/tests/agent-first-cli.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/archives/plans/00-data-model.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "apps/desktop-mac/Tests/SkillFlowDesktopTests/BridgePayloadDecoderTests.swift"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core-engine/src/tests/portable-sync-service.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/core-engine/src/tests/security-scanner.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "packages/core-engine/src/tests/security-scanner.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/integration/src/utils/openai-client.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/cli/src/tests/add-selection-and-find-command.test.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/desktop-mac/Sources/DesktopApp/Resources/en.lproj/Localizable.strings"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    "packages/core-engine/src/tests/security-scanner.test.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/core-engine/src/services/security-scanner.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/core-engine/src/tests/security-scanner.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/desktop-mac/Sources/DesktopApp/Runtime/AI/DesktopAIService.swift"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop-mac/Sources/DesktopApp/Resources/AppIcon.icns"
+   ]
+  ]
  }
 ]

@@ -1,24 +1,12 @@
 [
  {
   "commit": "feec9dcd4859c27dcce002da6ee237a074870c0c",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "addon.py",
-    58,
-    "\"--index-url\", index_url,"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "addon.py"
-   ],
    [
     "medio",
     "Caractere invisível (pode esconder ordem) (poder sensível)",
@@ -28,6 +16,11 @@
     "medio",
     "Instrução escondida em comentário",
     "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "addon.py"
    ],
    [
     "medio",

@@ -1,17 +1,12 @@
 [
  {
   "commit": "7d9c6b450cb3b74dfbdac18f0f08db98753605ce",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "notebook_intelligence/extension.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -96,6 +91,11 @@
     "medio",
     "Instrução sobre agir sem o usuário saber (confira o contexto)",
     "src/run-cell-kernel.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "notebook_intelligence/extension.py"
    ],
    [
     "medio",

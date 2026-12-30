@@ -270,5 +270,274 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a31961875fce8ee749788506dc227daaa5255eeb",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "entroly/npm-alias/scripts/entroly-plugin-launch.mjs",
+    130,
+    "\"Run <U+0060>pip install -U entroly<U+0060> or install uv (https://docs.astral.sh/uv/), \" +"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "entroly/ravs/executors.py",
+    258,
+    "compile(tree, '<ravs>', 'eval'),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "entroly/npm-alias/scripts/entroly-plugin-launch.mjs"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "entroly-engine/src/governance.rs"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "entroly/ravs/executors.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "entroly-core/src/compliance.rs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "entroly/evidence_tracer.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/cross_agent_cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/entroly-publish.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/entroly-publish.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "benchmarks/competitive_gate.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "entroly-engine/src/guardrails.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "examples/memory_fabric_e2e_demo.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "entroly-engine/src/sast.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/github_action_gate.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "entroly/auto_index.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/contextbench_pilot.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/cases.json"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bench/cases.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "entroly-wasm/js/gateways.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/commit-identity-guard.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "entroly-engine/src/governance.rs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/entroly-publish.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "entroly-wasm/js/secret_guard.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "entroly/proxy.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".dockerignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "entroly/relate/actions.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "benchmarks/intensive_oracle_sandbox.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "bench/cases.json"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "benchmarks/language_symbol_coverage.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "entroly/context_firewall.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "benchmarks/verified_efficiency_contract.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bench/quality_eval.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "entroly-engine/src/sast.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/blocked-paths"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "extensions/jetbrains/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/deep-dogfood.yml"
+   ]
+  ],
+  "cobertura": [
+   1244,
+   2361
+  ],
+  "fora": {
+   "testes": [
+    798,
+    [
+     "benchmarks/fixtures/code_intelligence_conformance/languages/sample.rs",
+     "benchmarks/fixtures/code_intelligence_conformance/pkg/core.py",
+     "benchmarks/fixtures/code_intelligence_conformance/languages/sample.go"
+    ]
+   ],
+   "documentação": [
+    290,
+    [
+     "docs/dashboard.js",
+     "docs/research/exp1/freeze_corpus.py",
+     "docs/research/exp1/capture_selection.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "extensions/jetbrains/src/main/resources/META-INF/pluginIcon.svg",
+     "ui/assets/icon.svg",
+     "ui/assets/icon.ico"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    15,
+    [
+     "benchmarks/results/witness_thresholds_smoke.json.audit.jsonl",
+     "extensions/vscode/package-lock.json",
+     "ui/desktop/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    10,
+    [
+     "benchmarks/results/model_recovery_v5_holdout.json",
+     "benchmarks/results/receipt_fragment_fidelity_default.json",
+     "benchmarks/results/receipt_fragment_fidelity_python.json"
+    ]
+   ]
+  }
  }
 ]

@@ -80,5 +80,87 @@
     "evals/lifecycle/fixtures/fake-lsp-server.mjs"
    ]
   ]
+ },
+ {
+  "commit": "7df1db109a1e8045a51e74a3b14b745cfdba5bca",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "packages/core/skills/officecli/SKILL.md",
+    12,
+    "Check <U+0060>officecli --version<U+0060>. If it is missing, report that and ask how the user wants to install it. Remote installation scripts (<U+0060>curl ..."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "packages/core/skills/officecli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docs/assets/codex/capture.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/assets/codex/render.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/plans/2026-07-15-omagents-cross-platform.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/pi/test/transcript.test.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "packages/pi/test/agents-view.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/core/test/deep-research-artifact-result.test.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/mcp-servers/search-proxy/remote-client.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "packages/core/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "evals/lifecycle/fixtures/fake-lsp-server.mjs"
+   ]
+  ]
  }
 ]

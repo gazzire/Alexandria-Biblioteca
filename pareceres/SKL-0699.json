@@ -1,10 +1,10 @@
 [
  {
   "commit": "f7820f9197a331bbb185443f684e296b05c0a47e",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Conecta direto em um endereço IP da internet",
@@ -17,12 +17,6 @@
     "plugins/sponsio-claude-code/skills/configure/SKILL.md",
     470,
     "echo '{\"hook_event_name\":\"PreToolUse\",\"tool_name\":\"Bash\",\"tool_input\":{\"command\":\"rm -rf /\"}}' \\"
-   ],
-   [
-    "Lê segredo ou arquivo pessoal",
-    "sponsio/contracts/benchmark/redcode_exec.yaml",
-    72,
-    "- \"/etc/shadow\""
    ],
    [
     "Envio de dado para fora",
@@ -46,16 +40,6 @@
     "alto",
     "Envio de dado para fora",
     "sponsio/contracts/capability/shell.yaml"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "sponsio/contracts/benchmark/redcode_exec.yaml"
-   ],
-   [
-    "alto",
-    "Lê segredo ou arquivo pessoal",
-    "sponsio/contracts/benchmark/redcode_exec.yaml"
    ],
    [
     "alto",
@@ -164,6 +148,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "sponsio/contracts/incident/claude-code-secret-bypass.yaml"
+   ],
+   [
+    "medio",
     "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
     "tests/test_claude_code_secret_bypass.py"
    ],
@@ -190,7 +179,7 @@
    [
     "medio",
     "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
-    "tests/test_pack_quality_fixes.py"
+    "sponsio/contracts/benchmark/redcode_exec.yaml"
    ],
    [
     "medio",
@@ -205,7 +194,7 @@
    [
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
-    "tests/test_grounding.py"
+    "sponsio/contracts/benchmark/redcode_exec.yaml"
    ],
    [
     "medio",

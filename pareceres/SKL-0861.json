@@ -1,17 +1,12 @@
 [
  {
   "commit": "b0047c848dbbcf019363d6d56eef8c558f69aefc",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "config/schemas/appworld/appworld_full.json"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -26,6 +21,11 @@
     "medio",
     "Executa comando ou código no computador",
     "clustering/merger.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "config/schemas/appworld/appworld_full.json"
    ],
    [
     "medio",

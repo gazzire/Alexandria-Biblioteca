@@ -1,45 +1,23 @@
 [
  {
   "commit": "7f43742a6f59bece1dee046700c4b040db3e024b",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Monta e prepara código recebido para executar",
     "plugins/abaqus/src/sim_plugin_abaqus/driver.py",
     1017,
     "exec(compile(user_code, SNIPPET_PATH, \"exec\"), globals(), globals())"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/sim/cli.py",
-    1174,
-    "@click.option(\"--extra-index-url\", \"extra_index_urls\", multiple=True,"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "tools/extract_driver.py",
-    497,
-    "pip install git+https://github.com/svd-ai-lab/sim-plugin-{name}@v0.1.0"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Instala pacote direto de um endereço da internet",
-    "tools/extract_driver.py"
-   ],
-   [
-    "alto",
     "Monta e prepara código recebido para executar",
     "plugins/abaqus/src/sim_plugin_abaqus/driver.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/sim/cli.py"
    ],
    [
     "medio",
@@ -78,6 +56,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "tools/extract_driver.py"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "tools/lint-public-corpus.py"
    ],
@@ -85,6 +68,11 @@
     "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "plugins/abaqus/src/sim_plugin_abaqus/driver.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/sim/cli.py"
    ]
   ]
  }

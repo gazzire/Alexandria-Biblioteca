@@ -1,23 +1,11 @@
 [
  {
   "commit": "880116f8d846643248643dd2828b4bc26ceaeb7b",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "packages/web/src/app/blog/posts/garak-llm-vulnerability-scanner-guide-2026.ts",
-    59,
-    "python -m pip install -U git+https://github.com/NVIDIA/garak.git@main"
-   ],
-   [
-    "Envio de dado para fora",
-    "packages/web/src/app/blog/posts/webhook-testing-complete-guide-2026.ts",
-    35,
-    "- **Tunnels:** ngrok or cloudflared expose localhost to the provider. Fast, but every developer gets a different URL and secrets pass through a third party."
-   ],
    [
     "Baixa da internet e executa na hora",
     "seed-skills/gauge-testing/SKILL.md",
@@ -39,18 +27,8 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "packages/web/src/app/blog/posts/webhook-testing-complete-guide-2026.ts"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
     "seed-skills/negative-test-generator/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "packages/web/src/app/blog/posts/garak-llm-vulnerability-scanner-guide-2026.ts"
    ],
    [
     "alto",
@@ -65,7 +43,7 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "packages/web/src/app/blog/posts/bruno-api-testing-complete-guide.ts"
+    "packages/web/src/app/blog/posts/domain-specific-ai-red-team-playbook-guide.ts"
    ],
    [
     "medio",
@@ -129,6 +107,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/web/src/app/blog/posts/webhook-testing-complete-guide-2026.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "packages/cli/e2e/e2e.mjs"
    ],
@@ -136,6 +119,11 @@
     "medio",
     "Fala em extrair dado escondido (confira o contexto)",
     "packages/web/src/app/blog/posts/domain-specific-ai-red-team-playbook-guide.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "packages/web/src/app/blog/posts/garak-llm-vulnerability-scanner-guide-2026.ts"
    ],
    [
     "medio",
@@ -159,8 +147,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/web/src/app/blog/posts/playwright-basic-auth-http-credentials-config.ts"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
     "packages/web/src/app/blog/posts/function-calling-regression-suite-guide.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/web/src/app/blog/posts/bruno-api-testing-complete-guide.ts"
    ],
    [
     "medio",

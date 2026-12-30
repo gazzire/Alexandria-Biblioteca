@@ -45,5 +45,45 @@
     ".github/workflows/publish-github-packages.yml"
    ]
   ]
+ },
+ {
+  "commit": "60da37aa412f802061eae5c32f5f60eaab61c076",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/pagination.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tests/connections.e2e.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".npmrc-github"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-github-packages.yml"
+   ]
+  ]
  }
 ]

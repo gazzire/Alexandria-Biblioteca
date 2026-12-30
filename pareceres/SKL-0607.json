@@ -1,40 +1,12 @@
 [
  {
   "commit": "d6cbfc1f5cc102d5babc86985807d5674dff8a01",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/modus/commands/self_update.py",
-    236,
-    "including <U+0060><U+0060>--index-url<U+0060><U+0060>.  This is both safer and more correct than"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/modus/machine/facts/compiler/process.py",
-    83,
-    "source_env = dict(env) if env is not None else dict(os.environ)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "src/modus/machine/facts/compiler/process.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/modus/machine/corpus/source_filters.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/modus/commands/self_update.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -49,6 +21,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "integrations/desktop/src-tauri/src/core/path_guard.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/modus/machine/facts/compiler/process.py"
    ],
    [
     "medio",
@@ -84,6 +61,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "integrations/desktop/src-tauri/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/modus/commands/self_update.py"
    ]
   ]
  }

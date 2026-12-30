@@ -124,5 +124,131 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "35c2467ecf7333675b9b6c51e924a2d4afd822c6",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/rtt_shell.sh",
+    76,
+    "if (exec 3<>/dev/tcp/127.0.0.1/${PORT}) 2>/dev/null; then break; fi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/rtt_shell.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "reverse_engineering/fpga-bitstream/tools/bin2fs.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bluepill_bis/Makefile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "reverse_engineering/fpga-bitstream/tools/fuzz.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "scripts/test_ramfunc_isolated.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "reverse_engineering/analysis_v120/swd_ours.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "emulator/web/find_texts.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "scripts/test_flash_backup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/iap_flash.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "archive/factory_cal/starf666_never_flashed_mcu_settings_page_0x08006000.bin"
+   ]
+  ],
+  "cobertura": [
+   1235,
+   1665
+  ],
+  "fora": {
+   "testes": [
+    81,
+    [
+     "tools/openscope_host/tests/test_link.py",
+     "firmware/tests/test_fmt_float.c",
+     "firmware/tests/test_acq_force.c"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "translations/languages.json",
+     "translations/README.md",
+     "translations/es.json"
+    ]
+   ],
+   "documentação": [
+    270,
+    [
+     "docs/experiments/TEMPLATE.md",
+     "docs/validation/workflows/W04-meter-battery-and-resistors.md",
+     "docs/validation/workflows/W02-coupling-and-probe.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    22,
+    [
+     "reverse_engineering/captures/remote_protocol/2026-12-15_pr41_unit1/press_1_after_menu.png",
+     "reverse_engineering/captures/remote_protocol/2026-12-15_pr41_unit1/press_2_after_menu_again.png",
+     "reverse_engineering/captures/exp82/railed-square-r4.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "reverse_engineering/captures/exp72/exp72_2026-10-05_194945.jsonl",
+     "reverse_engineering/captures/meter_kit/2026-10-05.jsonl",
+     "reverse_engineering/captures/exp72/exp72_2026-10-06_085519.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    46,
+    [
+     "reverse_engineering/captures/regression/2026-12-15_pr41_trial/trigger_frames.npz",
+     "reverse_engineering/captures/regression/2026-10-06_Oct_6_2026_20_58_34_full2/trigger_frames.npz",
+     "reverse_engineering/captures/regression/2026-10-06_Oct_6_2026_20_19_45_gcc_14_2_1_20241119/trigger_frames.npz"
+    ]
+   ]
+  }
  }
 ]

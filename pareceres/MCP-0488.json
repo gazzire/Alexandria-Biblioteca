@@ -1,17 +1,12 @@
 [
  {
   "commit": "bd3bc03590b8c087314dab5764c7b358ed3ce7a9",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/packet_tracer_mcp/domain/rules/hardening_rules.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -41,6 +36,11 @@
     "medio",
     "Executa comando ou código no computador",
     "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/packet_tracer_mcp/domain/rules/hardening_rules.py"
    ],
    [
     "medio",

@@ -60,5 +60,67 @@
     "packages/cli/src/commands/reviewers.ts"
    ]
   ]
+ },
+ {
+  "commit": "7fbc5c0cf394d03b66550e2bcb6db788ec591e65",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cli-e2e/src/helpers/vendor-stubs.ts",
+    98,
+    "<U+0060>${JSON.stringify(behavior.dumpPath)}, JSON.stringify(process.env));<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "packages/cli-e2e/src/helpers/vendor-stubs.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "packages/cli-e2e/src/helpers/vendor-stubs.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".ocr/commands/create-reviewer.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "packages/shared/config/src/__tests__/team-config.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/dashboard/src/client/features/commands/hooks/use-team.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/cli-e2e/src/helpers/spawn-cli.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "packages/cli/src/commands/reviewers.ts"
+   ]
+  ]
  }
 ]

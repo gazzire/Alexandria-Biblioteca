@@ -1,10 +1,10 @@
 [
  {
   "commit": "cdae31a6af2724287138c62b110970c4ea043498",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -31,18 +31,6 @@
     "<U+0060>~/Library/LaunchAgents/com.egregore.watchdog.plist<U+0060>"
    ],
    [
-    "Instala pacote direto de um endereço da internet",
-    "plugins/hookify/scripts/rule_suggester.py",
-    60,
-    "pattern: 'pip install.*--trusted-host|pip install.*http://'"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/imbue/hooks/shared/package_guard.py",
-    95,
-    "\"--index-url\","
-   ],
-   [
     "Monta e prepara código recebido para executar",
     "plugins/pensive/skills/harden-playbook/modules/python-checks.md",
     20,
@@ -62,18 +50,8 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "plugins/conserve/hooks/permission_request.py"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "plugins/egregore/skills/install-watchdog-playbook/SKILL.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "plugins/hookify/scripts/rule_suggester.py"
    ],
    [
     "alto",
@@ -82,18 +60,8 @@
    ],
    [
     "alto",
-    "Ordem escondida para a inteligência artificial",
-    "plugins/conjure/skills/delegation-core/SKILL.md"
-   ],
-   [
-    "alto",
     "Permissão ampla ou proteção desligada",
     ".claude/skills/night-market-build-and-env/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugins/imbue/hooks/shared/package_guard.py"
    ],
    [
     "medio",
@@ -162,6 +130,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/hookify/scripts/rule_suggester.py"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "plugins/attune/templates/decision_journal/lessons.md"
    ],
@@ -189,6 +162,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "plugins/pensive/skills/architecture-review-playbook/modules/principle-checks.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "plugins/conjure/skills/delegation-core/SKILL.md"
    ],
    [
     "medio",
@@ -224,6 +202,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
     "evals/activation/labels/imbue.yaml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/imbue/hooks/shared/package_guard.py"
    ]
   ],
   "cobertura": [

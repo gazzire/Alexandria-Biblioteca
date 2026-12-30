@@ -1,29 +1,12 @@
 [
  {
   "commit": "656e15b77ca7758306f248a6314292a9ddac947a",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "lib/src/capsule_preflight.py",
-    239,
-    "pf = run_preflight(capsule, tools, scan_available_env(dict(os.environ)))"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "lib/src/capsule_preflight.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "lib/src/capsule_preflight.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -33,6 +16,11 @@
     "medio",
     "Apaga arquivo ou pasta",
     "capsules/life_sim.capsule/assets/life_shaker_opening_renderer.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "lib/src/capsule_preflight.py"
    ],
    [
     "medio",

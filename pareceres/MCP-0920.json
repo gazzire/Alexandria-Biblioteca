@@ -1,10 +1,10 @@
 [
  {
   "commit": "11c111c0fc54f542db69c0e80e067cab264976dd",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -14,8 +14,8 @@
    ],
    [
     "Envio de dado para fora",
-    "package-lock.json",
-    17,
+    "package.json",
+    23,
     "\"ngrok\": \"^5.0.0-beta.2\","
    ]
   ],
@@ -28,7 +28,7 @@
    [
     "alto",
     "Envio de dado para fora",
-    "package-lock.json"
+    "package.json"
    ],
    [
     "alto",
@@ -44,6 +44,11 @@
     "medio",
     "Baixa da internet e executa na hora (poder sensível)",
     "deploy/e2b/e2b.Dockerfile"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "package-lock.json"
    ],
    [
     "medio",

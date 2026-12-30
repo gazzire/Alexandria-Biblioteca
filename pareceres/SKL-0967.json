@@ -1,10 +1,10 @@
 [
  {
   "commit": "30fc4b6157594ce6cf5fc933a573254eeab8048d",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
@@ -14,11 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src-tauri/src/catalog.rs"
-   ],
    [
     "alto",
     "Lê segredo ou arquivo pessoal",
@@ -176,6 +171,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/components/SettingsView.tsx"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "src-tauri/src/cli/project_secrets.rs"
    ],
@@ -183,6 +183,11 @@
     "medio",
     "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
     "src/lib/executionReview.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src-tauri/src/personal_sync.rs"
    ],
    [
     "medio",

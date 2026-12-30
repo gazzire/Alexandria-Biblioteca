@@ -126,5 +126,121 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "403c27fcc37c6cec66cec9a9b20b684a2e602a49",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/peer-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/medsci-skills.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evaluation/_harness/workspace.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/lit-sync/references/bbt_autoexport.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "evaluation/_harness/detectors.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "metadata/distribution_files.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/medsci-skills.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/peer-review/scripts/check_pdf_injection.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demo/01_wisconsin_bc/manuscript/manuscript_final.docx"
+   ]
+  ],
+  "cobertura": [
+   1737,
+   2711
+  ],
+  "fora": {
+   "testes": [
+    759,
+    [
+     "skills/self-review/tests/test_emphasis_density.sh",
+     "skills/self-review/tests/test_rounded_delta.sh",
+     "skills/self-review/tests/test_cv_leakage.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    49,
+    [
+     "skills/model-scaffold/scripts/scaffold_challenge/expected/split_assignment.csv",
+     "evaluation/runs/canonical/E5/summary.csv",
+     "demo/01_wisconsin_bc/analysis/tables/auc_comparison_delong.csv"
+    ]
+   ],
+   "traduções": [
+    14,
+    [
+     "skills/deidentify/locales/_template.json",
+     "skills/deidentify/locales/au.json",
+     "skills/deidentify/locales/ca.json"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "docs/skills/review-paper.md",
+     "docs/skills/setup-medsci.md",
+     "docs/skills/grant-builder.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    72,
+    [
+     "demo/02_metafor_bcg/analysis/figures/forest.pdf",
+     "demo/01_wisconsin_bc/figures/stard_flow.svg",
+     "demo/03_nhanes_obesity/analysis/figures/strobe_flow.svg"
+    ]
+   ]
+  }
  }
 ]

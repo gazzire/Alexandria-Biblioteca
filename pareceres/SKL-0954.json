@@ -1,24 +1,12 @@
 [
  {
   "commit": "4055d9c8a065b687c4b13b04f3094d6c14545db4",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/verify-and-repair-algebra/references/interface.md",
-    12,
-    "python -m pip install 'https://github.com/1105216375-alt/resimind/archive/refs/tags/v0.16.0.tar.gz'"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/verify-and-repair-algebra/references/interface.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -31,13 +19,18 @@
    ],
    [
     "medio",
-    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
     "benchmarks/run_lifelong_eval.py"
    ],
    [
     "medio",
     "Executa comando ou código no computador",
     "benchmarks/external_benchmark_preflight.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/verify-and-repair-algebra/references/interface.md"
    ],
    [
     "medio",

@@ -1,17 +1,11 @@
 [
  {
   "commit": "61efc049d08ee2c2f6d7492a7f39ac0019f81006",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "configuring/scripts/getting_env.py",
-    280,
-    "return dict(os.environ)"
-   ],
    [
     "Baixa da internet e executa na hora",
     "invoking-antigravity/SKILL.md",
@@ -23,12 +17,6 @@
     "invoking-antigravity/SKILL.md",
     59,
     "agy --dangerously-skip-permissions -p \"<task>\""
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "making-kinescript-videos/SKILL.md",
-    62,
-    "--extra-index-url https://download.pytorch.org/whl/cpu torch \"kokoro==0.9.4\" \"misaki[en]==0.9.4\" \\"
    ]
   ],
   "riscos": [
@@ -39,23 +27,8 @@
    ],
    [
     "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "configuring/scripts/getting_env.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "container-layer/scripts/containerfile.py"
-   ],
-   [
-    "alto",
     "Permissão ampla ou proteção desligada",
     "invoking-antigravity/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "making-kinescript-videos/SKILL.md"
    ],
    [
     "medio",
@@ -101,6 +74,11 @@
     "medio",
     "Comando envia dado pela rede",
     "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "configuring/scripts/getting_env.py"
    ],
    [
     "medio",
@@ -171,6 +149,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "plugins/code-intelligence/skills/tree-sitting/parsers/libtree_sitter_c.so"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "making-kinescript-videos/SKILL.md"
    ]
   ],
   "cobertura": [

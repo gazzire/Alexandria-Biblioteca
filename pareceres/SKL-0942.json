@@ -1,17 +1,11 @@
 [
  {
   "commit": "3bd80d2dc3cf0ca6c5c74a6286a52082a4448dc6",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "governance/cases/recognition.json",
-    219,
-    "{\"id\": \"secret-slack-webhook-url\", \"text\": \"Post to https://hooks.slack.com/services/{{key:generic}} on deploy.\", \"mode\": \"content\", \"talk\": false, \"expect\": {\""
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "plugins/kite/hooks/handoff.test.tsx",
@@ -24,16 +18,6 @@
     "alto",
     "Chave ou senha escrita dentro do arquivo",
     "plugins/kite/hooks/fixtures/mask-cases.ts"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "governance/cases/recognition.json"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "governance/cases/recognition.json"
    ],
    [
     "alto",
@@ -74,6 +58,11 @@
     "medio",
     "Dependência baixada direto de endereço externo",
     "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "governance/cases/recognition.json"
    ],
    [
     "medio",

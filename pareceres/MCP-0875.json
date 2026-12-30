@@ -1,24 +1,12 @@
 [
  {
   "commit": "177295c5ad3704c8647ee3eb4a3e9598e9224e5f",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "dexscreener_cli/alerts.py",
-    412,
-    "url = f\"https://api.telegram.org/bot{tg_token}/sendMessage\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "dexscreener_cli/alerts.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -33,6 +21,11 @@
     "medio",
     "Envio de dado para fora (só citado: endereço de exemplo)",
     "SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "dexscreener_cli/alerts.py"
    ],
    [
     "medio",

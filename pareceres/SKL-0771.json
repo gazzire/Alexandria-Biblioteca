@@ -1,29 +1,12 @@
 [
  {
   "commit": "ae431013398b115cef593c37ec4d109a02784461",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "great_docs/_build/repo_hosts/gitlab_preview.py",
-    58,
-    "values.append(dict(os.environ))"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "great_docs/_build/repo_hosts/gitlab_preview.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "great_docs/_build/repo_hosts/gitlab_preview.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -48,6 +31,11 @@
     "medio",
     "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
     "tests/test_network_guard.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "great_docs/_build/repo_hosts/gitlab_preview.py"
    ],
    [
     "medio",

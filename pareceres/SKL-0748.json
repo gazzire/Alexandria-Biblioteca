@@ -160,5 +160,171 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "726af3b0a95f35f99171d7ed0ee359970667d000",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/optimize-harness/SKILL.md",
+    266,
+    "- Ultimate check: a second runtime (Claude Code, <U+0060>claude -p --model <model> --effort <effort> --permission-mode bypassPermissions --plugin-dir <local plu"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "agents/IMPLEMENTATION.md",
+    145,
+    "- **<U+0060>curl | sh<U+0060> reclassified to <U+0060>hard-deny<U+0060>**: supply-chain execution is treated as catastrophic, not self-approvable."
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "agents/IMPLEMENTATION.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/rosetta-copilot-light/commands/ui-aqa-flow-data-collection.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/skills/optimize-harness/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "archive/curiocity/poc/capture-probe.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/optimize-harness/scripts/claude-tty"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/optimize-harness/scripts/test_trial.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: padrão de busca)",
+    "src/hooks/src/hooks/dangerous-actions/patterns.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    ".claude/skills/optimize-harness/scripts/triallib/proc.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/optimize-harness/scripts/test_trial.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "instructions/r3/core/skills/reverse-engineering/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/collect-github-stats/scripts/collect_stats.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "agents/IMPLEMENTATION.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "instructions/r3/core/skills/harness/references/hooks/antigravity/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/maintain-repo/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "instructions/r3/core/skills/security/assets/security-secret-scan.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "plugins/rosetta-copilot-standalone-light/.github/skills/security/assets/security-secret-scan.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    ".claude/skills/optimize-harness/scripts/triallib/runner.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/skills/optimize-harness/scripts/triallib/agents.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/curiocity/src/stats/cost-rollup.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/curiocity/package.json"
+   ]
+  ],
+  "cobertura": [
+   4337,
+   7959
+  ],
+  "fora": {
+   "testes": [
+    695,
+    [
+     "src/rosettify-plugins/tests/fixtures/customizations/bad-folder/r3/acme/skills/x/SKILL.md",
+     "src/rosettify-plugins/tests/fixtures/sample-plugins/template-codex/.codex-plugin/plugin.json",
+     "src/rosettify-plugins/tests/fixtures/sample-plugins/template-claude/.claude-plugin/plugin.json"
+    ]
+   ],
+   "documentação": [
+    230,
+    [
+     "docs/hooks/antigravity/hooks.json",
+     "docs/hooks/windsurf/hooks.json",
+     "docs/definitions/agents.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2691,
+    [
+     "plugins/rosetta-opencode-light/.opencode/skills/modernization-flow/phases/modernization-flow-implement.md",
+     "plugins/rosetta-opencode/.opencode/skills/modernization-flow/phases/modernization-flow-implement.md",
+     "plugins/rosetta-antigravity-light/skills/init-workspace-flow/phases/init-workspace-flow-codegraph.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "archive/curiocity/poc/package-lock.json",
+     "src/hooks/package-lock.json",
+     "src/rosettify-prompts/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

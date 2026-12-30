@@ -1,35 +1,12 @@
 [
  {
   "commit": "26685fdb56687933ff7a236aada1c546e106df78",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "adapters/ale/Dockerfile.sandbox",
-    133,
-    "&& pip3 install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "adapters/ale/Dockerfile.sandbox",
-    133,
-    "&& pip3 install --no-cache-dir torch torchvision --index-url https://download.pytorch.org/whl/cpu"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "adapters/ale/Dockerfile.sandbox"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "adapters/ale/Dockerfile.sandbox"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -92,6 +69,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "adapters/ale/Dockerfile.sandbox"
+   ],
+   [
+    "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "examples/extensions/sandbox/index.ts"
    ],
@@ -119,6 +101,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "adapters/ale/__pycache__/__init__.cpython-313.pyc"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "adapters/ale/Dockerfile.sandbox"
    ]
   ],
   "cobertura": [

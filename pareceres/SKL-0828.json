@@ -171,5 +171,172 @@
     "agent-fleet/test/agy-default-parallel-test.mjs"
    ]
   ]
+ },
+ {
+  "commit": "cf5dfb5b64530a5dfb30d75d7f2e56ee6e4888a1",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "agent-fleet/package.json",
+    6,
+    "\"description\": \"通用多模型子任务执行工具:用 Claude Agent SDK 驱动自主 Agent,给它一个任务和一个模型(Apily Neon / 阿里云百炼 / Claude / OpenAI 或任意 Anthropic 兼容端点),bypassPermissions 权限跑到底,支持多任务并发跑"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "agent-fleet/package.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent-fleet/bin/fleet-deploy"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-fleet/bin/fleet-deploy"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "agent-fleet/shims/bun"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "rankup/references/seo-data-channels.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backlink/scripts/lib-tools-share.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "write/scripts/check.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "backlink/scripts/lib-similarweb.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "backlink/tests/similarweb-direction-and-scope.test.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "agent-fleet/test/fleet-go-test.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "agent-fleet/src/alerts.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent-fleet/src/alerts_triage.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "agent-fleet/test/auto-fallback-test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent-fleet/src/alerts.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent-fleet/src/judge-task.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "rankup/scripts/anyway/scripts/stg/pay-test.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "agent-fleet/src/alerts.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-fleet/bin/agent-fleet.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "agent-fleet/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agent-fleet/bin/fleet-deploy"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "agent-fleet/test/fleet-deploy-test.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "agent-fleet/src/alerts_triage.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agent-fleet/bin/fleet-watch.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "agent-fleet/test/improve-test.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent-fleet/test/auth-regression-test.mjs"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agent-fleet/skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-fleet/bin/gh-pr-wait"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agent-fleet/src/agy-runner.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "agent-fleet/bin/agent-fleet.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "agent-fleet/test/agy-default-parallel-test.mjs"
+   ]
+  ]
  }
 ]

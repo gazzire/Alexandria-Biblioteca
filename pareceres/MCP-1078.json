@@ -1,24 +1,12 @@
 [
  {
   "commit": "ac723e62a7b18b7b18a18e7a66bfb344775a1c8a",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "scripts/serve_jwks.py",
-    6,
-    "Use with ngrok to expose publicly for Epic App Orchard registration."
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "scripts/serve_jwks.py"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -48,6 +36,11 @@
     "medio",
     "Código envia dado pela rede",
     "healthchain/gateway/clients/auth.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "scripts/serve_jwks.py"
    ],
    [
     "medio",

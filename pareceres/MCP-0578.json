@@ -1,22 +1,15 @@
 [
  {
   "commit": "db5614ec2789eeea88aa174f37de3b26bf46515f",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "src/tools/shell/interactive-shell.ts",
-    78,
-    "const terminal = pty.spawn(this.shellPath, interactiveShellArgs(), {"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
    [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
     "src/tools/shell/interactive-shell.ts"
    ],
    [

@@ -1,17 +1,12 @@
 [
  {
   "commit": "df5655be17643f3dfa92a2fc69124d63745e1841",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/security/http-auth.ts"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -36,6 +31,11 @@
     "medio",
     "Executa comando ou código no computador",
     ".github/workflows/scorecard-watch.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/security/http-auth.ts"
    ],
    [
     "medio",

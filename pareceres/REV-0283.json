@@ -110,5 +110,148 @@
     "crates/cordial-shell/src/character/light.bin"
    ]
   ]
+ },
+ {
+  "commit": "43df4f1ab1223dc6bf2fa7fd456aaafcd40bc521",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "crates/cordial-plugins/src/manifest/tests.rs",
+    47,
+    "for bad in [\"../../../etc/shadow\", \"/etc/shadow\", \"sub/../../out.ts\"] {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "crates/cordial-plugins/src/manifest/tests.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/cordial-mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docs-site.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/cordial-shell/src/deep_link/tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/cordial-host-core/src/profile/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/appimage-web-check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/test_headless_compositor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/discord-bridge/github.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/cordial-mcp.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_discord_release.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/client_report.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "crates/cordial-plugins/src/unpack/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/cordial-plugins/src/manifest.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/apt.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/appimage-web-check.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/cordial-shell/src/character/light.bin"
+   ]
+  ],
+  "cobertura": [
+   804,
+   1192
+  ],
+  "fora": {
+   "testes": [
+    77,
+    [
+     "crates/cordial-plugins/tests/fixtures/page/plugin.json",
+     "packaging/aur/push-test.sh",
+     "crates/cordial-plugins/tests/fixtures/endless_line.ts"
+    ]
+   ],
+   "documentação": [
+    274,
+    [
+     "docs/agents/mcp.md",
+     "docs/agents/debugging.md",
+     "docs/agents/investigating.md"
+    ]
+   ],
+   "código de terceiros": [
+    20,
+    [
+     "third_party/libbadcpu/src/badcpu.cpp",
+     "third_party/libbadcpu/test/test_badcpu.cpp",
+     "third_party/libbadcpu/src/signal_handler.cpp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "tools/discord-bridge/deno.lock",
+     "flake.lock",
+     "crates/cordial-protocol/vectors/reject.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "plugins/discord-presence/preview.svg",
+     "packaging/banner-frostbite.svg",
+     "packaging/icons/hicolor/scalable/apps/io.github.luohoa97.Cordial.Frostbite.svg"
+    ]
+   ]
+  }
  }
 ]

@@ -176,5 +176,183 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8658fc4c0eeaaee9eef27f0f560a722ad44b69ab",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/e2e_lib.sh",
+    2392,
+    "if bash -c \"echo > /dev/tcp/${host}/${port}\" 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/e2e_lib.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/check_stdio_mailbox.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/mcp-agent-mail-core/src/am_version.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "crates/mcp-agent-mail-server/src/tui_compose.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/mcp-agent-mail-core/src/experience.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/mcp-agent-mail-cli/src/doctor/fixers/archive_db_drift_anomalies.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/profile_tui_traversal.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check_embedded_consumer.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/check_coordinated_release_risk.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/mcp-agent-mail-server/src/tui_web_dashboard.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/mcp-agent-mail-server/src/integrity_guard_backup_journal.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/mcp-agent-mail-cli/src/doctor/fixers/sqlite_sidecar_symlink.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "crates/mcp-agent-mail-dashboard-wasm/src/demo_pack.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "crates/mcp-agent-mail-cli/src/doctor/fixers/committed_env_file_in_repo.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/check_stdio_mailbox.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/bench_archive_perf_gate.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/mcp-agent-mail-guard/fuzz/corpus/guard_conflict_symmetry/00b99a442f3a0dc2f4ac6922ee5d411e9c22c948"
+   ]
+  ],
+  "cobertura": [
+   2628,
+   3996
+  ],
+  "fora": {
+   "testes": [
+    648,
+    [
+     "tests/e2e/test_dual_mode.sh",
+     "tests/e2e/test_mode_matrix.sh",
+     "tests/e2e/test_share_wizard.sh"
+    ]
+   ],
+   "código de terceiros": [
+    20,
+    [
+     "vendor/uring-fs/src/lib.rs",
+     "crates/mcp-agent-mail-share/viewer_assets/vendor/clusterize.min.js",
+     "vendor/sqlmodel-pool/src/replica.rs"
+    ]
+   ],
+   "documentação": [
+    347,
+    [
+     "docs/evidence/gh354-query-path/probe.py",
+     "docs/evidence/gh362/canonical-id-candidate/verification/packet-preparation/baseline-patch-apply.log",
+     "docs/evidence/gh362/canonical-id-candidate/verification/packet-preparation/baseline-patch-check.log"
+    ]
+   ],
+   "passou do limite de leitura": [
+    345,
+    [
+     "crates/mcp-agent-mail-db/src/id_floor.rs",
+     "crates/mcp-agent-mail-db/src/mailbox_verdict.rs",
+     "crates/mcp-agent-mail-db/src/reconstruct_idempotency.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "crates/mcp-agent-mail-guard/fuzz/Cargo.lock",
+     "scripts/gh372-memory-probe/Cargo.lock",
+     "crates/mcp-agent-mail-dashboard-wasm/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

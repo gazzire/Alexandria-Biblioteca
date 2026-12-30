@@ -1,29 +1,12 @@
 [
  {
   "commit": "2a20acbd283a5edf8290fb217eee0ecff86b31f5",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "src/indexer/language-packs.ts",
-    343,
-    "\"npm install --prefix <sdl-cache>/language-packs --legacy-peer-deps tree-sitter-fortran@git+https://github.com/stadelmanma/tree-sitter-fortran.git#v0.6.0\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "src/code/redact.ts"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "src/indexer/language-packs.ts"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -58,6 +41,11 @@
     "medio",
     "Executa comando ou código no computador",
     "native/src/extract/imports/typescript.rs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/indexer/language-packs.ts"
    ],
    [
     "medio",

@@ -1,28 +1,16 @@
 [
  {
   "commit": "c6a0fe0a205efd419d449c167b506a9d46bed445",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "packages/rules/src/reliability/broken-forms.ts",
-    318,
-    "\"ngrok.io\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
    [
     "alto",
-    "Envio de dado para fora",
-    "packages/rules/src/reliability/broken-forms.ts"
-   ],
-   [
-    "alto",
     "Manda vazar ou revelar segredo",
-    "packages/rules/src/integrity/fake-auth-overlay.ts"
+    "packages/rules/src/security/json-sensitive-fields.ts"
    ],
    [
     "medio",
@@ -37,6 +25,11 @@
    [
     "medio",
     "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
     "benchmarks/harness/stages.sh"
    ],
    [
@@ -106,6 +99,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/rules/src/reliability/broken-forms.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     ".github/workflows/test-install.yml"
    ],
@@ -118,6 +116,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: comentário)",
     "packages/rules/src/security/platform-cookies.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/rules/src/integrity/fake-auth-overlay.ts"
    ],
    [
     "medio",

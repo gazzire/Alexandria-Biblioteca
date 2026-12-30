@@ -1,34 +1,12 @@
 [
  {
   "commit": "2fc9af73ac7a814824f48f43ffdfd4dd305efba9",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skills/codexqa-code-analyzer/references/cli.md",
-    10,
-    "npm install -g @openqa-cn/codexqa --registry https://registry.npmjs.org/"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/codexqa-code-reviewer/scripts/lib/install-sast-tools.sh"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skills/codexqa-code-analyzer/references/cli.md"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "skills/codexqa-testdata-generator/CONTRIBUTING.md"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -66,6 +44,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/codexqa-code-analyzer/references/cli.md"
+   ],
+   [
+    "medio",
     "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
     "skills/codexqa-change-analysis/README.md"
    ],
@@ -78,6 +61,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: comentário)",
     "skills/codexqa-code-reviewer/scripts/lib/codexqa-preflight.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/codexqa-testdata-generator/CONTRIBUTING.md"
    ],
    [
     "medio",

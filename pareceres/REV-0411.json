@@ -1,22 +1,15 @@
 [
  {
   "commit": "7846617fed1190ae5009fd6d2a998a3873038165",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "src/rikune/static/ai_artifact.py",
-    176,
-    "\"pty.spawn\","
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
    [
-    "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
     "src/rikune/static/ai_artifact.py"
    ],
    [
@@ -41,7 +34,7 @@
    ],
    [
     "medio",
-    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
     "benchmarks/ab_harness_eval.py"
    ],
    [

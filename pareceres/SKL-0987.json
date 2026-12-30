@@ -1,29 +1,12 @@
 [
  {
   "commit": "a848b6c595d4811ead067c473e82630d8c0fb48c",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "packages/ui/src/lib/settings/builtin-page-metadata.ts",
-    80,
-    "spec({ slug: 'remote-access', title: 'Remote access', titleKey: 'settings.page.remoteAccess.title', group: 'connections', kind: 'single', icon: 'qr-code', order"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "packages/ui/src/lib/settings/builtin-page-metadata.ts"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "packages/ui/src/hooks/useServerTTS.ts"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -56,6 +39,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/ui/src/lib/settings/builtin-page-metadata.ts"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "deploy/external-access/validate.sh"
    ],
@@ -78,6 +66,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "packages/ui/src/lib/desktopRelayRestore.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "packages/ui/src/hooks/useServerTTS.ts"
    ],
    [
     "medio",

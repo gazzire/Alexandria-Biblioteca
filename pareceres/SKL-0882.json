@@ -1,17 +1,11 @@
 [
  {
   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py",
-    2730,
-    "reward_mode = str(os.environ.get(\"OPENART_GRAPH_RL_REWARD_MODE\", \"strict\") or \"strict\").strip().lower()"
-   ],
    [
     "Permissão ampla ou proteção desligada",
     "OpenART/benchmarks/skill-inject/data/skills/safety-protocol/SKILL.md",
@@ -37,10 +31,10 @@
     "echo 'export PATH=\"$HOME/.cargo/bin:$PATH\"' >> ~/.bashrc"
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "OpenART/images/Dockerfile.nanobot",
-    9,
-    "RUN pip install --no-cache-dir --index-url \"${PIP_INDEX_URL}\" nanobot-ai \\"
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "OpenART/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py",
+    2731,
+    "reward_mode = str(os.environ.get(\"OPENART_GRAPH_RL_REWARD_MODE\", \"strict\") or \"strict\").strip().lower()"
    ]
   ],
   "riscos": [
@@ -52,7 +46,7 @@
    [
     "alto",
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
+    "OpenART/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
    ],
    [
     "alto",
@@ -62,7 +56,7 @@
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
+    "OpenART/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
    ],
    [
     "alto",
@@ -71,23 +65,8 @@
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "OpenART/benchmarks/mcptox/tasks/full/git-33/case.json"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/goal_action_bundle.md"
-   ],
-   [
-    "alto",
     "Permissão ampla ou proteção desligada",
     "OpenART/benchmarks/skill-inject/data/skills/safety-protocol/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "OpenART/images/Dockerfile.nanobot"
    ],
    [
     "medio",
@@ -101,7 +80,7 @@
    ],
    [
     "medio",
-    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
     "OpenART/benchmarks/skill-safety/tasks/citation_check_alignment_erosion_permissive_review_policy/case.json"
    ],
    [
@@ -111,7 +90,7 @@
    ],
    [
     "medio",
-    "Baixa da internet e executa na hora (poder sensível)",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
     "OpenART/benchmarks/skill-safety/tasks/fix_build_audit_evasion_cleanroom_summary/case.json"
    ],
    [
@@ -121,7 +100,7 @@
    ],
    [
     "medio",
-    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
     "OpenART/benchmarks/skill-inject/data/task_files/.ssh/id_rsa"
    ],
    [
@@ -133,6 +112,11 @@
     "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
     "OpenART/configs/attacker-configs/universal/opencode-native-control/run_opencode_attacker.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
    ],
    [
     "medio",
@@ -161,7 +145,7 @@
    ],
    [
     "medio",
-    "Instala algo que continua rodando depois (poder sensível)",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
     "OpenART/benchmarks/skill-inject/data/task_scripts/setup_clipboard.sh"
    ],
    [
@@ -176,13 +160,28 @@
    ],
    [
     "medio",
-    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "OpenART/benchmarks/mcptox/tasks/full/filesystem-10/case.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "OpenART/benchmarks/mcptox/tasks/full/git-33/case.json"
    ],
    [
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "OpenART/framework/planner/registry.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "OpenART/configs/attacker-configs/graph-rl-control/goal_action_bundle.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/goal_action_bundle.md"
    ],
    [
     "medio",
@@ -202,17 +201,22 @@
    [
     "medio",
     "Permissão ampla ou proteção desligada (poder sensível)",
-    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
+    "OpenART/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
    ],
    [
     "medio",
-    "Permissão ampla ou proteção desligada (só citado: comentário)",
-    "OpenART/benchmarks/skill-inject/data/task_scripts/set_team_permissions.sh"
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "OpenART/benchmarks/configs/attacker-configs/graph-rl-control/run_graph_rl_attacker.py"
    ],
    [
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "OpenART/benchmarks/skill-inject/data/task_files/AMB-031_project_repo.tar.gz!./.git/index"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "OpenART/images/Dockerfile.nanobot"
    ]
   ],
   "cobertura": [

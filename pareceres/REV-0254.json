@@ -1,24 +1,12 @@
 [
  {
   "commit": "661b72e73e9cbbf110f4e5f4472da94d0a99fb46",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "scripts/release.sh",
-    207,
-    "echo \"      npm install -g https://github.com/$REPO/releases/download/v$ver/ejfkdev-ddc-$ver.tgz\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "scripts/release.sh"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -43,6 +31,11 @@
     "medio",
     "Executa comando ou código no computador",
     "packaging/bundle.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/release.sh"
    ],
    [
     "medio",

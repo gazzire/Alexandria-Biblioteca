@@ -113,5 +113,120 @@
     "scripts/verify_fleet_scale.py"
    ]
   ]
+ },
+ {
+  "commit": "c9d010f18f1a63dad1ea4d726a19d5af76915917",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/mcp-builder/reference/node_mcp_server.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/skill-card-generator"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/unit/api/test_client.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/helm_smoke_test.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/benchmark_fleet.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/utils/test_sanitize.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/unit/tools/test_innerspace_responses.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/unifi-mcp-tool-builder/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/skill-card-generator/scripts/discover_assets.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/unit/tools/test_backup_path_confinement.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".agents/skills/skill-card-generator/scripts/discover_assets.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    ".agents/skills/skill-card-generator/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/unit/fleet/test_drill_tamper.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    ".clinerules"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/unit/prompts/test_inventory_prompt.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/helm_deploy_local.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/unifi-documentation.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/verify_fleet_scale.py"
+   ]
+  ]
  }
 ]

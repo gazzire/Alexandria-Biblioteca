@@ -1,17 +1,11 @@
 [
  {
   "commit": "43c513c6727f83283a70bcae8fd75f1d2b18cb0e",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    ".agents/skills/bkt/rules/webhook.md",
-    87,
-    "bkt webhook create --name slack-notify --url https://hooks.slack.com/abc --event repo:push --event pullrequest:created"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "pkg/cmd/auth/doctor.go",
@@ -20,11 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    ".agents/skills/bkt/rules/webhook.md"
-   ],
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
@@ -52,6 +41,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    ".agents/skills/bkt/rules/webhook.md"
+   ],
+   [
+    "medio",
     "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
     "pkg/cmd/webhook/webhook_test.go"
    ],
@@ -69,6 +63,16 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
     "pkg/cmd/auth/doctor_test.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "pkg/httpx/client.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "pkg/cmd/auth/auth.go"
    ],
    [
     "medio",

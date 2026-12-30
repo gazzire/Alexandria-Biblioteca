@@ -1,35 +1,12 @@
 [
  {
   "commit": "faf8d0c4a1adaf6132bd07bd8f25d8b2d970f322",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "openvlharness/services/tools/depth_estimation/install.sh",
-    14,
-    "python -m pip install 'torch==2.10.0' 'torchvision==0.25.0' --index-url https://download.pytorch.org/whl/cu128"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "openvlharness/services/tools/depth_estimation/install.sh",
-    14,
-    "python -m pip install 'torch==2.10.0' 'torchvision==0.25.0' --index-url https://download.pytorch.org/whl/cu128"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "openvlharness/services/tools/depth_estimation/install.sh"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "openvlharness/services/tools/depth_estimation/install.sh"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -72,8 +49,18 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "openvlharness/services/tools/depth_estimation/install.sh"
+   ],
+   [
+    "medio",
     "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
     "openvlharness/services/tools/python_executor_local/executor.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "openvlharness/services/tools/depth_estimation/install.sh"
    ]
   ]
  }

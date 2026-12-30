@@ -124,5 +124,120 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c434b67043aa13b80ce2adf500f84b9005c3d891",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/verify/reach.py",
+    986,
+    "exec(compile(src, \"remix.py\", \"exec\"), ns.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/verify/reach.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/emu/live.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/setup-linux.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/verify/module_gates.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/git_pins.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/verify/verify_microtuning.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/harness/usb_host.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "modules/analog-bassdrum/dsp909.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/emu/ot_emu/main.cpp"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   1605,
+   2644
+  ],
+  "fora": {
+   "testes": [
+    505,
+    [
+     "remixes/test/hooks/README.md",
+     "remixes/test/hooks/remix.py",
+     "remixes/test/rnd-name/remix.py"
+    ]
+   ],
+   "documentação": [
+    504,
+    [
+     "docs/site/builder/eft-run.js",
+     "docs/site/builder/elup.js",
+     "docs/site/builder/zip.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "modules/vca160/brain.lock",
+     "modules/pattern-mute/brain.lock",
+     "modules/src3-key/brain.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "modules/tapeecho/cpu_tables.h",
+     "modules/drummer/drummer_unit.s",
+     "modules/brain/brain.s"
+    ]
+   ]
+  }
  }
 ]

@@ -1,17 +1,11 @@
 [
  {
   "commit": "9551b5591c1d1cca8d8d82b2a6406005e93d9eaf",
-  "data": "2026-12-29",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "arkana/data/malware_signatures.yaml",
-    283,
-    "- api.telegram.org/bot"
-   ],
    [
     "Abre acesso remoto ao computador (shell reverso)",
     "run.sh",
@@ -27,18 +21,8 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "arkana/data/malware_signatures.yaml"
-   ],
-   [
-    "alto",
     "Fala em sequestrar arquivos e cobrar resgate",
     ".claude/skills/arkana-learn/concepts/capabilities-mapping.md"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "arkana/data/malware_signatures.yaml"
    ],
    [
     "alto",
@@ -84,6 +68,11 @@
     "medio",
     "Dado pessoal (CPF ou cartão) dentro do arquivo",
     "userdb.txt"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "arkana/data/malware_signatures.yaml"
    ],
    [
     "medio",

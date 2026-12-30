@@ -139,5 +139,139 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ae9fc10f95e5e91fbb9167db93354181886ec3fc",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/runtime-service/src/install/harness-tools.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/memory/evals/hh-conversation-replay/chat-agent-originals.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/desktop/native-windows/Packaging/Install-HH.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/browser-extension/panel.html"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/skills/builtin/hh-troubleshoot/scripts/test_unit_troubleshoot_helper.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/desktop/src/renderer/pages/connections/webhook.tsx"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/dev/local-plugin-trial-acceptance.jsx"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/dev/accounts.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/dev/ios-simulator.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/dev/test-harness.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/prompts/templates/runtime/browser-command-reminders.v1.1.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/runtime-service/src/install/environment.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/harness-driver-claude-code/src/adapters/claude-code.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugins/channels/composio/catalog.json.gz"
+   ]
+  ],
+  "cobertura": [
+   2388,
+   3302
+  ],
+  "fora": {
+   "testes": [
+    516,
+    [
+     "tests/fixtures/clock/package.json",
+     "packages/harness-adapter/tests/driver-fixture.mjs",
+     "tests/support/runtime-process.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    15,
+    [
+     "scripts/native-observability/vendor/codex_transcript_viewer/__init__.py",
+     "scripts/native-observability/vendor/codex_transcript_viewer/cli.py",
+     "scripts/native-observability/vendor/codex_transcript_viewer/formatting.py"
+    ]
+   ],
+   "traduções": [
+    6,
+    [
+     "apps/desktop/src/renderer/i18n/default-edition-messages.ts",
+     "apps/desktop/src/renderer/i18n/runtime-failures.ts",
+     "apps/desktop/src/renderer/i18n/locale.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    28,
+    [
+     "packages/storage/src/core/stream-lock.ts",
+     "evals/cases/memory/create/inputs.jsonl",
+     "evals/cases/memory/create/labels.jsonl"
+    ]
+   ],
+   "documentação": [
+    112,
+    [
+     "docs/site/docs.js",
+     "docs/site/build.mjs",
+     "docs/assets/readme/links/windows11.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    237,
+    [
+     "apps/mobile/src/assets/runtime/pi.png",
+     "apps/desktop/public/source-pi.svg",
+     "apps/desktop/public/chrome.svg"
+    ]
+   ]
+  }
  }
 ]

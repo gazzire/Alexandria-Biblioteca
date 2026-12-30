@@ -1,17 +1,12 @@
 [
  {
   "commit": "4765df0e64ee2b95a2a4b245da704e51d4a2569a",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "internal/tools/count_rows.go"
-   ],
    [
     "medio",
     "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
@@ -81,6 +76,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "examples/pgedge-postgres-mcp-custom.yaml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "internal/tools/count_rows.go"
    ],
    [
     "medio",

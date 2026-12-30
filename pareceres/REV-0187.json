@@ -1,10 +1,10 @@
 [
  {
   "commit": "005bea168c61b699f24ba51e0eb0543442384c40",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
@@ -38,13 +38,13 @@
    ],
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "rules/exfil/stealer/cloud.yara"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "rules/credential/os/shadow.yara"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "rules/impact/remote_access/net_term.yara"
    ],
    [
     "medio",
@@ -90,6 +90,11 @@
     "medio",
     "Código envia dado pela rede",
     "pkg/action/testdata/npm-token-exfil/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "rules/exfil/proxy.yara"
    ],
    [
     "medio",

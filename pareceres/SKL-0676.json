@@ -1,24 +1,12 @@
 [
  {
   "commit": "20427e29d93c68043061946007ad0904003dc63e",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/bili_cli/asr/setup.py",
-    141,
-    "_pip(\"torch\", \"--index-url\", TORCH_INDEX)"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/bili_cli/asr/setup.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -67,6 +55,11 @@
    [
     "medio",
     "Script que roda sozinho na instalação",
+    "src/bili_cli/asr/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
     "src/bili_cli/asr/setup.py"
    ]
   ]

@@ -127,5 +127,127 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "b0ee8b277925e8fce0e6a46c605931bf04a35dfb",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Scripts/livekit/live_1029_cgevent_fallback_in_every_locale.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Scripts/ci-coverage-gate.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Scripts/livekit/test_evidence.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "Scripts/song_rebuild/ownercheck.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Scripts/livekit/evidence.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "Scripts/check-acceptance-specs.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Scripts/build_mcpb.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "Scripts/observations/drift_agent.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Scripts/test_canon_citation_diagnostics.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "Scripts/livekit/live_1029_cgevent_fallback_in_every_locale.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Scripts/install-common.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "Scripts/observations/drift_agent.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Scripts/verify/live/score_reopen.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "Scripts/test_locale_campaign_script.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "Scripts/demo/music/out/pad.mid"
+   ]
+  ],
+  "cobertura": [
+   1063,
+   3090
+  ],
+  "fora": {
+   "documentação": [
+    1278,
+    [
+     "docs/tickets/lpmcp-prd-001/evidence/run-exact-head-mutation-wrapper-8204877.sh",
+     "docs/tickets/lpmcp-prd-001/evidence/run-exact-head-live-8204877.sh",
+     "docs/tickets/lpmcp-prd-001/evidence/run-exact-head-mutation-body-8204877.sh"
+    ]
+   ],
+   "testes": [
+    708,
+    [
+     "Scripts/observations/tests/test-locale-probes.sh",
+     "Scripts/live-e2e-test.sh",
+     "Tests/LogicProMCPTests/ChannelIDTests.swift"
+    ]
+   ],
+   "passou do limite de leitura": [
+    39,
+    [
+     "Sources/LogicProMCP/Channels/AccessibilityChannel+Tracks.swift",
+     "Sources/LogicProMCP/Accessibility/AXLocalePolicy.swift",
+     "Sources/LogicProMCP/Channels/AccessibilityChannel+VerifiedPlugins.swift"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "artifacts/acid-track-composition-v4/v4-import-requests.jsonl",
+     "Scripts/demo/motion/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

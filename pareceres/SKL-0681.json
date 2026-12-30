@@ -1,35 +1,19 @@
 [
  {
   "commit": "fc8a78e0957e3ccd5182be6974969b87c4a87fab",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Instala algo que continua rodando depois",
     "skills/daily-brief-bot/SKILL.md",
     39,
     "cat > ~/Library/LaunchAgents/com.example.daily-brief.plist <<P"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "skills/naver-mail/scripts/naver_mail.py",
-    37,
-    "values = dict(os.environ)"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "skills/naver-mail/scripts/naver_mail.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/naver-mail/scripts/naver_mail.py"
-   ],
    [
     "alto",
     "Instala algo que continua rodando depois",
@@ -49,6 +33,11 @@
     "medio",
     "Comando envia dado pela rede",
     "skills/discord-reminder/scripts/make-reminder.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "skills/naver-mail/scripts/naver_mail.py"
    ],
    [
     "medio",

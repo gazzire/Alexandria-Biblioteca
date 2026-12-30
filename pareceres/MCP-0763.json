@@ -101,5 +101,108 @@
     "src/safety/hms-messages.json.gz"
    ]
   ]
+ },
+ {
+  "commit": "e7af6c0b3a51ca2cc9b671f4d8d976995d06f226",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/cad/worker.py",
+    115,
+    "exec(compile(tree, request['script'], 'exec'), namespace)"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "src/cad/worker.py",
+    195,
+    "sock.connect(('192.0.2.1', 443))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "src/cad/worker.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/cad/worker.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/bambu-network-bridge.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/blender-live-check.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/counterpart-diagnostics.test.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/cad-examples.test.mjs"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tests/cad-real.test.mjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/design-app-setup.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/test-package.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/octoprint-live-check.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/blender-live-check.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/design-app-setup.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/design-app-setup.test.mjs"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/cad-python.test.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/blender-mcp-bridge.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/safety/hms-messages.json.gz"
+   ]
+  ]
  }
 ]

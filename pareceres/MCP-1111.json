@@ -1,30 +1,19 @@
 [
  {
   "commit": "dfe9ecd060547034c0c5353281e1887adccb88de",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
     "fuzz/corpus/validators/2d91b49ec63fcee2d7973f48da1e56dc8fa3ff8d",
     1,
     "!/etc/shadow"
-   ],
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "packaging/sysknife-action-steps",
-    761,
-    "os.execve(argv[0], argv, dict(os.environ))"
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "packaging/sysknife-action-steps"
-   ],
    [
     "alto",
     "Lê segredo ou arquivo pessoal",
@@ -109,6 +98,11 @@
     "medio",
     "Comando envia dado pela rede",
     "tests/release/release-rehearsal.test.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "packaging/sysknife-action-steps"
    ],
    [
     "medio",

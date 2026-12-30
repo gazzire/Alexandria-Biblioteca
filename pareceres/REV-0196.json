@@ -1,23 +1,11 @@
 [
  {
   "commit": "b94917b8bbdae1129d0d5196a83c5ae20f4d4acf",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "apk_scan/apk_leaks.py",
-    81,
-    "\"Slack_Webhook\": \"https://hooks.slack.com/services/T[a-zA-Z0-9_]{8}/B[a-zA-Z0-9_]{8}/[a-zA-Z0-9_]{24}\","
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "init_local.sh",
-    177,
-    "./tools/qark-env/bin/pip install git+https://github.com/linkedin/qark"
-   ],
    [
     "Conecta direto em um endereço IP da internet",
     "utils.py",
@@ -30,16 +18,6 @@
     "alto",
     "Conecta direto em um endereço IP da internet",
     "utils.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "apk_scan/apk_leaks.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "init_local.sh"
    ],
    [
     "medio",
@@ -73,12 +51,22 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apk_scan/apk_leaks.py"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "apk_fuzz/drozer_scan.py"
    ],
    [
     "medio",
     "Instala algo que continua rodando depois (poder sensível)",
+    "init_local.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
     "init_local.sh"
    ],
    [

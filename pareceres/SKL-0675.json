@@ -232,5 +232,244 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "85d788f31bed302d06776ee2e3139d341463f505",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugin/skills/setup/SKILL.md",
+    132,
+    "curl -fsSL https://raw.githubusercontent.com/billy-enrizky/openbrowser-ai/main/install.sh | sh"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/openbrowser/code_use/executor.py",
+    268,
+    "compiled = compile(wrapped, execute_filename, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugin/skills/setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/openbrowser/code_use/executor.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".opencode/plugins/openbrowser.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".codex/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "extension/src/setup/install-command.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "rust/crates/openbrowser-broker-core/src/redaction.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "rust/crates/openbrowser-broker-core/src/output_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/crates/openbrowser-broker-core/src/settings_mcp.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "hatch_native.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/interactive/adapters/base.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "benchmarks/scraping/no_render_compare.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmarks/interactive/webmcp_fixture.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/verify-cohort-0262.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "infra/eval/terraform/user_data.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "stress-tests/challenge.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "rust/crates/openbrowser-broker-core/src/git_policy.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "rust/crates/openbrowser-broker/src/imports_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "examples/custom-functions/action_filters.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/benchmarks/odysseys2/replay_run.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "scripts/ci/mine_sessions.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/openbrowser/agent/message_manager/service.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "examples/features/custom_system_prompt.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/provision-cohort-0262.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugin/skills/accessibility-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/services/vnc_service.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "rust/crates/openbrowser-broker/src/harnesses.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/benchmarks/odysseys2/build_montage.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "stress-tests/task29-audio.ogg"
+   ]
+  ],
+  "cobertura": [
+   1341,
+   2152
+  ],
+  "fora": {
+   "testes": [
+    555,
+    [
+     "backend/tests/__init__.py",
+     "benchmarks/interactive/fixtures/__init__.py",
+     "tests/test_config_profiles_dir.py"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "docs/scrollspy.js",
+     "docs/snippets/BenchmarkExplorer.jsx",
+     "docs/snippets/benchmark-data.jsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    16,
+    [
+     "extension/icons/icon16.png",
+     "extension/icons/icon48.png",
+     "examples/context_atlas/extension/icons/context-atlas-16.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    154,
+    [
+     "benchmarks/interactive/results/results-typing-send-keys-ob154-2026-12-13-n10.jsonl",
+     "benchmarks/interactive/results/results-typing-send-keys-ob189-2026-12-15-n10.jsonl",
+     "benchmarks/interactive/results/results-typing-send-keys-ob119-2026-12-10-n10.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "benchmarks/scraping/results/results-scraping-resources-eight-arm-ob209-2026-12-17.json",
+     "benchmarks/scraping/results/results-scraping-resources-nine-arm-ob263-2026-12-29.json",
+     "extension/src/styles.css"
+    ]
+   ]
+  }
  }
 ]

@@ -1,10 +1,10 @@
 [
  {
   "commit": "2efdb115bec3c8024b766dd93044619cd7ee00f7",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
@@ -17,12 +17,6 @@
     "skills/showtime/lib/st/cli_release.py",
     36,
     "\"  showtime release-video notes.md -o rv --install 'pip install -U acme' --url https://acme.dev\"))"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/showtime/lib/st/footage/crisper.py",
-    125,
-    "cmd += [\"--index-url\", \"https://download.pytorch.org/whl/cpu\", \"--extra-index-url\", \"https://pypi.org/simple\","
    ],
    [
     "Baixa da internet e executa na hora",
@@ -53,11 +47,6 @@
     "skills/showtime/lib/st/cli_release.py"
    ],
    [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/showtime/lib/st/footage/crisper.py"
-   ],
-   [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
     ".github/actions/showtime-video/run.py"
@@ -74,13 +63,8 @@
    ],
    [
     "medio",
-    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
-    "benchmarks/arms/arms.json"
-   ],
-   [
-    "medio",
     "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
-    "skills/showtime/tests/test_mcp.py"
+    "benchmarks/arms/arms.json"
    ],
    [
     "medio",
@@ -114,8 +98,13 @@
    ],
    [
     "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "skills/showtime/lib/st/repro.py"
+   ],
+   [
+    "medio",
     "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
-    "benchmarks/harness/round.py"
+    "scripts/e2e.py"
    ],
    [
     "medio",
@@ -189,13 +178,8 @@
    ],
    [
     "medio",
-    "Permissão ampla ou proteção desligada (poder sensível)",
-    "benchmarks/harness/arms.py"
-   ],
-   [
-    "medio",
     "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
-    "skills/showtime/tests/test_downloads.py"
+    "benchmarks/harness/arms.py"
    ],
    [
     "medio",
@@ -211,6 +195,11 @@
     "medio",
     "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
     "skills/showtime/setup/requirements-whisper.in"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/showtime/lib/st/footage/crisper.py"
    ]
   ]
  }

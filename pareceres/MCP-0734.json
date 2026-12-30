@@ -115,5 +115,117 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a1244022413bcab3eac15f0fd72c5fbafc0e728f",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "examples/local-sso/compose.saml.yaml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs_page/btp-cloud-foundry-deployment.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/e2e-deploy.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/rate-limit-smoke.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/spikes/stxl/check-kernel-fixtures.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/check-authz-http-profiles.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/probe-issue-303.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/e2e-deploy.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/adt/transaction-definition.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   630,
+   2665
+  ],
+  "fora": {
+   "testes": [
+    1128,
+    [
+     "tests/helpers/skip-telemetry-setup.ts",
+     "tests/unit/helpers/saml-material.test.ts",
+     "tests/helpers/oauth-browser-binding.ts"
+    ]
+   ],
+   "documentação": [
+    902,
+    [
+     "docs/research/short-instructions-evaluation/SHA256SUMS",
+     "docs/research/dump-filter-extraction/evidence/merge-5af87695/sha256.json",
+     "docs/research/dump-filter-extraction/evidence/sha256.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "public/ui/arc-mark.svg",
+     "icon.png",
+     "docs_page/images/eclipse-copilot-skill-slash-menu.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "btp/approuter/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

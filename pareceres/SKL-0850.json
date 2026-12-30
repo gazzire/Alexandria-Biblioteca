@@ -183,5 +183,200 @@
     "skills/skill-creator/scripts/run_eval.py"
    ]
   ]
+ },
+ {
+  "commit": "937e5a122fec23dfa105d4786d38559ff12dd310",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/cliproxy-newapi-stack/scripts/verify_stack.sh",
+    61,
+    "curl --config \"$config\" --data-binary @- <<< \"$payload\""
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/disk-cleaner/SKILL.md",
+    182,
+    "rm -rf /Users/xxx/.cache/uv/cache /Users/xxx/.cache/uv/sdists-v9"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "skills/python-project/SKILL.md",
+    90,
+    "curl -LsSf https://astral.sh/uv/install.sh | sh"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/rustdesk-doctor/SKILL.md",
+    168,
+    "cat /root/id_ed25519.pub 2>/dev/null || find / -name 'id_ed25519.pub' 2>/dev/null | head -1 | xargs cat 2>/dev/null"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/disk-cleaner/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/python-project/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/cliproxy-newapi-stack/scripts/verify_stack.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/rustdesk-doctor/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/rustdesk-doctor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/ask-opencli/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docs/evidence/workflow-effects-2026-10-07.tar.gz!spellbook/skills/codebase-audit/evals/fixture/app/storage.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/installation.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_health.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/python-project/reference/tech-stack.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/comprehensive-testing/reference/extended.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/cliproxy-newapi-stack/scripts/test_security_validation.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/cliproxy-newapi-stack/scripts/verify_stack.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/repo-film/scripts/lanes.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "skills/sol-luna-router/scripts/test_run_luna_worker.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/code-film/scripts/character_sheet.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/auth-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/devops-excellence/reference/release-strategies.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/agent_tools/collect.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/claude-code-reverse/references/claude-code.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/cliproxy-newapi-stack/scripts/deploy_newapi.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/metric-reconciliation/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/cliproxy-newapi-stack/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "skills/cliproxy-newapi-stack/scripts/add_codex_account.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agents/senior-code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_skill_creator_description_output.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/review-agent-harness/scripts/harness_common.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/optimize-network/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/backend-typescript-architect.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/skill-creator/scripts/run_eval.py"
+   ]
+  ]
  }
 ]

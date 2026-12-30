@@ -1,22 +1,16 @@
 [
  {
   "commit": "a4845527b3ad58ec48f0486218c34b167a261ee6",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
     "cli/inspire/cli/commands/notebook/connectivity.py",
     68,
     "f'  if timeout {timeout_s} bash -c \"</dev/tcp/${{host}}/${{port}}\" >/dev/null 2>&1; then',"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "cli/inspire/cli/commands/notebook/install_deps.py",
-    196,
-    "'--index-url \"$_chosen_index\" '"
    ]
   ],
   "riscos": [
@@ -24,16 +18,6 @@
     "alto",
     "Abre acesso remoto ao computador (shell reverso)",
     "cli/inspire/cli/commands/notebook/connectivity.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "cli/inspire/cli/commands/notebook/notebook_ssh_flow.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "cli/inspire/cli/commands/notebook/install_deps.py"
    ],
    [
     "medio",
@@ -139,6 +123,11 @@
     "medio",
     "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
     "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "cli/inspire/cli/commands/notebook/install_deps.py"
    ],
    [
     "medio",

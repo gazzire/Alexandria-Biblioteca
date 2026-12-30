@@ -1,17 +1,11 @@
 [
  {
   "commit": "23525e8909a97735fd92fabb731553b674560f19",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "integrations/plugin/skills/check-setup/scripts/runs.mjs",
-    20,
-    "--index --index-url -i --extra-index-url --default-index --find-links -f"
-   ],
    [
     "Envio de dado para fora",
     "scripts/lib/submission-evidence.mjs",
@@ -24,21 +18,6 @@
     "alto",
     "Envio de dado para fora",
     "scripts/lib/submission-evidence.mjs"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "integrations/plugin/skills/check-setup/scripts/runs.mjs"
    ],
    [
     "medio",
@@ -117,6 +96,11 @@
    ],
    [
     "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "content/skills/proxmox-ve-api-orchestrator/SKILL.md"
+   ],
+   [
+    "medio",
     "Pede poder de administrador",
     "packages/registry/src/command-safety-lib.js"
    ],
@@ -129,6 +113,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "integrations/plugin/skills/check-setup/scripts/runs.mjs"
    ]
   ],
   "cobertura": [

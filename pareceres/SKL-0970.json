@@ -55,5 +55,55 @@
     ".github/workflows/validate.yml"
    ]
   ]
+ },
+ {
+  "commit": "ec53acdece2b996666b3082fb3586f191b746b5b",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "runner/state.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_fetch_source.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "runner/orchestrator.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/search_query.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/fetch_source.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "eval/score_run.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "references/plan_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ]
+  ]
  }
 ]

@@ -1,35 +1,12 @@
 [
  {
   "commit": "63c229f7c2179c0e0557e1557914c16e20c55b4c",
-  "data": "2026-12-29",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "plugin/studio/approval_hook.py",
-    272,
-    "decision, reason = decide(event, dict(os.environ))"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugin/tools/unimate.py",
-    190,
-    "if not line or line.startswith(\"--extra-index-url\") or line.startswith(\"bpy\"):"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "plugin/studio/approval_hook.py"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "plugin/tools/unimate.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -59,6 +36,11 @@
     "medio",
     "Cita arquivo de usuários do sistema",
     "plugin/studio/test_studio.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "plugin/studio/approval_hook.py"
    ],
    [
     "medio",
@@ -114,6 +96,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "bench/fixtures/studio/iron-lantern/iron-lantern.blend"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugin/tools/unimate.py"
    ]
   ]
  }
