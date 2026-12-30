@@ -86,5 +86,82 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "86cb8f22913299daaa36b9dbdc3a93b7a5633086",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "packages/knowledge-memory/claimidx.json",
+    4,
+    "\"description\": \"Prior-art failure index for coding agents. Install: pip install -U \\\"claimidx[server]>=0.7.22\\\". MCP command: claimidx-mcp. Site: https://claimi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "packages/knowledge-memory/claimidx.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/batch-registry-prs.node-test.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/catalog.node-test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/official-registry/processors/remote.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/coding-agents/gemini-local-master-hub.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/other-tools-and-integrations/mcp-server-calculator.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/finance-fintech/base-mcp.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/py-test-mcp-clients.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/search-data-extraction/kevinwatt-mcp-server-searxng.json"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

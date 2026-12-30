@@ -197,5 +197,191 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ebebbe11929100aac1aae11844537e55b721df79",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/claude-api/shared/managed-agents-onboarding-from-url.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/claude-api/shared/model-migration.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/hub.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/hub.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/baoyu-wechat-summary/references/setup.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills/brainstorming/scripts/node_modules/.bin/mime"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/claude-api/shared/anthropic-cli.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/remotion/rules/mapbox.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/claude-api/curl/managed-agents.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/baoyu-image-gen/scripts/providers/agnes.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/baoyu-danger-gemini-web/scripts/gemini-webapi/client.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/baoyu-post-to-wechat/scripts/wechat-article.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/claude-api/shared/managed-agents-environments.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/baoyu-wechat-summary/references/setup.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/algorithmic-art/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/baoyu-post-to-x/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/baoyu-post-to-wechat/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/claude-api/shared/evals/report/build-report-lite.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/claude-api/shared/preserved-thinking-migration/drop_block_probe.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "skills/claude-api/go/claude-api/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/sync-skills.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/agent-architect.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/claude-api/shared/user-profiles/profile_check.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/claude-api/python/agent-sdk/patterns.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/claude-api/python/agent-sdk/README.md"
+   ]
+  ],
+  "cobertura": [
+   1865,
+   2769
+  ],
+  "fora": {
+   "código de terceiros": [
+    712,
+    [
+     "skills/brainstorming/scripts/node_modules/escape-html/package.json",
+     "skills/brainstorming/scripts/node_modules/cookie-signature/package.json",
+     "skills/brainstorming/scripts/node_modules/path-to-regexp/package.json"
+    ]
+   ],
+   "testes": [
+    43,
+    [
+     "skills/baoyu-post-to-wechat/scripts/copy-to-clipboard-mac.test.ts",
+     "skills/baoyu-danger-gemini-web/scripts/gemini-webapi/client.test.ts",
+     "skills/baoyu-image-gen/scripts/providers/codex-cli.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    30,
+    [
+     "skills/baoyu-danger-gemini-web/scripts/bun.lock",
+     "skills/baoyu-danger-x-to-markdown/scripts/bun.lock",
+     "skills/baoyu-translate/scripts/bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    112,
+    [
+     "skills/remotion-best-practices/assets/remotion-icon.png",
+     "skills/remotion-best-practices/remotion-captions/assets/remotion-icon.png",
+     "skills/remotion-best-practices/remotion-create/assets/remotion-icon.png"
+    ]
+   ],
+   "documentação": [
+    5,
+    [
+     "docs/Command_Guidelines.md",
+     "docs/Agent_Guidelines.md",
+     "docs/Skill_Guidelines.md"
+    ]
+   ]
+  }
  }
 ]

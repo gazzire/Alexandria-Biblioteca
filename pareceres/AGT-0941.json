@@ -234,5 +234,229 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c6476f226e02e3a6fc1d8f1cabe592e16d68325f",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "orchestrator/official-providers/provider-acp/package.json",
+    142,
+    "\"posix\": \"curl -fsSL https://antigravity.google/cli/install.sh | bash\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "orchestrator/official-providers/provider-acp/package.json"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "orchestrator/src/terminal-host/pty.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/src/app/api/ui/chrome-extension/connect-profiles/route.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "desktop/src/speech-dir-guard.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "public-docs/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "orchestrator/src/backends/command-policy.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "app/src/components/plugins-area/connectors/install-script.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/plugin-provider-cursor/lib/cursor.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/lib/dotenv-import.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "orchestrator/src/browser-annotation-format.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "desktop/src/speech-onnx-inspect.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "app/scripts/gen-mascot-2d.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "app/src/app/(main)/license/license-client.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "app/src/lib/host-guard.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "app/src/lib/channels/telegram-api.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/scripts/bench/agents-canvas-frames.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "orchestrator/src/chat-media-fetch.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install-linux.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "orchestrator/src/host/orphan-services.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "public-docs/scripts/gen-cli.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "orchestrator/src/built-in-browser.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "orchestrator/src/backends/mcp-preapproved.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "orchestrator/src/plugins/realtime.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "orchestrator/src/triggers/signature.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "app/src/app/api/ui/devices/tailscale/operator/route.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "app/src/components/agent-editor/permission-mode-field.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "app/src/components/chat/permission-mode-menu.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "orchestrator/src/auto-mode-preallow.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/plugin-provider-cursor/lib/cursor.js"
+   ]
+  ],
+  "cobertura": [
+   4460,
+   10892
+  ],
+  "fora": {
+   "código de terceiros": [
+    14,
+    [
+     "plugins/vault/src/vendor/vault-graph/package.json",
+     "plugins/vault/src/vendor/vault-graph/sigma.min.d.ts",
+     "plugins/vault/src/vendor/vault-graph/graphology.umd.min.d.ts"
+    ]
+   ],
+   "testes": [
+    2980,
+    [
+     "plugins/agent-import/test/fixtures/markdown-agents/agents/draft.md",
+     "orchestrator/src/plugins/fixtures/bad-manifest/package.json",
+     "orchestrator/src/plugins/fixtures/duplicate-id/package.json"
+    ]
+   ],
+   "documentação": [
+    1035,
+    [
+     "public-docs/docs/plugins/agents.md",
+     "public-docs/docs/usage/agents.md",
+     "app/src/app/api/ui/agents/[name]/docs/route.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "orchestrator/src/landing-lock.ts",
+     "orchestrator/official-providers/provider-claude/lib/cli-refresh-lock.js",
+     "orchestrator/src/data-open-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1398,
+    [
+     "orchestrator/src/kernel/routes/license.ts",
+     "app/src/components/settings/mission-isolation-settings.tsx",
+     "plugins/call/src/report.ts"
+    ]
+   ],
+   "traduções": [
+    814,
+    [
+     "app/src/locales/pl/meta.json",
+     "app/src/locales/de/meta.json",
+     "app/src/locales/en/meta.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    166,
+    [
+     ".github/assets/logos/opencode.svg",
+     ".github/assets/logos/pi.svg",
+     "plugins/terminal-native/icon.svg"
+    ]
+   ]
+  }
  }
 ]

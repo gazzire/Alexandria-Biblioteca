@@ -1,29 +1,12 @@
 [
  {
   "commit": "67969dd4739803c1769985eec9d72c86a75e324c",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "backend/internal/init/app/template.json",
-    116,
-    "\"init_script\": \"# npm mirror (Aliyun):\\n# npm config set registry https://registry.npmmirror.com\\n\\nsource $HOME/.nvm/nvm.sh\\nnvm install 20\\nnvm use 20\\ncd /ap"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "deploy/scripts/install-k3s.sh"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "backend/internal/init/app/template.json"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -93,6 +76,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "backend/bin/protoc-gen-go"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "backend/internal/init/app/template.json"
    ]
   ],
   "cobertura": [

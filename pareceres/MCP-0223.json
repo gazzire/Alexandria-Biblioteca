@@ -105,5 +105,105 @@
     "libs/tests/cli/deploy/test_deploy_bundle.py"
    ]
   ]
+ },
+ {
+  "commit": "5a76271ed668dcf52a82b52d4017e03893c7ed3c",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "libs/arcade-cli/arcade_cli/configure.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "tests/install/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "uv_setup.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "libs/tests/core/test_resource_uri_qualification.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "libs/tests/cli/test_console_encoding.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/mcp_servers/local_filesystem/src/local_filesystem/tools.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/scripts/sync_with_pylon.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "examples/mcp_servers/authorization/src/authorization/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".ruff.toml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "uv_setup.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "libs/tests/cli/test_configure.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "libs/tests/sdk/test_google_adapter.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "libs/arcade-core/arcade_core/usage/usage_service.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "libs/arcade-cli/arcade_cli/deploy_bundle.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: padrão de busca)",
+    "libs/arcade-cli/arcade_cli/deploy_indexes.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "libs/tests/cli/deploy/test_deploy_bundle.py"
+   ]
+  ]
  }
 ]

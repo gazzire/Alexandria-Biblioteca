@@ -1,17 +1,11 @@
 [
  {
   "commit": "36e047d89a98c1b7662f72b56711cfe0b97be7d8",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "backend/modules/multiuser/notifications.py",
-    175,
-    "url = f\"https://api.telegram.org/bot{config['bot_token']}/sendMessage\""
-   ],
    [
     "Conecta direto em um endereço IP da internet",
     "backend/utils/network.py",
@@ -35,11 +29,6 @@
     "alto",
     "Copia todas as variáveis de ambiente (leva todas as chaves)",
     "workspace/skills/cron-manager/scripts/cron_manager.py"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "backend/modules/multiuser/notifications.py"
    ],
    [
     "alto",
@@ -100,6 +89,11 @@
     "medio",
     "Código envia dado pela rede",
     "backend/modules/channels/feishu.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/modules/multiuser/notifications.py"
    ],
    [
     "medio",

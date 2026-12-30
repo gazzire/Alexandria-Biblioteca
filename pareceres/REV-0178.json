@@ -135,5 +135,142 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a7c0521d1b0e942606749bd95db0e1ffeafd3efd",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "research/detect/bird/make_colab_bird.py",
+    282,
+    "compile(PARALLEL_CELL, '<parallel_cell>', 'exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "research/detect/bird/make_colab_bird.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/wl_builder/app.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/wl_builder/app.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/run_tests.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/src/features/shutter-sound/pcm.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "research/detect/car/mine_and_review.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/z30_extensions/features/gyro/imu_embedding_payload.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "frontend/tools/preview-fidelity.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "research/detect/bird/inject_bird.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/z30_extensions/host/cloud_np3/assets/kaiji_fc_assets.npz"
+   ]
+  ],
+  "cobertura": [
+   1297,
+   1838
+  ],
+  "fora": {
+   "testes": [
+    236,
+    [
+     "frontend/src/features/photo-lut/slotDelete.test.ts",
+     "frontend/src/main.test.tsx",
+     "frontend/src/state/store.test.ts"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "frontend/src/i18n/i18n.ts",
+     "frontend/src/i18n/zh.json",
+     "frontend/src/i18n/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    120,
+    [
+     "src/z30_extensions/platform/menu_tab_strip.png",
+     "src/z30_extensions/platform/imenu_icon_soft_lv_0.png",
+     "src/z30_extensions/platform/imenu_icon_grain_lv_0.png"
+    ]
+   ],
+   "documentação": [
+    180,
+    [
+     "docs/research/README.md",
+     "docs/aspect-handoff.md",
+     "docs/research/jpg-capture-half-v10.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "frontend/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/z30_extensions/builtin_luts.zip"
+    ]
+   ]
+  }
  }
 ]

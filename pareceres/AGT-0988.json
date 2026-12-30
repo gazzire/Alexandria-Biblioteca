@@ -181,5 +181,183 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7c0c760bb822990ea0988e1d48e689f2598667a4",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "package.json",
+    204,
+    "\"--no-verify\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "apps/xyne-claw/brand-skills/brand-extraction/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/dashboard/src/utils/browserSessions.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/xyne-claw-auth/backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "tools/xyne-automation-old/scripts/code-gen/setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/dashboard/src/components/InAppBrowser/pageKeys.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/xyne-claw-shared/src/mcp/connectors/adapters/slack.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/dashboard-edge/Dockerfile"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/backend/scripts/release-manager-localdev/register-github-webhook.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/backend/scripts/encrypt-credentials.cjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/backend/src/agents/llmClient.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/backend/src/sdlc/vcs/gitHistory.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "packages/xyne-claw-shared/src/tools/platform-config-keys.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/xyne-claw-auth/backend/src/lib/ai-screen-presentation-tools.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "claw-deployments/kata-infra/agent-workspace/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/backend/src/utils/repoUrlParser.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "apps/backend/scripts/seed-slack-workspace-source.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "vespa-core/scripts/deploy-dev.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "tools/xyne-automation-old/scripts/push-report-branch.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "tools/xyne-automation-old/scripts/code-gen/add-testid-llm.sh"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/dashboard/src/hooks/useChannelSubscription.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/backend/package.json"
+   ]
+  ],
+  "cobertura": [
+   8053,
+   15667
+  ],
+  "fora": {
+   "testes": [
+    1690,
+    [
+     "tools/xyne-automation/scripts/run-test.sh",
+     "apps/mobile/tests/unit/features/chat/v2/hooks/chat-composer-geometry.test.ts",
+     "apps/mobile/tests/unit/hooks/isChannelQueryMember.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    48,
+    [
+     "packages/icons/src/icons/encrypted-lock.ts",
+     "apps/xyne-claw-auth/backend/src/lib/oauth-refresh-lock.ts",
+     "apps/xyne-claw-auth/backend/src/lib/cron-leader-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5456,
+    [
+     "apps/mobile/src/features/global-search/components/filters/filter-multi-select-sheet.tsx",
+     "packages/icons/src/icons/youtube.ts",
+     "apps/mobile/src/features/conversation/components/cards/ticket-card.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    321,
+    [
+     "apps/dashboard/public/svgs/icons/dot.svg",
+     "apps/xyne-claw-auth/frontend/public/assets/mcp/kibana.svg",
+     "apps/xyne-claw-auth/frontend/src/assets/mcp/kibana.svg"
+    ]
+   ],
+   "documentação": [
+    99,
+    [
+     "docs/SECURITY.md",
+     "apps/dashboard/docs/guidelines/workers.md",
+     "apps/dashboard/docs/guidelines/contexts.md"
+    ]
+   ]
+  }
  }
 ]

@@ -1,24 +1,12 @@
 [
  {
   "commit": "e64b2469659b72156ca02a767e38cf73913c40d7",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "packages/bubble-core/src/bubbles/service-bubble/telegram.ts",
-    7,
-    "const TELEGRAM_API_BASE = 'https://api.telegram.org/bot';"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "packages/bubble-core/src/bubbles/service-bubble/telegram.ts"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -48,6 +36,11 @@
     "medio",
     "Código envia dado pela rede",
     "apps/bubble-studio/public/typescript-libs/lib.dom.d.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/bubble-core/src/bubbles/service-bubble/telegram.ts"
    ],
    [
     "medio",

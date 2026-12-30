@@ -1,17 +1,11 @@
 [
  {
   "commit": "0123dfb939b35228cf2c1fde224cd0561e727408",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "coral/workspace/grader_env.py",
-    16,
-    "git+...<U+0060> path) -> <U+0060>uv pip install git+<url>@<commit_id><U+0060>"
-   ],
    [
     "Baixa da internet e executa na hora",
     "plugin/hooks/session-start.py",
@@ -24,16 +18,6 @@
     "alto",
     "Baixa da internet e executa na hora",
     "plugin/hooks/session-start.py"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "coral/sandbox/srt.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "coral/workspace/grader_env.py"
    ],
    [
     "medio",
@@ -94,6 +78,11 @@
     "medio",
     "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
     "plugin/.codex-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "coral/workspace/grader_env.py"
    ],
    [
     "medio",

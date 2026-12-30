@@ -93,5 +93,100 @@
     "bench/files/docx-hhs-market-research.docx"
    ]
   ]
+ },
+ {
+  "commit": "0991d2e422678df7f802e466b0366708c1b1099b",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/anymd-core/src/document_twin/document_map/tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "formal/layout/verify.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "bench/reference/slides-epa-1bp.txt"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench-asr/run_engine.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "crates/anymd-ocr-vlm/bench/test_measure.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/e2e/studio-assets.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/public/obs.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/web/src/lib/money-health.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "crates/anymd-core/src/document_twin/diagnostics.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "crates/anymd-core/src/document_twin/diagnostics.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/asr-benchmark.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "crates/anymd/tests/pro_hint.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/check-vendored-crates.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docvlm.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bench/files/docx-hhs-market-research.docx"
+   ]
+  ]
  }
 ]

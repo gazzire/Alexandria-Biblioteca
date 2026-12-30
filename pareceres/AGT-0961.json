@@ -160,5 +160,165 @@
     "spotify/tests/test_loopback_https.py"
    ]
   ]
+ },
+ {
+  "commit": "33c891aec59b045d53af2ac72910421b17b1d489",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "camofox/camofox_policy.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "advanced-delegation/skills/model-routing/scripts/route_ledger.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "advanced-delegation/tests/test_dashboard_packaging.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "agent-importers/tests/test_agent_import.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "claude-subscription-directsdk/directsdk_setup.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "hermes-security/tests/integration/test_hostile_repository.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "bubblewrap/tests/test_bubblewrap_home.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "claude-subscription-directsdk/directsdk_setup.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent-importers/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "claude-subscription-directsdk/tests/fixtures/lifecycle_cli.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "claude-subscription-directsdk/directsdk.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bubblewrap/tests/test_bubblewrap_host_binds.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "hermes-security/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "accent-picker/tests/test_desktop_plugin.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "camofox/camofox_policy.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "teams-pipeline/pipeline.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "bubblewrap/tests/test_bubblewrap_secrets.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "rea/skills/reverse-engineer-anything/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "agent-importers/grok_bot.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "bubblewrap/__init__.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "bubblewrap/tests/test_bubblewrap_home.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "hermes-security/hermes_security/domain/validate.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "hermes-security/hermes_security/standards/asvs-5.0.0.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "hermes-security/hermes_security/store/db.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "hermes-security/tests/integration/test_hostile_repository.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "claude-subscription-directsdk/directsdk.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "meshy/skills/meshy-3d/scripts/blender_handoff.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "spotify/tests/test_loopback_https.py"
+   ]
+  ]
  }
 ]

@@ -1,16 +1,16 @@
 [
  {
   "commit": "25c9b8dd5e59ac01189bc8c0b1be1572ccd64b64",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Envio de dado para fora",
-    "apps/cli/src/commands/init.ts",
-    1143,
-    "const res = await fetch(<U+0060>https://api.telegram.org/bot${token}/${method}<U+0060>)"
+    "scripts/skill-scan.sh",
+    214,
+    "'wget.*(--post-data|--post-file).*(\\$[A-Z_]{3,}|secret|token|password|api.?key)'"
    ],
    [
     "Instala algo que continua rodando depois",
@@ -72,12 +72,12 @@
    [
     "alto",
     "Envio de dado para fora",
-    "apps/cli/src/commands/init.ts"
+    "scripts/skill-scan.sh"
    ],
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".claude/skills/diel-cloud/SKILL.md"
+    "scripts/tests/skill-scan-fixtures/malicious-exfil/SKILL.md"
    ],
    [
     "alto",
@@ -92,7 +92,7 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "AGENTS.md"
+    "scripts/tests/skill-scan-fixtures/benign-defensive-uppercase/SKILL.md"
    ],
    [
     "alto",
@@ -221,6 +221,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apps/cli/src/commands/init.ts"
+   ],
+   [
+    "medio",
     "Envio de dado para fora (só citado: padrão de busca)",
     "scripts/verify-pack-claims.py"
    ],
@@ -276,8 +281,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "scripts/verify-secret-egress.py"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "bin/onboard"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "AGENTS.md"
    ],
    [
     "medio",

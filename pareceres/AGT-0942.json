@@ -187,5 +187,199 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1bdb8eae8042d275371230ee5c7e5a5e77b411aa",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "backend/src/engines/runtime-environment-client.ts",
+    193,
+    "<U+0060>curl -fsS -m 10 -c \"$COOKIE_TMP\" -H 'content-type: application/json' --data-binary @- ${runtimeLoopbackUrl(\"/api/auth/browser-session\")} >/dev/null<U+00"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "backend/src/engines/safe-ops.ts",
+    403,
+    "path === \"/etc/passwd\" || path === \"/etc/shadow\" || path.startsWith(\"/etc/sudoers\"));"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/src/engines/runtime-environment-client.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "backend/src/engines/safe-ops.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "backend/src/engines/safe-ops-understanding.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/src/engines/desktop-cdp-relay.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile.backend"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "backend/src/engines/opencode-sandbox-config.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "infra/self-host/hetzner/cloud-init.yaml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/src/knowledge/extract-text.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/src/engines/safe-ops.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/src/engines/runtime-environment-client.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/token-store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/scripts/migrate-org-secrets.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/src/skills/outbound.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/build/make-icons.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "infra/self-host/deploy-app.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/src/engines/execution-capabilities.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/src/context/code/extractor.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "infra/self-host/deploy-app.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "infra/self-host/hetzner/terraform.tfvars.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "frontend/app/(workspace)/settings/api-keys-card.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "backend/src/runners/store.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "packages/runner/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "backend/src/engines/desktop-workstation.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/desktop/src/runner.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/build/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   1851,
+   3211
+  ],
+  "fora": {
+   "testes": [
+    1104,
+    [
+     "infra/self-host/hetzner/security-plan-test.sh",
+     "backend/src/commands/admission-ownership.test.ts",
+     "frontend/hooks/use-thread-family.test.ts"
+    ]
+   ],
+   "documentação": [
+    134,
+    [
+     "docs/skills/task-convention/SKILL.md",
+     "docs-site/docs/channels/meta.ts",
+     "docs-site/docs/recipes/meta.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "backend/src/runs/thread-lifecycle-lock.ts",
+     "backend/src/org-lock.ts",
+     "backend/src/artifacts/storage-key-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    44,
+    [
+     "frontend/vendor/beautiful-ui/manifest.test.ts",
+     "third_party/t3code-fork.lock",
+     "third_party/licenses/kirocrew/NOTICE"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    53,
+    [
+     "apps/desktop/resources/trayTemplate.svg",
+     "apps/desktop/build/icons/16x16.png",
+     "frontend/app/icon.svg"
+    ]
+   ]
+  }
  }
 ]

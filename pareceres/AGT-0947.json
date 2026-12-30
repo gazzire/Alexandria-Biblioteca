@@ -134,5 +134,140 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "448f5c3d4841c5dc697a3d1c690ba544fa82bcd4",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "Scripts/conductor_job_timings.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/rpce-contribution-check/scripts/preflight.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Sources/RepoPrompt/Infrastructure/UI/Agent/AgentApprovalCard.swift"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "Scripts/test_tip_history.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "Scripts/build_speed_flags.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "Scripts/test_build_speed_flags.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "Scripts/main_tip_release.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "Scripts/test_ci_resolve_packages.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Scripts/benchmark_swift_build.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Sources/RepoPromptACPProviders/GrokBuildACPAgentProvider.swift"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "Sources/RepoPromptFileSystem/FileSystemService+IgnoreRules.swift"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Scripts/doctor.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "Scripts/test_local_production_installer.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Packages/RepoPromptAgentProviders/Sources/RepoPromptClaudeCompatibleProvider/ClaudeCompatibleRuntimeSupport.swift"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "Sources/RepoPrompt/Infrastructure/AI/Providers/ClaudeCodeAgentConfig.swift"
+   ]
+  ],
+  "cobertura": [
+   2220,
+   4200
+  ],
+  "fora": {
+   "código de terceiros": [
+    484,
+    [
+     "Vendor/UniversalCharsetDetection/uchardet/script/release.sh",
+     "Vendor/UniversalCharsetDetection/uchardet/script/win32.sh",
+     "Vendor/UniversalCharsetDetection/uchardet/script/debug.sh"
+    ]
+   ],
+   "testes": [
+    821,
+    [
+     "Scripts/publish_public_update_test.sh",
+     "Tests/RepoPromptCodeMapCoreTests/Fixtures/c/smoke.c",
+     "Tests/RepoPromptCodeMapCoreTests/Fixtures/go/smoke.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    598,
+    [
+     "Sources/RepoPromptDomainRuntime/MCPDomainConnectionCallAdmission.swift",
+     "Sources/RepoPrompt/Features/AgentMode/Views/Components/AgentNavigationHUDView.swift",
+     "Sources/RepoPrompt/Features/AgentMode/Runtime/AgentSessionInteractionRuntime+HookReview.swift"
+    ]
+   ],
+   "documentação": [
+    65,
+    [
+     "docs/migrations/build-modularization/build-ratchets.json",
+     "docs/migrations/build-modularization/app-shell-reactivity-ratchets.json",
+     "docs/architecture/routing-profile-publication.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "AppResources/ChatGPT/plugins/repoprompt-ce/assets/repoprompt.png",
+     "AppResources/Audio/notificationDing.mp3"
+    ]
+   ]
+  }
  }
 ]

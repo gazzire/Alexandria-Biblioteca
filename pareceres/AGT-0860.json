@@ -1,39 +1,16 @@
 [
  {
   "commit": "d4d0bc4d9c0519147017a38db41b5e1637caccc8",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md",
-    7,
-    "- <U+0060>package-lock.json<U+0060> 指向官方源 <U+0060>registry.npmjs.org<U+0060>。国内网络慢可以临时换镜像:<U+0060>npm install --registry=https://registry.npmmirror.com<U+0060>("
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md",
-    7,
-    "- <U+0060>package-lock.json<U+0060> 指向官方源 <U+0060>registry.npmjs.org<U+0060>。国内网络慢可以临时换镜像:<U+0060>npm install --registry=https://registry.npmmirror.com<U+0060>("
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
-   ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
     "client/shared/design-memory.ts"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
    ],
    [
     "medio",
@@ -72,6 +49,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
+   ],
+   [
+    "medio",
     "Programa ou binário que não dá para ler por dentro",
     "skill/cad-skill/runtime/assets/cad-widget.bin"
    ],
@@ -79,6 +61,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skill/canvas-skill/skills/cad-skill/designer/reference/env-cloud.md"
    ]
   ],
   "cobertura": [

@@ -155,5 +155,162 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "91f75f952d57303457d336b860cbe47d72980e4c",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/app_root.dart"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/app-screenshots/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/flutter-ios-testflight.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tool/embedding_eval/tokenizer_parity.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "integration_test/docker/config/matrix_key.pem"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".buildkite/junit_upload.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/shared/matrix/bundle.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "services/shared/matrix/admin_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs-site/scripts/audit-gate.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/python-services-release.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "lib/utils/media_file_actions.dart"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "knowledge/features/agents/query-chat.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/matrix_provisioner/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/archive/flatpak-build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tool/penguin_query_eval.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/python-services-release.yml"
+   ]
+  ],
+  "cobertura": [
+   3814,
+   10194
+  ],
+  "fora": {
+   "testes": [
+    3772,
+    [
+     "tools/matrix_provisioner/tests/__init__.py",
+     "services/voxtral-local/tests/__init__.py",
+     "services/voxtral-local/tests/conftest.py"
+    ]
+   ],
+   "código de terceiros": [
+    70,
+    [
+     "third_party/flutter_onnxruntime/ios/flutter_onnxruntime/Package.swift",
+     "third_party/flutter_onnxruntime/macos/flutter_onnxruntime/Package.swift",
+     "third_party/flutter_onnxruntime/windows/flutter_onnxruntime_plugin.cpp"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    594,
+    [
+     "android/app/src/main/res/drawable-v21/background.png",
+     "android/app/src/main/res/drawable/background.png",
+     "ios/Runner/Assets.xcassets/LaunchBackground.imageset/background.png"
+    ]
+   ],
+   "traduções": [
+    520,
+    [
+     "docs-site/i18n/ro/docusaurus-theme-classic/navbar.json",
+     "docs-site/i18n/nl/docusaurus-theme-classic/navbar.json",
+     "docs-site/i18n/fr/docusaurus-theme-classic/navbar.json"
+    ]
+   ],
+   "documentação": [
+    648,
+    [
+     "docs/whats-new-sample/index.json",
+     "docs/sync/sync_summary.md",
+     "docs/whats-new-sample/0.9.970/content.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "macos/Podfile.lock",
+     "ios/Podfile.lock",
+     "tool/okf/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    771,
+    [
+     "lib/features/agents/workflow/task_tool_dispatcher.dart",
+     "lib/features/sync/sequence/sync_sequence_backfill_responder.dart",
+     "lib/features/provenance/model/envelope.dart"
+    ]
+   ]
+  }
  }
 ]

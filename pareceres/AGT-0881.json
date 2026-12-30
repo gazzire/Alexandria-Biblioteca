@@ -1,22 +1,16 @@
 [
  {
   "commit": "dd89873bd4f6151bb2b560d835dc8f2fb2cfe5b1",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
     "apps/deepresearch/src/deepresearch/middleware.py",
     83,
     "r\"/etc/shadow\","
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "apps/harbor/agent.py",
-    582,
-    "uv pip install \"pydantic-deep[{_INSTALL_EXTRAS}] @ git+{_GIT_REPO}@{git_ref}\""
    ]
   ],
   "riscos": [
@@ -27,11 +21,6 @@
    ],
    [
     "alto",
-    "Instala pacote direto de um endereço da internet",
-    "apps/harbor/agent.py"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "apps/deepresearch/src/deepresearch/middleware.py"
    ],
@@ -39,11 +28,6 @@
     "alto",
     "Manda vazar ou revelar segredo",
     "pydantic_deep/features/forking/coordinator.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "pydantic_deep/mcp/config.py"
    ],
    [
     "medio",
@@ -142,6 +126,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "apps/harbor/agent.py"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "assets/social-preview.svg"
    ],
@@ -154,6 +143,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "examples/full_app/skills/code-review/example_review.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "pydantic_deep/mcp/config.py"
    ],
    [
     "medio",

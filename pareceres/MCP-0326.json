@@ -1,35 +1,12 @@
 [
  {
   "commit": "ba9ebfcd79bef6e5615ea5f6ea5f2492dc318075",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile",
-    8,
-    "RUN npm install -g pnpm --registry=https://registry.npmmirror.com"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile",
-    8,
-    "RUN npm install -g pnpm --registry=https://registry.npmmirror.com"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "Dockerfile"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "Dockerfile"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -62,8 +39,18 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
    ]
   ]
  }

@@ -1,45 +1,23 @@
 [
  {
   "commit": "4ce53f08d98d2c997f534f0e8e08c2cdf2729fc9",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
     ".claude/commands/commit.md",
     14,
     "/commit --no-verify"
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "scripts/setup.bat",
-    176,
-    "\"%PYTHON_EXE%\" -m pip install -r \"%BACKEND_REQUIREMENTS%\" -i https://mirrors.aliyun.com/pypi/simple/ --trusted-host mirrors.aliyun.com"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/setup.bat",
-    246,
-    "\"%PYTHON_EXE%\" -m pip install torch==2.1.0+cu121 torchaudio==2.1.0+cu121 torchvision==0.16.0+cu121 --index-url https://download.pytorch.org/whl/cu121"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Instala pacote direto de um endereço da internet",
-    "scripts/setup.bat"
-   ],
-   [
-    "alto",
     "Permissão ampla ou proteção desligada",
     ".claude/commands/commit.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/setup.bat"
    ],
    [
     "medio",
@@ -78,6 +56,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/setup.bat"
+   ],
+   [
+    "medio",
     "Pede poder de administrador",
     ".claude/skills/video-podcast-maker/README.md"
    ],
@@ -90,6 +73,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "frontend/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/setup.bat"
    ]
   ]
  }

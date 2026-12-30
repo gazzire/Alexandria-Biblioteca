@@ -1,35 +1,12 @@
 [
  {
   "commit": "76df33ff7c8d3868300cb348a215215e68f05f35",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile",
-    55,
-    "RUN pip install uv -i https://pypi.tuna.tsinghua.edu.cn/simple/"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "docker/Dockerfile.frontend",
-    8,
-    "RUN npm config set registry https://registry.npmmirror.com"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "docker/Dockerfile.frontend"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -72,8 +49,18 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
     "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
     "src/backend/tests/manual/test_code.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/Dockerfile.frontend"
    ]
   ]
  }

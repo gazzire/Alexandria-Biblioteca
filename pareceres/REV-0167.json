@@ -1,10 +1,10 @@
 [
  {
   "commit": "413aab20d096f55ab07b0598690df4662326ab7a",
-  "data": "2026-12-28",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
@@ -39,7 +39,7 @@
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "custom-tools/decoy_detect.json"
+    "skills/pentest-web-methodology/references/pentest-web-full-en.md"
    ],
    [
     "alto",
@@ -54,7 +54,7 @@
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "skills/ai-redteam/references/llm_prompt_injection_direct.md"
+    "skills/vulnerability-playbooks/references/llm_jailbreak.md"
    ],
    [
     "medio",
@@ -130,6 +130,21 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "skills/ai-redteam/references/n8n_ai_node_audit.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/vulnerability-playbooks/references/serverless_misconfiguration.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "skills/ai-redteam/references/llm_prompt_injection_direct.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/vulnerability-playbooks/references/weak_jwt_secret_bruteforce.md"
    ],
    [
     "medio",

@@ -197,5 +197,204 @@
     "fuzz/corpus/docext/blank.pdf.bin"
    ]
   ]
+ },
+ {
+  "commit": "f17c389048f461eb0ac77973999bdaa66ef947d8",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "docs/agents.md",
+    13,
+    "| <U+0060>claude<U+0060> | Install via <U+0060>npm install -g @anthropic-ai/claude-code<U+0060> or <U+0060>curl -fsSL https://claude.ai/install.sh \\| bash<U+006"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "docs/agents.md",
+    13,
+    "| <U+0060>claude<U+0060> | Install via <U+0060>npm install -g @anthropic-ai/claude-code<U+0060> or <U+0060>curl -fsSL https://claude.ai/install.sh \\| bash<U+006"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/secfoo/sensor/probe.py",
+    517,
+    "stack = [compile(source, filename, \"exec\")]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "docs/agents.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "docs/agents.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/secfoo/sensor/probe.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/record_agent.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/leaderboard.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "docs/RUNTIME.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "docs/evaluations/2026-11-19/api.jsonl"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/secfoo/web/run_status.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_automations/test_copilot_automations.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "docs/evaluations/2026-11-16/claude.jsonl"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_automations/test_hooks_and_automations.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "docs/evaluations/2026-11-19/api.jsonl"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "docs/agents.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/secfoo/automations/engine.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_field_harness.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_plugins.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "jvm/secfoo-agent/src/main/java/com/secfoo/probe/ProbeRuntime.java"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test_report/test_secret_scanning.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/sensor_overhead.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "docs/evaluations/2026-11-16/baseline-tool-request-attack-stream.jsonl"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "extensions/gemini-secfoo/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/secfoo/agents/api.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_custom_skills.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "fuzz/fuzz_runtime_ingest.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "docs/evaluations/2026-11-19/api.jsonl"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/evaluations/2026-11-16/README.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "field/run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/secfoo/agents/claude.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/secfoo/agents/antigravity.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_agents/test_antigravity.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/docext/blank.pdf.bin"
+   ]
+  ]
  }
 ]

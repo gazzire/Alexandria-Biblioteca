@@ -156,5 +156,161 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "597f1e6424a09e2b56b77d0153b4adc355d8c354",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/octocode-config/src/home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/mcp-to-cli/package.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/octocode-native/crates/engine/src/text/case_fold/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/octocode-native/crates/lsp/src/clangd_database/mirror/tests.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/octocode-native/crates/runtime-base/src/security/input/call_brief_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/octocode-native/crates/github/src/content/payload/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/octocode-benchmark/results/clasify-research/chart.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/octocode-benchmark/results/clasify-research/agent.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/mcp-to-cli/build.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/octocode-get-started/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/common/tool-flow.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/octocode-graph/src/runtime/contain.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/octocode-native/crates/tool-packages/src/artifact/npmrc.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "packages/octocode-native/crates/runtime/src/tools/withheld_disclosure_tests.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/octocode-native/crates/tool-github/src/gh_git/step.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/octocode-native/crates/security/src/patterns/ai_and_analytics.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "packages/octocode-native/crates/security/src/patterns.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/octocode-agents-communication/src/runtime/workspace.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/octocode-agents-communication/src/catalog/record-types.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/octocode-native/fuzz/seeds/utf8_offsets/bom-runs-tree-sitter"
+   ]
+  ],
+  "cobertura": [
+   3256,
+   7352
+  ],
+  "fora": {
+   "testes": [
+    1851,
+    [
+     "test-utils/fixtures/lsp/cjs-jsconfig/package.json",
+     "test-utils/fixtures/lsp/cjs-noconfig/package.json",
+     "test-utils/fixtures/lsp/esm-noconfig/package.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    306,
+    [
+     "packages/octocode-graph/src/runtime/out-lock.ts",
+     "skills-dev/octocode-dev/scripts/lsp-lock.mjs",
+     "packages/octocode-agents-communication/src/runtime/owner-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1851,
+    [
+     "packages/octocode-native/crates/tool-github/src/gh_git/blobs.rs",
+     "packages/octocode-native/crates/tool-lsp/src/lsp_search/heritage/scan.rs",
+     "packages/octocode-native/crates/tool-ast/src/ast_search/match_tests/huge.rs"
+    ]
+   ],
+   "documentação": [
+    75,
+    [
+     "skills-dev/octocode-dev/docs/CONFIG_ENVIRONMENT.md",
+     "packages/octocode-browser-tools/docs/cdp-proxy.md",
+     "skills-dev/octocode-dev/docs/LINT_CHECKS.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "packages/octocode-browser-tools/extension/icons/icon-16.png",
+     "packages/octocode-browser-tools/extension/icons/icon-32.png",
+     "packages/octocode-browser-tools/extension/icons/icon-48.png"
+    ]
+   ]
+  }
  }
 ]

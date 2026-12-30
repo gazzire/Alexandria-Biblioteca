@@ -1,10 +1,10 @@
 [
  {
   "commit": "089cae286446f478eebc7ac1a55e535a271f00fe",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Troca a fonte de onde os pacotes são baixados",
@@ -19,12 +19,6 @@
     "npm completion >> ~/.bashrc"
    ],
    [
-    "Instala pacote direto de um endereço da internet",
-    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md",
-    115,
-    "npm install https://github.com/indexzero/forever/tarball/v0.5.6"
-   ],
-   [
     "Monta e prepara código recebido para executar",
     "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/input.py",
     1179,
@@ -34,18 +28,8 @@
   "riscos": [
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "opt/hatch-image/bin/npm-package/man/man5/npmrc.5"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "opt/hatch-image/bin/npm-package/docs/content/commands/npm-completion.md"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md"
    ],
    [
     "alto",
@@ -56,11 +40,6 @@
     "alto",
     "Monta e prepara código recebido para executar",
     "opt/hatch-image/bin/npm-package/node_modules/node-gyp/gyp/pylib/gyp/input.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-hook.md"
    ],
    [
     "alto",
@@ -169,6 +148,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md"
+   ],
+   [
+    "medio",
     "Instrução escondida em comentário",
     "opt/hatch/skills/artifacts/references/social-embeds.md"
    ],
@@ -181,6 +165,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "opt/hatch-image/bin/npm-package/docs/content/commands/npm-install.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "opt/hatch-image/bin/npm-package/docs/content/commands/npm-hook.md"
    ],
    [
     "medio",

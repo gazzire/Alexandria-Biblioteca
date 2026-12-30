@@ -192,5 +192,199 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7c52e9eb405502d12bd9a3eda583c9ddc82467b4",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "package/official-site/.vitepress/theme/components/CliPage.vue",
+    83,
+    "<svg v-if=\"copiedText === 'npm i -g trailsnap-cli'\" xmlns=\"http://www.w3.org/2000/svg\" width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#9bd4b2\" s"
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "package/server/app/utils/desktop_network.py",
+    31,
+    "route.connect((\"192.0.2.1\", 1))"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "package/server/scripts/benchmark_import_priority.py",
+    54,
+    "exec(compile(source, f'<{ref}/{path}>', 'exec'), module.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/humanizer-zh-pro/SKILL.md"
+   ],
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "package/server/app/utils/desktop_network.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "package/official-site/.vitepress/theme/components/CliPage.vue"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "package/server/scripts/benchmark_import_priority.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "package/ai/app/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-desktop.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "package/desktop/scripts/build.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "package/official-site/.vitepress/theme/components/night/InstallTerminal.vue"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "package/official-site/public/install.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    ".agents/skills/humanizer-zh-pro/references/detector-calibration.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    ".agents/skills/humanizer-zh-pro/README.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "package/official-site/public/install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "package/ai/app/services/llm_manager.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "package/ai/app/routers/face.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "package/server/app/api/flight_ticket.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/build-desktop.yml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "package/desktop/src-tauri/windows/installer.nsi"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "package/official-site/.vitepress/config.mts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "package/server/app/utils/desktop_data_migration.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-desktop.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "package/desktop/src-tauri/icons/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package/trailsnap-cli/package.json"
+   ]
+  ],
+  "cobertura": [
+   1373,
+   3022
+  ],
+  "fora": {
+   "testes": [
+    1181,
+    [
+     "tests/scripts/sync-test-photos.sh",
+     "tests/scripts/Import-EnvFile.ps1",
+     "tests/scripts/sync-test-photos.ps1"
+    ]
+   ],
+   "documentação": [
+    231,
+    [
+     "package/official-site/docs/dev/prompt/index.md",
+     "doc/agent_native_delivery_platform_design.md",
+     "doc/ai_requirement_delivery_platform_design.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    225,
+    [
+     "package/website/src/assets/default-avatar.svg",
+     "package/official-site/public/icons/wechat.svg",
+     "package/website/public/icon/wechatmsg.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "package/desktop/pnpm-lock.yaml",
+     "package/desktop/launcher/Cargo.lock",
+     "package/trailsnap-cli/uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "package/server/resources/geo_data/中国_市.geojson",
+     "package/server/resources/geo_data/中国_县.geojson"
+    ]
+   ]
+  }
  }
 ]

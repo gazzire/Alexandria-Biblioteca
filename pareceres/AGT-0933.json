@@ -130,5 +130,120 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "49da1821df322450ef28184b8ceba970dbaf2f99",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "platform/shared/src/agent-guidance.ts"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "marketing/bluesky-outreach.sh.disabled"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "e2e/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".ralph/Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "plugins/google-docs/src/google-docs-api.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "e2e/browser-tools.e2e.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "platform/browser-extension/src/browser-commands/resource-commands.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/build-plugin/__SKILL__.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "e2e/plugin-review.e2e.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "platform/cli/src/scaffold.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".ralph/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "platform/cli/src/commands/plugin.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "e2e/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/content/docs/contributing/architecture.mdx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".ralph/worker.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".ralph/run-prompt.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".ralph/ralph.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

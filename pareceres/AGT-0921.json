@@ -130,5 +130,131 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0f1f530ff9f9af4bd409577ee796226c1f85c9cc",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "sdks/frontend/automation/chat/test-app/package.json",
+    16,
+    "\"install:local\": \"npm install @bytechef/chat@latest --registry http://localhost:4873\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "sdks/frontend/automation/chat/test-app/package.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/component-builder/SKILL.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "server/libs/modules/components/crypto-helper/src/main/java/com/bytechef/component/helper/util/CryptoHelperUtil.java"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "client/src/ee/pages/embedded/getting-started/buildFirstCallCurl.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "client/src/ee/pages/embedded/shared/connectionDialogAllowed.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "client/src/ee/pages/automation/ai-hub/composer/hooks/useAiHubAttachmentUpload.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "server/libs/modules/components/telegram/src/main/java/com/bytechef/component/telegram/connection/TelegramConnection.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "server/ee/libs/platform/platform-component/platform-component-runner-kubernetes/src/main/java/com/bytechef/ee/platform/component/runner/kubernetes/KubernetesOperations.java"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/ee/libs/ai/ai-hub/ai-hub-service/src/main/java/com/bytechef/ee/ai/hub/tool/AiHubDisabledToolCallback.java"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/committing-conventions/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   9096,
+   24552
+  ],
+  "fora": {
+   "testes": [
+    7323,
+    [
+     "client/src/pages/platform/cluster-element-editor/ai-agent-evals/components/tests/hooks/useCreateTestDialog.ts",
+     "client/test/playwright/tests/agents/aiAgentApprovalRecovery.spec.ts",
+     "client/src/pages/platform/workflow-editor/components/hooks/countNodeTestConfigurationConnections.test.ts"
+    ]
+   ],
+   "documentação": [
+    1284,
+    [
+     "docs/package.json",
+     "docs/lib/cn.ts",
+     "docs/postcss.config.js"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "client/src/locales/en/messages.ts",
+     "client/src/locales/hr/messages.ts",
+     "client/src/components/JsonSchemaBuilder/locales/en.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6488,
+    [
+     "server/libs/modules/components/hubspot/src/main/java/com/bytechef/component/hubspot/property/HubspotListProperties.java",
+     "server/ee/libs/embedded/embedded-configuration/embedded-configuration-public-rest/src/main/java/com/bytechef/ee/embedded/configuration/public_/web/rest/McpIntegrationInstanceToolApiController.java",
+     "server/ee/libs/platform/platform-knowledge-base/platform-knowledge-base-remote-client/src/main/java/com/bytechef/ee/platform/knowledgebase/remote/client/RemoteKnowledgeBaseServiceClient.java"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "server/libs/platform/platform-user/platform-user-service/src/main/resources/config/liquibase/data/user_authority.csv",
+     "package-lock.json",
+     "server/libs/automation/automation-configuration/automation-configuration-service/src/main/resources/config/liquibase/data/workspace_user.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    344,
+    [
+     "server/libs/modules/components/ai/llm/router/litellm/src/main/resources/assets/litellm.svg",
+     "spring-ai/spring-ag-ui/examples/copilot-app/public/vercel.svg",
+     "server/libs/modules/components/gamma/src/main/resources/assets/gamma.svg"
+    ]
+   ]
+  }
  }
 ]

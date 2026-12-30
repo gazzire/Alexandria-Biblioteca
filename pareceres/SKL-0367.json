@@ -60,5 +60,67 @@
     "antigravity/skills/chatcut-plugin-basics/SKILL.md"
    ]
   ]
+ },
+ {
+  "commit": "3ef79b162599582dea3acb75bbf2e754310c3ec5",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "antigravity-desktop/skills/connect-chatcut-desktop/SKILL.md",
+    31,
+    "$env:CHATCUT_INSTALL_SOURCE='antigravity_marketplace'; irm https://chatcut.io/install.ps1 | iex"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "antigravity-desktop/skills/connect-chatcut-desktop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "claude/scripts/mcp-launch.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "chatcut-desktop-codex-plugin/assets/logo.png"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "claude/scripts/mcp-launch.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "antigravity/skills/asset-import/scripts/upload-media.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "antigravity/skills/asset-import/scripts/upload-media.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "antigravity/skills/create-motion-graphics/references/motion-graphics-contract-and-verification.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "antigravity/skills/chatcut-plugin-basics/SKILL.md"
+   ]
+  ]
  }
 ]

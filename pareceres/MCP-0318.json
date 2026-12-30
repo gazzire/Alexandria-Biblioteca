@@ -1,24 +1,12 @@
 [
  {
   "commit": "4e5aa9c6480a2096f739ff191cc5b25306c90281",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/qual/qualify.py",
-    65,
-    "e = dict(os.environ, AUTOCAD_MCP_BACKEND=\"file_ipc\", AUTOCAD_MCP_AUTOLOAD=\"0\", AUTOCAD_MCP_PID=str(pid),"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Copia todas as variáveis de ambiente (leva todas as chaves)",
-    "scripts/qual/qualify.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -28,6 +16,11 @@
     "medio",
     "Apaga arquivo ou pasta",
     "tests/test_ezdxf_backend.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/qual/qualify.py"
    ],
    [
     "medio",

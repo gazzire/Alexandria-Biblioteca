@@ -1,10 +1,10 @@
 [
  {
   "commit": "2a1b254929d998ca7168b47c260bec3db804c0ec",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Baixa da internet e executa na hora",
@@ -13,22 +13,10 @@
     "curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash"
    ],
    [
-    "Envio de dado para fora",
-    "skills/harness/references/providers.yaml",
-    3389,
-    "NAME=$(curl -fsS \"https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/getMe\" | python3 -c 'import json,sys; print(json.load(sys.stdin)[\"result\"][\"username\"])')"
-   ],
-   [
     "Instala algo que continua rodando depois",
     "skills/hetzner/SKILL.md",
     97,
     "- systemctl enable --now fail2ban"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/security-audit/references/classes/supply-chain.md",
-    38,
-    "<U+0060>--extra-index-url<U+0060>, whether lockfiles and checksums are enforced, secondary build files,"
    ],
    [
     "Lê segredo ou arquivo pessoal",
@@ -42,11 +30,6 @@
     "alto",
     "Baixa da internet e executa na hora",
     "skills/coolify/SKILL.md"
-   ],
-   [
-    "alto",
-    "Envio de dado para fora",
-    "skills/harness/references/providers.yaml"
    ],
    [
     "alto",
@@ -65,18 +48,8 @@
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "skills/cost-tracking/SKILL.md"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
     "skills/chatbot/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/security-audit/references/classes/supply-chain.md"
    ],
    [
     "medio",
@@ -160,6 +133,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/harness/references/providers.yaml"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "scripts/design-upstream.js"
    ],
@@ -205,6 +183,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/cost-tracking/SKILL.md"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "skills/email-connector/evals/cases.yaml"
    ],
@@ -247,6 +230,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "schema/ecc-originality.u64"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/security-audit/references/classes/supply-chain.md"
    ]
   ]
  }

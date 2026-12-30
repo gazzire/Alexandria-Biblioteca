@@ -90,5 +90,90 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "7ffd59f8aee06276f543700e56dacb2d3a7ac6c7",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/config/configUtils.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/check.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "packages/ui/src/lib/tools/list-databases.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/tools-atlas/src/tools/streams/build.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/cli/src/resources/common/config.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/ui/src/lib/tools/list-databases.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/atlas-api-client/src/apiClient.test.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "packages/eval-tests/scripts/evalDb.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/eval-tests/src/scripts/reportCi.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/core/src/logging/loggerBase.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/accuracy-tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/integration-tests/src/helpers/useBinaryServer.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/integration-tests/src/common/apiClient.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

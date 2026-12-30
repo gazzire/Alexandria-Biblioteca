@@ -234,5 +234,230 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "fa1ed6855cec21f0ee3f4d642ced568f9ac768f5",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "apps/backend/src/lib/agent/builtin-skills/skills/zeabur/scripts/inspect-project.sh",
+    41,
+    "curl --config \"$config\" --output \"$response\" --data-binary \"@$payload\""
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "apps/ios/nuphos-iosTests/MessageLinkTests.swift",
+    23,
+    "for code in [\"npm install\", \"ftp://example.com/file\", \"https://example.com/a b\", \"see https://example.com\"] {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "apps/backend/src/lib/agent/builtin-skills/skills/zeabur/scripts/inspect-project.sh"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "apps/ios/nuphos-iosTests/MessageLinkTests.swift"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/android/scripts/fetch_runtime_executables.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/android/runtime/scripts/container/busybox.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/backend/scripts/nuphos-admin.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/cli/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "apps/backend/src/lib/secrets/terminal-codes.fixture.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/ios/nuphos-iosTests/VisualizeTests.swift"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "apps/backend/src/lib/agent/builtin-skills/skills/betterstack/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "apps/android/scripts/test_e2e_runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/backend/scripts/journal-verify-segments.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/android/scripts/box-instabox-edge.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "apps/backend/src/routes/dashboards/alerts.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apps/backend/src/lib/secrets/provider-shapes.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/android/scripts/e2e_runner.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/soc2-incident-report/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/loki/scripts/install-alloy.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/gcloud/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/aws-ec2-ssh/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/kubectl/scripts/get-credential.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/desktop/electron/main/ssh-join-core.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "apps/backend/src/lib/agent/builtin-skills/skills/asana/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "apps/desktop/src/components/agent/panel/textUtils.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/backend/src/lib/agent/builtin-skills/skills/aliyun/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/android/scripts/e2e_runner.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/backend/scripts/agent-drive.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/desktop/package.json"
+   ]
+  ],
+  "cobertura": [
+   5787,
+   12263
+  ],
+  "fora": {
+   "documentação": [
+    627,
+    [
+     "apps/docs/package.json",
+     "apps/docs/scripts/check-docs.mjs",
+     "apps/docs/.npmrc"
+    ]
+   ],
+   "testes": [
+    2943,
+    [
+     "apps/ios/tests/social-login.sh",
+     "apps/ios/tests/analytics.sh",
+     "apps/ios/tests/run-share-keychain-integration.sh"
+    ]
+   ],
+   "código de terceiros": [
+    101,
+    [
+     "apps/ios/Vendor/MarkdownView/Sources/MarkdownView/Supplements/LinkPayload.swift",
+     "apps/ios/Vendor/MarkdownView/Sources/MarkdownView/Supplements+Extension/CTLine+Extension.swift",
+     "apps/ios/Vendor/MarkdownView/Sources/MarkdownView/Supplements+Extension/CFRange+Extension.swift"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "apps/backend/src/lib/agent/db/transcript-write-lock.ts",
+     "apps/desktop/electron/main/instance-lock.ts",
+     "apps/android/runtime/phone/bun.lock"
+    ]
+   ],
+   "traduções": [
+    10,
+    [
+     "apps/desktop/src/i18n/languages.ts",
+     "apps/desktop/src/i18n/index.ts",
+     "apps/desktop/src/i18n/locales/zh-CN.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2210,
+    [
+     "apps/backend/src/lib/telemetry/report.ts",
+     "apps/ios/nuphos-iosTests/EmphasisTests.swift",
+     "apps/backend/src/lib/mcp/proxy.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    572,
+    [
+     "apps/android/app/src/main/assets/connector-logos/logo-vercel-dark.svg",
+     "apps/android/app/src/main/assets/connector-logos/logo-vercel-light.svg",
+     "apps/desktop/public/vercel-dark.svg"
+    ]
+   ]
+  }
  }
 ]

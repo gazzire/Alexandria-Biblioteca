@@ -1,10 +1,10 @@
 [
  {
   "commit": "419ee9b6d3fdf82136591b5da41b74d7598060bb",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Abre acesso remoto ao computador (shell reverso)",
@@ -18,11 +18,6 @@
     "alto",
     "Abre acesso remoto ao computador (shell reverso)",
     "typescript/src/sandbox.ts"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/tensorlake/sandbox/async_sandbox.py"
    ],
    [
     "medio",
@@ -88,6 +83,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (só citado: comentário)",
     "crates/cli/src/commands/sbx/ssh_cert.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/tensorlake/sandbox/async_sandbox.py"
    ],
    [
     "medio",

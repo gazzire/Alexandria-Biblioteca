@@ -83,5 +83,95 @@
     "scripts/verify-npm-package.mjs"
    ]
   ]
+ },
+ {
+  "commit": "58e58cf0a74e86d3395195a0e31c3ac4e770bb54",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "api_relay_audit/error_leakage.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/test_error_leakage.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_process_submission.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bootstrap.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/experiments/verify_signature_schema.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/dsh-acceptance/fixture.test.mjs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "docs/distribution/dsh-root-cause/manifest.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "api_relay_audit/error_leakage.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "api_relay_audit/web3/injection_probes.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "api_relay_audit/_transport.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "audit.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "tests/test_tool_substitution.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "SKILL.md"
+   ]
+  ]
  }
 ]

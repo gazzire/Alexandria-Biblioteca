@@ -1,10 +1,10 @@
 [
  {
   "commit": "00fce466168b926f9d1a0b8611858a1ef62267b5",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Instala algo que continua rodando depois",
@@ -17,18 +17,6 @@
     "SKILLs/youdaonote/SKILL.md",
     119,
     "curl -fsSL https://artifact.lx.netease.com/download/youdaonote-cli/install.sh | bash -s -- -f -b ~/.local/bin"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/setup-windows-env.bat",
-    239,
-    "echo         npm config set registry https://registry.npmmirror.com"
-   ],
-   [
-    "Envio de dado para fora",
-    "src/main/im/imGatewayManager.ts",
-    1403,
-    "<U+0060>https://api.telegram.org/bot${botToken}/getMe<U+0060>,"
    ]
   ],
   "riscos": [
@@ -39,23 +27,8 @@
    ],
    [
     "alto",
-    "Envio de dado para fora",
-    "src/main/im/imGatewayManager.ts"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "SKILLs/skill-vetter/SKILL.md"
-   ],
-   [
-    "alto",
     "Instala algo que continua rodando depois",
     "SKILLs/seedance/SKILL.md"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "scripts/setup-windows-env.bat"
    ],
    [
     "medio",
@@ -121,6 +94,11 @@
     "medio",
     "Código envia dado pela rede",
     "SKILLs/web-search/scripts/test-search.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/main/im/imGatewayManager.ts"
    ],
    [
     "medio",
@@ -216,6 +194,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/setup-windows-env.bat"
    ]
   ]
  }

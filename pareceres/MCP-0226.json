@@ -221,5 +221,228 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "412d0f49c3d9ed2f6d92b1bd3cb75027ab334b45",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/macos-setup/SKILL.md",
+    1082,
+    "rm -rf \"${HOME}/mcp-gateway/\" && echo \"Removed ~/mcp-gateway/\""
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.podman.yml",
+    1082,
+    "- \"{ printf 'HEAD /health/ready HTTP/1.0\\\\r\\\\n\\\\r\\\\n' >&0; grep 'HTTP/1.[01] 200'; } 0<>/dev/tcp/localhost/9000\""
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/podman-setup.sh",
+    200,
+    "user = json.dumps(os.environ[\"MIGRATION_USER\"])"
+   ],
+   [
+    "Envio de dado para fora",
+    "terraform/aws-ecs/modules/mcp-gateway/observability.tf",
+    654,
+    "curl -s -X POST \"$${GURL}/api/datasources\" -H \"Content-Type: application/json\" --data @/tmp/ds.json >/dev/null 2>&1 || true"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.podman.yml"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/skills/macos-setup/SKILL.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "scripts/podman-setup.sh"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "terraform/aws-ecs/modules/mcp-gateway/observability.tf"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    ".claude/skills/pr-review/personas/security-patterns.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/infra-sync/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/macos-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "docs/CODE_OF_CONDUCT.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/new-feature-design/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "api/registry_management.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agents/a2a/src/travel-assistant-agent/registry_discovery_client.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    ".claude/skills/pr-review/personas/security-patterns.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/usage-report-v0/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    ".claude/skills/usage-report/run_report.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "auth_server/server.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "registry/services/peer_federation_service.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "registry/api/server_routes.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "api/test-management-api-e2e.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/skills/terraform-setup/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/mcp_security_scanner.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    ".claude/skills/pr-review/personas/security-engineer.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "metrics-service/tmp/metrics.db"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "docker/Dockerfile.registry"
+   ]
+  ],
+  "cobertura": [
+   1314,
+   2583
+  ],
+  "fora": {
+   "testes": [
+    888,
+    [
+     "tests/stress/playwright_install.sh",
+     "agents/a2a/test/check_agent_cards.sh",
+     "tests/integration/test_gateway_proxy_e2e.sh"
+    ]
+   ],
+   "documentação": [
+    352,
+    [
+     "docs/release-notes/DISCLAIMER.md",
+     "docs/logo/svg/favicon.svg",
+     "docs/static-token-auth.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "frontend/src/assets/favicon.svg",
+     "frontend/src/assets/icon-on-dark.svg",
+     "frontend/src/assets/icon-on-light.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "registry/static/static/css/main.509e9b60.css.map",
+     "cli/package-lock.json",
+     "infra/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

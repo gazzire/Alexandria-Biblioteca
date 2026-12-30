@@ -130,5 +130,142 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "354422f31dd439c24194b5d1c7c2fc6015a1c8ff",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "CLAUDE.md",
+    298,
+    "- **HTTPS is optional and disabled by default; HTTP is the primary transport.** The device's IP changes frequently and public CAs cannot issue valid certificate"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "app/src/main/kotlin/com/danielealbano/androidremotecontrolmcp/mcp/tools/McpToolUtils.kt"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/gms/res/values-te/strings.xml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "app/src/main/res/values-mr/strings.xml"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "app/build.gradle.kts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    ".gitmodules"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "app/src/main/kotlin/com/danielealbano/androidremotecontrolmcp/data/model/TunnelProviderType.kt"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "gradle/wrapper/gradle-wrapper.jar"
+   ]
+  ],
+  "cobertura": [
+   748,
+   1494
+  ],
+  "fora": {
+   "documentação": [
+    164,
+    [
+     "docs/agents/TOOLS.md",
+     "docs/agents/ARCHITECTURE.md",
+     "docs/agents/PROJECT.md"
+    ]
+   ],
+   "testes": [
+    505,
+    [
+     "app/src/test/kotlin/com/danielealbano/androidremotecontrolmcp/services/tunnel/arctunnel/ZeroRandom.kt",
+     "app/src/test/kotlin/com/danielealbano/androidremotecontrolmcp/mcp/tools/UntrustedWarningTestHelper.kt",
+     "e2e-tests/src/test/native/testsu.c"
+    ]
+   ],
+   "traduções": [
+    26,
+    [
+     "scripts/translations/regional.py",
+     "scripts/translations/test_translations.py",
+     "scripts/translations/translate.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    49,
+    [
+     "scripts/docs-screenshots/flows/claude-computer/raw/08.png",
+     "scripts/docs-screenshots/flows/claude-computer/raw/07.png",
+     "scripts/docs-screenshots/flows/chatgpt-computer/raw/01.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "channel-plugin/bun.lock",
+     "privacy-benchmark/src/main/resources/corpus_c.jsonl"
+    ]
+   ]
+  }
  }
 ]

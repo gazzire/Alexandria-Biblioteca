@@ -120,5 +120,127 @@
     "ocm-cli/package.json"
    ]
   ]
+ },
+ {
+  "commit": "aa86cfe9043fae8a4a59d5811f7553fad931e60e",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "backend/src/services/sandbox/command.ts",
+    743,
+    "<U+0060>grep -q '^ocm-exec:' /etc/shadow || echo 'ocm-exec:*:19000:0:99999:7:::' >> /etc/shadow; <U+0060> +"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "backend/src/services/sandbox/command.ts"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "backend/src/services/sandbox/command.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/src/db/migrations/019-drop-opencode-configs.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "backend/test/db/schedules.permission.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "frontend/src/components/settings/GitCredentialDialog.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "backend/test/services/git-auth.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/src/routes/files.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/scripts/askpass-main.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/src/routes/internal/repo-mirror-helpers.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "frontend/src/components/settings/SandboxSettings.tsx"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/src/services/assistant-mode.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "backend/test/services/sandbox/command.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "backend/test/utils/repo-url.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Dockerfile.sandbox"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "bun.lockb"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "ocm-cli/package.json"
+   ]
+  ]
  }
 ]

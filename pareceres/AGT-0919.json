@@ -1,29 +1,12 @@
 [
  {
   "commit": "06f8293bada8c3a19249d870629a4e8b6d444e5e",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "cli/github/digest.ts",
-    63,
-    "if (url.hostname === 'hooks.slack.com') return 'slack';"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "cli/github/digest.ts"
-   ],
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "cli/commands.ts"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -92,6 +75,11 @@
    [
     "medio",
     "Código envia dado pela rede",
+    "cli/github/digest.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
     "cli/github/digest.ts"
    ],
    [

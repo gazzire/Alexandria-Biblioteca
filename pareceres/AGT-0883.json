@@ -1,10 +1,10 @@
 [
  {
   "commit": "c015c84529021a5728b2f96ef578cfdf9bf741ad",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Permissão ampla ou proteção desligada",
@@ -22,18 +22,13 @@
   "riscos": [
    [
     "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
-   ],
-   [
-    "alto",
     "Lê segredo ou arquivo pessoal",
     "useful-stuff/hooks/block-secrets-exposure/hook.json"
    ],
    [
     "alto",
     "Ordem escondida para a inteligência artificial",
-    "plugins/fabric-cli/skills/fabric-cli/references/commands.md"
+    "plugins/fabric-cli/wiki/gateways.md"
    ],
    [
     "alto",
@@ -109,6 +104,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "plugins/goblin-mode/skills/improve-my-agent-setup/references/dimensions.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "plugins/fabric-cli/skills/fabric-cli/references/commands.md"
    ],
    [
     "medio",

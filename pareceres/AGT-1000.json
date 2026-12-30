@@ -1,27 +1,12 @@
 [
  {
   "commit": "a30057f2a0b04c249535c33d79ee62153c869579",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "docker-compose.yml"
-   ],
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "scripts/mcp_stdio_bridge.py"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "controller/app/readiness.py"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -84,6 +69,11 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "scripts/mcp_stdio_bridge.py"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "controller/tests/test_agent_eval_script_token.py"
    ],
@@ -91,6 +81,11 @@
     "medio",
     "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
     "controller/tests/test_playwright_export_pipeline.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "controller/app/readiness.py"
    ],
    [
     "medio",

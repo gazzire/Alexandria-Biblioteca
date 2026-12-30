@@ -207,5 +207,208 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "26d6e8d9a92437489c74b01900c0d1310f9e68bd",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    40,
+    "\"Bash(rm -rf *)\","
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "src/plugins/blender/wrapper.ts",
+    173,
+    "exec(compile(src, script, \"exec\"), {\"__name__\": \"__main__\", \"bpy\": bpy, \"math\": math, \"ASSET_NAME\": name, \"ASSET_INPUTS\": asset_inputs(given)})"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/plugins/blender/wrapper.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "src/main/terminal-host.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/canary/lived-in-profile.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/canary/windows/azure-vm.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/substrate/engines/auto-approver-prompts.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/main/game-build.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: frase de proibição ou bloqueio)",
+    "src/substrate/toolchain.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/plugins/unreal/automation-tests.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/main/smoke/selftest.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "marketplace/template/scripts/check-catalog.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "design/genex-promo-video/scripts/fal.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/affected-tests.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/substrate/engines/local-session-prompts.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/canary/lived-in-profile.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/main/page-serve.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/substrate/harness-inbox.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/main/auto-update.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/shared/permissions.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/renderer/ui/ComposerPermissionMenu.tsx"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/evals/lanes/argv.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2594,
+   4974
+  ],
+  "fora": {
+   "testes": [
+    1584,
+    [
+     "tests/CLAUDE.md",
+     "tests/fixtures/projects/web-folder/package.json",
+     "tests/fixtures/evals/calibration/broken-build/package.json"
+    ]
+   ],
+   "traduções": [
+    64,
+    [
+     "src/shared/locales/index.ts",
+     "src/shared/locales/messages.ts",
+     "src/shared/locales/zh-Hans.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    582,
+    [
+     "src/plugins/unreal/ubt.ts",
+     "src/substrate/project-shape.ts",
+     "src/substrate/engines/local-session.ts"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "tests/fixtures/projects/toy-project/vendor/kit/Kit.toyproj"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    109,
+    [
+     "src/renderer/media/tools/elevenlabs.svg",
+     "src/plugins/godot/templates/2d/icon.svg",
+     "src/plugins/godot/templates/3d/icon.svg"
+    ]
+   ],
+   "documentação": [
+    37,
+    [
+     "docs/agent/context.md",
+     "docs/product/studio-learning.md",
+     "docs/mac-bundled-git.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "design/genex-promo-video/package-lock.json",
+     "design/play-publish-video/package-lock.json",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

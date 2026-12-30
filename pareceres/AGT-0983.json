@@ -1,35 +1,12 @@
 [
  {
   "commit": "1d49750a07ebbe6404d26d71d650820c042778b5",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Envio de dado para fora",
-    "09.deploy-llm.ipynb",
-    2126,
-    "\"\\u001b[1m\\u001b[32m  Downloaded\\u001b[0m ngrok v0.13.1\\n\","
-   ],
-   [
-    "Instala pacote direto de um endereço da internet",
-    "23.quantize-your-llm-for-llama-cpp.ipynb",
-    5367,
-    "\"!pip install --quiet https://github.com/abetlen/llama-cpp-python/releases/download/v0.2.90-cu122/llama_cpp_python-0.2.90-cp310-cp310-linux_x86_64.whl\""
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "09.deploy-llm.ipynb"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "23.quantize-your-llm-for-llama-cpp.ipynb"
-   ],
    [
     "medio",
     "Acessa a rede (dentro de texto codificado) (poder sensível)",
@@ -62,6 +39,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "06.build-rag.ipynb"
    ],
@@ -69,6 +51,11 @@
     "medio",
     "Executa comando ou código no computador (dentro de texto codificado) (poder sensível)",
     "09.deploy-llm.ipynb"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "23.quantize-your-llm-for-llama-cpp.ipynb"
    ]
   ],
   "cobertura": [

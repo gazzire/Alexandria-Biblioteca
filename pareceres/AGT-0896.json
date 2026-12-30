@@ -1,22 +1,12 @@
 [
  {
   "commit": "6ba7a5c7c159bea90bb27dab371b62290d6877e7",
-  "data": "2026-12-27",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Manda vazar ou revelar segredo",
-    "src/components/Main/BrowserConsent/GrantDialog/title.ts"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src-tauri/crates/cli/src/keys.rs"
-   ],
    [
     "medio",
     "Acessa a pasta pessoal ou o perfil do navegador",
@@ -94,8 +84,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/components/Main/BrowserConsent/GrantDialog/title.ts"
+   ],
+   [
+    "medio",
     "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
     "src/test/agentGrant.test.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src-tauri/crates/cli/src/keys.rs"
    ],
    [
     "medio",

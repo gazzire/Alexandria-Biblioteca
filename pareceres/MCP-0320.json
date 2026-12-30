@@ -70,5 +70,65 @@
     "src/audio_studio_mcp/song_setup.py"
    ]
   ]
+ },
+ {
+  "commit": "f9b9cde62ebeaa9a07f81f359b710703d0240826",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/audio_studio_mcp/runtime.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_runtime.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/audio_studio_mcp/song_cuda.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_chat_player.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_web.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/audio_studio_mcp/backends/__init__.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/tests.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/audio_studio_mcp/song_setup.py"
+   ]
+  ]
  }
 ]

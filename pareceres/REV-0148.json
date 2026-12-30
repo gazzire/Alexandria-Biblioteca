@@ -1,29 +1,12 @@
 [
  {
   "commit": "cd44c0c5b3353100eb9e29112a72f23fd6856cb9",
-  "data": "2026-12-28",
-  "veredito": "VERMELHO",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
-  "trechos": [
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    ".ci/gitlab-ci.yml",
-    193,
-    "- python3 -m pip install -r requirements-dev.txt --extra-index-url=$EXTRA_INDEX_URL --pre"
-   ]
-  ],
+  "filtro": 5,
+  "trechos": [],
   "riscos": [
-   [
-    "alto",
-    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    ".ci/gitlab-ci.yml"
-   ],
-   [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    ".ci/gitlab-ci.yml"
-   ],
    [
     "medio",
     "Apaga arquivo ou pasta",
@@ -58,6 +41,11 @@
     "medio",
     "Programa ou binário que não dá para ler por dentro",
     "etc/sstrip"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".ci/gitlab-ci.yml"
    ]
   ]
  }

@@ -1,40 +1,23 @@
 [
  {
   "commit": "3a873fec2b07490714bb107edd8566649909eb37",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Lê segredo ou arquivo pessoal",
     "src/assistant/adminrefused.mjs",
     178,
     "'/etc/polkit-1', '/usr/share/polkit-1', '/etc/passwd', '/etc/shadow', '/etc/group', '/etc/gshadow', '/etc/doas.conf',"
-   ],
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "src/setup/checks.mjs",
-    204,
-    "const p = pty.spawn(process.execPath, ['-e', ''], { cols: 40, rows: 5, env: process.env });"
-   ],
-   [
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/wall.mjs",
-    108,
-    "uvx: { values: ['--from', '--with', '--with-editable', '--with-requirements', '-p', '--python', '--index', '--index-url', '--default-index', '--extra-index-url'"
    ]
   ],
   "riscos": [
    [
     "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "src/setup/checks.mjs"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "install.sh"
+    "src/assistant/adminrefused.mjs"
    ],
    [
     "alto",
@@ -43,18 +26,13 @@
    ],
    [
     "alto",
-    "Manda vazar ou revelar segredo",
-    "templates/skills/sixpanel/references/faq.md"
-   ],
-   [
-    "alto",
     "Ordem escondida para a inteligência artificial",
     "src/assistant/prompt.mjs"
    ],
    [
-    "alto",
-    "Troca a fonte de onde os pacotes são baixados",
-    "src/wall.mjs"
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "src/setup/checks.mjs"
    ],
    [
     "medio",
@@ -183,8 +161,18 @@
    ],
    [
     "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "templates/skills/sixpanel/references/faq.md"
+   ],
+   [
+    "medio",
     "Ordem escondida para a inteligência artificial (só citado: comentário)",
     "src/router.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "templates/skills/sixpanel/references/cli-reference.md"
    ],
    [
     "medio",
@@ -205,6 +193,11 @@
     "medio",
     "Permissão ampla ou proteção desligada (só citado: comentário)",
     "src/bypassgate.mjs"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/wall.mjs"
    ]
   ],
   "cobertura": [

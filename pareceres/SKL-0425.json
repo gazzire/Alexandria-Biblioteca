@@ -1,17 +1,11 @@
 [
  {
   "commit": "d1ca17e61d017b2c68570e7b5261546efcda88d2",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Envio de dado para fora",
-    "skills/paste/references/secret-patterns.md",
-    20,
-    "| Slack webhook | <U+0060>https://hooks.slack.com/services/[A-Z0-9/]+<U+0060> | |"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "skills/radar/references/fetchers.md",
@@ -20,11 +14,6 @@
    ]
   ],
   "riscos": [
-   [
-    "alto",
-    "Envio de dado para fora",
-    "skills/paste/references/secret-patterns.md"
-   ],
    [
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
@@ -62,6 +51,11 @@
    ],
    [
     "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/paste/references/secret-patterns.md"
+   ],
+   [
+    "medio",
     "Executa comando ou código no computador",
     "skills/castmate/scripts/castmate.py"
    ],
@@ -79,6 +73,11 @@
     "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "scripts/check_portability.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/toolify/SKILL.md"
    ],
    [
     "medio",

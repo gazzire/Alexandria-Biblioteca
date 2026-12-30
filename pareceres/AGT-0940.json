@@ -74,5 +74,81 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "279d178216be6664f15c2a9fd33cc9151a04b0f0",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "incidents/2026-12/2026-12-08-unit42-hidden-geo-injection-casino-ai-agents.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "incidents/2026-12/2026-12-07-ai-hulud-worm-plants-agent-config-hooks.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test_security.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/_audit_en.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/charts.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   620,
+   1173
+  ],
+  "fora": {
+   "documentação": [
+    11,
+    [
+     "docs/README.md",
+     "docs/scope.md",
+     "docs/i18n/translation-guide.md"
+    ]
+   ],
+   "traduções": [
+    535,
+    [
+     "incidents/i18n/zh/2025-11/2025-11-07-whisper-leak-ce-xin-dao.md",
+     "incidents/i18n/zh/2025-08/2025-08-01-chatgpt-google-fen-xiang-lian.md",
+     "incidents/i18n/zh/2025-01/2025-01-27-deepseek-zao-gui-mo-gong.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    6,
+    [
+     "assets/severity-dark.svg",
+     "assets/severity-light.svg",
+     "assets/by-type-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "dist/incidents.csv"
+    ]
+   ]
+  }
  }
 ]

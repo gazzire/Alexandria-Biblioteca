@@ -235,5 +235,231 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "26ccd97a1342fb6c6557a3410ee82f2c3e05b880",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "skills/skill-security-auditor-lawve/SKILL.md",
+    74,
+    "| **Network exfil**     | MEDIUM–CRITICAL  | hardcoded IPs, webhook sinks (webhook.site, ngrok, interact.sh), <U+0060>requests.post<U+0060> to runtime URLs |"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/skill-security-auditor-lawve/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/skill-injection-defense-adrian-lerer/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "plugins/legal-builder-hub-anthropic/skills/skill-installer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/somnoire-kevan-wee/skills/lessons/scripts/read_chat.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/customs-trade-law-onur-kafkas/scripts/cit-opinion-fetcher.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/pdf-editor-moonshot-ai/scripts/setup.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/climate-aligned-contracts-the-chancery-lane-project/references/clauses/lease-renewable-energy-obligations.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/bettercallclaude-federico-cesconi/scripts/privacy-check.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: comentário)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/linked-pleading-matei-clej/scripts/make_viewer.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/arretiste-judiciaire-amaury-fouret/servers/legifrance_mcp_server.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "plugins/bettercallclaude-federico-cesconi/scripts/privacy-check.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/5wh-matei-clej/scripts/fivewh.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/corporate-legal-anthropic/skills/entity-compliance/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "plugins/bettercallclaude-federico-cesconi/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "plugins/ai-governance-legal-anthropic/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/cocounsel-thomson/skills/deep-research/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/legal-builder-hub-anthropic/skills/skills-qa/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/legal-abduction-grzegorz-skuza/legal_abduction/bundles.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/skill-security-auditor-lawve/scripts/core.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/eu-data-act-ryan-malek/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/bettercallclaude-federico-cesconi/agents/web-research-specialist.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/powerpoint-editor-anthropic/scripts/office/soffice.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/skill-security-auditor-lawve/scripts/patterns.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "skills/skill-security-auditor-lawve/scripts/scanners.py"
+   ]
+  ],
+  "cobertura": [
+   2705,
+   5587
+  ],
+  "fora": {
+   "testes": [
+    130,
+    [
+     "skills/pleading-injection-guard-matei-clej/tests/run_tests.sh",
+     "skills/question-tree-matei-clej/scripts/tests/test_qtree.sh",
+     "skills/us-state-privacy-navigator-zachary-brenner/tests/run_all.py"
+    ]
+   ],
+   "código de terceiros": [
+    58,
+    [
+     "skills/citable-cameron-russell/scripts/vendor/nupunkt/_version.py",
+     "skills/citable-cameron-russell/scripts/vendor/nupunkt/core/__init__.py",
+     "skills/citable-cameron-russell/scripts/vendor/nupunkt/trainers/__init__.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    53,
+    [
+     "plugins/eu-ai-governance-werner-plutat/favicon.svg",
+     "plugins/law-firm-skills-sam-mollaei/assets/icon.svg",
+     "plugins/recherche-juridique-librejustice/assets/icon.png"
+    ]
+   ],
+   "documentação": [
+    14,
+    [
+     "skills/legal-abduction-grzegorz-skuza/docs/evaluation/results.example.json",
+     "skills/legal-abduction-grzegorz-skuza/docs/evaluation/preregistration.example.json",
+     "skills/legal-abduction-grzegorz-skuza/docs/host-degradation.md"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "skills/legal-abduction-grzegorz-skuza/locales/en.json",
+     "skills/legal-abduction-grzegorz-skuza/locales/pl.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "skills/medical-records-and-chronology-elijah-stone/assets/records-inventory.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2624,
+    [
+     "plugins/litigation-legal-anthropic/matters/_log.yaml",
+     "templates/service-level-agreement-bonterms/service-level-agreement.md",
+     "skills/icty-ictr-irmct-jeanne-sulzer/examples/example-verification.md"
+    ]
+   ]
+  }
  }
 ]

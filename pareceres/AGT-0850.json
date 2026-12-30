@@ -1,17 +1,11 @@
 [
  {
   "commit": "f15a3cf1b73469f3008aecb5865a98c362576e7c",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Abre acesso remoto ao computador (shell reverso)",
-    "server/compute-node.js",
-    145,
-    "const proc = pty.spawn('bash', ['-c', command], {"
-   ],
    [
     "Instala pacote direto de um endereço da internet",
     "skills/distributed-training/accelerate/references/deepspeed/references/tutorials.md",
@@ -19,16 +13,16 @@
     "Install Intel oneCCL binding for PyTorch python -m pip install oneccl_bind_pt -f https://developer.intel.com/ipex-whl-stable-cpu"
    ],
    [
-    "Troca a fonte de onde os pacotes são baixados",
-    "skills/evaluation/bigcode-evaluation-harness/references/issues.md",
-    17,
-    "pip install torch --index-url https://download.pytorch.org/whl/cu118"
-   ],
-   [
     "Lê segredo ou arquivo pessoal",
     "skills/fine-tuning/peft/references/unsloth/references/llms-full.md",
     1141,
     "-e \"SSH_KEY=$(cat ~/.ssh/container_key.pub)\" \\"
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/fine-tuning/peft/references/unsloth/references/llms-txt.md",
+    1593,
+    "uv pip install -U vllm --pre --extra-index-url https://wheels.vllm.ai/nightly"
    ],
    [
     "Permissão ampla ou proteção desligada",
@@ -40,13 +34,8 @@
   "riscos": [
    [
     "alto",
-    "Abre acesso remoto ao computador (shell reverso)",
-    "server/compute-node.js"
-   ],
-   [
-    "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
-    "skills/evaluation/lm-evaluation-harness/references/nemo-evaluator/references/execution-backends.md"
+    "skills/fine-tuning/peft/references/unsloth/references/llms-full.md"
    ],
    [
     "alto",
@@ -71,7 +60,12 @@
    [
     "alto",
     "Troca a fonte de onde os pacotes são baixados",
-    "skills/evaluation/bigcode-evaluation-harness/references/issues.md"
+    "skills/fine-tuning/peft/references/unsloth/references/llms-txt.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "server/compute-node.js"
    ],
    [
     "medio",
@@ -150,6 +144,11 @@
    ],
    [
     "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/distributed-training/pytorch-fsdp2/references/torchtitan/overview.md"
+   ],
+   [
+    "medio",
     "Lê segredo ou arquivo pessoal (poder sensível)",
     "skills/evaluation/lm-evaluation-harness/references/nemo-evaluator/references/execution-backends.md"
    ],
@@ -172,6 +171,11 @@
     "medio",
     "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
     "server/utils/desktopAuth.js"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/fine-tuning/peft/references/unsloth/references/llms-full.md"
    ],
    [
     "medio",
@@ -217,6 +221,11 @@
     "medio",
     "Script que roda sozinho na instalação",
     "agent-harness/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/evaluation/bigcode-evaluation-harness/references/issues.md"
    ]
   ]
  }

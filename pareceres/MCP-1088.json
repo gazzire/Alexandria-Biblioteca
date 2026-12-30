@@ -137,5 +137,144 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1a36d8fd3b5ab226b2b817906af75d461ac1397c",
+  "data": "2026-12-30",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/backend/package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "docker/selfhost/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/@intlayer/cli/src/initInfra.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/website/public/install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/website/src/routes/{-$locale}/po-file-message-formatter.content.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/backend/src/services/github.service.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/backend/src/services/bitbucket.service.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/changeset-version.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/backend/src/utils/AI/sanitizeClientAIOptions.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/vscode-extension/src/lsp/client.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/@intlayer/analytics/src/core/transport.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/studio/src/components/Dashboard/UserForm/UserEditForm/userAccessActions.content.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/website/public/install.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/vscode-extension/src/cms/gitSync.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/sveltekit-app/package.json"
+   ]
+  ],
+  "cobertura": [
+   7894,
+   21100
+  ],
+  "fora": {
+   "documentação": [
+    6722,
+    [
+     "docs/CLAUDE.md",
+     "docs/assets/CLAUDE.md",
+     "docs/package.json"
+    ]
+   ],
+   "testes": [
+    1439,
+    [
+     "apps/website/src/hooks/useRevealActiveNavItem.test.ts",
+     "packages/intlayer-editor/client/src/hooks/useApplicationStatus.test.ts",
+     "packages/intlayer-editor/client/src/hooks/useLastDefinedValue.test.ts"
+    ]
+   ],
+   "traduções": [
+    937,
+    [
+     "packages/@intlayer/core/src/transpiler/translation/index.ts",
+     "examples/compat-next-i18next/src/app/i18n/server.ts",
+     "examples/compat-vue-i18n-app/src/i18n/config.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3521,
+    [
+     "packages/@intlayer/core/src/live/liveConnection.ts",
+     "apps/studio/src/components/AffiliateInvitationPage/index.tsx",
+     "apps/website/src/components/ProductStory/studio/ExperimentResults.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    578,
+    [
+     "examples/compat-next-i18next/public/vercel.svg",
+     "examples/compat-next-intl/public/vercel.svg",
+     "examples/next-no-lolale-path/public/vercel.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "packages/@intlayer/design-system/.storybook/storybook.lock",
+     "examples/compat-vue-i18n-app/bun.lock",
+     "apps/zed-extension/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

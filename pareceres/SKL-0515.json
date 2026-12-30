@@ -1,10 +1,10 @@
 [
  {
   "commit": "6e5292718a35926dc0b5778fc65d3667d863c544",
-  "data": "2026-12-27",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
    [
     "Apaga ou destrói arquivo do sistema ou do usuário",
@@ -34,11 +34,6 @@
     "alto",
     "Lê segredo ou arquivo pessoal",
     "src/hooks/copilot.rs"
-   ],
-   [
-    "alto",
-    "Ordem escondida para a inteligência artificial",
-    "src/commands/config.rs"
    ],
    [
     "medio",
@@ -84,6 +79,11 @@
     "medio",
     "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
     "tests/hermes_plugin.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/commands/config.rs"
    ],
    [
     "medio",

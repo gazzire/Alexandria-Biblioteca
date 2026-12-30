@@ -58,5 +58,75 @@
     "benchmarks/moat/run.py"
    ]
   ]
+ },
+ {
+  "commit": "da5fd53c018bb9cb1e69659aa6305d862c031f42",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/x-reader/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "x_reader/doctor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tests/test_twitter_fetcher.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/test_extraction.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "x_reader/fetchers/browser.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/video/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/html_extraction_benchmark.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_hosted_hardening.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/publish-requested-release.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "x_reader/doctor.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/moat/run.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "x_reader/whisper-small.json.gz"
+   ]
+  ]
  }
 ]

@@ -65,5 +65,72 @@
     "tests/test_api_no_redirect.py"
    ]
   ]
+ },
+ {
+  "commit": "127f267c0d8725bee4312b1f0cb219f4651744e9",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "ilink.py",
+    1872,
+    "compile(source, \"<downloaded>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "daemon.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/muse-hook/ilink-watch.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_fix4_security.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_bugfixes_review.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "daemon.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "examples/muse-hook/ilink-daemon.service"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "ilink.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/test_api_no_redirect.py"
+   ]
+  ]
  }
 ]

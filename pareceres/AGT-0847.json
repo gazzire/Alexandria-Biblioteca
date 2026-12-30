@@ -216,5 +216,206 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "25c5632ea9f71f17f03bbcfdbb45500399c1286e",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/common/security.py",
+    347,
+    "compile(code, filename, \"exec\", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/common/security.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/docker/docker_executor.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/deploy-image-ghcr.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/deploy-image-ghcr.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/frontend_workspaces/extension/releases/chrome-mv3/chunks/ar-DHflX5rS.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/cuga/backend/knowledge/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "events/deploy/5_appid.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/local/local_sandbox_executor.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/native/native_sandbox_executor.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/cuga/backend/browser_env/browser/gym_obs/obs_async.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/executors/execd/execd_executor.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "events/scripts/events_up.sh"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "events/.env.events.example"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/pr_limit.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/cuga/backend/cuga_graph/nodes/cuga_lite/prompts/fc_prompt.jinja2"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/cuga/settings.toml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/cuga/backend/tools_env/registry/config/config_loader.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/cuga/backend/knowledge/metadata/postgres_store.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/cuga/backend/knowledge/config.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "src/cuga/backend/events/app.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/deploy-image-ghcr.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "events/scripts/run_all_tests.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/cuga/backend/knowledge/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/frontend_workspaces/extension/package.json"
+   ]
+  ],
+  "cobertura": [
+   1238,
+   2334
+  ],
+  "fora": {
+   "documentação": [
+    120,
+    [
+     "docs/examples/travel_agent/agents/__init__.py",
+     "docs/examples/cuga_with_runtime_tools/pyproject.toml",
+     "docs/examples/cuga_as_mcp/pyproject.toml"
+    ]
+   ],
+   "testes": [
+    696,
+    [
+     "src/frontend_workspaces/frontend/src/manage/hooks/saveHelpers.test.ts",
+     "tests/unit/hooks/test_sdk_tool_hooks.py",
+     "tests/unit/hooks/test_hook_registry.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "src/cuga/frontend/dist/vendors.44ad8a6b44beffa75bfc.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "src/cuga/backend/server/.lock",
+     "src/frontend_workspaces/pnpm-lock.yaml",
+     "uv.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    276,
+    [
+     "src/frontend_workspaces/extension/public/icon/ibmlogo.png",
+     "src/frontend_workspaces/extension/releases/chrome-mv3/icon/ibmlogo.png",
+     "src/frontend_workspaces/extension/src/assets/ibmlogo.png"
+    ]
+   ]
+  }
  }
 ]

@@ -1,17 +1,11 @@
 [
  {
   "commit": "c8f89860ac85baf06941e0e4b06dd7042dff294d",
-  "data": "2026-12-26",
+  "data": "2026-12-30",
   "veredito": "VERMELHO",
   "atalaia": "fb2a9a4",
-  "filtro": 4,
+  "filtro": 5,
   "trechos": [
-   [
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile.base",
-    43,
-    "RUN pip install --no-cache-dir git+https://github.com/agentscope-ai/OpenJudge.git"
-   ],
    [
     "Lê segredo ou arquivo pessoal",
     "openjudge/graders/skills/declaration_alignment.py",
@@ -24,11 +18,6 @@
     "alto",
     "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
     "openjudge/graders/skills/declaration_alignment.py"
-   ],
-   [
-    "alto",
-    "Instala pacote direto de um endereço da internet",
-    "docker/Dockerfile.base"
    ],
    [
     "alto",
@@ -99,6 +88,11 @@
     "medio",
     "Fala em extrair dado escondido (confira o contexto)",
     "openjudge/graders/skills/__init__.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/Dockerfile.base"
    ],
    [
     "medio",

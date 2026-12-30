@@ -122,5 +122,105 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "725940c6103aaf8e5d27f0027c90ebcc541207b9",
+  "data": "2026-12-30",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "source/utils/commands/role.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "VSIX/src/ptyManager.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "source/test/engine-self-healing-resilience.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "VSIX/src/webSocketServer.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "source/mcp/utils/bash/security.utils.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "source/utils/execution/sensitiveCommandManager.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "VSIX/res/sidebarTerminal.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "VSIX/src/commitMessageGenerator.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "VSIX/src/commitMessageGenerator.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/postinstall.cjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "JetBrains/src/main/resources/META-INF/plugin.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "source/hooks/input/useClipboard.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "source/prompt/shared/promptHelpers.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "source/i18n/lang/zh-TW.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "source/utils/execution/mcpToolsManager.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "JetBrains/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".npmrc"
+   ]
+  ]
  }
 ]
