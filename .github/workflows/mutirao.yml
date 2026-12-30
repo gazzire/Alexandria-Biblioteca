@@ -1,0 +1,22 @@
+name: Mutirao
+# Enquanto houver fichas esperando o filtro novo ou os leitores, chama o robô mais vezes. Depois não faz nada.
+on:
+  schedule:
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: write
+jobs:
+  chamar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chamar o robo se ainda falta
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          faltam=$(python3 -c "import robo; print(robo.falta_terminar())")
+          echo "faltam $faltam"
+          if [ "$faltam" -gt 30 ]; then gh workflow run robo.yml --ref main; fi
