@@ -848,6 +848,55 @@
      "webtest/package-lock.json"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 4298,
+   "total": 4441,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "scripts/install.sh",
+      89
+     ],
+     [
+      "deploy/bind-cli.sh",
+      9
+     ],
+     [
+      "internal/runner/daemon.go",
+      324
+     ]
+    ],
+    "dados": [
+     [
+      "local/.claude/skills/agent-observability/scripts/core/envfile.py",
+      12
+     ],
+     [
+      "local/.codebuddy/agents/architect.md",
+      6
+     ],
+     [
+      "local/.codebuddy/hooks/approve-safe-commands.py",
+      52
+     ]
+    ],
+    "ordens": [
+     [
+      "e2e/api/50-platform.test.mjs",
+      250
+     ],
+     [
+      "e2e/api/62-integrations.test.mjs",
+      41
+     ],
+     [
+      "internal/httpapi/cli_live_test.go",
+      444
+     ]
+    ]
+   }
   }
  }
 ]

@@ -1009,6 +1009,55 @@
      "release/cursor-login/package-lock.json"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 11504,
+   "total": 11537,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      ".superplane/automations/ci-failure-intake.yaml",
+      25
+     ],
+     [
+      "pkg/fleets/provider/aws/userdata.sh.tmpl",
+      21
+     ],
+     [
+      "pkg/fleets/provider/gcp/userdata.sh.tmpl",
+      13
+     ]
+    ],
+    "dados": [
+     [
+      "release/superplane-single-host-tarball/templates/install.sh",
+      88
+     ],
+     [
+      ".superplane/automations/deploy-to-preview.yaml",
+      14
+     ],
+     [
+      "docker-compose.dev.yml",
+      106
+     ]
+    ],
+    "ordens": [
+     [
+      ".agents/skills/ui-copy/SKILL.md",
+      37
+     ],
+     [
+      "pkg/integrations/honeycomb/client.go",
+      76
+     ],
+     [
+      "pkg/integrations/honeycomb/honeycomb.go",
+      48
+     ]
+    ]
+   }
   }
  }
 ]
