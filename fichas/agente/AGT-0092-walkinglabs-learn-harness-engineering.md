@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/walkinglabs/learn-harness-engineering
-- Licença: 
+- Licença: MIT
 - Estrelas: 27485
 - Cópias: 3165
 - Atualizado em: 2026-12-23

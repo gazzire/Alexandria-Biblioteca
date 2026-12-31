@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pixel-agents-hq/pixel-agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 10761
 - Cópias: 1828
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/WenyuChiou/awesome-agentic-ai-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 9332
 - Cópias: 1148
 - Atualizado em: 2026-12-23

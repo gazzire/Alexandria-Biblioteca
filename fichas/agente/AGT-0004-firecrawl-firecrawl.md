@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/firecrawl/firecrawl
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 223250
 - Cópias: 11639
 - Atualizado em: 2026-12-23

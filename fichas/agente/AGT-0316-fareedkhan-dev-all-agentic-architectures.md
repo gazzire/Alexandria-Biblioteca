@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/FareedKhan-dev/all-agentic-architectures
-- Licença: 
+- Licença: MIT
 - Estrelas: 4806
 - Cópias: 806
 - Atualizado em: 2026-12-22

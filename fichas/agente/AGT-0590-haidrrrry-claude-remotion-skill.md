@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/haidrrrry/claude-remotion-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1948
 - Cópias: 256
 - Atualizado em: 2026-12-23

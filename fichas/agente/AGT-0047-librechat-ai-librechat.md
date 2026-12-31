@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/LibreChat-AI/LibreChat
-- Licença: 
+- Licença: MIT
 - Estrelas: 48515
 - Cópias: 10003
 - Atualizado em: 2026-12-23

@@ -48,5 +48,55 @@
     "core/tests/fixtures/anomalies/clean.apk"
    ]
   ]
+ },
+ {
+  "commit": "182cf2624c662e5880dbac6b5db6a40175e8ec73",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda esconder o que está fazendo",
+    "crates/axml/src/assets/attrs.xml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "core/tests/fixtures/build-apks-fixtures.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "cli/src/commands/extract.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/update-android-resources.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/apk-info/references/recipes.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/axml/src/assets/attrs.xml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/render-demo.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/tests/fixtures/anomalies/clean.apk"
+   ]
+  ]
  }
 ]

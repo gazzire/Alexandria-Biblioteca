@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/YGYOOO/WorldX
-- Licença: 
+- Licença: MIT
 - Estrelas: 1666
 - Cópias: 278
 - Atualizado em: 2026-12-23

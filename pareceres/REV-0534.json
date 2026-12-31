@@ -150,5 +150,77 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "6cfbc4611ed9e004f38b71d53b2c7a8a7411213e",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/export-dlg-json.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src-tauri/src/windows.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src-tauri/bridge.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-file-names.mjs"
+   ]
+  ],
+  "cobertura": [
+   3016,
+   4670
+  ],
+  "fora": {
+   "testes": [
+    1458,
+    [
+     "src/tests/apps/forge/commands/forgeKeybindings.test.ts",
+     "src/tests/apps/forge/commands/forgeCommands.test.ts",
+     "src/tests/styleMock.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    108,
+    [
+     "src/core/nwscript/decompiler/NWScriptControlNodeToASTConverter.ts",
+     "src/engine/nwscript/NWScriptDefK2.ts",
+     "src/engine/nwscript/NWScriptDefK1.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    86,
+    [
+     "src/assets/icons/icons/png/16x16.png",
+     "src/assets/icons/icons/png/24x24.png",
+     "src/assets/forge/effects/eclipse/fx_eclmote.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src-tauri/Cargo.lock",
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

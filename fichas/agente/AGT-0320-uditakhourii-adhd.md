@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/UditAkhourii/adhd
-- Licença: 
+- Licença: MIT
 - Estrelas: 4731
 - Cópias: 316
 - Atualizado em: 2026-12-23

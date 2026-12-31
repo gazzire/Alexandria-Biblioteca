@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/affaan-m/ECC
-- Licença: 
+- Licença: MIT
 - Estrelas: 327111
 - Cópias: 47728
 - Atualizado em: 2026-12-23

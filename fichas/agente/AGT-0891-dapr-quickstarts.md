@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dapr/quickstarts
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1117
 - Cópias: 551
 - Atualizado em: 2026-12-23

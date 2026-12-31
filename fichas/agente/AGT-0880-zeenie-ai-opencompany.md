@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zeenie-ai/OpenCompany
-- Licença: 
+- Licença: MIT
 - Estrelas: 1143
 - Cópias: 172
 - Atualizado em: 2026-12-22

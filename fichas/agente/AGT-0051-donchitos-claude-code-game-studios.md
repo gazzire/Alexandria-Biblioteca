@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Donchitos/Claude-Code-Game-Studios
-- Licença: 
+- Licença: MIT
 - Estrelas: 44136
 - Cópias: 5867
 - Atualizado em: 2026-12-23

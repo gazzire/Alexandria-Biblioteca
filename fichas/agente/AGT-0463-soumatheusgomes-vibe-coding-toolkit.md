@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/soumatheusgomes/vibe-coding-toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 2704
 - Cópias: 433
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/firerpa/lamda
-- Licença: 
+- Licença: MIT
 - Estrelas: 8839
 - Cópias: 1196
 - Atualizado em: 2026-12-21

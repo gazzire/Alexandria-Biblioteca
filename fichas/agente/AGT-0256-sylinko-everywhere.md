@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Sylinko/Everywhere
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 6413
 - Cópias: 401
 - Atualizado em: 2026-12-23

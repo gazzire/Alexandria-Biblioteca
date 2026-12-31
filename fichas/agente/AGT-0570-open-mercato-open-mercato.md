@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/open-mercato/open-mercato
-- Licença: 
+- Licença: MIT
 - Estrelas: 2057
 - Cópias: 536
 - Atualizado em: 2026-12-22

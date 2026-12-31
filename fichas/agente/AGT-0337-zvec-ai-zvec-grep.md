@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zvec-ai/zvec-grep
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4433
 - Cópias: 278
 - Atualizado em: 2026-12-23

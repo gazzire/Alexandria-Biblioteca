@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/codepawl/crucible
-- Licença: 
+- Licença: MIT
 - Estrelas: 1239
 - Cópias: 127
 - Atualizado em: 2026-12-23

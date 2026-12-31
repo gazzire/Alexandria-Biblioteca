@@ -314,5 +314,170 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3ad25e07617f065fa45e7c87addf986c09a36719",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "crates/aisix-guardrails/src/pii.rs",
+    1516,
+    "format!(\"https://hooks.slack.com/services/T0000/B0000/{}\", a(24)),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "crates/aisix-guardrails/src/pii.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "crates/aisix-guardrails/src/lakera.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/onthebench/rig-setup.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "bench/onthebench/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "bench/onthebench/rig-setup.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/aisix-guardrails/src/pii.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "crates/aisix-provider-vertex/test-fixtures/test_sa_private.pem"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/aisix-a2a/src/telemetry.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "bench/onthebench/lib.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/aisix-core/src/models/guardrail.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "crates/aisix-guardrails/src/pii.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "crates/aisix-pii-core/src/detectors.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/aisix-pii-core/src/evaluate.rs"
+   ],
+   [
+    "medio",
+    "Lê chave ou variável de ambiente (dentro de texto codificado) (poder sensível)",
+    "crates/aisix-proxy/src/mcp_auth.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/aisix-gateway/src/bridge.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/aisix-core/src/models/secret_store.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "crates/aisix-proxy/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "crates/aisix-core/src/models/a2a_agent.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "crates/aisix-secrets/src/fetch/azure.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/setup-fips-toolchain/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check-licenses.py"
+   ]
+  ],
+  "cobertura": [
+   531,
+   1266
+  ],
+  "fora": {
+   "testes": [
+    694,
+    [
+     "tests/e2e/package.json",
+     "scripts/is-latest-release-test.sh",
+     "tests/e2e/AGENTS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "bench/pgo-training/trainer/Cargo.lock",
+     "bench/metrics-scale/Cargo.lock",
+     "tools/mcp-conformance/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    26,
+    [
+     "schemas/resources-lenient/secret_store.schema.json",
+     "schemas/resources-lenient/rate_limit_policy.schema.json",
+     "schemas/resources/rate_limit_policy.schema.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "assets/aisix-architecture.svg",
+     "assets/console-guardrails.png",
+     "assets/console-overview.png"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/persiyanov/herdr-reviewr
-- Licença: 
+- Licença: MIT
 - Estrelas: 1069
 - Cópias: 126
 - Atualizado em: 2026-12-22

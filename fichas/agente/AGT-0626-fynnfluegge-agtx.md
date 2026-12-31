@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fynnfluegge/agtx
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1771
 - Cópias: 150
 - Atualizado em: 2026-12-22

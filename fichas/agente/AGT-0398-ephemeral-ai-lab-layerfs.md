@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Ephemeral-AI-Lab/layerfs
-- Licença: 
+- Licença: MIT
 - Estrelas: 3386
 - Cópias: 215
 - Atualizado em: 2026-12-23

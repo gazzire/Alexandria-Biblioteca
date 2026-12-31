@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/neuml/txtai
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 13866
 - Cópias: 1182
 - Atualizado em: 2026-12-22

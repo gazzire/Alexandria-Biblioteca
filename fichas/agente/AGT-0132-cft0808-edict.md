@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cft0808/edict
-- Licença: 
+- Licença: MIT
 - Estrelas: 17177
 - Cópias: 1780
 - Atualizado em: 2026-12-23

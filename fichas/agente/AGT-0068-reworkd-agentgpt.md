@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/reworkd/AgentGPT
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 36263
 - Cópias: 9126
 - Atualizado em: 2026-12-23

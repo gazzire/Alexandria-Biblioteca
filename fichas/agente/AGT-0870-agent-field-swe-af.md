@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Agent-Field/SWE-AF
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1167
 - Cópias: 190
 - Atualizado em: 2026-12-22

@@ -125,5 +125,65 @@
     ".npmrc"
    ]
   ]
+ },
+ {
+  "commit": "02efd56affd1f43106a5667cf3755ae1e5420be8",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "py/src/atomicmail/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-skills.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "py/tests/test_register_watch_schedule.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "integrations/hermes-plugin/jmap.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/credentials/AtomicMailApi.credentials.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "integrations/skill/atomicmail/lib/esm/_dnt.polyfills.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "py/tests/test_langchain_atomicmail.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "integrations/hermes-plugin/tests/test_tools.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish-npm.yml"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".npmrc"
+   ]
+  ]
  }
 ]

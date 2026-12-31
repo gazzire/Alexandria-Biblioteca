@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ferdinandobons/startup-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1371
 - Cópias: 171
 - Atualizado em: 2026-12-22

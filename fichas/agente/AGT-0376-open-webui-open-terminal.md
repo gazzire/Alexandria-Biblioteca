@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/open-webui/open-terminal
-- Licença: 
+- Licença: MIT
 - Estrelas: 3797
 - Cópias: 356
 - Atualizado em: 2026-12-23

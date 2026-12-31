@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/kestra-io/kestra
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 30563
 - Cópias: 3560
 - Atualizado em: 2026-12-23

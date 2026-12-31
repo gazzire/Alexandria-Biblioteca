@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/the-open-engine/zeroshot
-- Licença: 
+- Licença: MIT
 - Estrelas: 2428
 - Cópias: 232
 - Atualizado em: 2026-12-23

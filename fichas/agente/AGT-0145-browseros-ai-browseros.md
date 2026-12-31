@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/browseros-ai/BrowserOS
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 14788
 - Cópias: 1619
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/aattaran/deepclaude
-- Licença: 
+- Licença: MIT
 - Estrelas: 2298
 - Cópias: 160
 - Atualizado em: 2026-12-20

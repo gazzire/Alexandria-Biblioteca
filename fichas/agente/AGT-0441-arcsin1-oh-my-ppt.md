@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/arcsin1/oh-my-ppt
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2901
 - Cópias: 286
 - Atualizado em: 2026-12-23

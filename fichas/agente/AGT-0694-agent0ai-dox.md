@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agent0ai/dox
-- Licença: 
+- Licença: MIT
 - Estrelas: 1562
 - Cópias: 206
 - Atualizado em: 2026-12-22

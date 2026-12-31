@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/stackql/stackql
-- Licença: 
+- Licença: MIT
 - Estrelas: 1287
 - Cópias: 115
 - Atualizado em: 2026-12-23

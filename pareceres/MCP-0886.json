@@ -35,5 +35,42 @@
     "strands-agent-on-lambda/web/app.py"
    ]
   ]
+ },
+ {
+  "commit": "48417e290e48eedafe7bbf5bb836a4459c047146",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "strands-agent-on-lambda-python/makefile",
+    40,
+    "curl -X POST -H \"Content-Type: application/json\" -d @etc/prompt.json ${O_API_ENDPOINT}/weather --no-buffer"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "strands-agent-on-lambda-python/makefile"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "strands-agent-on-lambda/terraform/modules/agent-dependencies/build_layer.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "strands-agent-on-lambda-python/makefile"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "strands-agent-on-lambda/web/app.py"
+   ]
+  ]
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/NVIDIA/NemoClaw
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 23282
 - Cópias: 3268
 - Atualizado em: 2026-12-23

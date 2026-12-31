@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/homarr-labs/dashboard-icons
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 9314
 - Cópias: 732
 - Atualizado em: 2026-12-23

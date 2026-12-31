@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Emanuele-web04/synara
-- Licença: 
+- Licença: MIT
 - Estrelas: 2472
 - Cópias: 384
 - Atualizado em: 2026-12-23

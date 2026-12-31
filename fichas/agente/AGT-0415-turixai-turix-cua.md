@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/TurixAI/TuriX-CUA
-- Licença: 
+- Licença: MIT
 - Estrelas: 3179
 - Cópias: 328
 - Atualizado em: 2026-12-21

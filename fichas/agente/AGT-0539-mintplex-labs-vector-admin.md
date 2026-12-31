@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Mintplex-Labs/vector-admin
-- Licença: 
+- Licença: MIT
 - Estrelas: 2240
 - Cópias: 359
 - Atualizado em: 2026-12-22

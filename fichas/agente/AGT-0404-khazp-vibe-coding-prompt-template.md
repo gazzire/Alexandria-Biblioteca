@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/KhazP/vibe-coding-prompt-template
-- Licença: 
+- Licença: MIT
 - Estrelas: 3316
 - Cópias: 394
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/wshobson/commands
-- Licença: 
+- Licença: MIT
 - Estrelas: 2642
 - Cópias: 289
 - Atualizado em: 2026-12-18

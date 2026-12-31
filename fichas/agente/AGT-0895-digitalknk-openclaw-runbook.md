@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/digitalknk/openclaw-runbook
-- Licença: 
+- Licença: MIT
 - Estrelas: 1111
 - Cópias: 92
 - Atualizado em: 2026-12-19

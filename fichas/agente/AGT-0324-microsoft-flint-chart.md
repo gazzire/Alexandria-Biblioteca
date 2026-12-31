@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/microsoft/flint-chart
-- Licença: 
+- Licença: MIT
 - Estrelas: 4653
 - Cópias: 276
 - Atualizado em: 2026-12-23

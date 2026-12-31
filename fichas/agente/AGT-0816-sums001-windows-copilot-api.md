@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sums001/Windows-Copilot-API
-- Licença: 
+- Licença: MIT
 - Estrelas: 1281
 - Cópias: 407
 - Atualizado em: 2026-12-21

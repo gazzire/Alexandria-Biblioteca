@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/OpenAdaptAI/OpenAdapt
-- Licença: 
+- Licença: MIT
 - Estrelas: 1947
 - Cópias: 290
 - Atualizado em: 2026-12-23

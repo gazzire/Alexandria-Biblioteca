@@ -78,5 +78,45 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "54d7926c8b98dfb33f5428f3f96868fb35020c09",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/tools/security-input-validation.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/archive/store.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/gateway/upstream.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "test/eval/eval-quotes.test.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "test/gateway/cache-gateway.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

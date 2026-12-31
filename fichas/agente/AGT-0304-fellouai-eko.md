@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/FellouAI/eko
-- Licença: 
+- Licença: MIT
 - Estrelas: 4965
 - Cópias: 445
 - Atualizado em: 2026-12-17

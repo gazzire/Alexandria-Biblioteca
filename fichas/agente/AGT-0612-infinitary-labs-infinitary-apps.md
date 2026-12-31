@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/infinitary-labs/infinitary-apps
-- Licença: 
+- Licença: MIT
 - Estrelas: 1830
 - Cópias: 372
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Spark-To-Paper-Skills/paperjury
-- Licença: 
+- Licença: MIT
 - Estrelas: 1225
 - Cópias: 59
 - Atualizado em: 2026-12-23

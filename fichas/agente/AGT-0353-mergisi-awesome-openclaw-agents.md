@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mergisi/awesome-openclaw-agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 4117
 - Cópias: 666
 - Atualizado em: 2026-12-23

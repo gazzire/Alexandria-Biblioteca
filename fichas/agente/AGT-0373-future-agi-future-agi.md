@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/future-agi/future-agi
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 3839
 - Cópias: 773
 - Atualizado em: 2026-12-23

@@ -436,5 +436,151 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f12b54682d905cd23236d1812d9b815bef9aeaee",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "builtins/skill/SKILL.md",
+    19,
+    "- <U+0060>--permit-full<U+0060> — 全権限付与(mode: \"bypassPermissions\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "builtins/skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/test-user-isolation.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "eval/providers/claude-coder.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/announce.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "e2e/specs/daemon.e2e.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/infra/worker-pool/remoteTransport.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/announce.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "builtins/skill-codex/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/shared/prompts/en/score_direct_instruct_system_prompt.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/infra/goals/repository-push.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/test-user-isolation.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/run-e2e-mock-shards.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/agents/agent-usecases.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/pr-comment-commands.yml"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3746,
+   7206
+  ],
+  "fora": {
+   "testes": [
+    3335,
+    [
+     "eval/fixtures/fix-verification-current-diff-regression/package.json",
+     "eval/fixtures/fix-verification-preserved-condition/package.json",
+     "eval/fixtures/resource-flow-adjudication/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    36,
+    [
+     "eval/fixtures/implement-scope-actions/vendor/fixture-runtime/package.json",
+     "vendor/faceted-prompting/package.json",
+     "eval/fixtures/implement-scope-actions/vendor/fixture-runtime/index.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    16,
+    [
+     "src/infra/goals/execution-lock.ts",
+     "src/infra/goals/inquiry-lock.ts",
+     "src/infra/goals/agreement-lock.ts"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "src/shared/i18n/index.ts",
+     "src/shared/i18n/labels_en.yaml",
+     "src/shared/i18n/labels_ja.yaml"
+    ]
+   ],
+   "documentação": [
+    63,
+    [
+     "docs/testing/pr-ci-polling.feature",
+     "docs/token-saving.md",
+     "docs/assets/dotloft-logo-dark.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    7,
+    [
+     "eval/results/report-phase-handoff-v3/red-summary.json",
+     "eval/results/report-phase-handoff-v3/green-first-summary.json",
+     "eval/results/report-phase-handoff-v3/green-final-summary.json"
+    ]
+   ]
+  }
  }
 ]

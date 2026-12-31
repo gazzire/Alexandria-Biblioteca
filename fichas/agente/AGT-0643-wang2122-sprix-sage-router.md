@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/wang2122/sprix-sage-router
-- Licença: 
+- Licença: MIT
 - Estrelas: 1700
 - Cópias: 117
 - Atualizado em: 2026-12-22

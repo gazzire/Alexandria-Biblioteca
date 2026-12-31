@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/i365dev/free4chat
-- Licença: 
+- Licença: MIT
 - Estrelas: 1236
 - Cópias: 172
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/kdlbs/kandev
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1325
 - Cópias: 233
 - Atualizado em: 2026-12-23

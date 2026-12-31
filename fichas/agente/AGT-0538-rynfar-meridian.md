@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rynfar/meridian
-- Licença: 
+- Licença: MIT
 - Estrelas: 2242
 - Cópias: 261
 - Atualizado em: 2026-12-22

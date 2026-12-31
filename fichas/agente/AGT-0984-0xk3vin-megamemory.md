@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/0xK3vin/MegaMemory
-- Licença: 
+- Licença: MIT
 - Estrelas: 959
 - Cópias: 108
 - Atualizado em: 2026-12-23

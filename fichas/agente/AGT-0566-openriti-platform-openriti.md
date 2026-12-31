@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/openriti-platform/openriti
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2073
 - Cópias: 345
 - Atualizado em: 2026-12-23

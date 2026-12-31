@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/memorax-ai/memorax-code
-- Licença: 
+- Licença: MIT
 - Estrelas: 2181
 - Cópias: 83
 - Atualizado em: 2026-12-22

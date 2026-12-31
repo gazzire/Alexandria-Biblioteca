@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ashishpatel26/500-AI-Agents-Projects
-- Licença: 
+- Licença: MIT
 - Estrelas: 41445
 - Cópias: 7415
 - Atualizado em: 2026-12-23

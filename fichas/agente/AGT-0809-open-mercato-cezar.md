@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/open-mercato/cezar
-- Licença: 
+- Licença: MIT
 - Estrelas: 1290
 - Cópias: 227
 - Atualizado em: 2026-12-23

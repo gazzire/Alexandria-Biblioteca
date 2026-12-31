@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nrslib/takt
-- Licença: 
+- Licença: MIT
 - Estrelas: 1530
 - Cópias: 127
 - Atualizado em: 2026-12-23

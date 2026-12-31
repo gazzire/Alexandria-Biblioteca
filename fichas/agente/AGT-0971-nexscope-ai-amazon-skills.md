@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nexscope-ai/Amazon-Skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 983
 - Cópias: 162
 - Atualizado em: 2026-12-23

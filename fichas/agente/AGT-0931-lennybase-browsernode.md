@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/lennybase/browsernode
-- Licença: 
+- Licença: MIT
 - Estrelas: 1059
 - Cópias: 111
 - Atualizado em: 2026-11-28

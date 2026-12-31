@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/serenakeyitan/awesome-notebookLM-prompts
-- Licença: 
+- Licença: MIT
 - Estrelas: 4869
 - Cópias: 697
 - Atualizado em: 2026-12-23

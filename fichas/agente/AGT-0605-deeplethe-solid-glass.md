@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/deeplethe/solid-glass
-- Licença: 
+- Licença: MIT
 - Estrelas: 1861
 - Cópias: 67
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit
-- Licença: 
+- Licença: MIT
 - Estrelas: 1667
 - Cópias: 1210
 - Atualizado em: 2026-12-23

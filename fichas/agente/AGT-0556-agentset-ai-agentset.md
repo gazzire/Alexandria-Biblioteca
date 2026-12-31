@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentset-ai/agentset
-- Licença: 
+- Licença: MIT
 - Estrelas: 2140
 - Cópias: 188
 - Atualizado em: 2026-12-23

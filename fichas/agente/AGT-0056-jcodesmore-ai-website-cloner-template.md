@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/JCodesMore/ai-website-cloner-template
-- Licença: 
+- Licença: MIT
 - Estrelas: 41428
 - Cópias: 6072
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/garylab/MakeMoneyWithAI
-- Licença: 
+- Licença: MIT
 - Estrelas: 1365
 - Cópias: 195
 - Atualizado em: 2026-12-23

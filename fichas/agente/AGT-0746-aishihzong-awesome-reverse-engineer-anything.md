@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/AIshihzong/awesome-reverse-engineer-anything
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 1411
 - Cópias: 296
 - Atualizado em: 2026-12-23

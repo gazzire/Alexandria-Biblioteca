@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/lst97/claude-code-sub-agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 1720
 - Cópias: 250
 - Atualizado em: 2026-12-20

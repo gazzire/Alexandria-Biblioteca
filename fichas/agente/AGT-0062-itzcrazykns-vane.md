@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ItzCrazyKns/Vane
-- Licença: 
+- Licença: MIT
 - Estrelas: 38644
 - Cópias: 4355
 - Atualizado em: 2026-12-23

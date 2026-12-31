@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/sipyourdrink-ltd/bernstein
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1223
 - Cópias: 187
 - Atualizado em: 2026-12-22

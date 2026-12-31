@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fcakyon/claude-codex-settings
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1234
 - Cópias: 118
 - Atualizado em: 2026-12-23

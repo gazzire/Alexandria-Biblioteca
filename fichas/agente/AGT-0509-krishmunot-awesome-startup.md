@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/KrishMunot/awesome-startup
-- Licença: 
+- Licença: MIT
 - Estrelas: 2420
 - Cópias: 381
 - Atualizado em: 2026-12-22

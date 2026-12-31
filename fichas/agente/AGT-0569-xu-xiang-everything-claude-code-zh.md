@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/xu-xiang/everything-claude-code-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 2064
 - Cópias: 337
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/RefoundAI/lenny-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 1652
 - Cópias: 211
 - Atualizado em: 2026-12-22

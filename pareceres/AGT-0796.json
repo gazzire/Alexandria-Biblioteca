@@ -158,5 +158,85 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "22da728cbfb08a2535f7aeb439fc32876d75121c",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "fastlane/fetch_images.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "feature/webview/src/main/java/com/shifenmiao/webview/resource/interceptor/LocalFileInterceptor.kt"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "web/file_transfer/js/core/api.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "feature/ai/src/main/java/com/wanbaohe/ai/agent/guard/AgentDriftGuard.kt"
+   ]
+  ],
+  "cobertura": [
+   5133,
+   12219
+  ],
+  "fora": {
+   "código de terceiros": [
+    86,
+    [
+     "feature/xiangqi/third_party/fairy-stockfish/src/Makefile",
+     "feature/xiangqi/third_party/fairy-stockfish/src/main.cpp",
+     "feature/cloud-storage/src/main/java/com/wanbaohe/cloud/storage/data/vendor/HuaweiObsSigner.kt"
+    ]
+   ],
+   "testes": [
+    48,
+    [
+     "feature/chess/src/test/java/com/wanbaohe/chess/ui/board/ChessBoardCoordinateTest.kt",
+     "feature/chess/src/test/java/com/wanbaohe/chess/domain/GameArbiterTest.kt",
+     "feature/xiangqi/src/test/java/com/wanbaohe/xiangqi/ui/board/XiangqiBoardGeometryTest.kt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5769,
+    [
+     "feature/express/src/main/java/com/wanbaohe/express/model/ExpressModels.kt",
+     "core/weather/src/main/java/com/weather/icons/Ic1012.kt",
+     "feature/xiangqi/src/main/java/com/wanbaohe/xiangqi/data/search/XiangqiSearch.kt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1181,
+    [
+     "libs/collages/src/main/assets/frame/collage_1_0.webp",
+     "libs/collages/src/main/assets/frame/collage_2_1.webp",
+     "libs/collages/src/main/assets/frame/collage_2_13.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     ".github/aw/actions-lock.json"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/modules.md"
+    ]
+   ]
+  }
  }
 ]

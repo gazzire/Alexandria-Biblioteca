@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/MemTensor/memmy-agent
-- Licença: 
+- Licença: MIT
 - Estrelas: 2416
 - Cópias: 238
 - Atualizado em: 2026-12-23

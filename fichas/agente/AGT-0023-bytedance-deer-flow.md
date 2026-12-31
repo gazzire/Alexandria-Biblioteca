@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/bytedance/deer-flow
-- Licença: 
+- Licença: MIT
 - Estrelas: 86729
 - Cópias: 12353
 - Atualizado em: 2026-12-23

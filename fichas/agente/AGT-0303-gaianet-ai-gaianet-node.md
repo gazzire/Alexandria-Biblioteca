@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/GaiaNet-AI/gaianet-node
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 5006
 - Cópias: 324
 - Atualizado em: 2026-12-22
