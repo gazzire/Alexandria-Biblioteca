@@ -68,5 +68,40 @@
     "tests/redaction_boundary_test.rs"
    ]
   ]
+ },
+ {
+  "commit": "92ab0f501c1d8d187d010a00ffedb769950091ae",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/run.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "assets/readme/agent-ko-dark-mobile.svg"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/redaction_boundary_test.rs"
+   ]
+  ]
  }
 ]

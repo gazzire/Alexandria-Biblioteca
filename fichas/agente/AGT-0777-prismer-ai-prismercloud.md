@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Prismer-AI/PrismerCloud
-- Licença: 
+- Licença: MIT
 - Estrelas: 1349
 - Cópias: 14
 - Atualizado em: 2026-12-17

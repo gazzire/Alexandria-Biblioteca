@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/MemTensor/MemOS
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 12685
 - Cópias: 1152
 - Atualizado em: 2026-12-23

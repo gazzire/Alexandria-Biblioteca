@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Team-Commonly/commonly
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1438
 - Cópias: 206
 - Atualizado em: 2026-12-22

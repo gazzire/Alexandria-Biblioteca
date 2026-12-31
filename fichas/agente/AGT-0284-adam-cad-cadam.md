@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Adam-CAD/CADAM
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 5533
 - Cópias: 682
 - Atualizado em: 2026-12-23

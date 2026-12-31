@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/datahaven-xyz/datahaven
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 7856
 - Cópias: 144
 - Atualizado em: 2026-12-17

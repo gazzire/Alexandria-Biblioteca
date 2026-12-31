@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/unicity-sphere/sphere-sdk
-- Licença: 
+- Licença: MIT
 - Estrelas: 5360
 - Cópias: 107
 - Atualizado em: 2026-12-21

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/conorluddy/ios-simulator-skill
-- Licença: 
+- Licença: MIT
 - Estrelas: 1371
 - Cópias: 107
 - Atualizado em: 2026-12-22

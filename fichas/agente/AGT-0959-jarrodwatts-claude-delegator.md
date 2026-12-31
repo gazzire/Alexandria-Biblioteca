@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/jarrodwatts/claude-delegator
-- Licença: 
+- Licença: MIT
 - Estrelas: 993
 - Cópias: 47
 - Atualizado em: 2026-12-11

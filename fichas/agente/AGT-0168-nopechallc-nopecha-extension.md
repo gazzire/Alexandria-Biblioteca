@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/NopeCHALLC/nopecha-extension
-- Licença: 
+- Licença: MIT
 - Estrelas: 11248
 - Cópias: 237
 - Atualizado em: 2026-12-23

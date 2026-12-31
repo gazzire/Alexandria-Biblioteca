@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/liyupi/code-nav
-- Licença: 
+- Licença: MIT
 - Estrelas: 2739
 - Cópias: 547
 - Atualizado em: 2026-12-22

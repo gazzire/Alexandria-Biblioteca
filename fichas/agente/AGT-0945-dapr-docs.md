@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/dapr/docs
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1014
 - Cópias: 829
 - Atualizado em: 2026-12-17

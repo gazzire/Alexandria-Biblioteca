@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Jeffallan/claude-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 12772
 - Cópias: 1277
 - Atualizado em: 2026-12-23

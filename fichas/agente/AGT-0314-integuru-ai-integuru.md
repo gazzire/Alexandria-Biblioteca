@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Integuru-AI/Integuru
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 4810
 - Cópias: 371
 - Atualizado em: 2026-12-23

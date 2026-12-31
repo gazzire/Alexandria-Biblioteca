@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/beilunyang/moemail
-- Licença: 
+- Licença: MIT
 - Estrelas: 2859
 - Cópias: 2606
 - Atualizado em: 2026-12-20

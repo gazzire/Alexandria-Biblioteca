@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/enricoros/big-AGI
-- Licença: 
+- Licença: MIT
 - Estrelas: 7188
 - Cópias: 1613
 - Atualizado em: 2026-12-22

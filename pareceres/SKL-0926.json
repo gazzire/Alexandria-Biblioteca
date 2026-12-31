@@ -78,5 +78,45 @@
     ".github/pull_request_template.md"
    ]
   ]
+ },
+ {
+  "commit": "f77c5139ede9942f04e6119aa0726ee60fd0aa10",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/scripts/bench/routing/routing.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/cli/package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/cli/src/cli/page-probe.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/cli/src/cli/pick.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/ryux-core/src/jsre.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ]
+  ]
  }
 ]

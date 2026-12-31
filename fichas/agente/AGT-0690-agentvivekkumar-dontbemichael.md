@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/agentvivekkumar/dontbemichael
-- Licença: 
+- Licença: MIT
 - Estrelas: 1576
 - Cópias: 626
 - Atualizado em: 2026-12-23

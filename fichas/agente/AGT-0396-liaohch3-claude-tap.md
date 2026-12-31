@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/liaohch3/claude-tap
-- Licença: 
+- Licença: MIT
 - Estrelas: 3396
 - Cópias: 302
 - Atualizado em: 2026-12-22

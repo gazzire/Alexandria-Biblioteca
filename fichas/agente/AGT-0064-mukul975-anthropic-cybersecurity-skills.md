@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 38031
 - Cópias: 4689
 - Atualizado em: 2026-12-23

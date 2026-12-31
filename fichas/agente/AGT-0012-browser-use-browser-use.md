@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/browser-use/browser-use
-- Licença: 
+- Licença: MIT
 - Estrelas: 124168
 - Cópias: 13939
 - Atualizado em: 2026-12-23

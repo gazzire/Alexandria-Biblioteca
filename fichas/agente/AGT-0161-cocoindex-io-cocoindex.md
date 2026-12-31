@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cocoindex-io/cocoindex
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 12072
 - Cópias: 953
 - Atualizado em: 2026-12-23

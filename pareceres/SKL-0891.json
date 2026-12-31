@@ -140,5 +140,147 @@
     "herdr-plugin/office/src/filter.mjs"
    ]
   ]
+ },
+ {
+  "commit": "98ebffb6175630f34050f455ab4959e58c65d87c",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "claude-plugin/hooks/doctor.ts",
+    89,
+    "if (parsed.permissions.defaultMode === 'bypassPermissions') {"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Caractere invisível (pode esconder ordem)",
+    "claude-plugin/hooks/visual.ts"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "claude-plugin/hooks/doctor.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "herdr-plugin/office/src/socket.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "claude-plugin/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/statusline.test.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: padrão de busca)",
+    "claude-plugin/hooks/doctor.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/hud-viewport.test.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "claude-plugin/tests/visual.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/council-synth-credentials.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/council-parse.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "claude-plugin/tests/pr-detect.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/cli.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/triage/model-classifier.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "claude-plugin/tests/pr-detect.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "adapters/agy/herdr-jev-hook.js"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/scheduler/models-sync.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/scheduler.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "claude-plugin/hooks/scope.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "herdr-plugin/office/src/process.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/council-review-dir.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/privacy.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/config/aliases.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/council/review-dir.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".env.example"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "herdr-plugin/office/src/filter.mjs"
+   ]
+  ]
  }
 ]

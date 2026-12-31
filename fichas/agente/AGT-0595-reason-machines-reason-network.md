@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/reason-machines/reason-network
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1929
 - Cópias: 174
 - Atualizado em: 2026-12-23

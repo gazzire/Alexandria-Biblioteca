@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/aaif-goose/goose
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 58098
 - Cópias: 6837
 - Atualizado em: 2026-12-23

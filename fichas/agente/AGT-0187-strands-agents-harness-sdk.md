@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/strands-agents/harness-sdk
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 9562
 - Cópias: 1696
 - Atualizado em: 2026-12-23

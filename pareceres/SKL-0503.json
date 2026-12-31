@@ -68,5 +68,70 @@
     "demo/rc1-walkthrough/artifacts/供应商对账差异表_2026-12.xlsx"
    ]
   ]
+ },
+ {
+  "commit": "37a13cda8ffd7527fd04705399896465f9eeddac",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/agent-runtime/plugento-acp-ws-bridge.test.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "backend/plugento-a2a/src/test/java/io/github/xiaou61/plugento/a2a/application/A2aCardSignatureServiceTest.java"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp-gateway/internal/gateway/gateway_test.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "frontend/apps/admin/src/features/skills/import.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/plugento-web/src/main/java/io/github/xiaou61/plugento/web/EmbedPublicController.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/plugento-code-sandbox/src/main/java/io/github/xiaou61/plugento/codesandbox/runtime/DockerCodeSandboxRuntime.java"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/plugento-app/src/test/java/io/github/xiaou61/plugento/AgenticSecurityIntegrationTest.java"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agent/topics/agent-run-tracing-business-flow.svg"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "backend/plugento-app/src/test/java/io/github/xiaou61/plugento/AgenticSecurityIntegrationTest.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "backend/plugento-app/src/test/java/io/github/xiaou61/plugento/AgenticSecurityIntegrationTest.java"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "demo/rc1-walkthrough/artifacts/供应商对账差异表_2026-12.xlsx"
+   ]
+  ]
  }
 ]

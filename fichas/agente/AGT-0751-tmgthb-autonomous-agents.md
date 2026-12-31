@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/tmgthb/Autonomous-Agents
-- Licença: 
+- Licença: MIT
 - Estrelas: 1399
 - Cópias: 104
 - Atualizado em: 2026-12-22

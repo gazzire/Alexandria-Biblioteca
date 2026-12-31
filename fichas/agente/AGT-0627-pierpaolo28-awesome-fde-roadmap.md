@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pierpaolo28/Awesome-FDE-Roadmap
-- Licença: 
+- Licença: MIT
 - Estrelas: 1761
 - Cópias: 301
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ChunelFeng/CGraph
-- Licença: 
+- Licença: MIT
 - Estrelas: 2329
 - Cópias: 392
 - Atualizado em: 2026-12-21

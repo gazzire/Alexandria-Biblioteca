@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/SethGammon/Citadel
-- Licença: 
+- Licença: MIT
 - Estrelas: 945
 - Cópias: 85
 - Atualizado em: 2026-12-22

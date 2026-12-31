@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Human-Agent-Society/reef
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 7619
 - Cópias: 753
 - Atualizado em: 2026-12-23

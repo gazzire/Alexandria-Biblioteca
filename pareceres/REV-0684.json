@@ -210,5 +210,105 @@
     "electron/testdata/frida/two-classes.dex"
    ]
   ]
+ },
+ {
+  "commit": "a5efd272b88e2134a229b7c2739912749514097f",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "electron/sandboxRun.test.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agent/desktopUi.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent/buildpc/fl.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "agent/rtl433.test.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "electron/deeplens/test/phase1.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "agent/buildComputer.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "electron/helpers/pty_runner.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/buildComputer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/changesSummary.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent/agent.test.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/features/apk-lens/lib/analyzeApk.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "electron/deeplens/core/ownRules.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "agent/packages.test.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/features/apk-lens/lib/exportUiSnapshot.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "electron/sandboxRun.test.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/core/sqlite.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "agent/programExtras.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "electron/testdata/frida/two-classes.dex"
+   ]
+  ]
  }
 ]

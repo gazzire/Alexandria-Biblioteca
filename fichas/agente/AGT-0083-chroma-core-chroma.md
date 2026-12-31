@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/chroma-core/chroma
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 29934
 - Cópias: 2691
 - Atualizado em: 2026-12-23

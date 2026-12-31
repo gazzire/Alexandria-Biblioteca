@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/GetStream/Agents
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 8261
 - Cópias: 713
 - Atualizado em: 2026-12-23

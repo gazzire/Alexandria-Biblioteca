@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/AhmadHassan-BTed/MyAgentIsSchizophrenic
-- Licença: 
+- Licença: MIT
 - Estrelas: 1386
 - Cópias: 0
 - Atualizado em: 2026-12-21

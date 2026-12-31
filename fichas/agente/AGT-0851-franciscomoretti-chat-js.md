@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/FranciscoMoretti/chat-js
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 1210
 - Cópias: 125
 - Atualizado em: 2026-12-19

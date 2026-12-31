@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/runkids/skillshare
-- Licença: 
+- Licença: MIT
 - Estrelas: 3823
 - Cópias: 263
 - Atualizado em: 2026-12-23

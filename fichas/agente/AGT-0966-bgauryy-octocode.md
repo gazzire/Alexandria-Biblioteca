@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/bgauryy/octocode
-- Licença: 
+- Licença: MIT
 - Estrelas: 986
 - Cópias: 78
 - Atualizado em: 2026-12-22

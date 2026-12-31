@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/n8n-io/self-hosted-ai-starter-kit
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 15454
 - Cópias: 3817
 - Atualizado em: 2026-12-23

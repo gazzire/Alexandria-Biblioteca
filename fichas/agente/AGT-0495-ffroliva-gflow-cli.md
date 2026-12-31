@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ffroliva/gflow-cli
-- Licença: 
+- Licença: MIT
 - Estrelas: 2496
 - Cópias: 312
 - Atualizado em: 2026-12-23

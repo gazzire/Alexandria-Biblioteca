@@ -424,5 +424,218 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4e4d16a4717d1b393fad552b7ce06e66774c8a85",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "AGENTS.md",
+    541,
+    "- **<U+0060>cass schedule install<U+0060>** registers launchd LaunchAgents (macOS) / systemd user timers (Linux): incremental every 15 min, nightly full index +"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "SKILL.md",
+    977,
+    "irm https://raw.githubusercontent.com/Dicklesworthstone/coding_agent_session_search/main/install.ps1 | iex"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/e2e/security_paths_e2e.sh",
+    198,
+    "\"../../etc/shadow\" \\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/e2e/security_paths_e2e.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/evaluate_title_retrieval.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".beads/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/fleet_version_skew.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "src/release_verify.rs"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "src/search/incident_redaction.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "fuzz/corpus/fuzz_redact_secrets/12f74c7be8674bbfec9017f6c6f029922f7e617d"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: padrão de busca)",
+    "src/indexer/redact_secrets.rs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/indexer/watch_codex_preflight_tests.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/e2e/security_paths_e2e.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/benchmark_quill_query_fuel.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/html_export/scripts.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/cass_lexical_ipc.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "experiments/gh501-fast-open/benchmark_fast_open.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/schedule.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/sources/config.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/sources/tailscale_tests.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/historical_recovery/clone_core_tables_via_dump.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/sources/install.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "experiments/gh501-fast-open/benchmark_fast_open.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/fuzz_cli_argv/02101f25ff42d061bb6826bb8732629c9a778e53"
+   ]
+  ],
+  "cobertura": [
+   3148,
+   4472
+  ],
+  "fora": {
+   "testes": [
+    847,
+    [
+     "tests/performance/package.json",
+     "tests/docker/entrypoint.sh",
+     "tests/package.json"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "src/pages_assets/vendor/argon2.js",
+     "src/pages_assets/vendor/argon2-wasm.js",
+     "src/pages_assets/vendor/sqlite3-opfs-async-proxy.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    28,
+    [
+     "src/search/quill_bridge.rs",
+     "src/search/pack_planner.rs",
+     "src/raw_mirror/store.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     ".beads/interactions.jsonl",
+     "fuzz/corpus/fuzz_connectors/seed.jsonl",
+     "website/bun.lock"
+    ]
+   ],
+   "documentação": [
+    411,
+    [
+     "docs/artifacts/migration-baseline/baseline_fmt.log",
+     "docs/artifacts/refactor-runs/20260424T222109Z-codex-simplify/touched_rustfmt_check.log",
+     "docs/artifacts/migration-baseline/baseline_fmt.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    17,
+    [
+     "website/static/icon.svg",
+     "website/media/tui-help-575.webp",
+     "website/media/tui-analytics-800.webp"
+    ]
+   ]
+  }
  }
 ]

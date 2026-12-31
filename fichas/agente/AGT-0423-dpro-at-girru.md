@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Dpro-at/Girru
-- Licença: 
+- Licença: MIT
 - Estrelas: 3047
 - Cópias: 139
 - Atualizado em: 2026-12-23

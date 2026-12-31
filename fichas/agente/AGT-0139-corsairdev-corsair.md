@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/corsairdev/corsair
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 15560
 - Cópias: 761
 - Atualizado em: 2026-12-23

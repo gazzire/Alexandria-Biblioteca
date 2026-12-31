@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/davidondrej/cloudroom
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2908
 - Cópias: 436
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/cortexkit/magic-context
-- Licença: 
+- Licença: MIT
 - Estrelas: 2685
 - Cópias: 165
 - Atualizado em: 2026-12-23

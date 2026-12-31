@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Agentshire/Agentshire
-- Licença: 
+- Licença: MIT
 - Estrelas: 1325
 - Cópias: 202
 - Atualizado em: 2026-12-20

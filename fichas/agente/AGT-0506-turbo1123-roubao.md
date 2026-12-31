@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Turbo1123/roubao
-- Licença: 
+- Licença: MIT
 - Estrelas: 2434
 - Cópias: 265
 - Atualizado em: 2026-12-23

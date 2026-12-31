@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/CelaDaniel/free-ai-resources-x
-- Licença: 
+- Licença: MIT
 - Estrelas: 1064
 - Cópias: 161
 - Atualizado em: 2026-12-22

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/flyl1u/fly-island
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 1412
 - Cópias: 113
 - Atualizado em: 2026-12-23

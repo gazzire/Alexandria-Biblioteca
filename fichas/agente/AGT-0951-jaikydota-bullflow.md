@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/jaikydota/BullFlow
-- Licença: 
+- Licença: MIT
 - Estrelas: 1008
 - Cópias: 65
 - Atualizado em: 2026-12-23

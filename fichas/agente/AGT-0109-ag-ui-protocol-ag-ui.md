@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ag-ui-protocol/ag-ui
-- Licença: 
+- Licença: MIT
 - Estrelas: 23813
 - Cópias: 2017
 - Atualizado em: 2026-12-23

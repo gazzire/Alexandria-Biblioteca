@@ -237,5 +237,244 @@
     "skills/security-audit/references/classes/supply-chain.md"
    ]
   ]
+ },
+ {
+  "commit": "072ed8d6dea4b2131c20a2a3b0b9b937d3f0cb29",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "skills/coolify/SKILL.md",
+    53,
+    "curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "skills/hetzner/SKILL.md",
+    97,
+    "- systemctl enable --now fail2ban"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/security-audit/references/secrets-discipline.md",
+    65,
+    "token=\"$(security find-generic-password -s rsc-audit-github -w)\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "skills/coolify/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "skills/security-audit/references/secrets-discipline.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/hetzner/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/security-audit/references/secrets-discipline.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/chatbot/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/design/engine/scripts/lib/cdp.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/ads/scripts/verify.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "targets/danger-guard.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/apply.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/coolify/references/install-and-proxy.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/lib/install-reference.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "skills/coolify/evals/cases.yaml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/git-workflow/references/gitmoji.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "skills/data-cleaning/references/normalization-recipes.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "skills/google-workspace/scripts/verify.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/asdd-404.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/security-audit/references/fixes-by-stack.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/analytics/references/ga4-setup.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/originality-check.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/lib/brain-connect.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/whatsapp-telegram/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/harness/references/providers.yaml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/design-upstream.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/agent-safety/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/digitalocean/references/droplet-ops.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/analytics/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/rsc.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/agent-safety/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "skills/security-audit/references/classes/README.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "scripts/lib/ingest-move.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/astro/references/deploy-and-integrations.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/cost-tracking/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "skills/email-connector/evals/cases.yaml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/connect-tool/bridge-kit/access/access_a_sqlite.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "skills/chatbot/scripts/verify.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "skills/building-agents/references/agent-loops-and-harness.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "skills/chatbot/evals/cases.yaml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/coolify/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/security-audit/references/classes/web-and-auth.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/security-audit/references/classes/README.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "schema/ecc-originality.u64"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/security-audit/references/classes/supply-chain.md"
+   ]
+  ]
  }
 ]

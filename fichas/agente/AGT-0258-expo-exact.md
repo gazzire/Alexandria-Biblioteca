@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/expo/exact
-- Licença: 
+- Licença: MIT
 - Estrelas: 6403
 - Cópias: 258
 - Atualizado em: 2026-12-23

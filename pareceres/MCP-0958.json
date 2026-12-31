@@ -73,5 +73,80 @@
     "src/perplexity_web_mcp/cli/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "08f4fce80280437a081b28169c25604212abc26e",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/perplexity_web_mcp/cli/skill.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "desktop-extension/run_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/smoke_test_responses.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop-extension/run_server.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/perplexity_web_mcp/mcp/server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/check_browser_profile_leaks.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: lista de arquivos ignorados)",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_no_browser_profiles.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/perplexity-web-mcp/references/api-endpoints.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/perplexity_web_mcp/cli/hack.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/perplexity_web_mcp/cli/setup.py"
+   ]
+  ]
  }
 ]

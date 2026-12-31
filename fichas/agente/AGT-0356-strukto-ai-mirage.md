@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/strukto-ai/mirage
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4070
 - Cópias: 299
 - Atualizado em: 2026-12-23

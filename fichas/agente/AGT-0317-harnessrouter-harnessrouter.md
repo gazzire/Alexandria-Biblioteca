@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HarnessRouter/harnessrouter
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4800
 - Cópias: 541
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/NB-Corp/gpt-with-taste
-- Licença: 
+- Licença: MIT
 - Estrelas: 1191
 - Cópias: 61
 - Atualizado em: 2026-12-23

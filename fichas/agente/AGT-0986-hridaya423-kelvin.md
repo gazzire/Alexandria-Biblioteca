@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/hridaya423/kelvin
-- Licença: 
+- Licença: GPL-3.0
 - Estrelas: 952
 - Cópias: 92
 - Atualizado em: 2026-12-23

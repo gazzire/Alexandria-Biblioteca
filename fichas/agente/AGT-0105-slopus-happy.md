@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/slopus/happy
-- Licença: 
+- Licença: MIT
 - Estrelas: 25180
 - Cópias: 2182
 - Atualizado em: 2026-12-23
