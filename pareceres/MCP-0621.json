@@ -38,5 +38,45 @@
     "cmd/mcpsnoop/check_content_test.go"
    ]
   ]
+ },
+ {
+  "commit": "b59852975ab0c955e50b07cc3f2a7f18233ee398",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "internal/tui/view_test.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cmd/mcpsnoop/check.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "cmd/mcpsnoop/check_content_test.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "cmd/mcpsnoop/check_content_test.go"
+   ]
+  ]
  }
 ]

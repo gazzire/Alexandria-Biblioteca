@@ -156,5 +156,163 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "867e69fc4047978e5ba55257857d89a7bc3df087",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "integrations/codex/install.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/dev-bootstrap.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/kicad-10-0-7-windows-gui-ipc-qualification.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/cloud/src/connect-ui.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-cloud.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/dev_environment.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/published-pypi-os-smoke.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/cloud/src/connections.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/cloud/scripts/ci-firewall-packets.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/skills/code-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/kicad_mcp/evals/nvidia_nim_adapter.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/cloud/scripts/install-offsite-backup-timer.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/windows-desktop.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/kicad_mcp/web/dashboard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/check_staged_sensitive_paths.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/kicad_mcp/cloud_pair.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "src/kicad_mcp/evals/nvidia_nim_adapter.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/cloud-ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/kicad-plugin/companion_core.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "src/kicad_mcp/setup.py"
+   ]
+  ],
+  "cobertura": [
+   1448,
+   3271
+  ],
+  "fora": {
+   "documentação": [
+    326,
+    [
+     "docs/agents/antigravity.md",
+     "docs/agents/claude-ai.md",
+     "docs/agents/zed.md"
+    ]
+   ],
+   "testes": [
+    1443,
+    [
+     "tests/research/mcp_apps_readonly/package.json",
+     "integrations/chatgpt-app/apps-sdk/test/ci-sonar-coverage.sh",
+     "tests/gui/manual_kicad_107_bom_gui.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    23,
+    [
+     "packages/kicad-fixtures/expected/empty-board/bom.csv",
+     "packages/kicad-fixtures/expected/empty-project-kicad10/bom.csv",
+     "packages/kicad-fixtures/expected/malformed-pcb/bom.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    31,
+    [
+     "apps/cloud/assets/favicon-16.png",
+     "apps/cloud/assets/brand-logo.png",
+     "apps/cloud/assets/icon-32.png"
+    ]
+   ]
+  }
  }
 ]

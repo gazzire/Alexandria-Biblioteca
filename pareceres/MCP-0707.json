@@ -43,5 +43,50 @@
     "docs/modules/ROOT/pages/installation.adoc"
    ]
   ]
+ },
+ {
+  "commit": "75785c521a8c9a48ccffbe6c2c04cceeaf41c3cd",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "docs/modules/ROOT/pages/client-configuration.adoc"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ai-autofix.lock.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ai-autofix.lock.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "internal/testutil/tls.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/workflows/shared/ai-autofix-prompt.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".github/workflows/ai-autofix.lock.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "docs/modules/ROOT/pages/installation.adoc"
+   ]
+  ]
  }
 ]

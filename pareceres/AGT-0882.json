@@ -753,5 +753,258 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "5f6529ec187dbfabac782e9995bfc1343775a7d0",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md",
+    10,
+    "**Grok Build (binary <U+0060>grok<U+0060>) runs on the user's existing SuperGrok or X Premium+ plan.** Install once with <U+0060>curl -fsSL https://x.ai/cli/ins"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "server/codex_log_janitor.py",
+    52,
+    "return str(os.environ.get(\"JAVIS_CODEX_LOG_CLEANUP\", \"\")).strip().lower() not in (\"0\", \"false\", \"off\", \"no\")"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "server/improvement_trial_dashboard.py",
+    230,
+    "codes = tuple(_nested_codes(compile(raw, filename, \"exec\", dont_inherit=True)))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "server/codex_log_janitor.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "server/github_repos.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "server/improvement_trial_dashboard.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/javis_cli/commands.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dashboard/console-models.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "packaging/macos/get-javis.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dashboard/browser-panel.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "server/chatbot_reply_policy.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/anh_codex.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "dashboard/webhooks.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "server/claude_setup_token.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "server/claude_update.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/html-to-webcake/tools/webcake-lint.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dashboard/agent-jobs.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "server/channels/telegram.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/javis_cli/commands.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "server/learn.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "bin/javis-autostart.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "server/brain_export.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "server/wiki_recall.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "server/github_gate.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "server/http_api_mcp.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "server/agent_budget.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "server/learn.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "dashboard/console-models.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "server/coding_checkpoint.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "server/agy_acp.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/claude_sdk_engine.py"
+   ]
+  ],
+  "cobertura": [
+   1117,
+   4054
+  ],
+  "fora": {
+   "testes": [
+    2236,
+    [
+     "tests/js/test_ai_storage.js",
+     "tests/python/test_codex_text_only_code_mode.py",
+     "tests/js/test_voice_adaptive_frames.js"
+    ]
+   ],
+   "código de terceiros": [
+    13,
+    [
+     "dashboard/vendor/xterm-addon-fit-0.10.0.min.js",
+     "dashboard/vendor/lucide-icons.js",
+     "dashboard/vendor/alpinejs-3.14.1.min.js"
+    ]
+   ],
+   "documentação": [
+    512,
+    [
+     "docs/dev/2026-11-ra-soat-toc-do/api_read_bench.py",
+     "docs/dev/2026-11-ra-soat-toc-do/dashboard_load_bench.mjs",
+     "docs/dev/2026-11-ra-soat-toc-do/chat_turn_wait.py"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "dashboard/i18n/index.js",
+     "dashboard/i18n/en.json",
+     "dashboard/i18n/vi.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    109,
+    [
+     "server/tasks.py",
+     "dashboard/workspace.js",
+     "dashboard/sessions-ui.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    64,
+    [
+     "dashboard/logos/asana.svg",
+     "dashboard/logos/hostinger.svg",
+     "dashboard/logos/n8n.svg"
+    ]
+   ]
+  }
  }
 ]

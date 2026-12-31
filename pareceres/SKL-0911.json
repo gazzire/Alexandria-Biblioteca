@@ -43,5 +43,50 @@
     "skill-test/scripts/run-claude-test.sh"
    ]
   ]
+ },
+ {
+  "commit": "2c98f03ee53458ce77e9a7da4e7985d4ae516b51",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "evals/weekly/20260929T101319Z/scores.csv"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/skill-ab-test.yml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals/test-prompts/qdrant-cloud-operations-scale-down.json"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/qdrant-clients-sdk/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skill-test/container/run-codex-prompt.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skill-test/scripts/run-claude-test.sh"
+   ]
+  ]
  }
 ]

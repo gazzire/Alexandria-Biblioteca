@@ -53,5 +53,60 @@
     "packages/app/test/server/mcp-proxy-policy.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "3199fd1bdf987e8d6e74a6555b53297972e01423",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/app/src/web/components/SettingsCopyPage.tsx"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "monitor/tests/test-distribution.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/mcp/src/hf-fs-contract.test.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "monitor/tests/test-distribution.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/app/src/server/events/events.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/app/src/web/components/DefinitionTagsCard.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "monitor/distribution/bin/monitor.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/app/test/server/mcp-proxy-policy.test.ts"
+   ]
+  ]
  }
 ]

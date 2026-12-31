@@ -133,5 +133,135 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0dbc1882166d16a08a26a9eda201aefd6950e6be",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "research/zve10/research/firmware/fix_hardcoded_paths.py",
+    119,
+    "compile(got, \"<t>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "research/zve10/research/firmware/fix_hardcoded_paths.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "emulators/qemu-a6400/tools/a6400_probe.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/android/bionz_look_lab/tool/fetch_mlv2_release.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "emulators/a6000/tools/mknand_synth.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "emulators/a6000/tools/camui.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "research/zve10/pmca/spk/constants.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "emulators/a6000/tools/a6kshell.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "mods/wifisync/wifisync_ap.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/android/bionz_look_lab/android/app/src/main/kotlin/com/bionz/looklab/mods/DebuggerClient.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "emulators/qemu-a7c/setup-qemu.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "research/zve10/emulator/build_menu.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "mods/a6000/mods_menu/mm_install.py"
+   ]
+  ],
+  "cobertura": [
+   3308,
+   11886
+  ],
+  "fora": {
+   "documentação": [
+    4559,
+    [
+     "docs/a6700-cp/CLAUDE.md",
+     "research/zve10/docs/archive/commands/README.md",
+     "docs/a6700-cp/AGENTS.md"
+    ]
+   ],
+   "testes": [
+    1390,
+    [
+     "apps/android/raw-usb-ref/tests/host_compile.sh",
+     "apps/android/raw-usb-ref/tests/host_compile.ps1",
+     "mods/a6000/look/isp_test.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2585,
+    [
+     "research/zve10/emulator/storage.py",
+     "research/zve10/research/firmware/zve10-session-2026-11/uvc-containment/yuy2_640.c",
+     "tools/native_camera/native_layout_resource_snapshot_v12.c"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "tools/native/a6700-wsl/Cargo.lock",
+     "tools/native/a6700-xref/Cargo.lock",
+     "tools/native/a6700-index/Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    22,
+    [
+     "apps/android/bionz_look_lab/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+     "apps/android/cinemahud/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+     "apps/android/bionz_look_lab/android/app/src/main/res/mipmap-hdpi/ic_launcher.png"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "apps/android/cinemahud/third_party/sgsr1/LICENSE",
+     "apps/android/cinemahud/third_party/sgsr1/sgsr1_shader_mobile.frag"
+    ]
+   ]
+  }
  }
 ]

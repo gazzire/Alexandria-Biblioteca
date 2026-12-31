@@ -218,5 +218,120 @@
     "browser/package.json"
    ]
   ]
+ },
+ {
+  "commit": "4cf3a4cf1c08c21935958e1341e276e6552adb0b",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "pixel/examples/shell/src/host.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "browser/src/import/desktop-entry.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/clone-terminal-browser-ui/scripts/capture.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "pixel/packages/pixel/test/bracketed-paste.test.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cli/src/upgrade.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "shared/src/extension-import.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "browser/test/extension-prompt-name.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "browser/test/canonical-url.test.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "pixel/examples/tui-host/host.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "browser/src/grab/screenshot.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "browser/src/session/session.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/clone-terminal-browser-ui/scripts/capture.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "browser/src/import/firefox.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "browser/test/e2e/extensions-d.tt.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/e2e.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "cli/src/main.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/app-icon/terminal-browser.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "browser/package.json"
+   ]
+  ]
  }
 ]

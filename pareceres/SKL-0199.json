@@ -509,5 +509,265 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "2e86af7de702d900b31d5d5637eeb6d6c3469ff2",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "plugins/ai-agency/hyperflow/templates/antigravity/skills/hyperflow-deploy/SKILL.md",
+    3,
+    "description: Hyperflow ship phase. Use when the user is ready to release — verbs like ship, push, release, deploy, \"cut a release\", \"ready to push\". Runs pre-pu"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/ai-ml/ollama-local-ai/commands/setup-ollama.md",
+    35,
+    "curl -fsSL https://ollama.com/install.sh | sh"
+   ],
+   [
+    "Instala algo que continua rodando depois",
+    "plugins/ai-ml/ollama-local-ai/commands/setup-ollama.md",
+    39,
+    "sudo systemctl enable ollama"
+   ],
+   [
+    "Envio de dado para fora",
+    "plugins/api-development/webhook-handler-creator/skills/creating-webhook-handlers/SKILL.md",
+    34,
+    "- ngrok or similar tunnel for local development testing"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "plugins/productivity/schedule-after-usage-reset/skills/schedule-after-usage-reset/SKILL.md",
+    40,
+    "token_json=$(/usr/bin/security find-generic-password -s 'Claude Code-credentials' -w 2>/dev/null)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/ai-ml/ollama-local-ai/commands/setup-ollama.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "plugins/api-development/webhook-handler-creator/skills/creating-webhook-handlers/SKILL.md"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "plugins/productivity/schedule-after-usage-reset/skills/schedule-after-usage-reset/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "plugins/ai-ml/ollama-local-ai/commands/setup-ollama.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "plugins/productivity/schedule-after-usage-reset/skills/schedule-after-usage-reset/SKILL.md"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "plugins/saas-packs/clari-pack/skills/clari-install-auth/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "plugins/ai-agency/hyperflow/templates/antigravity/skills/hyperflow-deploy/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/cli/src/commands/skills.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "marketplace/ops/install-security-headers.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "plugins/community/contributing-clanker/skills/contribute-prepare/scripts/gates/b16-local-check-allowlist.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "plugins/testing/api-fuzzer/skills/fuzzing-apis/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/ai-ml/ollama-local-ai/commands/setup-ollama.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/saas-packs/clerk-pack/skills/clerk-performance-tuning/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/api-development/api-batch-processor/skills/processing-api-batches/SKILL.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/examples/jeremy-plugin-tool/skills/plugin-auditor/SKILL.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "plugins/ai-agency/tonone/skills/warden-threat/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (só citado: teste, exemplo ou documentação)",
+    "plugins/examples/formatter/.claude-plugin/plugin.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "ops/ci/buzz/register-instance.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "plugins/ai-ml/cad-dxf-agent/skills/cad-dxf-agent/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "plugins/community/contributing-clanker/skills/contribute-prepare/agents/test-runner.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugins/community/skills-janitor/skills/janitor-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "plugins/saas-packs/figma-pack/skills/figma-prod-checklist/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "plugins/saas-packs/castai-pack/skills/castai-debug-bundle/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "plugins/security/penetration-tester/skills/detecting-sql-injection-patterns/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "plugins/community/skills-janitor/skills/janitor-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "plugins/saas-packs/lindy-pack/skills/lindy-hello-world/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "plugins/saas-packs/claude-pack/skills/clade-policy-guardrails/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "marketplace/ops/install-security-headers.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "plugins/ai-agency/hyperflow/agents/debugger.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "plugins/ai-agency/hyperflow/scripts/flush-commits.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "plugins/ai-agency/hyperflow/skills/handoff/SKILL.md"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "plugins/ai-agency/agency-os/package.json"
+   ]
+  ],
+  "cobertura": [
+   5984,
+   26585
+  ],
+  "fora": {
+   "testes": [
+    1602,
+    [
+     "plugins/saas-packs/firecrawl-pack/skills/firecrawl-migration-auditor/fixtures/project/mcp.json",
+     "skills/.curated/firecrawl-migration-auditor/fixtures/project/mcp.json",
+     "tests/fixtures/spec-currency-plugin/.mcp.json"
+    ]
+   ],
+   "documentação": [
+    300,
+    [
+     "marketplace/src/content/docs/concepts/agents.md",
+     "plugins/skill-enhancers/axiom/docs/.vitepress/config.ts",
+     "marketplace/src/pages/docs/[...slug].astro"
+    ]
+   ],
+   "passou do limite de leitura": [
+    18489,
+    [
+     "skills/.curated/compliance-audit/SKILL.md",
+     "plugins/business-tools/brand-strategy-framework/skills/brand-strategy/SKILL.md",
+     "skills/.curated/brand-strategy/SKILL.md"
+    ]
+   ],
+   "código de terceiros": [
+    3,
+    [
+     "scripts/vendor/js-yaml-4.1.1/js-yaml.mjs",
+     "scripts/vendor/js-yaml-4.1.1/README.md",
+     "scripts/vendor/js-yaml-4.1.1/LICENSE"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    156,
+    [
+     ".claude/scheduled_tasks.lock",
+     "freshie/exports/run-1/csv-exports/discovery_runs.csv",
+     "freshie/exports/run-1/csv-exports/unique_subdirs.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    51,
+    [
+     "plugins/community/hermes-tweet/assets/icon.svg",
+     "marketplace/public/favicon.svg",
+     "marketplace/public/images/spotlight-cdnsteve.svg"
+    ]
+   ]
+  }
  }
 ]

@@ -200,5 +200,207 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "928c4ba0082c6b2b4ffc83ecaabc2df899425240",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "invoking-antigravity/SKILL.md",
+    28,
+    "curl -fsSL https://antigravity.google/cli/install.sh | bash"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "invoking-antigravity/SKILL.md",
+    59,
+    "agy --dangerously-skip-permissions -p \"<task>\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "invoking-antigravity/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "invoking-antigravity/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/apply-skillignore.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "check-tools/references/tool-categories.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "plugins/development-tools/skills/check-tools/references/tool-categories.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/agent-routing"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "plugins/ai-and-reasoning/skills/invoking-antigravity/references/auth-internals.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "compiling-wgsl/scripts/forge/wgsl.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "configuring/scripts/getting_env.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "evolving-with-swarms/scripts/gateway.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "container-layer/scripts/test_build_capture.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "accessing-github-repos/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "browsing-bluesky/scripts/bsky.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/detect-version-changes.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "configuring/scripts/getting_env.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "developing-preact/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "orienting-codebases/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "exploring-data/scripts/profile_large.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "making-kinescript-videos/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "browsing-bluesky/scripts/bsky.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "plugins/ai-and-reasoning/skills/swarming-to-green/scripts/swarmkit/merge.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "plugins/code-intelligence/skills/tree-sitting/parsers/libtree_sitter_c.so"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "making-kinescript-videos/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   1667,
+   2014
+  ],
+  "fora": {
+   "testes": [
+    270,
+    [
+     "plugins/code-intelligence/skills/python-lsp/tests/fixture/pkg/__init__.py",
+     "plugins/code-intelligence/skills/searching-codebases/tests/fixture/pkg/__init__.py",
+     "python-lsp/tests/fixture/pkg/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "scripts/vendor/quick_validate.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "compiling-wgsl/scripts/selftest/paths.svg",
+     "plugins/development-tools/skills/compiling-wgsl/scripts/selftest/paths.svg",
+     "dunking-anonymously/assets/example.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "plugins/ai-and-reasoning/skills/verifying-review-findings/assets/eval.jsonl",
+     "verifying-review-findings/assets/eval.jsonl",
+     "deciding-with-confidence/assets/eval.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    28,
+    [
+     "plugins/code-intelligence/skills/tree-sitting/parsers/libtree_sitter_markdown.dylib",
+     "tree-sitting/parsers/libtree_sitter_markdown.dylib",
+     "plugins/code-intelligence/skills/tree-sitting/parsers/libtree_sitter_javascript.dylib"
+    ]
+   ]
+  }
  }
 ]

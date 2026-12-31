@@ -126,5 +126,69 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "a528060d39f119ccd1d0bb03398f955dbf27fb57",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "source/Publish.Reloaded.Release.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "source/Reloaded.Mod.Launcher/Controls/PopupLabel.xaml.cs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "source/Mods/Reloaded.Utils.Server/Publish.ps1"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "source/Mods/Reloaded.Utils.Server/Robust.Trimming.targets"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "source/Packages/Colorful.Console.1.2.2-reloaded.nupkg"
+   ]
+  ],
+  "cobertura": [
+   871,
+   1062
+  ],
+  "fora": {
+   "documentação": [
+    151,
+    [
+     "docs/requirements.txt",
+     "docs/InternalLibrariesIntro.md",
+     "docs/BuildingReloaded.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    38,
+    [
+     "source/Reloaded.Mod.Launcher/Theme/Default/R-II/Images/IconGameBanana.png",
+     "source/Reloaded.Mod.Launcher/Theme/Default/R-II/Images/IconDownloads.png",
+     "source/Reloaded.Mod.Launcher/Theme/Default/R-II/Images/IconAddApp.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "source/Packages/HandyControl.3.2.0-reloaded-1.1.0.nupkg",
+     "source/Packages/PhotoSauce.NativeCodecs.Libjxl.0.6.1-ci222723.nupkg"
+    ]
+   ]
+  }
  }
 ]

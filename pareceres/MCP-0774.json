@@ -48,5 +48,55 @@
     ".github/workflows/scorecard.yml"
    ]
   ]
+ },
+ {
+  "commit": "d88446e32e208043678c7d6a12a7c0b9e0b7af2e",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "scripts/test_check_text.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/test_scan_upstream.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".github/requirements/mcp-scanner.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check_health.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/test_check_text.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "scripts/test_check_text.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/scorecard.yml"
+   ]
+  ]
  }
 ]

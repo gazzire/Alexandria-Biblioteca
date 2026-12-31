@@ -103,5 +103,110 @@
     "tests/test_git_push_gate.py"
    ]
   ]
+ },
+ {
+  "commit": "0a05dae7447fb85d2e54513ec3eb1fab905fffa9",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/git_push_gate.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/deploy_site.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "deploy/azure/README.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_input_validation.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/security/test_input_validation.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy/setup.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/git_push_gate.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_audit_logging.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/canvas_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/canvas_mcp/core/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/git_push_gate.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/canvas_mcp/tools/student_messaging.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/setup.sh"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/canvas_mcp/core/untrusted_content.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/security/test_overhaul_output_boundaries.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/canvas_mcp/tools/code_execution.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_git_push_gate.py"
+   ]
+  ]
  }
 ]

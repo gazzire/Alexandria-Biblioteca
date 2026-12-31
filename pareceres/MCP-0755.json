@@ -68,5 +68,75 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "33fa409f6870afce4298a71fcf88fe87586dd7cf",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/auth/credential-store.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/tools/get-c2d.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/tools/get-d2c.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/auth/device-flow.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "build.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/index.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/tools/apply-design.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "test/security.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/utils/api.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/utils/args.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

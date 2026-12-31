@@ -33,5 +33,40 @@
     ".github/workflows/release.yml"
    ]
   ]
+ },
+ {
+  "commit": "de84cc5d9f92c57467c35c89e30304562d920318",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmarks/harness/expanded.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "benchmarks/agent-audit/charts/goals.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/agent-audit/harness/dexsql_replay.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "benchmarks/charts/memory.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yml"
+   ]
+  ]
  }
 ]

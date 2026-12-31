@@ -150,5 +150,162 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c70f41edbd287e17e9805edc0f2f7ebdf13e74b0",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "release/artifacts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/backstop.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "release/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/backstop.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "site/src/data/site.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/biomcp-fetch/src/destination_tests.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "site/examples/server-mcp-http/run.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "release/vendor.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "release/append_check.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "release/test_gate.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/biomcp-fetch/src/record_rpc.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "release/_biomcp_launcher.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "crates/biomcp-fetch/src/declaration.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/test_same_question_compare.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "crates/biomcp-fetch/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/backstop.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "release/container_check.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "release/published.py"
+   ]
+  ],
+  "cobertura": [
+   3471,
+   13507
+  ],
+  "fora": {
+   "testes": [
+    9691,
+    [
+     "tests/interop/pyproject.toml",
+     "tests/interop/package.json",
+     "crates/biomcp/tests/runner/cell_line/chembl.rs"
+    ]
+   ],
+   "documentação": [
+    258,
+    [
+     "site/src/content/docs/reference/commands/get.md",
+     "site/src/content/docs/reference/commands/store.md",
+     "site/src/content/docs/reference/commands/saved.md"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "site/src/content/i18n/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    21,
+    [
+     "site/themes/blue/mark-light.svg",
+     "site/themes/purple/mark-light.svg",
+     "site/themes/blue/mark-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "tools/tensor-proto-generator/Cargo.lock",
+     "Cargo.lock",
+     "release/secrets.ignore.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    58,
+    [
+     "crates/biomcp-types/schemas/drug-interactions.json",
+     "sdlc/planning/slices/variant.md",
+     "crates/biomcp-types/schemas/drug-label.json"
+    ]
+   ]
+  }
  }
 ]

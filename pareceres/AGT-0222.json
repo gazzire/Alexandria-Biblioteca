@@ -435,5 +435,218 @@
     ]
    }
   }
+ },
+ {
+  "commit": "6146c6807cf88680e9c101f666c779c98acf65cf",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/build-agent-rootfs.sh",
+    376,
+    "\"$rootfs_dir/etc/shadow\""
+   ],
+   [
+    "Envio de dado para fora",
+    "scripts/check-older-engines.py",
+    33,
+    "\"wget -q -T 10 -O /dev/null http://example.com && echo network\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "scripts/check-older-engines.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/smolvm-paths/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    ".oss-scanner/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "crates/smolvm-agent/src/live_resources.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "lib/libkrun.1.dylib"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/build-libkrun-linux.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "crates/smolvm-s3fs/src/sigv4.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "crates/smolvm-agent/src/main.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "src/api/mod.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check-older-engines.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/vm/rosetta.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/smolvm-s3fs/src/fs.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/no-ai-attribution.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "crates/smolvm-registry/src/client.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/api/mod.rs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "scripts/build-agent-rootfs.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/ssh/identity.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/secrets.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "crates/smolvm-registry/src/client.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-libkrun.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/build-crun.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "lib/vulkan-guest-driver/aarch64/libvulkan_virtio.so"
+   ]
+  ],
+  "cobertura": [
+   615,
+   1275
+  ],
+  "fora": {
+   "código de terceiros": [
+    296,
+    [
+     "vendor/tar/tests/archives/sparse-n.sh",
+     "vendor/smoltcp/ci.sh",
+     "vendor/smoltcp/src/iface/rpl/mod.rs"
+    ]
+   ],
+   "documentação": [
+    128,
+    [
+     "docs/gpu-cuda/SKILL.md",
+     "docs/docker-in-machine/scripts/create-docker-machine.sh",
+     "docs/branch-and-checkpoint/scripts/schedule.sh"
+    ]
+   ],
+   "testes": [
+    215,
+    [
+     "tests/cuda-device/run-handoff.sh",
+     "tests/cuda-device/check-preview.sh",
+     "tests/cuda-device/build-bridge.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "flake.lock",
+     "crates/smolvm-network/fuzz/Cargo.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "assets/logo.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "lib/vulkan-guest-driver/x86_64/libvulkan_virtio.so"
+    ]
+   ]
+  }
  }
 ]
