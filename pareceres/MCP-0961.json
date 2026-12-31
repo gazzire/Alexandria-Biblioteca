@@ -93,5 +93,100 @@
     ".github/workflows/release.yaml"
    ]
   ]
+ },
+ {
+  "commit": "1ee896ad91377c94f251f6e8069a9fd4055dedfa",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/dev/install_branch.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "src/opik_mcp/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/feedback/test_redaction.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/hermetic/test_unsafe_ids.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "plugins/opik/skills/opik/references/tracing-rest-api.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/dev/install_branch.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "plugins/opik/skills/opik/references/tracing-python.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/format_python.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "tests/analytics/test_privacy.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/opik_mcp/feedback/__init__.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/client/test_read.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/code-reviewer.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/hermetic/servers.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/release.yaml"
+   ]
+  ]
  }
 ]

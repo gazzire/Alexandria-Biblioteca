@@ -53,5 +53,60 @@
     "dev/unwedge.py"
    ]
   ]
+ },
+ {
+  "commit": "9f5d554e859a2f03d6e7e43d6b0a7d492c75ed03",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dev/sandbox_runner.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "server/main.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "dev/db_search.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/dblib.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dev/capture_window.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "server/tests/test_altium_install.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "dev/db_search.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "dev/unwedge.py"
+   ]
+  ]
  }
 ]

@@ -74,5 +74,81 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "20517496427d1b23272c81488a6e580551697412",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "public/api-docs/app.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ml/eval_floorplan_vision_parity.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/http-client.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   2022,
+   2564
+  ],
+  "fora": {
+   "testes": [
+    215,
+    [
+     "tests/fixtures/solar-term.ts",
+     "tests/systems/cpu-percentiles.ts",
+     "tests/cli/worker-fetch.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    17,
+    [
+     "src/lib/settings-lock.ts",
+     "ml/data/hard_cases.jsonl",
+     "ml/data/aistudio/wave9_heldout_eval.jsonl"
+    ]
+   ],
+   "documentação": [
+    28,
+    [
+     "docs/audit-48/depth.md",
+     "docs/audit-48/schools.md",
+     "docs/audit-48/closure.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    245,
+    [
+     "public/pwa-maskable-192x192.png",
+     "public/apple-touch-icon.png",
+     "public/cards/oracle/054.webp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    37,
+    [
+     "src/data/characters/references-06.json",
+     "src/data/characters/references-05.json",
+     "src/data/characters/references-12.json"
+    ]
+   ]
+  }
  }
 ]

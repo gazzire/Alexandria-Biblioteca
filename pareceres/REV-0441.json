@@ -58,5 +58,65 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0baa8feef430837c7bb9bae94ea5fca9faef4a7b",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/install-vulkan-sdk-macos/action.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "source/world/streaming_manager.h"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/install-vulkan-sdk-macos/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "resources/boattour.bnk"
+   ]
+  ],
+  "cobertura": [
+   1630,
+   2309
+  ],
+  "fora": {
+   "código de terceiros": [
+    651,
+    [
+     "third_party/build_thirdparty.bat",
+     "third_party/build_thirdparty.sh",
+     "third_party/libbinkdec/src/LogError.cpp"
+    ]
+   ],
+   "passou do limite de leitura": [
+    19,
+    [
+     "resources/mods/pedestrians/Files/OpenTDU/Pedestrians/pednav_44928_48384.pnav",
+     "resources/mods/pedestrians/Files/OpenTDU/Pedestrians/pednav_45696_48384.pnav",
+     "resources/mods/pedestrians/Files/OpenTDU/Pedestrians/pednav_44160_46848.pnav"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    9,
+    [
+     "screenshots/boattour.jpg",
+     "screenshots/carshowcase_exige.jpg",
+     "screenshots/login.jpg"
+    ]
+   ]
+  }
  }
 ]

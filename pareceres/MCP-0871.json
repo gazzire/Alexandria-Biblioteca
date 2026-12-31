@@ -67,5 +67,74 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e67606a75a4d547f5e8c3fc4867c5600d316a98e",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-event.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/utils/eventEncryption.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/build-event.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build-event.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   97,
+   189
+  ],
+  "fora": {
+   "testes": [
+    64,
+    [
+     "src/utils/eventDateTime.test.ts",
+     "src/server/options.test.ts",
+     "src/utils/appleScriptAttendees.integration.test.ts"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/plans/2026-02-27-code-review-fixes-plan/task-006-cli-executor-documentation.md",
+     "docs/plans/2026-02-27-code-review-fixes-plan/task-007-final-verification.md",
+     "docs/plans/2026-02-27-code-review-fixes-plan/task-001-swift-filtering-impl.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "bin/event"
+    ]
+   ]
+  }
  }
 ]

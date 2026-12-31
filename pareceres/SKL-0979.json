@@ -43,5 +43,131 @@
     "public/models/gen/airliner.glb"
    ]
   ]
+ },
+ {
+  "commit": "f0bf5466ae782af2043a5557cb316aa6c6a71bd5",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "assets/mac/recorder.swift"
+   ],
+   [
+    "alto",
+    "Texto invisível revelado",
+    "apps/ui/src/components/ui/knowns/emoji-picker/emoji-data.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "crates/takeworks-pipeline/src/maker/errands.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "crates/takeworks-agent/src/catalog.rs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/ui/src/components/ui/knowns/emoji-picker/emoji-data.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "apps/ui/src/components/ui/knowns/emoji-picker/emoji-data.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/desktop/src/mcp_client.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/publish.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/mcp_server.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/ui/src/lib/draft.ts"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/ui/src/parts/attachments.tsx"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/icons/icon.icns"
+   ]
+  ],
+  "cobertura": [
+   841,
+   1164
+  ],
+  "fora": {
+   "código de terceiros": [
+    42,
+    [
+     "vendor/sea-g2p/src/lang/en/mod.rs",
+     "vendor/sea-g2p/src/core/mod.rs",
+     "vendor/sea-g2p/src/lang/mod.rs"
+    ]
+   ],
+   "testes": [
+    118,
+    [
+     "crates/takeworks-pipeline/src/maker/tests/late_footage.rs",
+     "crates/takeworks-library/tests/skill_folders.rs",
+     "crates/takeworks-pipeline/tests/recorded/library.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "assets/kits/cutaway/source/bun.lock",
+     "assets/kits/globe/source/bun.lock",
+     "apps/ui/bun.lock"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "docs/releases/0.1.2.md",
+     "docs/releases/0.1.1.md",
+     "docs/releases/0.1.3.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    142,
+    [
+     "apps/desktop/icons/menu-bar.png",
+     "apps/ui/public/icon.svg",
+     "apps/desktop/icons/tray.png"
+    ]
+   ]
+  }
  }
 ]

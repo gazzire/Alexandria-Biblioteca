@@ -87,5 +87,99 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "bc9f7f8ff697655cf678e61d492e3b722c5a89ec",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/startupLog.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/packageMacPkg.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/nodes/trumanMap/src/agentHost.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/saveFile.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/linuxLauncher.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/scripts/macXcrun.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/installer/installLinuxRuntime.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/server/src/utils/ffmpeg/index.ts"
+   ]
+  ],
+  "cobertura": [
+   2644,
+   4215
+  ],
+  "fora": {
+   "traduções": [
+    721,
+    [
+     "packages/i18n/package.json",
+     "packages/i18n/src/messageText.ts",
+     "packages/i18n/src/errors.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    716,
+    [
+     "packages/nodeScaffold/src/nodeAi.ts",
+     "packages/nodes/trumanMap/src/masterNature/woodyExpansionBatchTen.ts",
+     "packages/nodes/trumanMap/src/masterObjects/electronicExpansionBatchFive.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "packages/modelIcons/src/icons/fallback.svg",
+     "packages/assets/logo.iconset/icon_16x16.png",
+     "packages/assets/logo.iconset/icon_16x16@2x.png"
+    ]
+   ],
+   "documentação": [
+    106,
+    [
+     "docs/images/sponsors/metaso.svg",
+     "docs/readme.md",
+     "docs/images/atomgitLogo.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "bun.lock"
+    ]
+   ]
+  }
  }
 ]

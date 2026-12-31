@@ -73,5 +73,80 @@
     "packages/proxy/package.json"
    ]
   ]
+ },
+ {
+  "commit": "5f957ce5738042bc2598a72e886ee86ba18ced62",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/core/src/agent-cache.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/disengage-matrix.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/core/src/copilot.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/core/src/aether.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/core/src/auth.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/harness/prompts/gen.mjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/hypotheses.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/harness/prompts/gen.mjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/code-interp-egress-diag.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/proxy/package.json"
+   ]
+  ]
  }
 ]

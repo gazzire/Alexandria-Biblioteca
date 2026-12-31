@@ -122,5 +122,134 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c438bac9de8e4fc1a7caaea640b25bfa2e7dc4b1",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/utils/techlog/TechLogCapture.java"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/edt-pin.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "native/embed-sidecar/tools/stage-windows-licenses.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/git/GitOperands.java"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/test_release_workflows.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "native/embed-sidecar/tools/check_sidecar.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_release_workflows.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "tools/semantic-model/requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "rules/CLAUDE.md.example"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/git/GitRedaction.java"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/git/GitRemoteArgument.java"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/scripts/install-webkit-4.0.sh"
+   ]
+  ],
+  "cobertura": [
+   2114,
+   4717
+  ],
+  "fora": {
+   "testes": [
+    1890,
+    [
+     "tests/semantic-bench/run_embed.ps1",
+     "tests/conformance/modern.sh",
+     "tests/e2e/SKILL.md"
+    ]
+   ],
+   "documentação": [
+    169,
+    [
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/doc/PlatformMemberFilter.java",
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/doc/PlatformHelpNames.java",
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/doc/PlatformProjectContext.java"
+    ]
+   ],
+   "passou do limite de leitura": [
+    475,
+    [
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/impl/InfobaseSessionsTool.java",
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/tools/impl/StandaloneServerTool.java",
+     "mcp/bundles/com.ditrix.edt.mcp.server/src/com/ditrix/edt/mcp/server/EdtServices.java"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    63,
+    [
+     "mcp/bundles/com.ditrix.edt.mcp.server.semantic/icons/run-stop.png",
+     "mcp/bundles/com.ditrix.edt.mcp.server.semantic/icons/project.png",
+     "mcp/bundles/com.ditrix.edt.mcp.server.semantic/icons/run-start.png"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     ".claude/skills/edt-mcp-testing/references/translation/get_translation_project_info.md",
+     ".claude/skills/edt-mcp-testing/references/translation/translate_configuration.md",
+     ".claude/skills/edt-mcp-testing/references/translation/generate_translation_strings.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "native/embed-sidecar/Cargo.lock",
+     ".github/conformance/package-lock.json",
+     ".github/conformance-modern/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

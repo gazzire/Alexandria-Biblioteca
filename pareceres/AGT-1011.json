@@ -420,5 +420,137 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "60228aa09f6cddd46949b95759aeeb2cb1ea2473",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "webui/mineru_webui/resources/office_preview/assets/font-source-load-B72WC_hN-Bd4IMuSL.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "webui/mineru_webui/resources/epub_preview/epub.min.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "mineru/utils/stdio.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "webui/mineru_webui/resources/epub_preview/epub.min.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mineru/doclib/client.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "webui/mineru_webui/resources/render/fonts/mathjax-newcm-font/svg.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mineru/cli/commands/server.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "docker/china/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mineru/cli/commands/read.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "mineru/doclib/core/fts_content.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mineru/config.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/check_transformers5_dependencies.py"
+   ]
+  ],
+  "cobertura": [
+   989,
+   2111
+  ],
+  "fora": {
+   "documentação": [
+    388,
+    [
+     "docs/assets/examples/tasks-curl.sh",
+     "docs/javascripts/repo-stats.js",
+     "docs/_hooks/check_site.py"
+    ]
+   ],
+   "testes": [
+    383,
+    [
+     "tests/unittest/test_middle_json_validator.py",
+     "tests/unittest/test_flash_model.py",
+     "tests/unittest/test_legacy_office_model_paths.py"
+    ]
+   ],
+   "código de terceiros": [
+    292,
+    [
+     "webui/frontend/vendor/exav-0.0.4/renderer.js",
+     "webui/mineru_webui/resources/pdf_preview/vendor/pdfjs/wasm/jbig2_nowasm_fallback.js",
+     "webui/mineru_webui/resources/pdf_preview/vendor/pdfjs/wasm/openjpeg_nowasm_fallback.js"
+    ]
+   ],
+   "passou do limite de leitura": [
+    50,
+    [
+     "webui/mineru_webui/resources/office_preview/assets/render-worker-B_DHwO83-DefeURsN.js",
+     "webui/mineru_webui/resources/office_preview/assets/render-worker-DJiTKRyP-BFoJv6Hf.js",
+     "webui/mineru_webui/resources/office_preview/assets/docx-CEsjvAIe.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "mineru/resources/onnx_calibration/line-5.png",
+     "mineru/resources/onnx_calibration/line-3.png",
+     "mineru/resources/onnx_calibration/line-6.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "webui/frontend/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

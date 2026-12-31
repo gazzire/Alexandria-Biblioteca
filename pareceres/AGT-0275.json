@@ -388,5 +388,131 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "198b556730e1a1602e694529ff3615fc3441d412",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/apple-runner/src/legacy-xctest-device-set.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/setup-fixture-app/fetch-artifact.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/platform-android/src/apksim/interactions.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/apple-runner/src/runner-transport.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "packages/react-native/src/companion/client-companion-tunnel-worker.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/command-surface/src/schema/command-overrides.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/test-app/foldable/duo-pose-semantic.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/command-surface/src/schema/command-overrides.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "packages/platform-apple/src/system/runtime.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/cli/cloud-response.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/contracts/src/credential-transport.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/apple-runner/src/runner-toolchain-identity.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/dogfood/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/mutation/coverage-scope.ts"
+   ]
+  ],
+  "cobertura": [
+   3204,
+   7179
+  ],
+  "fora": {
+   "documentação": [
+    206,
+    [
+     "docs/agents/triage-labels.md",
+     "docs/agents/web-backend.md",
+     "docs/agents/device-foldable.md"
+    ]
+   ],
+   "testes": [
+    3475,
+    [
+     "src/cli/commands/shared.test.ts",
+     "src/cli/commands/connection-lease-transaction.test.ts",
+     "src/cli/commands/connection-presentation.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "scripts/check-affected/host-lock.ts",
+     "packages/kernel/src/keyed-lock.ts",
+     "packages/host-kit/src/internal/process-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    284,
+    [
+     "packages/provider-webdriver/src/runtime-session.ts",
+     "packages/client/src/index.ts",
+     "packages/apple-runner/src/runner-session.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "website/src/fonts/GeistMono-Regular.woff2",
+     "website/src/fonts/GeistMono-Medium.woff2",
+     "website/src/fonts/Switzer-Regular.woff2"
+    ]
+   ]
+  }
  }
 ]

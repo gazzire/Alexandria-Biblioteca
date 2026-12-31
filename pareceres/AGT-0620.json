@@ -299,5 +299,154 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "10c3ea6b9f1b94c5a855ed3c4c414452cf7a0f33",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/kernel/env_expand.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "kitty-ops/research/01MB1Y1ZCJPN6NHEBGP06Y11V9/activate.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".github/CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/specify_cli/cli/commands/init.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/specify_cli/assets/skills/spec-kitty-mission-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/ci/sonarcloud_branch_review.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/ci/check_legacy_lifecycle_log_untouched.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "kitty-specs/merge-seam-test-isolation-campsite-01M3F61E/research/global_state_scan_prototype.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/aggregate_source.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "site/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".kittify/test-suite-speedup-workflow.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "scripts/ci/nightly_xunit.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "execution-service/custody-core/src/main/java/org/openkitty/custody/domain/Eligibility.java"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/ci/nightly_escalation.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/ci/bot_pr_publish.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/ci/bot_pr_publish.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "kitty-specs/lane-worktree-friction-research-01M6QS30/research/scripts/classify.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: comentário)",
+    "src/specify_cli/compat/remediation.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "AGENTS.md"
+   ]
+  ],
+  "cobertura": [
+   8706,
+   39490
+  ],
+  "fora": {
+   "testes": [
+    4086,
+    [
+     "tests/cli/commands/__init__.py",
+     "tests/specify_cli/cli/commands/__init__.py",
+     "tests/agent/cli/commands/__init__.py"
+    ]
+   ],
+   "documentação": [
+    602,
+    [
+     "scripts/docs/__init__.py",
+     "src/specify_cli/docs/__init__.py",
+     "scripts/docs/frontmatter_shape.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5347,
+    [
+     "kitty-specs/002-lightweight-pypi-release/research/evidence-log.csv",
+     "kitty-specs/002-lightweight-pypi-release/research/source-register.csv",
+     "kitty-specs/005-refactor-mission-system/research/evidence-log.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    20743,
+    [
+     "kitty-specs/report-only-pinned-pack-inputs-01M6GRG8/traces/approach.md",
+     "kitty-specs/retrospect-rejection-signal-01M3W27M/lanes.json",
+     "kitty-specs/verdict-matrix-rmw-preservation-01M32M9G/contracts/adversarial-evidence-contract.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     "src/specify_cli/tool_surface/bundles/assets/logo.png"
+    ]
+   ]
+  }
  }
 ]

@@ -78,5 +78,85 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "bafd9f5e6e5589f0a64406ed1972f2e427b0dcca",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/Equibles.Web/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/Equibles.Migrations/Migrations/20260911230419_RetargetIssuerIngestionCheckpoints.cs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/Equibles.Web/Views/EquiblesAccount/Index.cshtml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "Directory.Build.props"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   3772,
+   8304
+  ],
+  "fora": {
+   "testes": [
+    4083,
+    [
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/DETR-posttrade-2026-12-08T00_00.json.gz",
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/excerpt/DETR-posttrade-2026-12-07T07_02.json.gz",
+     "tests/Equibles.UnitTests/TestAssets/Xetra/DelayedTrades/excerpt/DETR-posttrade-2026-12-07T07_03.json.gz"
+    ]
+   ],
+   "documentação": [
+    95,
+    [
+     "docs/README.md",
+     "docs/guide/how-to-enable-authentication.md",
+     "docs/guide/how-to-view-proposed-sales.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "src/Equibles.Web/wwwroot/favicon/favicon/favicon-16x16.png",
+     "src/Equibles.Web/wwwroot/favicon/favicon/safari-pinned-tab.svg",
+     "src/Equibles.Web/wwwroot/favicon/favicon/favicon-32x32.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/Equibles.EquityMarkets.BusinessLogic/Directory/Reference/mic-lei-20261214.csv",
+     "src/Equibles.Web/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    345,
+    [
+     "src/Equibles.Migrations/Migrations/20260609232334_AddNportHoldingCusipIndex.Designer.cs",
+     "src/Equibles.Migrations/Migrations/20260610013221_WidenInstitutionalHoldingTitleOfClass.Designer.cs",
+     "src/Equibles.Migrations/Migrations/20260610013258_AddFinancialFactDimensionsKeyAndXbrlFactsTracking.Designer.cs"
+    ]
+   ]
+  }
  }
 ]

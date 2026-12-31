@@ -596,5 +596,240 @@
     ]
    }
   }
+ },
+ {
+  "commit": "bc57cc159701c7fd6905d24f5544cccd1585605b",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    45,
+    "Run **<U+0060>make install-hooks<U+0060>** once per clone so <U+0060>.githooks<U+0060> runs <U+0060>make precommit<U+0060> and <U+0060>pnpm --filter octop-dashb"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "scripts/install-octop.sh",
+    224,
+    "die \"Failed to install uv. Run manually: pip3 install uv -i https://mirrors.cloud.tencent.com/pypi/simple\""
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "src/octop/infra/agents/experts/supplements/octop-assistant/SKILL.md",
+    131,
+    "curl -fsSL https://download.octop.cloud/octop/scripts/install.sh | bash"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/octop/infra/control/desktop/setup.py",
+    860,
+    "rm -f /etc/systemd/system/octop-desktop-xvnc.service \\\\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "src/octop/infra/control/desktop/setup.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "src/octop/infra/agents/experts/supplements/octop-assistant/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "scripts/install-octop.sh"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/src/build/linux-after-install.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "scripts/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "desktop/portable/package-linux-docker.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-octop.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/octop/infra/git/target.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "desktop/src/main/session/safe-storage-cipher.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/src/main/session/device-session.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "desktop/portable/bundle_open_computer_use.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/octop/api/routers/decision.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/octop/infra/agents/experts/library/tencent-cvm-ops/skills/cvm-ai-doctor/references/system-logs-deep-auth.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/octop/infra/agents/plugins/bundled/tailscale/skills/tailscale-reachability/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/octop/infra/auth/ldap/client.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "src/octop/infra/db/repos/sessions.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/octop/infra/agents/memory/sqlite_storage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/docker/docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".cursor/skills/dogfood/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/octop/api/routers/terminal.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".githooks/pre-commit"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "desktop/src/package.json"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/install-octop.sh"
+   ]
+  ],
+  "cobertura": [
+   2719,
+   4964
+  ],
+  "fora": {
+   "testes": [
+    1359,
+    [
+     "tests/support/fixtures/general-assistant/skills/stock-info/SKILL.md",
+     "packages/dashboard/src/pages/Chat/hooks/turnStatusGate.test.ts",
+     "packages/dashboard/src/pages/Chat/hooks/frameThread.test.ts"
+    ]
+   ],
+   "traduções": [
+    17,
+    [
+     "src/octop/i18n/domains/tls.py",
+     "src/octop/i18n/domains/slash.py",
+     "src/octop/i18n/domains/skills.py"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "scripts/fnos/vendor/storage_errors.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    229,
+    [
+     "packages/dashboard/src/assets/window-controls/minimize.svg",
+     "packages/dashboard/src/assets/window-controls/maximize.svg",
+     "packages/dashboard/src/assets/connectors/weknora.svg"
+    ]
+   ],
+   "documentação": [
+    83,
+    [
+     "docs/plugin-channels.md",
+     "docs/dev/branching-and-release.md",
+     "docs/agent-call-agent.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    553,
+    [
+     "src/octop/infra/agents/experts/library/tencent-cvm-ops/kb/03-变更门控与回滚规范.md",
+     "src/octop/infra/agents/experts/library/tencent-cvm-ops/kb/06-TAT远程执行规范.md",
+     "src/octop/infra/agents/managed_seed/manifest.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "desktop/src/pnpm-lock.yaml",
+     "pnpm-lock.yaml",
+     "uv.lock"
+    ]
+   ]
+  }
  }
 ]

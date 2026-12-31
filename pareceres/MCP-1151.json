@@ -289,5 +289,126 @@
     ]
    }
   }
+ },
+ {
+  "commit": "59dac01f89f492b1c5be22ef3a1e0504fe8f1221",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/mcp/sanitize.go"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "internal/agents/render.go"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/gortex/upgrade.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/astquery/rules_sast_go.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/contracts/schema_enrich_py.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/issue40_context_repro.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/server/auth.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/artifacts/artifacts.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "internal/astquery/rules_sast_javascript.go"
+   ]
+  ],
+  "cobertura": [
+   3078,
+   10494
+  ],
+  "fora": {
+   "testes": [
+    6812,
+    [
+     "bench/fixtures/di/angular/package.json",
+     "bench/fixtures/di/fastapi/pyproject.toml",
+     "bench/fixtures/di/nestjs/package.json"
+    ]
+   ],
+   "documentação": [
+    42,
+    [
+     "docs/agents.md",
+     "internal/docs/render.go",
+     "internal/docs/docs.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    553,
+    [
+     "internal/resolver/csharp_iface_dispatch.go",
+     "internal/mcp/source_search_root.go",
+     "internal/graph/store_sqlite/store_content_fts.go"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "internal/eval/stdbench/testdata/coir/queries.jsonl",
+     "internal/eval/stdbench/testdata/coir/corpus.jsonl",
+     "internal/eval/stdbench/testdata/contextbench.jsonl"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "assets/wall.svg",
+     "assets/wall.png",
+     "assets/graph.png"
+    ]
+   ]
+  }
  }
 ]

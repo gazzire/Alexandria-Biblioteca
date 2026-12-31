@@ -28,5 +28,35 @@
     "scripts/check-pack-allowlist.mjs"
    ]
   ]
+ },
+ {
+  "commit": "eb1a195ee1044fa40003fa8be5a39aa3383d2728",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".gitignore"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/generate-playground.mjs"
+   ],
+   [
+    "medio",
+    "Chave de pagamento escrita dentro do arquivo (poder sensível)",
+    "playground/lanes/21.10/src/main.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/check-pack-allowlist.mjs"
+   ]
+  ]
  }
 ]

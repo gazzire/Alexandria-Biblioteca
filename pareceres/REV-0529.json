@@ -58,5 +58,65 @@
     "tools/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "85dc7311492ccb8ce59f60b967b0458f5be93b64",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "rvx-sdk/rv.mk"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "usb-helper/build.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "usb-helper/tests/hfs_test.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/tests/fixtures/music_location.c"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "boot/hfsplus/tests/run_probe.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/firmware.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/build.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "usb-helper/tests/fixtures/upload.dfu"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "tools/setup.py"
+   ]
+  ]
  }
 ]
