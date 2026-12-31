@@ -443,5 +443,227 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ff79a268fe7c7d47a56f313fa7ce75071639cd2e",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "bin/smoke/spawn-env-e2e.smoke.ts",
+    67,
+    "const r = spawnSync(process.execPath, [\"-e\", 'console.log(\"ENV \" + JSON.stringify(process.env))'],"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/docker/entrypoint.sh",
+    27,
+    "if (exec 3<>\"/dev/tcp/${host}/${port}\") 2>/dev/null; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "deploy/docker/entrypoint.sh"
+   ],
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "bin/smoke/spawn-env-e2e.smoke.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "bin/smoke/spawn-env-e2e.smoke.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "implementations/manager/smoke/acceptance-1649.mjs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: comentário)",
+    "bin/smoke/no-npx-tsx.smoke.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "examples/02-self-improving-console/harness/run-once.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bin/smoke/daemon-desktop-no-service-darwin.smoke.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bin/smoke/daemon-generation-poll.smoke.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "desktop/scripts/check-command-line-linux.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "implementations/auth/src/grant-command.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "bin/scripts/pin-npm-node.cjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "implementations/acp/src/launcher.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "implementations/cli/smoke/persona-catalog-shared.smoke.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bin/daemon/install-native-intent.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "bin/smoke/_fixture-seat.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bin/daemon/agent-app-key.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "claude-plugin/cotal/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/daemon/install-linux-autostart.ts"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "bin/scripts/pin-npm-node.cjs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "examples/03-personas/agents/_template.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "extensions/connector-claude-code/src/provider-keys.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "packages/core/src/loopback.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "extensions/connector-core/smoke/gateway-events.smoke.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "bin/daemon/install-linux-autostart.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bin/daemon/agent-app-status.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bin/smoke/claude-presence-live.smoke.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/workspace/src/full-access.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/02-self-improving-console/run-agent.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bin/package.json"
+   ]
+  ],
+  "cobertura": [
+   3556,
+   9182
+  ],
+  "fora": {
+   "testes": [
+    410,
+    [
+     "bin/smoke/fixtures/pnpm-policy/package.json",
+     "implementations/cli/smoke/fixtures/connector-retention-namespace.sh",
+     "desktop/test/deb-reinstall-failure.sh"
+    ]
+   ],
+   "código de terceiros": [
+    84,
+    [
+     "implementations/tui/vendor/opencode/packages/tui/src/util/string-width.ts",
+     "implementations/tui/vendor/opencode/packages/tui/src/util/record.ts",
+     "implementations/tui/vendor/opencode/packages/util/src/hash.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "packages/workspace/src/advisory-lock.ts",
+     "packages/core/src/advisory-lock.ts",
+     "scripts/mutations/catalog-apply-under-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4863,
+    [
+     "implementations/cli/smoke/update-manager-pin-live.smoke.ts",
+     "implementations/cli/smoke/chat-open-after-wake.smoke.ts",
+     "packages/workspace/smoke/manager-instance-retire.smoke.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    93,
+    [
+     "assets/agents/opencode-mono.svg",
+     "assets/agents/pi-mono.svg",
+     "assets/agents/opencode.svg"
+    ]
+   ],
+   "documentação": [
+    168,
+    [
+     "docs/design/agent-link-incarnation-shape.md",
+     "docs/design/agent-link-journal-shape.md",
+     "docs/overview.mdx"
+    ]
+   ]
+  }
  }
 ]

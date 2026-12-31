@@ -189,5 +189,103 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4b5ceb51318cfce69b0813fa12f632f11159af45",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "server/report-worker/tools/fetch_report.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/test_assert_release_unpublished.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "lib/data/food_csv_import.dart"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "ios/Runner.xcodeproj/project.pbxproj"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "server/report-worker/src/index.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/report-worker/src/index.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/test_gen_altstore_source.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/athlete/adventurer.osat"
+   ]
+  ],
+  "cobertura": [
+   805,
+   2462
+  ],
+  "fora": {
+   "testes": [
+    1268,
+    [
+     "android/app/src/test/kotlin/wtf/openstrap/openstrap_edge/WidgetLanguageTest.kt",
+     "android/app/src/test/kotlin/wtf/openstrap/openstrap_edge/CompanionAppearGateTest.kt",
+     "android/app/src/test/kotlin/wtf/openstrap/openstrap_edge/StartGuardedTest.kt"
+    ]
+   ],
+   "documentação": [
+    61,
+    [
+     "docs/.nojekyll",
+     "docs/robots.txt",
+     "docs/sitemap.xml"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    325,
+    [
+     "ios/Runner/Assets.xcassets/AppIconBW.appiconset/Icon-BW-20x20@1x.png",
+     "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png",
+     "ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "ios/Podfile.lock",
+     "pubspec.lock",
+     "server/report-worker/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

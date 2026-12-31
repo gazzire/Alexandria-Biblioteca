@@ -191,5 +191,98 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8d8232812c6aed958ad47cc16117f770ae9b8aab",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "openapi.json"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/publish-packages.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/runtime-probes/constants.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/runtime-probes/phases/browser/core.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/runtime-probes/phases/runtime-observability/console-intercept-jsdom.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "openapi.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "DISCLOSURE"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "src/server/domains/platform/handlers/platform-utils.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/server/MCPServer.search.handlers.call.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/repo-hygiene.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/server/domains/tls-inspector/handlers/websocket-handlers.ts"
+   ]
+  ],
+  "cobertura": [
+   1763,
+   3964
+  ],
+  "fora": {
+   "testes": [
+    2050,
+    [
+     "tests/server/domains/instrumentation/hooks/exports.test.ts",
+     "tests/server/domains/instrumentation/hooks/preset-definitions.content.test.ts",
+     "tests/server/domains/instrumentation/hooks/preset-definitions.test.ts"
+    ]
+   ],
+   "documentação": [
+    150,
+    [
+     "docs/.vitepress/theme/shims-vue.d.ts",
+     "docs/.vitepress/theme/index.ts",
+     "docs/.vitepress/config.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

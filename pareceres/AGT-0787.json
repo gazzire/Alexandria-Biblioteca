@@ -647,5 +647,215 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7bf0bb7c590f66ddac566aea0e7ef2b4212a0ef2",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/harness-improvement/references/platforms/claude.md",
+    92,
+    "- <U+0060>permissionMode<U+0060> supports <U+0060>default<U+0060>, <U+0060>acceptEdits<U+0060>, <U+0060>auto<U+0060>, <U+0060>dontAsk<U+0060>, <U+0060>bypassPer"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/backend/cmd/mock-agent/claude_notification_fixture.go",
+    42,
+    "background.startTool(nextToolID(), \"Read\", acp.ToolKindRead, map[string]any{\"file_path\": \"/etc/shadow\"})"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/backend/cmd/mock-agent/claude_notification_fixture.go"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/harness-improvement/references/platforms/claude.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/web/e2e/helpers/code-server-install.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/scripts/prepare-pr-review.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "apps/backend/cmd/mock-agent/claude_notification_fixture.go"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/agents"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/backend/dockerfiles/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/lib/utils/caret-position.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/verify-create-task-profile-validation.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/scripts/ci-dependencies.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/scripts/claude-read-pr-file.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/app/actions/executors.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/ci-dependencies.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "apps/backend/internal/agent/agents/minimax_acp.go"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/plan/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "apps/backend/internal/sshtransport/migration.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/web/app/settings/executors/new/[type]/ssh-config.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "scripts/release/update-homebrew-tap.sh"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "apps/web/components/task/file-tree-editor-target.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/agents/pr-poller.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/git_fixture.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/pluginsdk/public-trust.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    ".agents/skills/commit/SKILL.md"
+   ]
+  ],
+  "cobertura": [
+   7821,
+   43864
+  ],
+  "fora": {
+   "testes": [
+    16428,
+    [
+     "apps/web/e2e/fixtures/managed-runtime-npm.sh",
+     "apps/web/hooks/use-metrics-freshness-clock.test.ts",
+     "apps/web/hooks/use-system-metrics-subscription.test.ts"
+    ]
+   ],
+   "documentação": [
+    13388,
+    [
+     "docs/specs/office/requirements/agents.md",
+     "docs/specs/agents/README.md",
+     "docs/plans/remote-executor-experience/evidence/review-correction-linux-machine-facts-2026-12-18/live-collector-probe.go"
+    ]
+   ],
+   "traduções": [
+    371,
+    [
+     "apps/web/src/locales/zh-cn/settings.json",
+     "apps/web/src/locales/zh-hk/settings.json",
+     "apps/web/src/locales/zh-tw/settings.json"
+    ]
+   ],
+   "código de terceiros": [
+    10,
+    [
+     "apps/desktop/src-tauri/vendor/tauri-plugin-single-instance/src/semver_compat.rs",
+     "apps/desktop/src-tauri/vendor/tauri-plugin-single-instance/src/lib.rs",
+     "apps/desktop/src-tauri/vendor/tauri-plugin-single-instance/src/platform_impl/linux.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "apps/packages/ui/src/lib/dialog-body-lock.ts",
+     "apps/backend/internal/agentctl/server/adapter/transport/acp/testdata/copilot-shell-completed.jsonl",
+     "apps/backend/internal/agentctl/server/adapter/transport/acp/testdata/copilot-org-plugin-notices.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5690,
+    [
+     "apps/backend/internal/system/dataretention/handler.go",
+     "pluginsdk/transition_history.go",
+     "apps/web/app/office/workspace/costs/default-ceiling-card.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    119,
+    [
+     "apps/backend/internal/agent/agents/logos/droid_acp_dark.svg",
+     "apps/backend/internal/agent/agents/logos/droid_acp_light.svg",
+     "apps/backend/internal/agent/agents/logos/iflow_acp_dark.svg"
+    ]
+   ]
+  }
  }
 ]

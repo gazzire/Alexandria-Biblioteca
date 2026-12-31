@@ -323,5 +323,159 @@
     "confide/skills/setup/scripts/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "faf36db8254247226cb8a185db01a3f963b76295",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "ecosystem/SKILL.md",
+    167,
+    "Custom services on the Mac Mini use various prefixes (<U+0060>com.server.*<U+0060>, <U+0060>com.telegram-agent.*<U+0060>, <U+0060>com.photopulse.*<U+0060>, <U+0"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/cmux/SKILL.md",
+    52,
+    "cmux new-workspace --command \"cd /path/to/project && claude --dangerously-skip-permissions\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "sops-mesh/assets/claude-settings.json",
+    23,
+    "\"Bash(security find-generic-password:*)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "ecosystem/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "sops-mesh/assets/claude-settings.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/cmux/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "agency-docs-updater/evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agency-docs-updater/scripts/safe_build.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "browser-mate/references/agent-browser.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "lab-retro/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "background-agents/scripts/cloudflare_workflows.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "deep-research/assets/deep_research.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "confide/tests/test_view.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "gpt-image-2/scripts/gpt_image_2.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agency-docs-updater/scripts/delete_zoom_recording.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agency-docs-updater/evals/run_evals.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "docs/security/research-to-integration-2026-11-07/after.json"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "sessiondex/scripts/install_schedule.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "session-anonymizer/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/job-babysitter/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "repo-publish/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "sops-mesh/scripts/selftest.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "confide/skills/vault/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "audiogram/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "google-image-search/scripts/llm_select.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "agency-docs-updater/scripts/poll-and-publish.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "confide/skills/setup/scripts/setup.py"
+   ]
+  ]
  }
 ]

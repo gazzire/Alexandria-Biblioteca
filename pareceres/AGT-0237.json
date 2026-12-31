@@ -496,5 +496,229 @@
     ]
    }
   }
+ },
+ {
+  "commit": "e94dd718002ac93b21457baadfec5d41f0e4821a",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "loopx/control_plane/goals/botmux_transport.py",
+    95,
+    "token = str(os.environ.get(token_env) or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "loopx/control_plane/goals/botmux_transport.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "loopx/control_plane/goals/botmux_transport.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/workbench/packages/daemon/src/config.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/workbench/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/claude-goalmode-hook-policy-smoke.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "apps/workbench/packages/daemon/bin/limi"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "loopx/install_contract.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "benchmark/frontiercs2-single-host-v1/local_runner.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "loopx/control_plane/testing/turn_journal_characterization.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "benchmark/runtime/codex_readiness.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/workbench/packages/web/src/images.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/presentation/site/scripts/analytics-smoke.mjs"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/loopx-control-plane/package.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "loopx/hosts/claude_goal_mode/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/workbench/scripts/install-service.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "loopx/slash_command_files.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "loopx/capabilities/public_safe_outbound/scan_cli.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/workbench/packages/web/src/hosts.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "examples/claude-install-optin-smoke.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "apps/workbench/packages/daemon/src/desktop.ts"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "loopx/control_plane/collaboration/peer_mailbox.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "benchmark/check_deepswe_v1.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/workbench/install.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "loopx/hosts/claude_goal_mode/commands/loopx.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/workbench/packages/daemon/bin/legacy-env.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "loopx/capabilities/repository_change_window/catalog_entry.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "benchmark/deepswe-gptxhigh-v1/goal_claude.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "apps/workbench/package.json"
+   ]
+  ],
+  "cobertura": [
+   3085,
+   10521
+  ],
+  "fora": {
+   "testes": [
+    3694,
+    [
+     "tests/fixtures/change_quality/oracles/rust/AGENTS.md",
+     "tests/fixtures/change_quality/oracles/python/AGENTS.md",
+     "tests/fixtures/change_quality/oracles/typescript/AGENTS.md"
+    ]
+   ],
+   "documentação": [
+    1379,
+    [
+     "docs/rewrite_capability_links.py",
+     "docs/gen_capability_pages.py",
+     "docs/capability_docs.py"
+    ]
+   ],
+   "traduções": [
+    16,
+    [
+     "apps/workbench/packages/ext-autotitle/src/i18n/index.ts",
+     "apps/workbench/packages/ext-board/src/i18n/index.ts",
+     "apps/workbench/packages/ext-autotitle/src/i18n/zh.ts"
+    ]
+   ],
+   "código de terceiros": [
+    4,
+    [
+     "scripts/vendor/fold_meter/verify_vendor.py",
+     "scripts/vendor/fold_meter/prepare_assets.py",
+     "scripts/vendor/fold_meter/assets.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2151,
+    [
+     "loopx/extensions/lark/goal_topic_profile.py",
+     "loopx/extensions/lark/goal_topic_edit.py",
+     "apps/workbench/packages/web/src/loopx/use-status.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    176,
+    [
+     "apps/workbench/packages/web/src/assets/loo-icon-paper.svg",
+     "apps/workbench/packages/web/src/assets/loo-icon-blue.svg",
+     "apps/workbench/packages/web/src/assets/loo-icon-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    14,
+    [
+     "benchmark/edgebench/studies/portfolio-ten-arm-20261006/data/scores.csv",
+     "packages/loopx-jev/uv.lock",
+     "examples/dsh-loopx-demo/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

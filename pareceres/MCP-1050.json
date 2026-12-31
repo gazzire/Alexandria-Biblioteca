@@ -272,5 +272,131 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f62f9862488c1e13d4832639b20d225da28a254d",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "e2e/dxf_readback.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/gen-module-map.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/remodel/check_status.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/dxf-receiver/window-page-readback.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dataset/model-authoring/batch.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "playground/src/present3d.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/local-gate.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "e2e/requirements-render.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "eval/fidelity-live.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/ast.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/arch-author.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/merge-train.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/train-handover.mjs"
+   ]
+  ],
+  "cobertura": [
+   1539,
+   4715
+  ],
+  "fora": {
+   "testes": [
+    2257,
+    [
+     "test/community-canary/package.json",
+     "editors/vscode/test/package.json",
+     "test/hostile-inputs-api-2.test.ts"
+    ]
+   ],
+   "documentação": [
+    266,
+    [
+     "docs/agents/architecture.md",
+     "docs/agents/ci-pins.md",
+     "docs/agents/ids.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "scripts/dist-lock.mjs",
+     "scripts/heavy-lock.mjs",
+     "dataset/convert/sample/floors.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    332,
+    [
+     "packages/archlang-3d/src/mesh/build.ts",
+     "tools/turning-space/example/edges-1600.arch",
+     "eval/live-baseline.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    315,
+    [
+     "brand/archlang-favicon-32.png",
+     "docs-site/public/brand/archlang-favicon-32.png",
+     "playground/public/brand/archlang-favicon-32.png"
+    ]
+   ]
+  }
  }
 ]

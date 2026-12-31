@@ -28,5 +28,35 @@
     "scripts/check_fixture_sizes.mjs"
    ]
   ]
+ },
+ {
+  "commit": "0ed08c0a50724599f3d4c966bac8757d56064cd1",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/internal/beautify/path_security.test.js"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/manual_validate.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/internal/beautify/server.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/internal/beautify/core.test.js"
+   ]
+  ]
  }
 ]

@@ -304,5 +304,147 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ba8b1cc619ea8451b77b32004b4bfd92d3f56e12",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/chrome-extension/src/popup.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/localization/scripts/catalog-utils.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/daemon/experiments/vm-isolation/ling-init.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/chrome-extension/scripts/build.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/main/browser/daemon-client.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "packages/contracts/src/im-destinations.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/chrome-extension/scripts/build.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "scripts/gstack/security-model-evaluation-corpus.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/daemon/src/features/runs/workflow-isolated-executor.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/daemon/src/features/channels/terminal-report-prompt.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/daemon/src/features/workspaces/worktree-initialization.ts"
+   ]
+  ],
+  "cobertura": [
+   3948,
+   8575
+  ],
+  "fora": {
+   "testes": [
+    2834,
+    [
+     "apps/desktop/tests/windows-provider-target/package.json",
+     "fixtures/framework-assurance/sdk-consumer/package.json",
+     "apps/desktop/tests/screenshot-app/package.json"
+    ]
+   ],
+   "documentação": [
+    624,
+    [
+     "docs/design/agents/README.md",
+     "docs/design/agents/skill-library-height-and-ai-evolution-lifecycle.md",
+     "docs/design/agents/skill-import-productization.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "apps/web/src/i18n/SupportedLocaleOptions.tsx",
+     "apps/web/src/i18n/locales/en-US.ts",
+     "apps/web/src/i18n/locales/zh-CN.ts"
+    ]
+   ],
+   "código de terceiros": [
+    25,
+    [
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/lib.rs",
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/arch/mod.rs",
+     "packages/daemon/native/image-sanitizer/vendor/jpeg-decoder/src/error.rs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "apps/desktop/main/cua-driver/artifact-lock.ts",
+     "native/edge-runtime-launcher/Cargo.lock",
+     "scripts/gstack/upstream-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1083,
+    [
+     "packages/core/src/storage/sqlite/conversation-revision-store.ts",
+     "scripts/native-execution-engines/candidate-runner.mjs",
+     "packages/core/src/storage/sqlite/workspace-settings-store.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    49,
+    [
+     "apps/chrome-extension/assets/icon-16.png",
+     "apps/chrome-extension/assets/icon-32.png",
+     "apps/web/public/icons/ling-mark-compact.svg"
+    ]
+   ]
+  }
  }
 ]
