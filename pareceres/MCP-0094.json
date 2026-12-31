@@ -535,6 +535,55 @@
      "pnpm-lock.yaml"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 2075,
+   "total": 2129,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "Dockerfile",
+      10
+     ],
+     [
+      "src/middlewares/toolCallGuard.ts",
+      135
+     ],
+     [
+      "src/utils/cacheUtils.ts",
+      372
+     ]
+    ],
+    "dados": [
+     [
+      "servers/haryai.json",
+      278
+     ],
+     [
+      "servers/ssh-exec.json",
+      38
+     ],
+     [
+      "Dockerfile",
+      14
+     ]
+    ],
+    "ordens": [
+     [
+      "tests/integration/oauth-insecure-token-endpoint.test.ts",
+      78
+     ],
+     [
+      "tests/integration/personal-oauth.test.ts",
+      1318
+     ],
+     [
+      "tests/integration/upstream-negotiation-fallback.test.ts",
+      147
+     ]
+    ]
+   }
   }
  }
 ]
