@@ -48,5 +48,55 @@
     "src/mcpo/main.py"
    ]
   ]
+ },
+ {
+  "commit": "198a657342fe80217bd7a04232299c7ab17e6576",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/mcpo/utils/oauth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/mcpo/__init__.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcpo/utils/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/mcpo/tests/test_connection_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mcpo/main.py"
+   ]
+  ]
  }
 ]

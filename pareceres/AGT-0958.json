@@ -259,5 +259,138 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1f5fe5ef9f8ba1348cfa687bf583cd006f4f446f",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/autofa/core/sandbox.py",
+    461,
+    "exec(compile(tree, \"<detector>\", \"exec\"), glb, glb)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/autofa/core/sandbox.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/autofa/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-skills/autofa-driver/scripts/driver.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/autofa/metrics/judge_intervals.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/autofa/harness/codex_app_server.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/autofa/core/library_transport.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "eval_data/example_reports/inkling.html"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agent-skills/autofa-driver/scripts/delivery.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/autofa/session/usage.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/autofa/metrics/claim_compiler.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "eval_data/example_reports/shellbench-classifications.jsonl.zst"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: padrão de busca)",
+    "src/autofa/preflight/cheating/detector.py"
+   ]
+  ],
+  "cobertura": [
+   621,
+   961
+  ],
+  "fora": {
+   "testes": [
+    177,
+    [
+     "tests/support/__init__.py",
+     "tests/support/taxonomy.py",
+     "tests/support/config.py"
+    ]
+   ],
+   "código de terceiros": [
+    131,
+    [
+     "tests/vendor/test_evalrdl_export_cli.py",
+     "tests/vendor/evalrdl/readers/tests/convert/test_rollout_identity.py",
+     "tests/vendor/test_evalrdl_export_contract.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "img/autofa-logo-dark.svg",
+     "img/autofa-logo.svg",
+     "img/autofa-overview-dark.svg"
+    ]
+   ],
+   "documentação": [
+    19,
+    [
+     "docs/autonomy-evaluation.md",
+     "docs/estimate-calibration.md",
+     "docs/cheating-check.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "eval_data/shellbench-fable.tar.zst",
+     "eval_data/example_reports/shellbench.html",
+     "eval_data/super.tar.zst"
+    ]
+   ]
+  }
  }
 ]

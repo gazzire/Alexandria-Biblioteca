@@ -267,5 +267,138 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "2603e4f368b75af7591afcfbd96243746b3ed3e1",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "scripts/manual-qa/discord-remote-qa.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/hermes/dashboard/plugin_api.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "legacy/autorag/evaluator.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/bench/pii-benchmark.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "plugins/hermes/skills/automate/scripts/autorag_automation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/agent/dual-surface-grep.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "legacy/autorag/data/parse/clova.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "scripts/bench/pii-benchmark.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "legacy/autorag/deploy/api.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "legacy/autorag/cli.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/automation/service.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/ISSUE_TEMPLATE/agent-task.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/agent/permission-gate.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/sphinx.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "plugins/hermes/skills/automate/scripts/autorag_automation.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   991,
+   2178
+  ],
+  "fora": {
+   "documentação": [
+    273,
+    [
+     "docs/package.json",
+     "legacy/docs/Makefile",
+     "legacy/docs/make.bat"
+    ]
+   ],
+   "testes": [
+    884,
+    [
+     "legacy/tests/__init__.py",
+     "test/fixtures/sample-project/src/main.ts",
+     "test/fixtures/sample-project/src/utils.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "src/filesystem/file-lock.ts",
+     "src/minsync/workspace-lock.ts",
+     "bun.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "extensions/inbox-organizer/icon.svg",
+     "extensions/jupyter-server/icon.svg",
+     "extensions/canvas-lms/icon.svg"
+    ]
+   ]
+  }
  }
 ]

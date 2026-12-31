@@ -33,5 +33,40 @@
     "scripts/test_specialist_agents.py"
    ]
   ]
+ },
+ {
+  "commit": "bbb43093502b11d1df117d50f9ae7227a679ce96",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "plugins/spring-boot-3-skills/skills"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/evaluate-skills.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "evaluations/codegen/fixtures/boot3/pom.xml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/spring-boot-3/spring-ai-security/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "scripts/test_specialist_agents.py"
+   ]
+  ]
  }
 ]

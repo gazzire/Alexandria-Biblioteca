@@ -73,5 +73,80 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "4626f367584a90628e5be9b666d6d2b588d49cec",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/reference-to-game/scripts/r2g/core.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/reference-to-game/scripts/r2g/media.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/checks.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/jellyworks/app/public/assets/models/bin-cube.glb"
+   ]
+  ],
+  "cobertura": [
+   216,
+   448
+  ],
+  "fora": {
+   "testes": [
+    9,
+    [
+     "tests/check_repo.py",
+     "examples/petal-pals/app/tests/nav.test.ts",
+     "tests/runtime.test.mjs"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/SCOPE.md",
+     "docs/ARCHITECTURE.md",
+     "docs/EVIDENCE.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    214,
+    [
+     "examples/petal-pals/app/public/assets/audio/ui-click.mp3",
+     "examples/jellyworks/app/public/assets/audio/ui-click.mp3",
+     "examples/petal-pals/app/public/assets/audio/footstep.mp3"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "examples/sunshine-train-battle/app/package-lock.json",
+     "examples/petal-pals/app/package-lock.json",
+     "examples/jungle-jetboat-jump/app/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "examples/jellyworks/app/public/assets/models/star-press-housing.glb",
+     "examples/jellyworks/app/public/assets/models/cooler-base.glb"
+    ]
+   ]
+  }
  }
 ]

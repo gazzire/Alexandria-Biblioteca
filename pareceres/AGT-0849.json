@@ -312,5 +312,162 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "557f675eea722fa88db090ae775e601b40df4ab4",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "lib/app_root.dart"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/app-screenshots/SKILL.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/flutter-ios-testflight.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tool/embedding_eval/tokenizer_parity.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "integration_test/docker/config/matrix_key.pem"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".buildkite/junit_upload.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "services/shared/matrix/bundle.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "services/shared/matrix/admin_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs-site/scripts/audit-gate.mjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/python-services-release.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "android/app/src/main/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "lib/utils/media_file_actions.dart"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "knowledge/features/agents/query-chat.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tools/matrix_provisioner/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/archive/flatpak-build.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tool/penguin_query_eval.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/python-services-release.yml"
+   ]
+  ],
+  "cobertura": [
+   3854,
+   10396
+  ],
+  "fora": {
+   "testes": [
+    3844,
+    [
+     "tools/matrix_provisioner/tests/__init__.py",
+     "services/voxtral-local/tests/__init__.py",
+     "services/voxtral-local/tests/conftest.py"
+    ]
+   ],
+   "código de terceiros": [
+    101,
+    [
+     "third_party/flutter_onnxruntime/ios/flutter_onnxruntime/Package.swift",
+     "third_party/flutter_onnxruntime/macos/flutter_onnxruntime/Package.swift",
+     "third_party/tinyasr/rust/src/no_std_runtime.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    598,
+    [
+     "android/app/src/main/res/drawable-v21/background.png",
+     "android/app/src/main/res/drawable/background.png",
+     "ios/Runner/Assets.xcassets/LaunchBackground.imageset/background.png"
+    ]
+   ],
+   "traduções": [
+    520,
+    [
+     "docs-site/i18n/ro/docusaurus-theme-classic/navbar.json",
+     "docs-site/i18n/nl/docusaurus-theme-classic/navbar.json",
+     "docs-site/i18n/fr/docusaurus-theme-classic/navbar.json"
+    ]
+   ],
+   "documentação": [
+    657,
+    [
+     "docs/whats-new-sample/index.json",
+     "docs/sync/sync_summary.md",
+     "docs/whats-new-sample/0.9.970/content.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "macos/Podfile.lock",
+     "ios/Podfile.lock",
+     "tool/small_model/sample_notes.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    816,
+    [
+     "lib/features/events/logic/event_share_marks.dart",
+     "knowledge/conventions/testing.md",
+     "lib/features/projects/ui/widgets/next_steps/project_next_step_row.dart"
+    ]
+   ]
+  }
  }
 ]

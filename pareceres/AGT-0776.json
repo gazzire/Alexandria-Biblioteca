@@ -363,5 +363,190 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3a7b138c8326f1d2c4d1d31404224beba5aab324",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "web/src/pages/settings/Notifications.tsx",
+    86,
+    "endpointPlaceholder: 'https://hooks.slack.com/services/Txxx/Bxxx/xxx',"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "web/src/pages/settings/Notifications.tsx"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "internal/manager/biz/knowledge/builtin_vault/diagnostics/network-slow-cn.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "internal/manager/biz/knowledge/builtin_vault/diagnostics/inode-exhaustion.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "deploy/install/edge/uninstall.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "internal/manager/biz/aiops/runtime/v1/chatruntime/testdata/plugin_container/path_traversal/skills/pwned"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "web/src/pages/Edges.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/install/edge/install.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "web/src/pages/KnowledgeRepos.tsx"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/edgeagent/host_files/owner_unix.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/test-ensure-cnb-release.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/test-edge-metrics-env.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/apm-test/trace-continuity.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "web/src/api/chat.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "internal/pkg/notify/webhook.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/edge/bash-policy.example.yaml"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/install/edge/install-edge.sh"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/manager/biz/aiops/tools/install_skill.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "web/src/pages/WebSSHKeyFields.tsx"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "internal/edgeagent/host_files/sandbox.go"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "scripts/result-analysis/fixture.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "internal/pkg/embedding/embedding.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "internal/manager/biz/aiops/runtime/v1/chatruntime/testdata/plugin_container/recursive_claude/commands/commit.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "web/src/components/PromQLPanel.tsx"
+   ]
+  ],
+  "cobertura": [
+   1720,
+   2801
+  ],
+  "fora": {
+   "testes": [
+    941,
+    [
+     "scripts/tests/im-approval-mysql.sh",
+     "web/src/test/msw-server.ts",
+     "cmd/ongrid-edge/pprof_test.go"
+    ]
+   ],
+   "traduções": [
+    1,
+    [
+     "web/src/i18n/locale.ts"
+    ]
+   ],
+   "documentação": [
+    121,
+    [
+     "docs/migrations/20261019_host_plugin_configs.down.sql",
+     "docs/assets/integrations/dingtalk.svg",
+     "docs/migrations/20261019_host_plugin_configs.up.sql"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    13,
+    [
+     "web/public/ongrid-logo.svg",
+     "web/public/icons/languages/cpp.svg",
+     "web/public/icons/languages/javascript.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "scripts/agent-observability/requirements.lock",
+     "web/package-lock.json"
+    ]
+   ]
+  }
  }
 ]

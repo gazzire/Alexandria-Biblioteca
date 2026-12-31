@@ -38,5 +38,45 @@
     ".github/workflows/test.yml"
    ]
   ]
+ },
+ {
+  "commit": "72716fc7611b220f8eefd4032af07fad946ab256",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/nmem/import_to_b4a.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/install-codewhale-plugin.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bench/guard_attribution_probe.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/guard_attribution_probe.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "integrations/claude-code/hooks.json"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test.yml"
+   ]
+  ]
  }
 ]

@@ -302,5 +302,162 @@
     "nextcloud_mcp_server/apps/document_viewer/vendor/pdfjs/jbig2.wasm"
    ]
   ]
+ },
+ {
+  "commit": "09aed37dabc37abe1afc3b6e9ec0112cdfa4fb1d",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml",
+    438,
+    "test: [\"CMD-SHELL\", \"exec 3<>/dev/tcp/localhost/8080 && echo -e 'GET /realms/nextcloud-mcp HTTP/1.1\\\\r\\\\nHost: localhost\\\\r\\\\nConnection: close\\\\r\\\\n\\\\r\\\\n' >&3"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "docker-compose.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/installation.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "mcpb/run.cmd"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker-build-publish.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tests/unit/test_text_edit.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "docs/bedrock-setup.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/pre-push-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".env.keycloak.sample"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/contract/test_mcp_jsonrpc_provider_verification.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nextcloud_mcp_server/api/passwords.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "nextcloud_mcp_server/auth/astrolabe_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "nextcloud_mcp_server/apps/document_viewer/vendor/pdfjs/pdf.min.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "nextcloud_mcp_server/server/tag_exclusion.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "nextcloud_mcp_server/apps/document_viewer/view.html"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "nextcloud_mcp_server/providers/bedrock.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "tests/server/login_flow/test_introspection_authorization.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "nextcloud_mcp_server/baskets/access.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "env.sample"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "nextcloud_mcp_server/vector/webhook_receiver.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/ADR-010-webhook-based-vector-sync.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/pre-push-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/unit/test_lance_logs.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/load/oauth_benchmark.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "nextcloud_mcp_server/apps/document_viewer/vendor/pdfjs/jbig2.wasm"
+   ]
+  ]
  }
 ]

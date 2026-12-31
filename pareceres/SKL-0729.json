@@ -68,5 +68,75 @@
     "scripts/check_docs.py"
    ]
   ]
+ },
+ {
+  "commit": "aa9333c109fc00a0e7c09f5ed0526741762540ee",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "webview/tools/screenshots/cdp.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "contracts/conformance/documents/generate.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "vscode-extension/test/authored-panel.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "vscode-extension/test/export-payload.test.js"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/check.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "contracts/conformance/helper_bridge.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "vscode-extension/test/production-bundle.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "contracts/conformance/documents/generate.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "webview/tools/screenshots/page.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "claude-plugin/skills/mlview/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "vscode-extension/test/refine-prompt.test.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/check_docs.py"
+   ]
+  ]
  }
 ]

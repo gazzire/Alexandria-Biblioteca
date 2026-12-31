@@ -52,5 +52,59 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "aa279bc7760f21a8bf48ce21c6eac3a7ba86ae26",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/org/rascalmpl/interpreter/Evaluator.java"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "pom.xml"
+   ]
+  ],
+  "cobertura": [
+   1275,
+   1902
+  ],
+  "fora": {
+   "testes": [
+    622,
+    [
+     "src/org/rascalmpl/library/lang/rascal/tests/concrete/recovery/stats/attach-remote.sh",
+     "src/org/rascalmpl/library/lang/rascal/tests/concrete/recovery/stats/monitor-benchmark.sh",
+     "test/org/rascalmpl/util/maven/poms/rascal/generate-expected-path-list.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "src/org/rascalmpl/library/lang/csv/examples/ex1b.csv",
+     "src/org/rascalmpl/library/lang/csv/examples/ex1.csv",
+     "src/org/rascalmpl/library/lang/csv/examples/ex1a.csv"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "src/org/rascalmpl/library/lang/rascal/doc/example.tex",
+     "src/org/rascalmpl/library/lang/rascal/doc/rascal.sty"
+    ]
+   ]
+  }
  }
 ]

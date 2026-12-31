@@ -28,5 +28,35 @@
     "server/app/pipeline.py"
    ]
   ]
+ },
+ {
+  "commit": "12208b712db277d7de248f41fc1e5e00c01d535f",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "server/app/llm.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "skills/ai-tutor/scripts/tutor.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "server/app/pipeline.py"
+   ]
+  ]
  }
 ]

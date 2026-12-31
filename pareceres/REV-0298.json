@@ -63,5 +63,103 @@
     "app/src/main/assets/glasses.glb"
    ]
   ]
+ },
+ {
+  "commit": "82a2f8b7bcac871e9ce61e70d88612844968a39d",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/Platform.kt"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/appstore.yml"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "core/identity/src/commonMain/kotlin/com/macedonga/visor/core/identity/Pem.kt"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/ui/Advanced.kt"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "core/assistant/src/commonMain/kotlin/com/macedonga/visor/core/assistant/agents/DotLink.kt"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "app/src/main/kotlin/com/macedonga/visor/notify/PhoneContacts.kt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "core/identity/src/jvmMain/kotlin/com/macedonga/visor/core/identity/bloks/Interpreter.kt"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "desktop/src/main/kotlin/com/macedonga/visor/desktop/Autostart.kt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "app/src/debug/AndroidManifest.xml"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "core/link/src/commonMain/kotlin/com/macedonga/visor/core/link/LinkCode.kt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/linux.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "core/assistant/src/commonMain/resources/com/macedonga/visor/core/assistant/varm_template.bin"
+   ]
+  ],
+  "cobertura": [
+   1110,
+   1171
+  ],
+  "fora": {
+   "documentação": [
+    13,
+    [
+     "docs/logo/visor.svg",
+     "docs/logo/visor-small.svg",
+     "docs/logo/visor-icon.svg"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    47,
+    [
+     "desktop/src/main/resources/icon.png",
+     "desktop/packaging/icon.png",
+     "iosApp/Visor/Assets.xcassets/AppIcon.appiconset/icon-1024.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "app/src/main/assets/glasses.glb"
+    ]
+   ]
+  }
  }
 ]

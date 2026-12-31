@@ -333,5 +333,144 @@
     ]
    }
   }
+ },
+ {
+  "commit": "9b89f81a79a0669066d2fcb3345424435c377040",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/last30days/references/setup-wizard.md",
+    208,
+    "- **Grok CLI (no X credential):** install with <U+0060>npm install -g @xai-official/grok<U+0060> (see https://docs.grok.com/ for other install options), then <U"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/last30days/scripts/lib/brightdata.py",
+    131,
+    "return str(os.environ.get(API_KEY_ENV) or \"\").strip()"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "skills/last30days/scripts/lib/chrome_cookies.py",
+    268,
+    "Calls <U+0060>/usr/bin/security find-generic-password<U+0060> which may trigger a system dialog"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "skills/last30days/scripts/lib/brightdata.py"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/last30days/references/setup-wizard.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "skills/last30days/scripts/lib/chrome_cookies.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/shortform_ab.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "mcp/scripts/sync-engine.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONFIGURATION.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/last30days/scripts/lib/employer_site.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/person_bio_canary.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/last30days/scripts/lib/bounded_get.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/last30days/scripts/lib/chrome_cdp.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "skills/last30days/scripts/watchlist.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/last30days/scripts/lib/env.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude-plugin/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "rust/crates/last30days-core/src/markdown.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/last30days/scripts/lib/cookie_extract.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/last30days/scripts/lib/render.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/last30days/scripts/store.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/last30days/references/runtime.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/last30days/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/last30days/scripts/box_chrome_login.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/last30days/scripts/lib/bird_x.py"
+   ]
+  ]
  }
 ]

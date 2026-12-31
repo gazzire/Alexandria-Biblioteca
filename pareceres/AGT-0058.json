@@ -476,5 +476,235 @@
     ]
    }
   }
+ },
+ {
+  "commit": "3531abcce758c9170637699c86a1830accf76075",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "dist/hooks/session-end/callbacks.js",
+    64,
+    "const response = await fetch(<U+0060>https://api.telegram.org/bot${config.botToken}/sendMessage<U+0060>, { method: 'POST', headers: { 'Content-Type': 'applicati"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/binary/ghidra_worker.py",
+    193,
+    "in_transaction(program, \"omc script\", lambda: exec(compile(code, \"<script>\", \"exec\"), namespace))"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/hook-author/SKILL.md",
+    40,
+    "node \"${CLAUDE_PLUGIN_ROOT}/scripts/hook-probe.mjs\" --event PreToolUse --tool Bash --input '{\"command\":\"rm -rf /\"}' --timeout 30 -- node ./guard.mjs"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/project-session-manager/SKILL.md",
+    231,
+    "behaviour. Path escalations are listed in <U+0060>psm_review_path_rule<U+0060> (<U+0060>lib/review-trust.sh<U+0060>), including <U+0060>.mcp.json<U+0060>, <U+00"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "skills/hook-author/SKILL.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "dist/hooks/session-end/callbacks.js"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/binary/ghidra_worker.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/project-session-manager/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dist/cli/commands/capture-terminal.d.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "dist/features/state-manager/list-cleanup.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "dist/cli/aside.d.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "dist/tools/oc-path/parse.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "dist/a2a/channel.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dist/cli/commands/doctor-jev.js"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "skills/configure-notifications/SKILL.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "dist/notifications/channel-probe.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "agents/security-reviewer.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/actions-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "examples/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "dist/agents/prompt-ssot/compose.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "skills/design-lineage/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "dist/cli/commands/term.js"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "dist/features/semantic-index/walker.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "dist/a2a/card.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/api-debug/SKILL.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agents/security-reviewer.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "skills/actions-audit/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "evals/envelope-off/scaffold.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "dist/lib/egress/supervisor.d.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "agents/analyst.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dist/graph/runtime/executors/authority.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "dist/cli/commands/recover.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "dist/coordinator/envelope.d.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   4902,
+   15011
+  ],
+  "fora": {
+   "testes": [
+    7083,
+    [
+     "dist/__tests__/hooks/plugin-patterns.test.d.ts",
+     "dist/__tests__/hooks/session-end-cleanup.test.d.ts",
+     "tests/fixtures/typescript-pnpm/package.json"
+    ]
+   ],
+   "documentação": [
+    79,
+    [
+     "docs/AGENTS.md",
+     "docs/agents/model-compatibility.md",
+     "docs/CLAUDE.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1277,
+    [
+     "templates/hooks/lib/state-lock.mjs",
+     "scripts/dev/repro-state-lock.mjs",
+     "src/features/semantic-index/build-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1668,
+    [
+     "src/openclaw/dedupe.ts",
+     "src/tools/test-report/report-store.ts",
+     "dist/features/boulder-state/inventory.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "assets/omc-social-preview.jpg",
+     "assets/omc-character.jpg"
+    ]
+   ]
+  }
  }
 ]

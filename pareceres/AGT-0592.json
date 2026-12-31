@@ -214,5 +214,107 @@
     "deploy/install.sh"
    ]
   ]
+ },
+ {
+  "commit": "e64af7558ab45326e9deb7f24e7157eef0ea0b9a",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/cli/src/doctor.ts",
+    884,
+    "<U+0060>timeout 3 bash -c \"</dev/tcp/${METADATA_IP}/80\" && echo LEAK || echo BLOCKED<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "packages/cli/src/doctor.ts"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "packages/cli/src/doctor.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "images/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/server/src/executor/fake.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "website/src/components/sections/InstallCommand.tsx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "e2e/src/console.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "e2e/python/support.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "deploy/install.sh"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "deploy/install.sh"
+   ]
+  ]
  }
 ]

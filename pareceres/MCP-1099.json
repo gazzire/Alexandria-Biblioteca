@@ -299,5 +299,152 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "b236aa4bb4e10c968c447a28d2daf083c3ea7571",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/web/e2e/support/languages-added.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/web/e2e/utils/conversation-images.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/web/e2e/product/feedback-portal-notify.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "apps/web/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apps/web/e2e/support/stand-ins/fake-provider.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/web/e2e/support/api-client.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "apps/web/src/integrations/zapier/server/hook.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "apps/web/evals/scenarios/slack.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "apps/web/src/lib/server/email/recipient.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/web/src/lib/shared/oidc-request.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "apps/web/src/lib/server/mcp/evals/ask-golden.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "apps/web/evals/scenarios/safety.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".cursor/Dockerfile"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/web/src/lib/server/auth/account-duplicates.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   5023,
+   10662
+  ],
+  "fora": {
+   "testes": [
+    4412,
+    [
+     "apps/web/scripts/cli-qa/fixtures/docusaurus/sidebars.js",
+     "apps/web/scripts/cli-qa/fixtures/docusaurus/docusaurus.config.js",
+     "apps/web/scripts/cli-qa/fixtures/docusaurus/src/pages/index.js"
+    ]
+   ],
+   "traduções": [
+    156,
+    [
+     "apps/web/src/lib/server/translation/translate-queue.ts",
+     "apps/web/src/lib/server/translation/in-flight.ts",
+     "apps/web/src/lib/server/translation/customer-language.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "apps/web/src/lib/server/domains/segments/segment-sync-lock.ts",
+     "apps/web/src/lib/server/domains/principals/profile-write-lock.ts",
+     "apps/web/src/lib/server/domains/posts/post.comments-lock.ts"
+    ]
+   ],
+   "código de terceiros": [
+    5,
+    [
+     "apps/web/src/lib/server/workspaces/vendor/mail-slug-pattern.ts",
+     "apps/web/src/lib/server/workspaces/vendor/secret-ref.ts",
+     "apps/web/src/lib/server/workspaces/vendor/workspace-secret-resolution.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    973,
+    [
+     "apps/web/src/components/device/device-approval.tsx",
+     "apps/web/src/components/admin/settings/billing/trial-expired-billing.tsx",
+     "apps/web/src/lib/server/domains/changelog/changelog-translations.service.ts"
+    ]
+   ],
+   "documentação": [
+    40,
+    [
+     "packages/cli/examples/docs/filters.md",
+     "packages/cli/examples/docs/welcome.md",
+     "packages/cli/examples/docs/docs.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    41,
+    [
+     "apps/web/src/components/icons/integrations/azure_devops.svg",
+     "apps/web/src/components/icons/integrations/zendesk.svg",
+     "apps/web/src/components/icons/integrations/clickup.svg"
+    ]
+   ]
+  }
  }
 ]

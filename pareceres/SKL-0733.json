@@ -28,5 +28,35 @@
     "scripts/pr-rules.mjs"
    ]
   ]
+ },
+ {
+  "commit": "b29fb76059b279336c6114acfd9c6ac16a741672",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build-claude-directory.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/lgpd-dsar/assets/endpoints.md"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "examples/app-com-vazamento-python/README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/pr-rules.mjs"
+   ]
+  ]
  }
 ]

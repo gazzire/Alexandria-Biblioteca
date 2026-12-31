@@ -91,5 +91,103 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "b9c9e45ad6f2519f014672527ba98c56dff18fdb",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/desktop/data/corpus.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/desktop/wrappers/captureWindowScreenshot.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/sdks/tableau/methods/cabuMethods.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "src/desktop/validation/__fixtures__/color-map/rb-r2-ds.xml"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/sdks/tableau/methods/authenticationMethods.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "src/desktop/limits/redactedXmlCache.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/desktop/data-source/twb-example-index.source.json.gz"
+   ]
+  ],
+  "cobertura": [
+   1045,
+   2132
+  ],
+  "fora": {
+   "documentação": [
+    350,
+    [
+     "docs/package.json",
+     "docs/src/theme/MDXComponents/index.tsx",
+     "docs/src/theme/DocPaginator/index.js"
+    ]
+   ],
+   "testes": [
+    728,
+    [
+     "tests/oauth/tableau-authz/constants.ts",
+     "tests/oauth/tableau-authz/flows/flow.ts",
+     "tests/eval/evaluationResult.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "src/web/apps/src/shared/assets/disconnected.svg",
+     "icon.png"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "src/desktop/data/templates/ranking__slope__compare-rank-or-value-change-between-two-points.tbm",
+     "src/desktop/data/templates/ranking__slope-rank__show-rank-swaps-between-two-periods.tbm",
+     "src/desktop/data/templates/part-to-whole__unit-grid__show-percentages-as-filled-cells.tbm"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ]
+  }
  }
 ]

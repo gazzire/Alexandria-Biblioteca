@@ -107,5 +107,114 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "024090fc502716b4f7567a7b4a8ad7aa5a7f1eff",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "maxmcp/mx/_script.py",
+    193,
+    "whole = compile(code, \"<script>\", \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "maxmcp/mx/_script.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "uninstall.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "maxmcp/core/max_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "maxmcp/tools/mcg/mcg.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "maxmcp/assets/tyflow_checker/lib/McpTyScriptChecker.dll"
+   ]
+  ],
+  "cobertura": [
+   699,
+   1244
+  ],
+  "fora": {
+   "código de terceiros": [
+    528,
+    [
+     "native/third_party/nanobind/cmake/darwin-python-path.py",
+     "native/third_party/nanobind2/cmake/darwin-python-path.py",
+     "native/third_party/nanobind/src/nb_static_property.cpp"
+    ]
+   ],
+   "testes": [
+    1,
+    [
+     "maxmcp/tools/system/tool_test.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    2,
+    [
+     "maxmcp/assets/clone_logo.svg",
+     "maxmcp/assets/3dsmax_mcp_logo.png"
+    ]
+   ],
+   "documentação": [
+    12,
+    [
+     "docs/PYPI.md",
+     "docs/ADVANCED.md",
+     "docs/images/logo.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "maxmcp/assets/tyflow_checker/lib/Microsoft.CodeAnalysis.CSharp.dll"
+    ]
+   ]
+  }
  }
 ]

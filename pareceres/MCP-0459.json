@@ -58,5 +58,70 @@
     "tests/test_allow_all.py"
    ]
   ]
+ },
+ {
+  "commit": "454c2d35a124d5f42af7d61a3953c047abef373b",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_qgis_live.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_instances.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/qgis_mcp/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/test_live_silent_failures.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_plugin_name.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_allow_all.py"
+   ]
+  ]
  }
 ]

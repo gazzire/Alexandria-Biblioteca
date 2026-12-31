@@ -256,5 +256,134 @@
     "skills/R-recursive-self-improvement/rem-reflect/skill/scripts/recall-hook.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "3163edffcf6f25f2f452ed9d357d41f8ddfaccd8",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "plugins/sno-agent-skills-standalone/skills/peer-review/SKILL.md",
+    188,
+    "- OpenCode reviewer: select <U+0060>REVIEW_REVIEWER=opencode<U+0060> or use an OpenCode candidate. It needs OpenCode 2 or newer, which <U+0060>curl -fsSL https:"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "plugins/sno-agent-skills-standalone/skills/python-coder/scripts/selftest/run-selftest.sh",
+    36,
+    "exec(compile(\"import threading\\n\" + block, name, \"exec\"), {\"__name__\": \"pattern\"})"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/general-env-doctor.sh",
+    55,
+    "tcp()   { timeout 3 bash -c \"exec 3<>/dev/tcp/$1/$2\" 2>/dev/null; }"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/general-env-doctor.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "plugins/sno-agent-skills-standalone/skills/peer-review/SKILL.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "plugins/sno-agent-skills-standalone/skills/python-coder/scripts/selftest/run-selftest.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/sno-agent-skills-standalone/skills/peer-review/scripts/review-findings.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "plugins/sno-agent-skills-standalone/skills/first-principles-review/scripts/selftest/run-extractor-test.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/callsign-transfer-e2e.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "skills/H-reporting-and-visibility/away-brief/public-bin/away-brief"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "skills/J-peer-review-and-audit/cross-vendor-security-audit/skill/validate-coverage-ledger.test.cjs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/T-delegation-and-work-orders/cos/skills/cos/scripts/cos-roster.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "plugins/sno-agent-skills-standalone/skills/peer-review/scripts/selftest/run-selftest.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/sno-agent-skills-standalone/skills/python-coder/scripts/selftest/run-selftest.sh"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/J-peer-review-and-audit/cross-vendor-security-audit/skill/ATTACK-CLASSES.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/todo.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/general-env-doctor.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/R-recursive-self-improvement/rem-reflect/skill/scripts/verdicts.test.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/exec-trust.t"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "skills/T-delegation-and-work-orders/pl/skills/pl/scripts/exec-trust.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/R-recursive-self-improvement/rem-reflect/skill/scripts/recall-hook.test.ts"
+   ]
+  ]
  }
 ]

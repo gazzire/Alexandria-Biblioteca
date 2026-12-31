@@ -53,5 +53,60 @@
     "tests/test_permissions.py"
    ]
   ]
+ },
+ {
+  "commit": "71fef045ee61516dfea45471906aba22453a39b6",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/comfy_mcp/failure_log.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/comfy_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_install_node.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_downloads.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_preview.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "docs/agents/testing.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/comfy_mcp/server.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_permissions.py"
+   ]
+  ]
  }
 ]

@@ -38,5 +38,45 @@
     "tests/extension-autofill/pages/adp-recruiting-form.html"
    ]
   ]
+ },
+ {
+  "commit": "9db6a5fd2219b45c797bb5bec3bae85fbfb97fcd",
+  "data": "2026-12-31",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "autointernship/options.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "internship-application/scripts/build_resume.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "internship-application/scripts/check_tailored.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "autointernship/autofill.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internship-application/scripts/ats_check.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "tests/extension-autofill/pages/adp-recruiting-form.html"
+   ]
+  ]
  }
 ]

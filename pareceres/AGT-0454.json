@@ -302,5 +302,159 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "c6dd6e23b4de65e0a5f02b4e7e38cf430ba1c7c3",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/perceived-speed/scripts/check-perceived-speed.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/chart-motion"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/editor-craft/scripts/editor-craft.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "backend/ontology/reviewadvice/prompt.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/data/connector/snowflake.go"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "mock/routes/ai.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/integration/foundry_actions_documents.go"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/dimensional-icons/scripts/generate-icons.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/dimensional-icons/scripts/generate-icons.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "src/web/areas/data/event-source-prompt.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "backend/integration/foundry_actions_documents.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/dimensional-icons/scripts/cutout.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "agent-host/src/install.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/agent/tools.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/web/areas/data/data-api.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "backend/integration/foundry_connect.go"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/onboarding/sample/acme-extractions/Acme Corp plans and pricing 2026.md.json.gz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1489,
+   3182
+  ],
+  "fora": {
+   "testes": [
+    1182,
+    [
+     "tests/stack/run.sh",
+     "backend/store/model/foundry_workflow_test.go",
+     "backend/pkg/namewords/export_test.go"
+    ]
+   ],
+   "passou do limite de leitura": [
+    409,
+    [
+     "src/web/areas/workspace/ai-api.ts",
+     "src/web/areas/automations/model.ts",
+     "src/web/areas/ontology/ask.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    77,
+    [
+     "public/connectors/klaviyo-dark.svg",
+     "public/connectors/klaviyo.svg",
+     "public/connectors/clickhouse-dark.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "backend/buf.lock",
+     "skills-lock.json",
+     "integrations/zapier/pnpm-lock.yaml"
+    ]
+   ],
+   "documentação": [
+    1,
+    [
+     "docs/rest-connector.md"
+    ]
+   ]
+  }
  }
 ]

@@ -38,5 +38,72 @@
     "dev/seed_demo.py"
    ]
   ]
+ },
+ {
+  "commit": "ac80cbd9e130bd0e0571e0af1b3aa5ef4744e0cb",
+  "data": "2026-12-31",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "larkx/cli.py",
+    208,
+    "env_chat_id = str(os.environ.get('LARKX_CHAT_ID') or '').strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "larkx/cli.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "larkx/cli.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "dev/seed_demo.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "larkx/accounts.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_openapi_config.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_cli_card.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "larkx/auth.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "dev/readme_assets/render_hero.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "dev/seed_demo.py"
+   ]
+  ]
  }
 ]
