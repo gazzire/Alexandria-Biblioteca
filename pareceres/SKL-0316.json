@@ -142,5 +142,77 @@
     "skills/coil/re0-workflow/scripts/plan.test.mjs"
    ]
   ]
+ },
+ {
+  "commit": "1a1455da4b5ed7fc744a7951a14d29383591c3c5",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala algo que continua rodando depois",
+    "skills/breadth/re0-upgrade/SKILL.md",
+    61,
+    "4. **Check the daily job** wherever a global skills.sh install exists: <U+0060>node scripts/schedule/schedule.mjs status<U+0060>. It looks up one job by name, t"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Instala algo que continua rodando depois",
+    "skills/breadth/re0-upgrade/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/gates/skills.test.cjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/e2e/identity-mutants.mjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/breadth/re0-readme/scripts/audit.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/pr-body.mjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/e2e/schedule.mjs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/schedule-e2e.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/directory/build.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/depth/demock/scripts/scan.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "skills/coil/re0-workflow/scripts/plan.test.mjs"
+   ]
+  ]
  }
 ]

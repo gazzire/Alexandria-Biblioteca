@@ -130,5 +130,65 @@
     "src/mcp_fiscal_brasil/tabelas/data/tabelas_fiscais.db"
    ]
   ]
+ },
+ {
+  "commit": "b5f941efb01805899af973b2d1218a726e1eb676",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_validators.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/benchmark_cli_cpf.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp_fiscal_brasil/nfe/assinatura.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/mcp_fiscal_brasil/nfe/_soap_mtls.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "npm-wrapper/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/mcp_fiscal_brasil/tabelas/data/tabelas_fiscais.db"
+   ]
+  ]
  }
 ]

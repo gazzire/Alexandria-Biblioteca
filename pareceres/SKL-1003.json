@@ -170,5 +170,85 @@
     "src/memu/hosts/claude_code/cli.py"
    ]
   ]
+ },
+ {
+  "commit": "2332c5639223717e6ff2f2beffe372db37489336",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/memu/config_file.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CONTRIBUTING.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/memu/hosts/claude_code/cli.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "src/memu/hosts/claude_code/cli_prepare.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/memu/hosts/claude_code/prompt_hook.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_query_extraction_lifecycle.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/memu/embedding/backends/doubao.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/memu/embedding/http_client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/archive_skills.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/memu/hosts/scheduling/macos.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_claude_macos_schedule_cleanup.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/memu/hosts/claude_code/cli_prepare.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/memu/hosts/claude_code/cli.py"
+   ]
+  ]
  }
 ]

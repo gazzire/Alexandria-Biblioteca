@@ -70,5 +70,77 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "0e7c43b18f8fe3f80b39dbda925018aa738f2806",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md",
+    13,
+    "- **Never weaken a check to pass it.** Don't skip, delete or loosen tests, edit lint, type or test config to get green, or use <U+0060>--no-verify<U+0060>. If a"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "skills/todoist-cli/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/add-command"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/commands/user/aliases.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/commands/apps/helpers.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/lib/api/refreshing-fetch.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/scripts/lib/git.ts"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/scripts/lib/push-check.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

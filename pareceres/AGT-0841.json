@@ -135,5 +135,142 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "7c4693b64b1a41565aad4e86bb1245259f6edde0",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/baoyu-design/references/codex.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/scripts/check-agent-rules.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "build-windows.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/baoyu-design"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "third/fjs/cargokit/build_tool/lib/src/util.dart"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    ".agents/skills/baoyu-design/agents/build-preview.mjs"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "assets/plugins/reveric.web/dist/index.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/impeccable/scripts/live-inject.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/impeccable/scripts/live-browser.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/baoyu-design/agents/build-preview.mjs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/baoyu-design/built-in-skills/send-to-canva.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/impeccable/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/director/models/props/axe.glb"
+   ]
+  ],
+  "cobertura": [
+   3706,
+   8417
+  ],
+  "fora": {
+   "código de terceiros": [
+    21,
+    [
+     ".agents/skills/baoyu-design/agents/gen-pptx/vendor/pptxgenjs/package.json",
+     ".agents/skills/baoyu-design/agents/gen-pptx/vendor/pptxgenjs/src/slide.ts",
+     ".agents/skills/baoyu-design/agents/gen-pptx/vendor/pptxgenjs/src/gen-media.ts"
+    ]
+   ],
+   "traduções": [
+    106,
+    [
+     "assets/translations/zh-CN/plugin.json",
+     "assets/translations/en/plugin.json",
+     "assets/translations/zh-CN/settings.json"
+    ]
+   ],
+   "testes": [
+    1451,
+    [
+     "third/ffmpeg_kit_flutter_new/scripts/tests/test_apple_setup.sh",
+     "third/video_player_android/android/src/test/java/io/flutter/plugins/videoplayer/FakeVideoAsset.java",
+     ".agents/skills/humanizer-zh/tests/check_structure.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1543,
+    [
+     "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png",
+     "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png",
+     "ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    12,
+    [
+     "third/irondash_engine_context/android/rust/Cargo.lock",
+     "skills-lock.json",
+     "third/fjs/cargokit/build_tool/pubspec.lock"
+    ]
+   ],
+   "documentação": [
+    153,
+    [
+     "docs/adr/0011-migrate-legacy-skills-to-novel-bound-model.md",
+     "docs/adr/0015-official-skill-catalog-is-available-without-sign-in.md",
+     "docs/adr/0014-product-dictionary-supplies-skill-category-suggestions.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1410,
+    [
+     "lib/shared/services/mcp_server/tool_bridge.dart",
+     "lib/shared/widgets/production/style_button.dart",
+     "lib/shared/widgets/production/subject_dialog.dart"
+    ]
+   ]
+  }
  }
 ]

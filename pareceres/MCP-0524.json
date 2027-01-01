@@ -58,5 +58,65 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "ef8efc96132ba3fd5c76a9a3b8d0e594c81aafb9",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/__tests__/cli/options.test.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/__tests__/cli/options.test.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/__tests__/cli/delete.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/server/__tests__/rag-server.rerank.integration.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/run-vitest-with-device.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/utils/sensitive-path.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "src/__tests__/cli/options.test.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/__tests__/e2e/visual-ingest-e2e.test.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

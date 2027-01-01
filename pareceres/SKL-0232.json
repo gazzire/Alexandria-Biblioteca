@@ -137,5 +137,144 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "8ede2b2d5b19fd8eeaf74b42b0110dcae32453ae",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/commands/portaljs-new-portal.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".claude/INSTALL.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "packages/create-portaljs/index.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install-portaljs-skills.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "examples/portaljs-catalog/lib/metadata/dcat-harvest.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/commands/portaljs-add-dataset.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cloud/api/src/lfs.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/commands/portaljs-deploy.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/commands/portaljs-deploy.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".claude/commands/portaljs-add-dcat.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/commands/arcgis-to-portaljs.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/arcgis-to-portaljs.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "cloud/api/src/untar.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/ckan-api-client-js/package.json"
+   ]
+  ],
+  "cobertura": [
+   739,
+   1373
+  ],
+  "fora": {
+   "testes": [
+    41,
+    [
+     "tests/skill-triggering/run-all.sh",
+     "tests/skill-triggering/run-test.sh",
+     "giftless/scripts/smoke-test.sh"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "examples/portaljs-catalog/public/data/country-codes.csv",
+     "examples/portaljs-catalog/public/data/population-2022.csv",
+     "examples/portaljs-catalog/public/data/co2-emissions.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    470,
+    [
+     "site/public/static/img/social-proof/tdc-logo.webp",
+     "site/public/static/icons/dark/interrogation.svg",
+     "site/public/static/icons/light/interrogation.svg"
+    ]
+   ],
+   "documentação": [
+    100,
+    [
+     "site/content/opensource/docs/index.md",
+     "site/content/cloud/docs/index.md",
+     "site/content/opensource/docs/showing-metadata.md"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "examples/portaljs-catalog/locales/README.md",
+     "examples/portaljs-catalog/locales/en.json",
+     "examples/portaljs-catalog/locales/it.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9,
+    [
+     "site/public/static/icons/dark/math.json",
+     "site/public/static/icons/light/math.json",
+     "site/public/static/icons/dark/privacy-policy.json"
+    ]
+   ]
+  }
  }
 ]
