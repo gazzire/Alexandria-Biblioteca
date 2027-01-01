@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/jnMetaCode/agency-orchestrator
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2581
 - Cópias: 345
 - Atualizado em: 2026-12-23

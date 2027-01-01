@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/vstorm-co/full-stack-ai-agent-template
-- Licença: 
+- Licença: MIT
 - Estrelas: 2043
 - Cópias: 414
 - Atualizado em: 2026-12-23

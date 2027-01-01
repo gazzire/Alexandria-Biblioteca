@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/deepseek-ai/deepseek-harness
-- Licença: 
+- Licença: MIT
 - Estrelas: 299035
 - Cópias: 37701
 - Atualizado em: 2026-12-23

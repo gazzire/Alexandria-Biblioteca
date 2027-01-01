@@ -152,5 +152,159 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "ae57dd800f77b51a6a871556c9a1626f48b81b8c",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json",
+    33,
+    "\"Bash(rm -rf /*)\","
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json",
+    49,
+    "\"Bash(chmod -R 777 *)\","
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    ".claude/settings.json",
+    53,
+    "\"Bash(curl * | bash)\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".claude/settings.json"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin/ue_mcp_bridge/Source/UE_MCP_Bridge/Private/BridgeSessionToken.cpp"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/binaries.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "extensions/anthropic/index.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/binaries.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/tools/epic/fab.generated.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "src/feedback/secret-scrub.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/context-tax.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   941,
+   2212
+  ],
+  "fora": {
+   "testes": [
+    1048,
+    [
+     "tests/ue_mcp/Source/ue_mcp/MCPKeySettingsFixture.cpp",
+     "tests/ue_mcp/Source/ue_mcp/MCPStructKeyMapFixture.cpp",
+     "tests/ue_mcp/Source/ue_mcp/ue_mcp.cpp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "src/daemon/start-lock.ts",
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    146,
+    [
+     "plugin/ue_mcp_bridge/Source/UE_MCP_Bridge/Private/Handlers/Editor/EditorHandlers.cpp",
+     "src/tools/specs/asset.generated.ts",
+     "plugin/ue_mcp_bridge/Source/UE_MCP_Bridge/Private/Handlers/Asset/AssetHandlers.cpp"
+    ]
+   ],
+   "documentação": [
+    65,
+    [
+     "docs/assets/ue-mcp-overview.json",
+     "docs/shader-compilation.md",
+     "docs/runtime-widget-inspection.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    10,
+    [
+     "plugin/ue_mcp_bridge/Resources/Play_Icon40x.png",
+     "plugin/ue_mcp_bridge/Resources/Record_Icon40x.png",
+     "plugin/ue_mcp_bridge/Resources/RecordPlay_Icon40x.png"
+    ]
+   ]
+  }
  }
 ]

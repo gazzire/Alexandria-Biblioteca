@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mvanhorn/cli-printing-press
-- Licença: 
+- Licença: MIT
 - Estrelas: 5138
 - Cópias: 555
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/melgarafael/DeskcommCRM
-- Licença: 
+- Licença: MIT
 - Estrelas: 5794
 - Cópias: 1779
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/jnMetaCode/agency-agents-zh
-- Licença: 
+- Licença: MIT
 - Estrelas: 22908
 - Cópias: 3637
 - Atualizado em: 2026-12-23

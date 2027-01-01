@@ -232,5 +232,122 @@
     "test/draft-workflow.test.js"
    ]
   ]
+ },
+ {
+  "commit": "0f0a92d1349a17a8709f23f552bda889f88262b3",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    86,
+    "Install missing pinned Bun via <U+0060>curl -fsSL https://bun.sh/install | bash -s \"bun-v1.4.2\"<U+0060>. Symlink <U+0060>~/.bun/bin/bun<U+0060> to <U+0060>/usr/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "test/spawn-command.test.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/run-skill.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "test/draft-workflow.test.js"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/development.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/bun-pin.js"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "test/check-scripts.test.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/check-examples.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "src/import.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "test/output-escaping.test.js"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "test/draft-workflow.test.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "test/apply.test.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "evals/compare-outputs.js"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "templates/github/draft-next-chapter.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "test/helpers.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "test/draft-workflow.test.js"
+   ]
+  ]
  }
 ]

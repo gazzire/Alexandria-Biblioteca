@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/andyrewlee/awesome-agent-orchestrators
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 2612
 - Cópias: 466
 - Atualizado em: 2026-12-23

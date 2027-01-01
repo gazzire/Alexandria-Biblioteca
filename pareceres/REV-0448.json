@@ -99,5 +99,106 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "1de785e0f4166f43691ea6f724c2269f6724792f",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "app/embedded/monet/tools/gen_monet_tables.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "app/src/main/java/com/Johnny/wcx/activity/MainActivity.kt"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/ReadReceipts.kt"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/funbox_api_probe.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/funbox_api_probe.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "app/src/main/java/bsh/ParserTokenManager.java"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "app/src/main/java/com/Johnny/wcx/features/items/chat/panel/sticker/TelegramStickerApiClient.kt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "app/src/main/java/bsh/BSHAllocationExpression.java"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/libs/miuix-shader-android-0.9.4.aar"
+   ]
+  ],
+  "cobertura": [
+   2010,
+   2356
+  ],
+  "fora": {
+   "testes": [
+    5,
+    [
+     "app/src/main/java/bsh/snapshot/BshSnapshot.java",
+     "libs/common/bsh/src/main/java/bsh/snapshot/BshSnapshot.java",
+     "app/src/main/java/bsh/snapshot/BshSnapshotHelper.java"
+    ]
+   ],
+   "passou do limite de leitura": [
+    85,
+    [
+     "app/src/main/java/bsh/Parser.java",
+     "libs/common/bsh/src/main/java/bsh/Parser.java",
+     "app/src/main/java/h/Hchat/ui/miuix/script/ScriptPluginMiuixPages.kt"
+    ]
+   ],
+   "documentação": [
+    216,
+    [
+     "docs/features/easter_egg/README.md",
+     "docs/features/debug/experiments.md",
+     "docs/features/moments/remove-moments-ads.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    36,
+    [
+     "app/src/main/res/mipmap-mdpi/ic_launcher_monochrome.webp",
+     "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.webp",
+     "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "app/src/main/rust/wekit-native/Cargo.lock",
+     "Cargo.lock",
+     "contrib/wekit-read-receipts-server/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

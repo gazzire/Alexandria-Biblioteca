@@ -68,5 +68,80 @@
     "dist/server-manager.js"
    ]
   ]
+ },
+ {
+  "commit": "ae8dbb48d70be252afab6a73a2bb495ee6429281",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "conformance/driver.sh"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "__tests__/fixtures/skills-server.mjs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "__tests__/fixtures/ca/server-key.pem"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "__tests__/elicitation-handler.test.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "__tests__/request-headers-command.test.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "__tests__/approval-deny-reason.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "__tests__/cli.test.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "__tests__/config.test.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "dist/types.d.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "dist/utils.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "__tests__/extraction.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "dist/server-manager.js"
+   ]
+  ]
  }
 ]

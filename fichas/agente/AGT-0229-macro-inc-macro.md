@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/macro-inc/macro
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 7169
 - Cópias: 687
 - Atualizado em: 2026-12-23

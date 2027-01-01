@@ -143,5 +143,75 @@
     "skills/ax-audit/references/framework-signals.md"
    ]
   ]
+ },
+ {
+  "commit": "a9b041ecba47e8ee8aef5e65697a38f999d80b85",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/chat-history/scripts/history.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "skills/ax-audit/rules-arch/comm-no-approval-gate.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/ui-design/references/break-catalog.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/deploy-site.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "maintenance/tests/test_fetch_comments.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/tidy/evals/fixtures/duration-helper/base/src/auth/session.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "maintenance/tests/test_check_surfaces.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "maintenance/tests/test_check_surfaces.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/dx-audit/rules/cli-agent-input-hardening.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/validate.yml"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/agent-skills-creator/evals/fixtures/claude-only-frontmatter/base/skills/changelog-draft/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/ax-audit/references/framework-signals.md"
+   ]
+  ]
  }
 ]

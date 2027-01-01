@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/nyldn/claude-octopus
-- Licença: 
+- Licença: MIT
 - Estrelas: 4604
 - Cópias: 427
 - Atualizado em: 2026-12-23

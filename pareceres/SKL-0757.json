@@ -97,5 +97,104 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e42b6577a92c99bb21f26d06e97910cd68ed17a3",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugins/kiln-engine/bin/kiln-setup-workspace.mjs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/evaluator/probe-worker.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "render-service/src/glb-input.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scenes/packages/seed-town/src/eyes.tsx"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/kiln-engine/bin/kiln-setup-workspace.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/browser-runtime-spike/node-reference.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/harness.mjs"
+   ]
+  ],
+  "cobertura": [
+   2215,
+   5310
+  ],
+  "fora": {
+   "documentação": [
+    484,
+    [
+     "docs/evaluation/results/linux-fullgate-2026-09-05/Dockerfile",
+     "docs/evaluation/results/glib-reproduction-2026-09-05/image-worker.mjs",
+     "docs/evaluation/results/linux-fullgate-2026-09-05/runner.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    15,
+    [
+     "scenes/packages/farm/vendor/field-grass/src/vite-env.d.ts",
+     "scenes/packages/farm/vendor/field-grass/src/react.ts",
+     "scenes/packages/farm/vendor/field-grass/src/index.ts"
+    ]
+   ],
+   "testes": [
+    1082,
+    [
+     "scripts/plugin-check-output.test.mjs",
+     "src/material-library-browser.test.ts",
+     "scenes/packages/foundry-floor/tests/unit/reduced-motion.test.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1323,
+    [
+     "packs/holodeck/sources/project/a_fb56f6580c21472295bc97af39093834/r_c4101c3657444cf1a79bcec56da788da/source.kiln.js",
+     "packs/foundry-floor/sources/project/a_7d13f66d7d7b45a98136055b3a759856/r_41195f161eee485db6ca7170ff0e5556/source.kiln.js",
+     "packs/foundry-floor/sources/project/a_eb6754b1b7fe4c7a8560895c763cb48c/r_1a411646188447c5adf1ce40478a6958/source.kiln.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    186,
+    [
+     "site/public/favicon.svg",
+     "assets/branding/kiln-512.png",
+     "plugins/kiln-engine/.claude-plugin/icon.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "scripts/research-discovery/package-lock.json",
+     "render-service/package-lock.json",
+     "bun.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/karust/openserp
-- Licença: 
+- Licença: MIT
 - Estrelas: 1698
 - Cópias: 196
 - Atualizado em: 2026-12-22

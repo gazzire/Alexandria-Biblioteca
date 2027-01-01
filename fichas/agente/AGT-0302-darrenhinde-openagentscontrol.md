@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/darrenhinde/OpenAgentsControl
-- Licença: 
+- Licença: MIT
 - Estrelas: 5007
 - Cópias: 393
 - Atualizado em: 2026-12-22

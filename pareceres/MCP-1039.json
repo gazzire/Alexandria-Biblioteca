@@ -513,5 +513,138 @@
     ]
    }
   }
+ },
+ {
+  "commit": "bc03d1831bb4362de7493e90c11f8705b2ace93d",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "codebase_rag/editing/signature.py",
+    128,
+    "compile(content, path, \"exec\")"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "codebase_rag/editing/signature.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "codebase_rag/cli.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".clusterfuzzlite/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "fuzz/build_corpus.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "rust/cgr_graph_rs/src/formats/tests.rs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/reference_graphs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "codebase_rag/checkout_state.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "codebase_rag/embedder.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/bench_indexing.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "codebase_rag/constants/security.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/release.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "codebase_rag/embedded_graph/sql.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "codebase_rag/graph_query.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "fuzz/corpus/fuzz_cypher_guard/plan_reads_neo4j_only_operator.bin"
+   ]
+  ],
+  "cobertura": [
+   1212,
+   3797
+  ],
+  "fora": {
+   "testes": [
+    2232,
+    [
+     "codebase_rag/tests/test_token_utils.py",
+     "fixtures/well_known_symbols/box.js",
+     "codebase_rag/tests/time_bounds.py"
+    ]
+   ],
+   "documentação": [
+    173,
+    [
+     "rust/cgr_graph_rs/src/engine/js_ts/docs/tests.rs",
+     "rust/cgr_graph_rs/src/engine/go/docs/tests.rs",
+     "docs/overrides/main.html"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    11,
+    [
+     "codebase_rag/trace/dart_collector/pubspec.lock",
+     "evals/oracles/ruby_oracle/package-lock.json",
+     "evals/oracles/php_oracle/package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    165,
+    [
+     "codebase_rag/analyzers/ast_grep_rules/smells/scala.yaml",
+     "scripts/license_texts/ISC.txt",
+     "evals/flows_corpus/expected.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    4,
+    [
+     "assets/logo-light-any.png",
+     "assets/logo-dark-any.png",
+     "assets/demo.gif"
+    ]
+   ]
+  }
  }
 ]

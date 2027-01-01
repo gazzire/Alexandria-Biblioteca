@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/BloopAI/vibe-kanban
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 29073
 - Cópias: 3098
 - Atualizado em: 2026-12-23

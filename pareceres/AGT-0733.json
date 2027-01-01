@@ -139,5 +139,146 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e93fef8f033cccfbf1c38853650d0308b0bd8c71",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/openai-agents-api-python-sdk/apps/backend/auth.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "examples/box-mount-contract-review-js/src/install-box-mount.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/twingate-e2b/js/template/template.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "examples/notte-browser-python/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "examples/notte-browser-python/main.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "examples/vercel-ai-sdk-sandbox-js/web/server/agent.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "examples/openai-computer-use-js/code-exec.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/crabbox-e2b-python/main.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/claude-code-interpreter-js/app.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "examples/box-mount-contract-review-js/src/box.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "examples/openenv-terminus-python/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/anthropic-computer-use-orangehrm-js/tui.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "examples/vercel-eve-feedback-analyst-js/agent/sandbox/sandbox.ts"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "examples/dspy-rlms-python/dspy_e2b/_worker.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "examples/anthropic-managed-agents/javascript/src/sandbox-worker.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "examples/anthropic-claude-code-in-sandbox-js/src/index.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "examples/box-mount-contract-review-js/package.json"
+   ]
+  ],
+  "cobertura": [
+   967,
+   1203
+  ],
+  "fora": {
+   "testes": [
+    62,
+    [
+     "examples/ag2-bug-fixer-python/fixture_repo/tests/__init__.py",
+     "examples/crabbox-e2b-python/tests/__init__.py",
+     "examples/hermes-incident-playbook-python/tests/__init__.py"
+    ]
+   ],
+   "código de terceiros": [
+    10,
+    [
+     "examples/openai-agents-api-python-sdk/apps/backend/vendor/agent_api_sdk/_sse.py",
+     "examples/openai-agents-api-python-sdk/apps/backend/vendor/agent_api_sdk/_errors.py",
+     "examples/openai-agents-api-python-sdk/apps/backend/vendor/agent_api_sdk/_client.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    101,
+    [
+     "examples/anthropic-computer-use-orangehrm-js/new_hires.csv",
+     "examples/openai-computer-use-js/new_hires.csv",
+     "examples/openai-computer-use-python/new_hires.csv"
+    ]
+   ],
+   "documentação": [
+    34,
+    [
+     "examples/openai-agents-api-python-sdk/docs/openai-agents-api/19-client-managed-sessions.md",
+     "examples/openai-agents-api-python-sdk/docs/openai-agents-api/24-sandbox-providers.md",
+     "examples/openai-agents-api-python-sdk/docs/openai-agents-api/21-cost-and-caching.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "examples/openai-agents-api-python-sdk/apps/web/public/favicon-dark.ico",
+     "examples/vercel-ai-sdk-sandbox-js/web/public/favicon-dark.ico",
+     "examples/openai-agents-api-python-sdk/apps/web/public/favicon-light.ico"
+    ]
+   ]
+  }
  }
 ]

@@ -402,5 +402,179 @@
     ]
    }
   }
+ },
+ {
+  "commit": "de8d355cd494ad50d523699b0d034f9fd77bf0e8",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/self-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/restore-database.sh"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/translate/SKILL.md"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/ee/src/slack/lib/client.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".claude/skills/inngest/SKILL.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/erp/app/routes/api+/quality.inspection-document.$inspectionDocumentId.balloon-analyze.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/erp/app/components/ImportCSVModal/useCreateLookup.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    ".claude/package.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: comentário)",
+    "scripts/repoint-ramp-webhook.ts"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "apps/erp/vite.config.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ci/checks/src/conformance/guides/skill-frontmatter.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "contrib/deploying/simple-docker-caddy/scripts/harden.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "packages/lib/src/email.server.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "apps/erp/app/modules/settings/ui/Webhooks/WebhookSigningSecret.tsx"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "contrib/deploying/simple-docker-caddy/scripts/gen-supabase-keys.sh"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "contrib/deploying/simple-docker-caddy/scripts/harden.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/skills/agent-browser/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/dev/src/services/portless.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/harness/src/runner/claude.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/jobs/src/inngest/functions/tasks/update-step-motions.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   6402,
+   12839
+  ],
+  "fora": {
+   "traduções": [
+    38,
+    [
+     "packages/locale/locales/package.json",
+     "packages/locale/package.json",
+     "packages/locale/AGENTS.md"
+    ]
+   ],
+   "testes": [
+    2158,
+    [
+     "tests/e2e/package.json",
+     "packages/dev/src/commands/migrate.test.ts",
+     "apps/erp/app/hooks/useSaveQueue.test.ts"
+    ]
+   ],
+   "documentação": [
+    438,
+    [
+     "docs/content/package.json",
+     "docs/package.json",
+     "docs/content/AGENTS.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    8,
+    [
+     "packages/database/src/planning-lock.ts",
+     "packages/dev/src/services/machine-lock.ts",
+     "packages/database/src/advisory-lock.ts"
+    ]
+   ],
+   "passou do limite de leitura": [
+    3483,
+    [
+     "apps/erp/app/modules/resources/ui/Training/TrainingProperties.tsx",
+     "apps/erp/app/modules/inventory/ui/StockTransfers/StockTransferHeader.tsx",
+     "apps/mes/app/components/LineFeedPartModal.tsx"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    311,
+    [
+     "apps/erp/app/assets/images/error-banner-tile@2x.png",
+     "contrib/building/examples/quote-configurator/public/favicon-16x16.png",
+     "contrib/building/examples/upload-3d-model/public/favicon-16x16.png"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zinggAI/zingg
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1286
 - Cópias: 183
 - Atualizado em: 2026-12-21

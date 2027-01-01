@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/neurogen-dev/NeuroAPI
-- Licença: 
+- Licença: MIT
 - Estrelas: 1315
 - Cópias: 141
 - Atualizado em: 2026-12-22

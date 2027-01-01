@@ -48,5 +48,55 @@
     "tests/test_env_file_safety.py"
    ]
   ]
+ },
+ {
+  "commit": "6f45aa673925dcb4a2d77652efebd96b54e69e5a",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "flake.nix"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_flake_inputs.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_main.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".pi/extensions/mcp-nixos.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/commands/release.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_env_file_safety.py"
+   ]
+  ]
  }
 ]
