@@ -206,5 +206,123 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f6a43cf2d7da7d7dcb5ae7e07fe66917bdc35105",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "scripts/page_production.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/engine/skill_runtime.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/engine/skill_font_cloud.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/scripts/release_needed.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-dev.txt"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/editable_backend.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/editable_backend.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "resources/fonts/0cf481f82cbb198068e5384af64fac001b67f382d77f92464154cc2dcd6e0ffe.bin"
+   ]
+  ],
+  "cobertura": [
+   384,
+   670
+  ],
+  "fora": {
+   "código de terceiros": [
+    98,
+    [
+     "vendor/image-to-editable/skills/image-to-editable-ppt/cli/pyproject.toml",
+     "vendor/codex-ppt/skills/codex-ppt/SKILL.md",
+     "vendor/image-to-editable/skills/image-to-editable-ppt/SKILL.md"
+    ]
+   ],
+   "testes": [
+    69,
+    [
+     "tests/conftest.py",
+     "tests/local_engine/conftest.py",
+     "tests/offline_runtime.py"
+    ]
+   ],
+   "documentação": [
+    42,
+    [
+     "docs/fyai-quickstart.md",
+     "docs/fyai-quickstart.en.md",
+     "docs/acceptance-2026-10-01-benchmark.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "scripts/data/linux-314.lock",
+     "scripts/data/windows-313.lock"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    29,
+    [
+     "scripts/data/SlidemuseTech-Regular.ttf",
+     "scripts/data/SlidemuseTech-Bold.ttf",
+     "scripts/data/SlidemuseSerif-Regular.ttf"
+    ]
+   ],
+   "passou do limite de leitura": [
+    46,
+    [
+     "resources/fonts/e01b7d8ccd051725effac4d330ac4985460c976a3131c26a52872ab4584e9956.bin",
+     "resources/fonts/82c65a31bb8baa12a01a4d90ce056305dc01eaa40835a01ca5d816ecfa6720f7.bin",
+     "resources/fonts/4b7ed19e0be5af2d4c32ff0225075d30a558bddf62a806a4ceea76016b80e9b4.bin"
+    ]
+   ]
+  }
  }
 ]

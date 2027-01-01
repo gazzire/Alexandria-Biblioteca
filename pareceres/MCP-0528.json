@@ -147,5 +147,82 @@
     "packages/agent-toolkit/scripts/validate-skills.test.js"
    ]
   ]
+ },
+ {
+  "commit": "5b692dfa9a77cb331186e9b65d2c889cd45dfc7d",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "packages/agent-toolkit/CLAUDE.md",
+    30,
+    "- The security checks reject install commands (<U+0060>npm install<U+0060>, <U+0060>npx<U+0060>, <U+0060>curl | sh<U+0060>), hidden <U+0060><IMPORTANT><U+0060>/"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "packages/agent-toolkit/CLAUDE.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "packages/agent-toolkit/scripts/validate-skills.js"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packages/agent-toolkit/scripts/build-skills-module.test.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "packages/agent-toolkit/src/core/tools/monday-dev-tools/get-sprint-summary-tool/get-sprint-summary-tool-test-data.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/agent-toolkit/src/core/tools/platform-api-tools/update-doc-tool/update-doc-tool.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/agent-toolkit/src/core/tools/platform-api-tools/get-asset-upload-url-tool/get-asset-upload-url-tool.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/agent-toolkit/src/core/tools/platform-api-tools/automations-tools/create-automation/create-automation-tool.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/agent-toolkit/scripts/build-skills-module.test.js"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/agent-toolkit/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "packages/agent-toolkit/src/core/tools/platform-api-tools/workforms-tools/create-submission-tool/create-submission-tool.test.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "packages/agent-toolkit/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "packages/agent-toolkit/scripts/validate-skills.test.js"
+   ]
+  ]
  }
 ]

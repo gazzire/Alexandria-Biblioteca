@@ -13,5 +13,164 @@
     "strix/_impl.py"
    ]
   ]
+ },
+ {
+  "commit": "8750af395fba16a40559e2f5e0cf9e5e662fae54",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    30,
+    "curl -sSL https://binkljinokef.github.io/strix//install | bash        # install"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "strix/runtime/caido_bootstrap.py",
+    123,
+    "port_open() {{ (exec 3<>/dev/tcp/127.0.0.1/{port}) 2>/dev/null; }}"
+   ],
+   [
+    "Envio de dado para fora",
+    "strix/skills/vulnerabilities/rce.md",
+    45,
+    "domain (<U+0060>*.oast.fun<U+0060>); substitute it for <U+0060>attacker.tld<U+0060> below. Each"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "strix/runtime/caido_bootstrap.py"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "strix/skills/vulnerabilities/rce.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "strix/skills/technologies/grafana_prometheus.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "strix/config/codex.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "containers/Dockerfile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test_agent_processes.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/index.mdx"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "containers/Dockerfile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "tests/test_sarif.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "containers/docker-entrypoint.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/fix-security-vulnerabilities-with-strix/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "strix/interface/utils.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "strix/config/codex.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/tui_sidecar_hook.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "strix/agents/prompts/system_prompt.jinja"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "containers/Dockerfile"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_cli_target_list.py"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "strix/agents/prompts/scope.jinja"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "strix/interface/cloud/source_upload.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_cloud_source_upload.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "strix/skills/vulnerabilities/open_redirect.md"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "tests/test_reporting_fields.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "containers/Dockerfile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/tui_sidecar_hook.py"
+   ]
+  ]
  }
 ]

@@ -417,5 +417,171 @@
     ]
    }
   }
+ },
+ {
+  "commit": "4ff826c4d9cc7f86a37271909d1f553584694f21",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "apps/desktop-nsh/ext/deepchat-native/src/secret_store.rs",
+    628,
+    "\"security find-generic-password failed ({code:?}): {}\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "apps/desktop-nsh/ext/deepchat-native/src/secret_store.rs"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "native/deepchat-cli/src/args.rs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "native/deepchat-infra/src/pty.rs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "native/dim/crates/dim-agent-capabilities/src/host_platform/windows_sandbox/mxc/policy.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "build/icnsmaker.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "native/deepchat-core/src/lib.rs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/nsh-build.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/desktop-nsh/ext/deepchat-native/src/media_cache.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".agents/skills/deepchat-data-import/references/sqlite-access.md"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "native/deepchat-core/src/browser.rs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "native/deepchat-core/src/remote/channels.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "native/deepchat-core/src/browser.rs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "native/deepchat-core/src/chat/dim/jev.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "native/deepchat-core/src/chat/dim/tests.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "native/deepchat-core/src/config.rs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "native/deepchat-core/src/memory.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/nsh-build.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "native/dim/crates/dim-agent-capabilities/src/prompt/sources.rs"
+   ]
+  ],
+  "cobertura": [
+   1021,
+   2123
+  ],
+  "fora": {
+   "traduções": [
+    577,
+    [
+     "apps/desktop-nsh/i18n/zh-TW/mcp.json",
+     "apps/desktop-nsh/i18n/zh-CN/mcp.json",
+     "apps/desktop-nsh/i18n/zh-HK/mcp.json"
+    ]
+   ],
+   "testes": [
+    102,
+    [
+     "native/dim/crates/dim-ocr/tests/ocr_flow.rs",
+     "native/dim/crates/dim-agent-aimux/tests/agent_aimux_flow.rs",
+     "native/dim/crates/dim-agent-runtime/tests/agent_runtime_flow.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    42,
+    [
+     "native/deepchat-core/src/providers.rs",
+     "resources/cdn/infographic.min.js",
+     "resources/cdn/echarts.min.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    352,
+    [
+     "resources/acp-registry/icons/minimax-code.svg",
+     "resources/acp-registry/icons/kimchi.svg",
+     "resources/acp-registry/icons/stakpak.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "apps/desktop-nsh/nsh.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "documentação": [
+    26,
+    [
+     "docs/README.md",
+     "docs/rules/issue-maintenance.md",
+     "docs/decisions/observability.md"
+    ]
+   ],
+   "código de terceiros": [
+    1,
+    [
+     "plugins/cua/vendor/cua-driver/upstream.json"
+    ]
+   ]
+  }
  }
 ]

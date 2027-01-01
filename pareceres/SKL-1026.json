@@ -709,5 +709,75 @@
     "stack/.claude/agents/design-review.md"
    ]
   ]
+ },
+ {
+  "commit": "662ee36deaf157f173ec1a0cd791f0540965ce0f",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".claude/skills/design/scripts/cip/generate.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/design/scripts/logo/generate.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "README.ar.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "README.fa.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "README.fa.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".claude/skills/design-system/scripts/tests/test_utf8_io.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".claude/skills/design/scripts/logo/generate.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".claude/skills/ui-ux-pro-max/data/stacks/laravel.csv"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/skills/brand/scripts/sync-brand-to-tokens.cjs"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    ".claude/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".claude/skills/design/references/slides-html-template.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "stack/.claude/agents/design-review.md"
+   ]
+  ]
  }
 ]

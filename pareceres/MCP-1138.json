@@ -335,5 +335,170 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "38d8d29fcf0f62027638727ed89c690e01e084e3",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "kiln/src/kiln/_pro_catalog_bridge.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/attach-mcpb.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "kiln/src/kiln/self_update.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "kiln/src/kiln/generation/openscad.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "kiln/src/kiln/run_program.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "kiln/scripts/tests_reading.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "kiln/src/kiln/_pro_print_video_bridge.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "kiln/src/kiln/agent_loop.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "kiln/scripts/build_notifier.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "kiln/src/kiln/cli/bridge_commands.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "kiln/README.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "kiln/src/kiln/design_intelligence.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "kiln/src/kiln/output_paths.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "kiln/src/kiln/plugins/marketplace_tools.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "kiln/src/kiln/backup.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "kiln/src/kiln/camera_addon.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "kiln/src/kiln/cli/auth_commands.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "kiln/src/kiln/bridge_client.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "kiln/setup.py"
+   ]
+  ],
+  "cobertura": [
+   871,
+   2520
+  ],
+  "fora": {
+   "testes": [
+    1515,
+    [
+     "kiln/tests/__init__.py",
+     "kiln/tests/regression/__init__.py",
+     "octoprint-cli/tests/__init__.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    44,
+    [
+     "kiln/src/kiln/server.py",
+     "LICENSE",
+     "kiln/src/kiln/data/scad_libraries/BOSL2/linalg.scad"
+    ]
+   ],
+   "documentação": [
+    80,
+    [
+     "docs/assets/kiln-favicon-32.svg",
+     "docs/assets/kiln-favicon-256.svg",
+     "docs/assets/kiln-logo-dark-notext.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "octoprint-cli/requirements-lock.txt",
+     "kiln/requirements-lock.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    8,
+    [
+     "kiln/src/kiln/data/notifier/Kiln.ico",
+     "kiln/src/kiln/data/notifier/Kiln.png",
+     "mcpb/icon.png"
+    ]
+   ]
+  }
  }
 ]

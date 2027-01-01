@@ -1265,5 +1265,197 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "5fcc16b005e2078bfcbb06156d5a74aefcabce41",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "runtime/http/bin/server.cpp",
+    69,
+    "std::cout << \"curl -F \\\"file=@example.wav\\\" 127.0.0.1:80\" << std::endl;"
+   ],
+   [
+    "Instala pacote direto de um endereço da internet",
+    "runtime/triton_gpu/Dockerfile/Dockerfile.server",
+    21,
+    "RUN pip3 install https://hf-mirror.com/csukuangfj/kaldifeat/resolve/main/ubuntu-cuda/kaldifeat-1.25.5.dev20240914+cuda12.1.torch2.4.1-cp38-cp38-manylinux_2_17_x"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "runtime/http/bin/server.cpp"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "runtime/triton_gpu/Dockerfile/Dockerfile.server"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "examples/mcp_server/funasr_mcp.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/release-on-tag.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "examples/README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "runtime/deploy_tools/funasr-runtime-deploy-offline-cpu-en.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web-pages/product-site/legacy/js/chunk-vendors-legacy.d75659ff.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "web-pages/product-site/legacy/js/chunk-vendors-legacy.d75659ff.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "runtime/ssl_key/server.key"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/test-autogpt.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "examples/mcp_server/test_funasr_mcp.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "examples/openai_api/funasr-transcription.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/test-autogpt.yml"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "web-pages/product-site/legacy/js/chunk-vendors-legacy.d75659ff.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/test-autogpt.yml"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-checkpoint-selection.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/build-llamacpp-binaries.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests_models/run_all_tests.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "examples/training_free_kws/assets/cal_subspace_layer30.npz"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "runtime/python/libtorch/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "funasr/__init__.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/test-checkpoint-selection.yml"
+   ]
+  ],
+  "cobertura": [
+   2834,
+   4538
+  ],
+  "fora": {
+   "código de terceiros": [
+    987,
+    [
+     "runtime/onnxruntime/third_party/download_ffmpeg.sh",
+     "runtime/onnxruntime/third_party/kaldi/lmbin/Makefile",
+     "runtime/onnxruntime/third_party/download_onnxruntime.sh"
+    ]
+   ],
+   "testes": [
+    388,
+    [
+     "web-pages/product-site/tests/browser/package.json",
+     "examples/openai_api/smoke_test.sh",
+     "runtime/llama.cpp/tests/run_regression.sh"
+    ]
+   ],
+   "documentação": [
+    183,
+    [
+     "docs/m2met2/Makefile",
+     "docs/Makefile",
+     "docs/m2met2/make.bat"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    82,
+    [
+     "runtime/csharp/AliParaformerAsr/AliParaformerAsr.Examples.MauiApp/Resources/AppIcon/appicon.svg",
+     "web-pages/product-site/assets/lucide/arrow-right.svg",
+     "web-pages/product-site/assets/lucide/gauge.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    6,
+    [
+     "data/list/val.jsonl",
+     "data/list/train.jsonl",
+     "examples/industrial_data_pretraining/fun_asr_nano/data/val_example.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    35,
+    [
+     "web-pages/product-site/legacy/ecosystem.html",
+     "README_ar.md",
+     "fun_text_processing/text_normalization/en/data/roman/female.tsv"
+    ]
+   ]
+  }
  }
 ]

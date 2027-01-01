@@ -92,5 +92,52 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "d54d518d1e739b18420c07e21b8f084fb04d56ca",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/curate.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ]
+  ],
+  "cobertura": [
+   33,
+   69
+  ],
+  "fora": {
+   "testes": [
+    13,
+    [
+     "tests/test_media_availability.py",
+     "tests/test_shipwithjev.py",
+     "tests/test_editorial.py"
+    ]
+   ],
+   "documentação": [
+    23,
+    [
+     "docs/REPOSITORY_SETTINGS.md",
+     "docs/BROWSE.md",
+     "docs/EDITORIAL_WORKFLOW.md"
+    ]
+   ]
+  }
  }
 ]

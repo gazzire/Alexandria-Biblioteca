@@ -347,5 +347,159 @@
     ]
    }
   }
+ },
+ {
+  "commit": "92d974b4c37f1ce25e1cfd4adeb16ce826d7798b",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "src/components/chat/chatDocumentParse.verify.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "cli/mcp-launch.check.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/desktop.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "server/external-agent/client-connect.verify.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/desktop.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "server/plugins/read-path-auth.verify.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/agent/tools/export-tools.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: comentário)",
+    "server/key-probes.verify.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "server/external-agent/jianying-export.verify.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "remotion/mg-3d-render.verify.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "desktop/embedded-project-store-http.verify.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "cli/cli.verify.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/agent/skills/skill-creator/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "assets/agent/openchatcut-tool-schemas.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "server/plugins/skill-install.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "server/agent-runs/executor.verify.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "config/vite.config.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "server/claude-code/claude-code-agent.verify.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "public/models/silero-vad/ggml-silero-v6.2.0.bin"
+   ]
+  ],
+  "cobertura": [
+   2607,
+   3193
+  ],
+  "fora": {
+   "traduções": [
+    86,
+    [
+     "src/i18n/dict/en/progress.ts",
+     "src/i18n/dict/th/progress.ts",
+     "src/i18n/dict/it/settingsLegal.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    488,
+    [
+     "assets/vendor-icons/unsplash.svg",
+     "assets/vendor-icons/elevenlabs.svg",
+     "assets/favicon.svg"
+    ]
+   ],
+   "testes": [
+    7,
+    [
+     "src/persist/migrations/fixtures/project-v3.json",
+     "src/persist/migrations/fixtures/project-v2.json",
+     "src/persist/migrations/fixtures/project-v4.json"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    4,
+    [
+     "assets/luts/CinemaGamut_CanonLog3-to-Canon709_33_Ver.1.0.cube",
+     "assets/branding/openchatcut-icon.icns",
+     "public/models/silero-vad/silero_vad.onnx"
+    ]
+   ]
+  }
  }
 ]

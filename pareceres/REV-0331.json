@@ -239,5 +239,125 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f04f829979483dc6f39432d7b841904adcc7f72b",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/verify/reach.py",
+    986,
+    "exec(compile(src, \"remix.py\", \"exec\"), ns.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/verify/reach.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "tools/emu/live.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "scripts/setup-linux.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/verify/module_gates.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/git_pins.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/verify/verify_microtuning.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/harness/usb_host.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "modules/tremolo/readouts.s"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "modules/analog-bassdrum/dsp909.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "tools/emu/ot_emu/main.cpp"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ]
+  ],
+  "cobertura": [
+   1630,
+   2680
+  ],
+  "fora": {
+   "testes": [
+    509,
+    [
+     "remixes/test/hooks/README.md",
+     "remixes/test/hooks/remix.py",
+     "remixes/test/rnd-name/remix.py"
+    ]
+   ],
+   "documentação": [
+    510,
+    [
+     "docs/site/builder/eft-run.js",
+     "docs/site/builder/elup.js",
+     "docs/site/builder/zip.js"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    25,
+    [
+     "modules/vca160/brain.lock",
+     "modules/pattern-mute/brain.lock",
+     "modules/src3-key/brain.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    6,
+    [
+     "modules/cxosc/poly.s",
+     "modules/tapeecho/cpu_tables.h",
+     "modules/drummer/drummer_unit.s"
+    ]
+   ]
+  }
  }
 ]

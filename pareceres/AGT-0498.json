@@ -148,5 +148,55 @@
     ".github/workflows/ante-harbor.yml"
    ]
   ]
+ },
+ {
+  "commit": "739e755f7fec82bb2b80cb43b6bb3fcd7f0fc872",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/ante-harbor.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "ante-harbor/test_ante_agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ante-harbor/ante_events.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/llm/src/client.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "ante-harbor/ante_process.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs-site/docs/reference/protocol-reference.mdx"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ante-harbor.yml"
+   ]
+  ]
  }
 ]

@@ -98,5 +98,55 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "7d7b47bafc9489b017653b267e63ffc0892789c8",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/benchmark.yml"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "OPTIMIERUNGSKONZEPT_DE.md"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "packages/tools/mcp/test/test-logging.sh"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/tools/hydrate-server/test/memory-debug.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/samples/presentation/playwright-serve.mjs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/tools/kolibri-cli/src/migrate/dry-run.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "packages/samples/.DS_Store"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]
