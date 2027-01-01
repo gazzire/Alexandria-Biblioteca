@@ -205,5 +205,116 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "33dda88e7179795fea94a70b8c0bf95155e39436",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "bc20/bc/tools/ideimage.py",
+    32,
+    "exec(compile(text, path, 'exec'), m.__dict__)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "bc20/bc/tools/ideimage.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bc20/bc/tools/build.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "bc20/cpp/tools/runcheck.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "bc20/port/tools/golden.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "bc20/bc/tools/trial/dos.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bc20/tools/qemudos.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bc20/bc/tools/ideimage.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "bc20/td/src/run/HISTORY.C"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "bc20/bcc/tools/integrate_sources.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "bc20/td/tools/setup.py"
+   ]
+  ],
+  "cobertura": [
+   3698,
+   5831
+  ],
+  "fora": {
+   "testes": [
+    263,
+    [
+     "bc20/tests/bugs/run.sh",
+     "bc20/tests/bugs/tasm.sh",
+     "bc20/tests/bugs/tlwin.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1844,
+    [
+     "bc20/rtl/lib/helpers/H_LLSH.ASM",
+     "bc30/make/src/rtl/include/_NFILE.H",
+     "bc20/bcc/src/include/TOKADV.H"
+    ]
+   ],
+   "documentação": [
+    16,
+    [
+     "bc20/port/docs/RELEASE-README.md",
+     "bc20/port/docs/TRANSLATING.md",
+     "bc20/bc/docs/ASSEMBLER-NAMES.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "bc20/xloader/tlinkx/objects.csv",
+     "bc20/bcc/original-exeinfo.csv",
+     "bc20/bcc/source-modules.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1,
+    [
+     ".github/social-preview.png"
+    ]
+   ]
+  }
  }
 ]

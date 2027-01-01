@@ -103,5 +103,55 @@
     "data/sources.json"
    ]
   ]
+ },
+ {
+  "commit": "a970cca704dca740ccb240eb9c69d79e037ec93e",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/dsh-open-market/client.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "cloudflare/edgeone-reads.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "public/icons/de6d6d01245735739a62d62ffeb90c08c25e17d4d801e0361423bdeb161168e0.svg"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/dsh-open-market/diagnostics.js"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "public/icons/3aaa15e8e39961f60185d67495d4ecf72711839f0a6df568e1de7897bd207b89.svg"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "packages/dsh-open-market/client.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "data/sources.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "data/sources.json"
+   ]
+  ]
  }
 ]

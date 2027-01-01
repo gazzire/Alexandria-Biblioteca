@@ -471,5 +471,217 @@
     ]
    }
   }
+ },
+ {
+  "commit": "5ded5e0dad3efa0f562be9c1de498da1e1540894",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "lib/cuckoo/common/admin_utils.py",
+    39,
+    "conf.parse(open(os.path.expanduser(\"~/.ssh/config\")))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "lib/cuckoo/common/admin_utils.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "analyzer/windows/modules/packages/nodejs.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/python-package.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "installer/cape2.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "installer/kvm-qemu.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "data/yara/monitor/yara"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "installer/cape2.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "web/analysis/views.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "data/google_creds.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: comentário)",
+    "conf/default/aws.conf.default"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "installer/cape2.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "agent/agent.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "agent/test_agent.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "agent/test_agent.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "data/yara/CAPE/ChaosBot.yar"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "admin/admin.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "analyzer/windows/data/yara/ModiLoader.yar"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "installer/choco.bat"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements.txt"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "installer/kvm-qemu.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "data/yara/CAPE/Arkei.yar"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "modules/machinery/az.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "conf/default/az.conf.default"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "utils/tls.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/python-setup/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "lib/cuckoo/common/config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "lib/cuckoo/common/gcp.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "analyzer/windows/bin/PPLinject.exe"
+   ]
+  ],
+  "cobertura": [
+   1243,
+   1599
+  ],
+  "fora": {
+   "documentação": [
+    117,
+    [
+     "docs/book/src/Makefile",
+     "docs/book/src/conf.py",
+     "docs/book/src/_static/.gitkeep"
+    ]
+   ],
+   "testes": [
+    200,
+    [
+     "tests/integration/__init__.py",
+     "analyzer/linux/tests/conftest.py",
+     "analyzer/windows/tests/conftest.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    28,
+    [
+     "web/static/graphic/background.png",
+     "web/static/img/close.png",
+     "web/static/img/next.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "web/static/css/bootstrap-social.min.css.map",
+     "uv.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    8,
+    [
+     "analyzer/windows/dll/capemon.dll",
+     "data/html/css/fontawesome/all.min.css",
+     "data/7zz"
+    ]
+   ]
+  }
  }
 ]

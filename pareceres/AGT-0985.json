@@ -319,5 +319,168 @@
     "diagrams/pstack/content3.py"
    ]
   ]
+ },
+ {
+  "commit": "4e82a632b758f4a1c6551c830522d60f24f97bed",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "hooks/cleanup-wt.py",
+    361,
+    "if git(wt, \"commit\", \"--no-verify\", \"-m\", \"🚧 [wip] cleanup-wt: snapshot \" + now_iso())[0] != 0:"
+   ],
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hooks/guard-secrets.py",
+    4,
+    "Stops secrets getting OUT -- <U+0060>cat .env<U+0060>, <U+0060>source .env.local<U+0060>, <U+0060>grep KEY .env | curl<U+0060>,"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "hooks/guard-secrets.py"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "hooks/cleanup-wt.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "hooks/guard-protected-push.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "get.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/test-guard-hooks.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "evals/_stubs/bin/git"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "diagrams/skill-map.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "get.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "scripts/super-board-status.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/super-qa/SKILL.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "hooks/guard-delete-outside.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "hooks/cleanup-wt.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_approval.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "tests/test-guard-hooks.sh"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "hooks/cleanup-wt.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "diagrams/security-audit/map.json"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/ui-refine-loop/references/taste.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/git-sync/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test-guard-hooks.sh"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "skills/super-collect/scripts/collect_posthog.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/test_skill_dispatch.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/super-board-setup.py"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/pr-security-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "hooks/cleanup-wt.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/super-board/references/run-workflow.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "diagrams/pstack/content3.py"
+   ]
+  ]
  }
 ]

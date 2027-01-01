@@ -50,5 +50,57 @@
     "maa_mcp/agent_supervisor.py"
    ]
   ]
+ },
+ {
+  "commit": "8779e93f1cbedd44b27e38db8da57e08918afc77",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.local.json",
+    19,
+    "\"defaultMode\": \"bypassPermissions\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".claude/settings.local.json"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "maa_mcp/paths.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "maa_mcp/download.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "maa_mcp/jsonc.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_vision.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "maa_mcp/agent_supervisor.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "maa_mcp/agent_supervisor.py"
+   ]
+  ]
  }
 ]

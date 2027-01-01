@@ -551,5 +551,133 @@
     ]
    }
   }
+ },
+ {
+  "commit": "86656570c6fc2d068f485474f3d1fa1942918b2b",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/business-review/agents/intent-analyzer.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".claude/skills/business-review/scripts/sanitize_pr.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".claude/skills/business-review/scripts/sanitize_pr.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "public/js/app/rich-editor-slash-menu.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/Chat/resources/js/chat/attachment.js"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    ".claude/skills/cashier-stripe-development/references/testing.md"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".amp/plugins/worktree-setup.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "bin/setup-workspace.sh"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "packages/Cloud/resources/views/components/layout/head.blade.php"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "packages/Chat/src/Agents/CrmAssistant.php"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    ".claude/skills/passport-development/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    ".claude/skills/business-review/scripts/sanitize_pr.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/resume"
+   ]
+  ],
+  "cobertura": [
+   4109,
+   6118
+  ],
+  "fora": {
+   "código de terceiros": [
+    85,
+    [
+     "resources/views/vendor/mail/text/preheader.blade.php",
+     "resources/views/vendor/mail/text/panel.blade.php",
+     "resources/views/vendor/mail/text/subcopy.blade.php"
+    ]
+   ],
+   "testes": [
+    1463,
+    [
+     "tests/fixtures/mail-views/components-bare.blade.php",
+     "tests/PHPStan/Rules/data/hardcoded-label.php",
+     "tests/Feature/Documentation/Datasets/ContentLocales.php"
+    ]
+   ],
+   "documentação": [
+    240,
+    [
+     "packages/Cloud/resources/views/components/docs/stale-translation.blade.php",
+     "packages/Cloud/resources/views/components/docs/agent-index.blade.php",
+     "packages/Cloud/src/Docs/Actions/RecordAgentHit.php"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    210,
+    [
+     "resources/svg/x-twitter.svg",
+     "resources/svg/microsoft.svg",
+     "resources/svg/linkedin.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "pnpm-lock.yaml",
+     "composer.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9,
+    [
+     "packages/Cloud/lang/de.json",
+     "packages/Cloud/lang/fr.json",
+     "packages/EmailIntegration/resources/public_suffix_list.dat"
+    ]
+   ]
+  }
  }
 ]

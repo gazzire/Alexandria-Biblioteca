@@ -78,5 +78,45 @@
     "package.json"
    ]
   ]
+ },
+ {
+  "commit": "626ab01ee87680cd7eb5a1b1d97f83212a247966",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/mcp/runtime.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/http-surface-diff.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/surface-common.mjs"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: padrão de busca)",
+    "src/server.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ]
  }
 ]

@@ -323,5 +323,120 @@
     "internal/connector/runner/adapter_test.go"
    ]
   ]
+ },
+ {
+  "commit": "53fc8ea0db6b891d94ecdb2ba37f17f21e6e2c16",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "e2e/installer.bats"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "internal/commands/content_version_test.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "internal/commands/upgrade_selfupdate.go"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    ".goreleaser.yaml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/installer-smoke.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/auth/auth_test.go"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "internal/commands/api_test.go"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "internal/tui/snowglobe.go"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "internal/commands/completion.go"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "internal/commands/api_test.go"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "internal/commands/completion.go"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "internal/richtext/attachments_test.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/aur-publish.yml"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "internal/commands/api.go"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "internal/auth/renewal_hold_test.go"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/security.yml"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/connector/runner/adapter.go"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "internal/connector/runner/adapter_test.go"
+   ]
+  ]
  }
 ]

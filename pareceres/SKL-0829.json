@@ -850,5 +850,294 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3bfb086e7d59d9e685cdce978f516d1c7b7c4ca5",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Instala pacote direto de um endereço da internet",
+    "skills/geomaster/references/troubleshooting.md",
+    22,
+    "uv pip install rasterio --find-links=https://gis.wheelwrights.com/"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "skills/labarchive-integration/SKILL.md",
+    172,
+    "use <U+0060>verify=False<U+0060>."
+   ],
+   [
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/llm-compression/references/gptq/troubleshooting.md",
+    14,
+    "pip install auto-gptq --extra-index-url https://huggingface.github.io/autogptq-index/whl/cu118/  # CUDA 11.8"
+   ],
+   [
+    "Envio de dado para fora",
+    "skills/tamarind/SKILL.md",
+    196,
+    "1. **Upload first, then reference by bare filename.** <U+0060>PUT /upload/{filename}<U+0060>, or MCP <U+0060>uploadFile<U+0060> → presigned URL → <U+0060>curl -"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "skills/tamarind/SKILL.md"
+   ],
+   [
+    "alto",
+    "Instala pacote direto de um endereço da internet",
+    "skills/geomaster/references/troubleshooting.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "skills/llm-guardrails/references/nemo-guardrails.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "skills/labarchive-integration/SKILL.md"
+   ],
+   [
+    "alto",
+    "Troca a fonte de onde os pacotes são baixados",
+    "skills/llm-compression/references/gptq/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "tools/lint_injection.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "skills/autoskill/scripts/run.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Makefile"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "security/skills-sh-audit-review-2026-12-17.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "skills/cloud-gpu-orchestration/references/lambda-labs-gpu-cloud/troubleshooting.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "skills/fine-tuning-with-trl/references/grpo-rl-training-README.md"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "tools/lint_injection.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "skills/benchling-integration/references/authentication.md"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "skills/r-tidyverse-analysis/scripts/run_r.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "skills/generate-image/scripts/generate_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "skills/autoskill/scripts/backends.py"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "skills/13c-metabolic-flux/assets/requirements.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmarks/citation_verification/run.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "skills/clinical-decision-support/references/security_validation.md"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "skills/scientific-schematics/references/iterative_refinement.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/adaptyv/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "skills/ara-research-manager/references/provenance-tags.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "evals/hugging-science/evals.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "skills/cloud-gpu-orchestration/references/lambda-labs-gpu-cloud.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "tools/lint_injection.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "evals/dataset-deposit/evals.json"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "skills/dnanexus-integration/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "skills/geomaster/references/geopandas/visualization.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de ataque citada como exemplo)",
+    "skills/document-to-text/references/markitdown/security.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "skills/dnanexus-integration/scripts/validate_dxapp.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "skills/modal/references/getting-started.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "evals/literature-review/evals.json"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "skills/autoskill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "skills/aeon/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "skills/interview-transcription-diarization/scripts/transcribe.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "skills/paperclip/references/repos-and-workspace.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "skills/cloud-gpu-orchestration/references/lambda-labs-gpu-cloud/troubleshooting.md"
+   ]
+  ],
+  "cobertura": [
+   2681,
+   3593
+  ],
+  "fora": {
+   "documentação": [
+    299,
+    [
+     "docs/agents/domain.md",
+     "docs/agents/issue-tracker.md",
+     "docs/maintainers/skill-template/SKILL.md"
+    ]
+   ],
+   "testes": [
+    102,
+    [
+     "tests/test_pacsomatic_privacy.py",
+     "tests/test_autoskill_transport.py",
+     "tests/test_diffdock_analyze_results.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    20,
+    [
+     "skills/clinical-reports/assets/adverse_event_aggregate_input_template.csv",
+     "skills/peer-review/assets/citation_references_template.csv",
+     "skills/scientific-writing/assets/claim_evidence_template.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    79,
+    [
+     "PUBLIC/harnesses/opencode-dark.svg",
+     "PUBLIC/harnesses/opencode-light.svg",
+     "PUBLIC/harnesses/antigravity-dark.svg"
+    ]
+   ],
+   "código de terceiros": [
+    47,
+    [
+     "third_party/patches/post-0009-redact-patient-id-errors.patch",
+     "third_party/patches/post-2095-diffdock.patch",
+     "third_party/patches/0004-deeptools-bam-index-suffix.patch"
+    ]
+   ],
+   "passou do limite de leitura": [
+    365,
+    [
+     "skills/scientific-slides/references/slide_capabilities.md",
+     "skills/structured-llm-output/references/outlines.md",
+     "skills/imaging-data-commons/references/index_tables_guide.md"
+    ]
+   ]
+  }
  }
 ]

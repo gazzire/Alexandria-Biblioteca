@@ -358,5 +358,185 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "d98d872e04e8c1d5ee641581d69acdf1242fd76d",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/interceptor-research/references/verification.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/interceptor-browser/references/command-catalog.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "ios/InterceptorCompanion/Scripts/deploy.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/build-windows-full.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/get-interceptor.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "ios/InterceptorRunnerFull/Sources/ICRunnerUI.m"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "shared/desktop-clipboard-fixtures.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "interceptor-desktop/src/music.rs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/get-interceptor.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "cli/commands/ios-dev.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/interceptor-browser/references/page-communication-capture.md"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: padrão de busca)",
+    "shared/mask.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/interceptor-browser/references/blob-export-capture.md"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "cli/mcp/tiers.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "cli/commands/macos.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "cli/lib/status-renderer.ts"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "daemon/ios/tunnel-helper/com.interceptor.ios-tunnel.plist"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".agents/skills/interceptor-desktop/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "cli/help.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "daemon/browser-creds.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/interceptor-macos/references/accessibility-and-input.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "daemon/ios/service-clients.ts"
+   ]
+  ],
+  "cobertura": [
+   969,
+   1615
+  ],
+  "fora": {
+   "documentação": [
+    40,
+    [
+     "docs/agents/browser-uploads.md",
+     "docs/agents/browser-field-safety.md",
+     "docs/agents/recovery-extensions-and-contexts.md"
+    ]
+   ],
+   "testes": [
+    570,
+    [
+     "scripts/desktop-parity/fixtures/windows-media-fixture.ps1",
+     "scripts/desktop-parity/fixtures/windows-fixture.ps1",
+     "test/helpers/no-apps.ts"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "bench-head-to-head/vendor/axi-skill/axi/SKILL.md",
+     "bench-head-to-head/vendor/axi-skill/PROVENANCE.txt"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    27,
+    [
+     "safari/InterceptorSafari/InterceptorSafari/Assets.xcassets/AppIcon.appiconset/mac-icon-16@1x.png",
+     "safari/InterceptorSafari/InterceptorSafari/Assets.xcassets/AppIcon.appiconset/mac-icon-16@2x.png",
+     "safari/InterceptorSafari/InterceptorSafari/Assets.xcassets/AppIcon.appiconset/mac-icon-32@1x.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "bun.lock",
+     "interceptor-desktop/Cargo.lock"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "interceptor-desktop/THIRD-PARTY-NOTICES.txt"
+    ]
+   ]
+  }
  }
 ]

@@ -125,5 +125,57 @@
     "docs/docs/mcp-transports/streamable-http/index.mdx"
    ]
   ]
+ },
+ {
+  "commit": "0f218fcf3c5ac9d39b7c4458727873476b64110f",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "jupyter_mcp_server/reactive/analysis.py",
+    477,
+    "return compile(source, \"<cell>\", \"exec\", flags=_PARSE_FLAGS, dont_inherit=True)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "jupyter_mcp_server/reactive/analysis.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/build.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_absolute_notebook_paths_stay_under_root.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_download_file.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "jupyter_mcp_server/cli/commands/connect.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "examples/cli/conftest.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/docs/mcp-transports/streamable-http/index.mdx"
+   ]
+  ]
  }
 ]

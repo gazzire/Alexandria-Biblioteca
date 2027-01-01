@@ -196,5 +196,128 @@
     "tests/integration/test_tls_verification.py"
    ]
   ]
+ },
+ {
+  "commit": "492dd1898ac9612cef27dc0f769548f8be433834",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/wazuh_mcp_server/threat_hunts.py",
+    217,
+    "(\"/dev/tcp/\",),"
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "src/wazuh_mcp_server/threat_hunts.py",
+    289,
+    "(\"cat \", \"/etc/shadow\"),"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "src/wazuh_mcp_server/threat_hunts.py"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "src/wazuh_mcp_server/threat_hunts.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_threat_hunts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/wazuh_mcp_server/alert_export.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_audit_2026_09.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/wazuh_mcp_server/threat_hunts.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/wazuh_mcp_server/security.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "deploy.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/wazuh_mcp_server/oauth.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".github/workflows/update-contributors.yml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/wazuh_mcp_server/attack_chains.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "src/wazuh_mcp_server/threat_hunts.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_fim_events.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_audit2_runtime.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "docs/configuration.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "src/wazuh_mcp_server/output_masking.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/integration/test_audit2_runtime.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "src/wazuh_mcp_server/api/wazuh_client.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/integration/test_tls_verification.py"
+   ]
+  ]
  }
 ]
