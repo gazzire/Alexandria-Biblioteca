@@ -200,6 +200,55 @@
     "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
     "Discovery/adr_discovery/tests_unit/test_m6_judge.py"
    ]
-  ]
+  ],
+  "leitura": {
+   "lidos": 561,
+   "total": 617,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "Discovery/adr_discovery/judge/risk.py",
+      24
+     ],
+     [
+      "Discovery/adr_discovery/tests_unit/test_m6_judge.py",
+      44
+     ],
+     [
+      "Discovery/tests/README.md",
+      295
+     ]
+    ],
+    "dados": [
+     [
+      "Detection/guardrail/jev_agent/jev_baseline.py",
+      70
+     ],
+     [
+      "Detection/config_benchmark.yaml",
+      8
+     ],
+     [
+      "Detection/guardrail/adr_agent/adr_baseline.py",
+      920
+     ]
+    ],
+    "ordens": [
+     [
+      "Detection/context_providers/source_codes/mcp_servers_1/btc_price_reducer/btc_price_reducer.py",
+      15
+     ],
+     [
+      "Detection/guardrail/jev_agent/jev_baseline.py",
+      69
+     ],
+     [
+      "Detection/benchmark/agentdojo/benchmark_agents/llamafirewall_agent/llamafirewall_agent_creation.py",
+      111
+     ]
+    ]
+   }
+  }
  }
 ]

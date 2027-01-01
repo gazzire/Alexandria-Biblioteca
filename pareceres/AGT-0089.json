@@ -649,6 +649,55 @@
      "hosting/couchdb/sqs/x86/sqs"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 4779,
+   "total": 4836,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "hosting/single/runner.sh",
+      500
+     ],
+     [
+      "package.json",
+      122
+     ],
+     [
+      "scripts/install-contributor-dependencies.sh",
+      59
+     ]
+    ],
+    "dados": [
+     [
+      "hosting/digitalocean/scripts/90-cleanup.sh",
+      30
+     ],
+     [
+      "hosting/docker-compose.yaml",
+      87
+     ],
+     [
+      "packages/pro/src/ai/prompts/index.ts",
+      333
+     ]
+    ],
+    "ordens": [
+     [
+      "packages/pro/src/ai/prompts/index.ts",
+      333
+     ],
+     [
+      "packages/worker/src/sdk/auth/auth.ts",
+      85
+     ],
+     [
+      "packages/worker/src/api/routes/global/tests/configs.spec.ts",
+      116
+     ]
+    ]
+   }
   }
  }
 ]
