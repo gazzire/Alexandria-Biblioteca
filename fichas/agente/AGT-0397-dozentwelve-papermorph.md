@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/DozenTwelve/Papermorph
-- Licença: 
+- Licença: MIT
 - Estrelas: 3393
 - Cópias: 443
 - Atualizado em: 2026-12-23

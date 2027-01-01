@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ksimback/hermes-ecosystem
-- Licença: 
+- Licença: MIT
 - Estrelas: 1389
 - Cópias: 124
 - Atualizado em: 2026-12-21

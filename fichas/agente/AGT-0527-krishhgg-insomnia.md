@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/krishhgg/Insomnia
-- Licença: 
+- Licença: MIT
 - Estrelas: 2289
 - Cópias: 164
 - Atualizado em: 2026-12-23

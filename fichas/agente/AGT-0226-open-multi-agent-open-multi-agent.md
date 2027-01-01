@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/open-multi-agent/open-multi-agent
-- Licença: 
+- Licença: MIT
 - Estrelas: 7191
 - Cópias: 2453
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Klavis-AI/klavis
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5822
 - Cópias: 570
 - Atualizado em: 2026-12-21

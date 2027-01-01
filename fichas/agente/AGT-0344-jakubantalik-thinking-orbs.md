@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Jakubantalik/thinking-orbs
-- Licença: 
+- Licença: MIT
 - Estrelas: 4254
 - Cópias: 338
 - Atualizado em: 2026-12-23

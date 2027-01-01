@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/DasterProkio/awesome-ai-companion
-- Licença: 
+- Licença: CC-BY-4.0
 - Estrelas: 1434
 - Cópias: 196
 - Atualizado em: 2026-12-23

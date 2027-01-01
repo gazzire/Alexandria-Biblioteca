@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/xerj-org/xerj
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 28037
 - Cópias: 1356
 - Atualizado em: 2026-12-23

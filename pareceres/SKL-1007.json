@@ -616,5 +616,196 @@
     ]
    }
   }
+ },
+ {
+  "commit": "4fe25efb79fb0916ee570b158f22218697da32d6",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/natively-clean-install-models.sh",
+    95,
+    "if security find-generic-password -s \"$service\" -a \"$account\" >/dev/null 2>&1; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/natively-clean-install-models.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/natively-clean-install-models.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "electron/intelligence/PromptAssemblerV2.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "benchmarks/e2e_session.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "benchmark/harness/judge.mjs"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "electron/services/HindsightManager.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "electron/llm/codingFollowup.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "scripts/ci/windows-app-check.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/ci/windows-app-check.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/llm/performance/fixtures.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "benchmark/harness/judge.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "src/components/settings/ConnectionsSettings.tsx"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "electron/services/outputs/outputsIpc.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "benchmark/harness/orchestrator.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "electron/intelligence/context-os/trace.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/nightly-judge-gate.mjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "scripts/lib/notary-preflight.cjs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "electron/context-intelligence/question/history-render.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "electron/intelligence/ContextFusionEngine.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "electron/llm/tinyPrompts.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "scripts/build-apple-speech.js"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "benchmarks/natively-answer-quality/astra/client.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "electron/context-intelligence/debug/redaction.ts"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   2130,
+   6963
+  ],
+  "fora": {
+   "testes": [
+    2937,
+    [
+     "tests/e2e-modes/ensure-backend.sh",
+     "tests/e2e-modes/run-isolated.sh",
+     "tests/e2e-modes/_run-rfc-modes.mjs"
+    ]
+   ],
+   "código de terceiros": [
+    45,
+    [
+     "native-module/vendor/cpal/build.rs",
+     "native-module/vendor/cpal/src/host/mod.rs",
+     "native-module/vendor/cpal/src/host/coreaudio/ios/enumerate.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1368,
+    [
+     "native-module/src/lib.rs",
+     "electron/services/oauth/instrumentSans.ts",
+     "scripts/seminar-fix-2/wiring-harness.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    299,
+    [
+     "src/assets/provider-logos/elevenlabs.svg",
+     "natively-browser/icons/toolbar-dark-16.png",
+     "natively-browser/icons/toolbar-light-16.png"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    86,
+    [
+     "native-module/package-lock.json",
+     "natively-browser/package-lock.json",
+     "benchmarks/natively-answer-quality/results/replay/rr-on.jsonl"
+    ]
+   ],
+   "documentação": [
+    98,
+    [
+     "docs/natively-vision-chain-fixes-2026-09-06.md",
+     "docs/natively-router-test-baseline.md",
+     "docs/releases/v3.3.5.md"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Marker-Inc-Korea/AutoRAG
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 6109
 - Cópias: 572
 - Atualizado em: 2026-12-23

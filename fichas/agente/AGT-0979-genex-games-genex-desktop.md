@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/genex-games/genex-desktop
-- Licença: 
+- Licença: MIT
 - Estrelas: 976
 - Cópias: 121
 - Atualizado em: 2026-12-23

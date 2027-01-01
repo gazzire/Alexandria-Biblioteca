@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/mahseema/awesome-ai-tools
-- Licença: 
+- Licença: MIT
 - Estrelas: 6744
 - Cópias: 3018
 - Atualizado em: 2026-12-23

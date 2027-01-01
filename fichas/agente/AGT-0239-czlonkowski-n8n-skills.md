@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/czlonkowski/n8n-skills
-- Licença: 
+- Licença: MIT
 - Estrelas: 6835
 - Cópias: 1119
 - Atualizado em: 2026-12-23

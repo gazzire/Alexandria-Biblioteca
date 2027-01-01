@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/truera/trulens
-- Licença: 
+- Licença: MIT
 - Estrelas: 3731
 - Cópias: 446
 - Atualizado em: 2026-12-22

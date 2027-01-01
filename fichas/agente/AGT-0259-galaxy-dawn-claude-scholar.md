@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Galaxy-Dawn/claude-scholar
-- Licença: 
+- Licença: MIT
 - Estrelas: 6239
 - Cópias: 490
 - Atualizado em: 2026-12-23

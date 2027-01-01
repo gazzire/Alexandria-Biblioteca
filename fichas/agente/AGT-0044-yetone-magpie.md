@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/yetone/magpie
-- Licença: 
+- Licença: MIT
 - Estrelas: 51517
 - Cópias: 4901
 - Atualizado em: 2026-12-23

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/BlockRunAI/ClawRouter
-- Licença: 
+- Licença: MIT
 - Estrelas: 6676
 - Cópias: 651
 - Atualizado em: 2026-12-22

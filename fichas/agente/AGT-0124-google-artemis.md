@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/google/artemis
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 19363
 - Cópias: 2210
 - Atualizado em: 2026-12-23

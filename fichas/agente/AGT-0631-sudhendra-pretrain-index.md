@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Sudhendra/pretrain-index
-- Licença: 
+- Licença: MIT
 - Estrelas: 1744
 - Cópias: 463
 - Atualizado em: 2026-12-23

@@ -275,5 +275,180 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "062e89d297610496c6772a125d5adedcb593e3ff",
+  "data": "2027-01-01",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Envio de dado para fora",
+    "src/desktop/src-tauri/scripts/ssh-stage1.sh",
+    42,
+    "wget -q -T 30 -O \"$2\" -- \"$1\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Envio de dado para fora",
+    "src/desktop/src-tauri/scripts/ssh-stage1.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/daemon/agent-driver/src/adapters/codex/home.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "package.json"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/ci/release/verify-desktop-windows.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "src/desktop/src-tauri/src/ssh_remote_pair_tests.rs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "src/daemon/agent-driver/CLAUDE.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "src/web/src/lib/community/desktop-onboarding-agents.ts"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "src/api/src/services/account-deletion-providers.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/desktop/src-tauri/src/app_origin.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/ci/release/verify-minisign.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/analytics/client-errors-report.mjs"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "src/api/src/services/bot-im-control.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/analytics/funnel-report.mjs"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/daemon/src/cli/video-upload.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/ci/release/verify-desktop-macos.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "src/desktop/src-tauri/src/mobile_handoff_link.rs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/daemon/agent-driver/scripts/test-bundled-agy.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/daemon/agent-driver/src/adapters/qoder/worker.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "src/daemon/agent-driver/src/adapters/claude/launch.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/web/blog/test-runtime/assets/blog/opengraph-image-fixture"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   3310,
+   7672
+  ],
+  "fora": {
+   "testes": [
+    2562,
+    [
+     "tests/utils/package.json",
+     "src/web/src/hooks/use-hydrated-client.dom.test.ts",
+     "src/web/src/hooks/use-mobile.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    9,
+    [
+     "src/web/src/components/icons/animateicons/folder-lock.tsx",
+     "src/web/src/components/icons/animateicons/message-square-lock.tsx",
+     "scripts/ci/runners/pnpm-lock.mjs"
+    ]
+   ],
+   "traduções": [
+    8,
+    [
+     "src/web/src/lib/i18n/locale-dict-client.ts",
+     "src/web/src/lib/i18n/boot-telemetry.ts",
+     "src/web/src/lib/i18n/locale.ts"
+    ]
+   ],
+   "documentação": [
+    2,
+    [
+     "src/web/src/lib/community/doc/doc-tiptap-extensions.ts",
+     "docs/self-host-cloudflare.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1157,
+    [
+     "src/ws-do/src/ws-durable/user-auth.ts",
+     "src/api/src/services/bot-lifecycle.ts",
+     "src/web/src/hooks/community/use-read-observer.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    616,
+    [
+     "src/web/app-store-capture/creative/noise.svg",
+     "src/desktop/src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset/AppIcon-20x20@1x.png",
+     "src/desktop/src-tauri/icons/ios/AppIcon-20x20@1x.png"
+    ]
+   ]
+  }
  }
 ]

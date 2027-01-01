@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/pollinations/pollinations
-- Licença: 
+- Licença: MIT
 - Estrelas: 5396
 - Cópias: 1298
 - Atualizado em: 2026-12-22

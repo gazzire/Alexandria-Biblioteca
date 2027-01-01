@@ -261,5 +261,69 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "d6c4bfa8a1968fb69c49b8f2d306622b42c2a2f9",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "rust/crates/sim/src/game_content/tests.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "rust/crates/lobby/src/lobby_transport.rs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "rust/crates/inspector/assets/debug.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rust/crates/sim/src/game_combat/deployables/proximity.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/public-checks.yml"
+   ]
+  ],
+  "cobertura": [
+   710,
+   1660
+  ],
+  "fora": {
+   "testes": [
+    917,
+    [
+     "rust/crates/sim/src/scene_assets/tests/junkenstein/mod.rs",
+     "rust/crates/sim/src/game_combat/stock_bot/tests/mod.rs",
+     "rust/crates/sim/src/script_enemy/tests/mod.rs"
+    ]
+   ],
+   "documentação": [
+    31,
+    [
+     "docs/BRANCH_TRANSITION.md",
+     "docs/specs/RAW_PAYLOADS_174.txt",
+     "docs/specs/PACKET_BUDGET.txt"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "rust/crates/assets/data/guid_names.csv",
+     "Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/ntegrals/10x
-- Licença: 
+- Licença: MIT
 - Estrelas: 1373
 - Cópias: 112
 - Atualizado em: 2026-12-20

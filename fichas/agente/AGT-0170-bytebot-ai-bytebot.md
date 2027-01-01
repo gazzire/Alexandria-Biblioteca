@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/bytebot-ai/bytebot
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 11089
 - Cópias: 1517
 - Atualizado em: 2026-12-23

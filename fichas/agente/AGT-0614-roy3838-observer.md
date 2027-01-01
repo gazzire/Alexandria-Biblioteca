@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Roy3838/Observer
-- Licença: 
+- Licença: AGPL-3.0
 - Estrelas: 1829
 - Cópias: 163
 - Atualizado em: 2026-12-20

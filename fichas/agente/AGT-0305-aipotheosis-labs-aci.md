@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/aipotheosis-labs/aci
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 4949
 - Cópias: 494
 - Atualizado em: 2026-12-21

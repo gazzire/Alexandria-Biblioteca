@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/kirodotdev/KiroCrew
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 5498
 - Cópias: 1261
 - Atualizado em: 2026-12-23

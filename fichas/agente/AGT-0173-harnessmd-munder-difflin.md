@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/HarnessMD/munder-difflin
-- Licença: 
+- Licença: MIT
 - Estrelas: 10724
 - Cópias: 1525
 - Atualizado em: 2026-12-23

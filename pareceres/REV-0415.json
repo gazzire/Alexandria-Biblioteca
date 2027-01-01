@@ -277,5 +277,98 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "2794bd1126450d3b39f8c9a9da9491a9e822f3f2",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "installer/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/apidocs.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "installer/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "examples/make-files.ps1"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "tools/mcp.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/handling.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/abi.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/test-mod/action.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "template/SDK/lib/ViceHook.lib"
+   ]
+  ],
+  "cobertura": [
+   585,
+   1292
+  ],
+  "fora": {
+   "testes": [
+    348,
+    [
+     "tests/earlyold.ps1",
+     "tests/reloadhook/rlhend.ps1",
+     "tests/makefiles.ps1"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    7,
+    [
+     "examples/hud/mod/icon.png",
+     "assets/logo.svg",
+     "assets/social-preview.png"
+    ]
+   ],
+   "documentação": [
+    347,
+    [
+     "docs/research/custody-status-guards.csv",
+     "docs/release-notes/0.21.1.md",
+     "docs/compat/larp-20261218-b27-pools.txt"
+    ]
+   ],
+   "passou do limite de leitura": [
+    5,
+    [
+     "menu/cliplist.h",
+     "sdk/inc/natives.h",
+     "template/SDK/inc/natives.h"
+    ]
+   ]
+  }
  }
 ]

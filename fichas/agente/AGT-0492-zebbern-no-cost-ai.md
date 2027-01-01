@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/zebbern/no-cost-ai
-- Licença: 
+- Licença: MIT
 - Estrelas: 2502
 - Cópias: 334
 - Atualizado em: 2026-12-23

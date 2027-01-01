@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/kenryu42/cc-safety-net
-- Licença: 
+- Licença: MIT
 - Estrelas: 2280
 - Cópias: 108
 - Atualizado em: 2026-12-23

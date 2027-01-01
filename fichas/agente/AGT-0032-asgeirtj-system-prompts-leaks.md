@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/asgeirtj/system_prompts_leaks
-- Licença: 
+- Licença: CC0-1.0
 - Estrelas: 75070
 - Cópias: 12218
 - Atualizado em: 2026-12-23

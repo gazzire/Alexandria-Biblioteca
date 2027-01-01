@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/xerrors/Yuxi
-- Licença: 
+- Licença: MIT
 - Estrelas: 7875
 - Cópias: 1316
 - Atualizado em: 2026-12-23

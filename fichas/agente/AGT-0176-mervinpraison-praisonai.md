@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/MervinPraison/PraisonAI
-- Licença: 
+- Licença: MIT
 - Estrelas: 10617
 - Cópias: 1753
 - Atualizado em: 2026-12-23

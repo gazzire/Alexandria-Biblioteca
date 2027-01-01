@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/Mintplex-Labs/anything-llm
-- Licença: 
+- Licença: MIT
 - Estrelas: 69530
 - Cópias: 7912
 - Atualizado em: 2026-12-23

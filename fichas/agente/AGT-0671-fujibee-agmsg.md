@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/fujibee/agmsg
-- Licença: 
+- Licença: MIT
 - Estrelas: 1632
 - Cópias: 177
 - Atualizado em: 2026-12-23

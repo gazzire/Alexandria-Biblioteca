@@ -48,5 +48,55 @@
     "prompts/mx-shell提示词+问题解决方案（2026.03.15).docx"
    ]
   ]
+ },
+ {
+  "commit": "ae65e468842fac9e89a7ba9443c6662c628551cb",
+  "data": "2027-01-01",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "evals/test_offline.cjs"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/shortfilm-prompt"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/render_cut.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "docs/assets/cut-renderer.js"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docs/assets/frames.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/refresh-stars.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/japanese.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "docs/assets/cuts/watch-en.webm"
+   ]
+  ]
  }
 ]

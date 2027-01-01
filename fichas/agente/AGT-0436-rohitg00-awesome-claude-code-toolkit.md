@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/rohitg00/awesome-claude-code-toolkit
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2930
 - Cópias: 1424
 - Atualizado em: 2026-12-23

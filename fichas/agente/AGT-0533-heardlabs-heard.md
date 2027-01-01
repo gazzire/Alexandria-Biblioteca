@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/heardlabs/heard
-- Licença: 
+- Licença: Apache-2.0
 - Estrelas: 2271
 - Cópias: 41
 - Atualizado em: 2026-12-22

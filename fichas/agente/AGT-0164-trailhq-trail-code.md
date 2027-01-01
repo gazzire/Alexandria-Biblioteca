@@ -7,7 +7,7 @@
 - Data de entrada: 2026-12-23
 - Origem: planilha AGENTE
 - Link: https://github.com/trailhq/Trail-Code
-- Licença: 
+- Licença: MIT
 - Estrelas: 11868
 - Cópias: 1067
 - Atualizado em: 2026-12-23
