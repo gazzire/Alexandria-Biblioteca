@@ -636,6 +636,55 @@
      "packages/web/public/favicon.svg"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 5342,
+   "total": 5375,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "packages/0verse/src/zeroverse/taint.py",
+      51
+     ],
+     [
+      "packages/engine/src/redteam/catalog/audit-cases.ts",
+      65
+     ],
+     [
+      "packages/engine/src/redteam/honeypot.ts",
+      87
+     ]
+    ],
+    "dados": [
+     [
+      "packages/cli/src/commands/sentinels.ts",
+      259
+     ],
+     [
+      "packages/engine/scripts/sandbox-linux-check.mjs",
+      39
+     ],
+     [
+      "packages/engine/src/hooks/protected-paths.ts",
+      249
+     ]
+    ],
+    "ordens": [
+     [
+      "packages/cli/src/commands/db.ts",
+      317
+     ],
+     [
+      "packages/cli/src/commands/sentinels.ts",
+      259
+     ],
+     [
+      "packages/engine/src/redteam/honeypot.ts",
+      45
+     ]
+    ]
+   }
   }
  }
 ]

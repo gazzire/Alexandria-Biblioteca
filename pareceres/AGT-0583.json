@@ -474,6 +474,55 @@
      ".github/assets/e2b-embed-light.png"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 3769,
+   "total": 3777,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "embed/terraform/aws/startup.sh.tftpl",
+      130
+     ],
+     [
+      "embed/terraform/azure/startup.sh.tftpl",
+      98
+     ],
+     [
+      "embed/terraform/gcp/startup.sh.tftpl",
+      26
+     ]
+    ],
+    "dados": [
+     [
+      "embed/compose/scripts/usage-report.sh",
+      252
+     ],
+     [
+      "embed/compose/scripts/preflight.sh",
+      25
+     ],
+     [
+      "packages/api/go.mod",
+      235
+     ]
+    ],
+    "ordens": [
+     [
+      "embed/compose/scripts/usage-report.sh",
+      144
+     ],
+     [
+      "packages/shared/pkg/factories/redis.go",
+      146
+     ],
+     [
+      "packages/shared/pkg/storage/storage_url_test.go",
+      242
+     ]
+    ]
+   }
   }
  }
 ]
