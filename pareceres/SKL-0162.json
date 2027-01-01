@@ -469,6 +469,55 @@
      "examples/ptc/contract_panel/scenarios/search.jsonl"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 3562,
+   "total": 3804,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "src/fast_agent/tools/shell_command.py",
+      73
+     ],
+     [
+      "docs/benchmark_data/moments/deepseek-v4-flash-vision-max-6h.json",
+      239
+     ],
+     [
+      "docs/benchmark_data/moments/fa-grok46-high.json",
+      41
+     ]
+    ],
+    "dados": [
+     [
+      "src/fast_agent/llm/provider/openai/codex_oauth.py",
+      225
+     ],
+     [
+      "src/fast_agent/ui/live/fullscreen.py",
+      246
+     ],
+     [
+      "scripts/run_token_accounting_harbor.py",
+      230
+     ]
+    ],
+    "ordens": [
+     [
+      "src/fast_agent/privacy/privacy_filter_onnx.py",
+      52
+     ],
+     [
+      "docs/docs/guides/privacy_filter.md",
+      65
+     ],
+     [
+      "docs/docs/mcp/client-servers.md",
+      503
+     ]
+    ]
+   }
   }
  }
 ]

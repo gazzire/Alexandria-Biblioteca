@@ -624,6 +624,55 @@
      "src/desktop/src-tauri/icons/ios/AppIcon-20x20@1x.png"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 7194,
+   "total": 7768,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "scripts/ci/release/verify-desktop-macos.sh",
+      142
+     ],
+     [
+      "src/desktop/src-tauri/src/autostart.rs",
+      35
+     ],
+     [
+      "src/desktop/src-tauri/src/autostart/macos.rs",
+      157
+     ]
+    ],
+    "dados": [
+     [
+      "src/desktop/src-tauri/scripts/ssh-stage1.sh",
+      42
+     ],
+     [
+      "scripts/ci/release/verify-desktop-windows.ps1",
+      132
+     ],
+     [
+      "src/api/src/services/bot-im-control.ts",
+      83
+     ]
+    ],
+    "ordens": [
+     [
+      "src/desktop/src-tauri/src/mobile_handoff_link.rs",
+      243
+     ],
+     [
+      "src/api/src/services/bot-external-send.test.ts",
+      301
+     ],
+     [
+      "src/daemon/src/auth/owner-message-verifier.test.ts",
+      746
+     ]
+    ]
+   }
   }
  }
 ]

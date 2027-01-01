@@ -500,6 +500,47 @@
      "public/models/silero-vad/silero_vad.onnx"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 2740,
+   "total": 3193,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "server/plugins/read-path-auth.verify.ts",
+      74
+     ]
+    ],
+    "dados": [
+     [
+      "server/claude-code/claude-code-agent.verify.ts",
+      215
+     ],
+     [
+      "server/claude-code/turn-runner.ts",
+      370
+     ],
+     [
+      "server/external-agent/client-connect.verify.ts",
+      241
+     ]
+    ],
+    "ordens": [
+     [
+      "src/components/chat/chatDocumentParse.verify.ts",
+      30
+     ],
+     [
+      "server/agent-runs/executor.verify.ts",
+      68
+     ],
+     [
+      "server/plugins/skill-install.ts",
+      121
+     ]
+    ]
+   }
   }
  }
 ]

@@ -682,6 +682,55 @@
      "data/7zz"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 1508,
+   "total": 1599,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "analyzer/windows/data/yara/ModiLoader.yar",
+      25
+     ],
+     [
+      "analyzer/windows/prescripts/prescript_detection.py",
+      454
+     ],
+     [
+      "data/yara/CAPE/AgentTesla.yar",
+      91
+     ]
+    ],
+    "dados": [
+     [
+      "lib/cuckoo/common/admin_utils.py",
+      39
+     ],
+     [
+      "agent/agent.py",
+      1152
+     ],
+     [
+      "data/yara/CAPE/Arkei.yar",
+      10
+     ]
+    ],
+    "ordens": [
+     [
+      "conf/default/az.conf.default",
+      32
+     ],
+     [
+      "modules/machinery/az.py",
+      225
+     ],
+     [
+      "utils/tls.py",
+      52
+     ]
+    ]
+   }
   }
  }
 ]
