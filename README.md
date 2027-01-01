@@ -6,9 +6,62 @@
 
 # Alexandria, the Great Library of GitHub
 
+**Check a skill, agent or MCP server before you install it.**
+
 **Visit: https://gazzire.github.io/Alexandria-Biblioteca/** (site in Portuguese)
 
-GAZIRE's collection of skills, agents and MCP servers, used by FUSION.
+[The idea](#the-idea) · [Quick start](#quick-start) · [Architecture](#architecture) · [Limits](#limits)
+
+## The idea
+
+There are thousands of skills, agents and MCP servers on GitHub, and installing one means trusting code written by a stranger. Alexandria gathers them in one catalog, explains what each one does and shows the risk found by examining it without running it. It is GAZIRE's collection, used by FUSION.
+
+## What it does
+
+- **Finds** what you need and explains it in plain words.
+- **Shows the risk** with a color, and where in the code to look.
+- **Keeps itself current:** a robot brings new projects and re-examines the ones that changed.
+
+<!-- IMAGEM: demonstração de uso, 960 de largura, até 15 s. Quando criar: ![demo](imagens/demo.gif) -->
+
+## Quick start
+
+- In the browser: download [alexandria.html](https://gazzire.github.io/Alexandria-Biblioteca/alexandria.html) and double-click it. It is regenerated after every robot run.
+- In Claude Code: open this folder and accept the `porteiro` MCP server (`.mcp.json`).
+- In the terminal: `python3 porteiro.py buscar postgres` and `python3 porteiro.py consultar MCP-0002`.
+
+Example (`buscar postgres`, first results):
+
+```
+18 encontrado(s). Consulte pelo código para ver o risco.
+
+PLG-0023 | Plugin | ★ Oficial Google | GoogleCloudPlatform/cloud-sql-postgresql-plugin
+  Habilidades para Cloud SQL para PostgreSQL
+```
+
+## Colors
+
+| Color | Meaning |
+|---|---|
+| 🟢 Green | No risk found by the rules |
+| 🟡 Yellow | Check before installing |
+| 🔴 Red | Automatic alert, to be confirmed |
+| 🔵 Blue | Not examined yet |
+
+No color guarantees that a project is free of risk.
+
+## Architecture
+
+<!-- IMAGEM opcional da arquitetura, 1600 x 900, no lugar do desenho abaixo -->
+
+```mermaid
+flowchart LR
+  F[GitHub sources] --> R[Robot]
+  R --> C[(Records)]
+  C --> A[Atalaia: examines without running]
+  A --> V[Verdict and color]
+  V --> S[Site, MCP doorman and terminal]
+```
 
 | Part | File | What it does |
 |---|---|---|
@@ -20,11 +73,25 @@ GAZIRE's collection of skills, agents and MCP servers, used by FUSION.
 | Checker | `conferir.py` | Blocks records with a missing field, a repeated code or a password |
 | Enxugar | `ferramentas/enxugar/enxugar.mjs` | Reads what is installed locally and flags what seems unused; cross-references risk color with the catalog |
 
-## How to use it
+### Where new items come from
 
-- In the browser: download [alexandria.html](https://gazzire.github.io/Alexandria-Biblioteca/alexandria.html) and double-click it. It is regenerated after every robot run.
-- In Claude Code: open this folder and accept the `porteiro` MCP server (`.mcp.json`).
-- In the terminal: `python3 porteiro.py buscar postgres` and `python3 porteiro.py consultar MCP-0002`.
+The robot brings in projects from four sources, twice a day:
+
+1. Repositories of the highlighted companies (Anthropic, OpenAI and Google).
+2. [GitHub Trending](https://github.com/trending), daily and weekly.
+3. Community *awesome* lists, starting with the most starred.
+4. GitHub topics, by number of stars.
+
+Being in the catalog is not a recommendation: every item still goes through the risk examination.
+
+## Limits
+
+### About the verdict
+
+- It applies only to the examined commit. If the project changes, there is a new examination and comparison.
+- A giant project gets a partial examination (`cobertura.py`), stated in the verdict, and is never green.
+- Green is not a guarantee. Red means "check first".
+- The history is kept in `pareceres/<CODEX>.json`.
 
 ## Turning on the reviewer
 
@@ -50,24 +117,6 @@ Each item has ❤️ liked, 💬 comment and ❌ do not recommend, recorded as G
 
 The robot `moderador.py` hides (does not delete) insults, unproven accusations and spam. It uses word lists, so it can get things wrong.
 
-## Colors
-
-| Color | Meaning |
-|---|---|
-| 🟢 Green | No risk found by the rules |
-| 🟡 Yellow | Check before installing |
-| 🔴 Red | Automatic alert, to be confirmed |
-| 🔵 Blue | Not examined yet |
-
-No color guarantees that a project is free of risk.
-
-## About the verdict
-
-- It applies only to the examined commit. If the project changes, there is a new examination and comparison.
-- A giant project gets a partial examination (`cobertura.py`), stated in the verdict, and is never green.
-- Green is not a guarantee. Red means "check first".
-- The history is kept in `pareceres/<CODEX>.json`.
-
 ## Records
 
 - `fichas/{mcp,skill,agente}/<CODEX>-<name>.md`, one per repository.
@@ -80,17 +129,6 @@ No color guarantees that a project is free of risk.
 - Direction: gazzire
 - Code: Claude Code
 - External analyses (`analises/` folder): Muse
-
-## Where new items come from
-
-The robot brings in projects from four sources, twice a day:
-
-1. Repositories of the highlighted companies (Anthropic, OpenAI and Google).
-2. [GitHub Trending](https://github.com/trending), daily and weekly.
-3. Community *awesome* lists, starting with the most starred.
-4. GitHub topics, by number of stars.
-
-Being in the catalog is not a recommendation: every item still goes through the risk examination.
 
 ## Translation
 
