@@ -38,5 +38,40 @@
     "requirements-lock.txt"
    ]
   ]
+ },
+ {
+  "commit": "2b37c96e9b92ef945e62159301b5a4ce074eeef7",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_caa_integration.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tests/test_screenshot_image.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_transport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "caa/point_bridge/scripts/start_catia_bridge_b30.py"
+   ],
+   [
+    "medio",
+    "Instalação puxa pacote de fonte fora do padrão",
+    "requirements-lock.txt"
+   ]
+  ]
  }
 ]

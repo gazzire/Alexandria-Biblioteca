@@ -86,5 +86,93 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3112eec20c317b726c790e22fd7f773cbb95e84e",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "uw1/tools/exhume.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/actions/uw1-assets/action.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "uw2/tools/coverage.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "uw1/src/port/mem/nulls.c"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "tools/callbackcheck.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/actions/uw1-linux-tools/action.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "uw2/tools/package.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "uw1/tools/dist/icon/uw1.icns"
+   ]
+  ],
+  "cobertura": [
+   976,
+   3571
+  ],
+  "fora": {
+   "documentação": [
+    98,
+    [
+     "uw1/docs/readability/headers/scripts/structs.sh",
+     "uw1/docs/readability/headers/scripts/sr.py",
+     "docs/img/make-banner.mjs"
+    ]
+   ],
+   "testes": [
+    2452,
+    [
+     "tests/convheap.c",
+     "tests/convstring-oom.c",
+     "tests/homing.c"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    26,
+    [
+     "uw1/tools/dist/icon/png/uw1-16.png",
+     "uw2/tools/dist/icon/png/uw2-16.png",
+     "uw1/tools/dist/icon/uw1-small.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    19,
+    [
+     "uw2/vectors/is_sharp.csv",
+     "uw1/vectors/sqrt.csv",
+     "uw2/vectors/sqrt.csv"
+    ]
+   ]
+  }
  }
 ]

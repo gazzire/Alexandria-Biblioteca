@@ -78,5 +78,87 @@
     ".github/workflows/stealth-benchmark.yml"
    ]
   ]
+ },
+ {
+  "commit": "ffc3fea45cd27dc03abd105ce3d214bc1c6b5da2",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/stealth_browser_mcp/dynamic_hook_system.py",
+    90,
+    "self._condition = compile(expression, '<custom_condition>', 'eval')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/stealth_browser_mcp/dynamic_hook_system.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/launch_chrome_managed.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "src/stealth_browser_mcp/browser_launcher.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "tests/test_downloads.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/strict_mode.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/stealth_browser_mcp/downloads.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_sb73_polish.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/launch_chrome_managed.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "src/stealth_browser_mcp/seed_manifest.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_downloads.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/stealth-benchmark.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_fill_os_paste.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "tests/test_fill_os_paste.py"
+   ]
+  ]
  }
 ]

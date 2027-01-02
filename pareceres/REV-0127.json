@@ -299,5 +299,158 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "f5b17256095faef3e6556c749f09a9f74aa548a7",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "malum-bmc/host/pi5_rescue_init.sh",
+    42,
+    "nc -l -p 2324 -e /bin/sh 2>/dev/null || sleep 0.5"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "tools/record-mac-v80-operations-source.py",
+    23,
+    "compile(fix,'operation-recipe-default-fix','exec')"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "malum-bmc/host/pi5_rescue_init.sh"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "tools/record-mac-v80-operations-source.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "boards/raspberry-pi-5/installer/installer_ui.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "arm64/tools/drive-installed-boot-01.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/build-efi-image.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "config/cm5-nvme.txt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "README.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "arm64/tools/stage-recovery-hfs-data-03.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "drivers/v3d71/metal/build_malum_metal.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "boards/raspberry-pi-5/installer/linux_build.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "arm64/tools/arm-graphics-console-control.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "core/kernel/insncheck/x86libs_m1.txt"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "arm64/tools/add-bigsur-fips.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "arm64/tools/build-recovery-pointer-probe.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "boards/raspberry-pi-5/installer/installer_ui.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "arm64/tools/build-bigsur-child.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "boards/raspberry-pi-5/boot/rpi5/malum-24mhz.bin"
+   ]
+  ],
+  "cobertura": [
+   1874,
+   2748
+  ],
+  "fora": {
+   "testes": [
+    677,
+    [
+     "tests/pi/build-fixed.sh",
+     "tests/pi/build_gpu_cost.sh",
+     "tests/air.sh"
+    ]
+   ],
+   "documentação": [
+    168,
+    [
+     "docs/clean-room/rk3588-video-decoder/compare.py",
+     "arm64/docs/libdmg-hfsplus-host-source.patch",
+     "arm64/docs/libtomcrypt-host-source.patch"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    3,
+    [
+     "malum-bmc/j2-power-button.png",
+     "malum-bmc/wiring-diagram-basic.png",
+     "malum-bmc/wiring-diagram.png"
+    ]
+   ]
+  }
  }
 ]

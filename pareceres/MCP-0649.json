@@ -43,5 +43,72 @@
     "tests/test_phone.py"
    ]
   ]
+ },
+ {
+  "commit": "d55e7b1476927bf5e48f09705aa614696d70dd0a",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/setup_http_launchd.sh",
+    47,
+    "if [[ \"$ROTATE\" == 1 ]] || ! security find-generic-password -a \"$USER\" -s \"$KEYCHAIN_SERVICE\" >/dev/null 2>&1; then"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/setup_http_launchd.sh"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "mac_messages_mcp/messages.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_messages.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/test_http_transport.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mac_messages_mcp/messages.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "mac_messages_mcp/messages.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/setup_http_launchd.sh"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    ".claude/skills/mac-messages/SKILL.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_write_features.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_phone.py"
+   ]
+  ]
  }
 ]

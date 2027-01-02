@@ -375,5 +375,188 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3fd20a20192d4c9f3972d818296305147c1fdda2",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/opendesigner/SKILL.md",
+    21,
+    "7. **Ask once about the hand-off.** After the first result, in its own message: shall I write the note later sessions read (AGENTS.md, and a CLAUDE.md that impo"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/opendesigner/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".agents/skills/opendesigner/scripts/engine.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".agents/skills/opendesigner-extract/scripts/test_extract.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "server/mcp/test_server.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "evals/preflight-before-share/launch/index.html"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    ".agents/skills/opendesigner-illustrate/scripts/test_illustrate.py"
+   ],
+   [
+    "medio",
+    "Conecta direto em um endereço IP da internet (só citado: teste, exemplo ou documentação)",
+    "tools/test_gemini_evals.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "site/deploy.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".agents/skills/opendesigner-illustrate/scripts/test_illustrate.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "videos/opendesigner-film/audio/tts.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/opendesigner-review/scripts/review.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/opendesigner-extract/scripts/test_extract.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".agents/skills/opendesigner/references/hooks.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "site/autodeploy.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "tools/wiki.py"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/openwiki-upstream.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/opendesigner/assets/output/RATIONALE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    ".claude/skills/od-pr-review/scripts/scan_pr.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "tools/gemini_evals.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    ".agents/skills/opendesigner/scripts/research.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    ".claude/skills/od-pr-review/scripts/scan_pr.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "site/build.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    ".agents/skills/opendesigner/scripts/engine.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    ".agents/skills/opendesigner/scripts/test_engine.py"
+   ]
+  ],
+  "cobertura": [
+   3073,
+   6293
+  ],
+  "fora": {
+   "testes": [
+    96,
+    [
+     ".agents/skills/opendesigner-review/scripts/fixtures/data.json",
+     ".claude/skills/opendesigner-review/scripts/fixtures/data.json",
+     "skills/opendesigner-review/scripts/fixtures/data.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    250,
+    [
+     "evals/icons-extend-few/icons/plus.svg",
+     "evals/icons-extend-few/icons/clock.svg",
+     "evals/icons-extend-few/icons/doc.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    7,
+    [
+     "learn/wiki/entities/asset-lock.md",
+     "package-lock.json",
+     "learn/wiki/entities/reference-lock.md"
+    ]
+   ],
+   "documentação": [
+    70,
+    [
+     "evals/search-audit/site/docs/index.html",
+     "site/docs/changelog.md",
+     "docs/demos/DEMO-status-feedback.md"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2797,
+    [
+     "learn/sids.json",
+     ".agents/skills/opendesigner/assets/library/components/toast-stack/meta.json",
+     ".claude/skills/opendesigner/assets/library/components/toast-stack/meta.json"
+    ]
+   ]
+  }
  }
 ]
