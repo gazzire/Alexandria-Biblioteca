@@ -581,6 +581,51 @@
      "eval/results/report-phase-handoff-v3/green-final-summary.json"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 7197,
+   "total": 7206,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "eval/fixtures/security-threat-model/a5/package.json",
+      6
+     ],
+     [
+      "package.json",
+      153
+     ]
+    ],
+    "dados": [
+     [
+      "builtins/skill/SKILL.md",
+      19
+     ],
+     [
+      "builtins/skill/references/engine.md",
+      23
+     ],
+     [
+      "scripts/test-user-isolation.mjs",
+      11
+     ]
+    ],
+    "ordens": [
+     [
+      "src/__tests__/engine-rate-limit-fallback.test.ts",
+      561
+     ],
+     [
+      "src/__tests__/git-repository-env.test.ts",
+      164
+     ],
+     [
+      "src/__tests__/instructMode.test.ts",
+      310
+     ]
+    ]
+   }
   }
  }
 ]
