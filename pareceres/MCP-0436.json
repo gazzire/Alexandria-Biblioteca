@@ -84,5 +84,91 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3103e5471d6b022d418801867a56bc0d0be0a7d9",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "tools/vci-watch/watch.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/Test-DownloadRouteSelection.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "tools/tiaportal-mcp/src/TiaMcpServer/ModelContextProtocol/S7ResScanner.cs"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/Check-LiteProfile.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/Check-LiteProfile.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "tools/tiaportal-mcp/skill/SKILL.md"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "runtime/v21/BouncyCastle.Crypto.dll"
+   ]
+  ],
+  "cobertura": [
+   310,
+   448
+  ],
+  "fora": {
+   "código de terceiros": [
+    90,
+    [
+     "tools/tiaportal-mcp/vendor/S7CommPlusDriver/.gitignore",
+     "tools/tiaportal-mcp/vendor/S7CommPlusDriver/src/S7CommPlusDriver/App.config",
+     "tools/tiaportal-mcp/vendor/S7CommPlusDriver/src/S7CommPlusDriver/Legitimation/LegitimationType.cs"
+    ]
+   ],
+   "documentação": [
+    24,
+    [
+     "docs/optional-reference-materials.md",
+     "docs/verify-low-barrier-features.md",
+     "docs/mcp-ide-and-tool-visibility.md"
+    ]
+   ],
+   "testes": [
+    23,
+    [
+     "tools/tiaportal-mcp/tests/TiaMcpServer.Tests/Issue54Tests.cs",
+     "tools/tiaportal-mcp/tests/TiaMcpServer.Tests/HmiScreenWalkTests.cs",
+     "tools/tiaportal-mcp/tests/TiaMcpServer.Tests/ToolBridgeTests.cs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1,
+    [
+     "runtime/v21/libcrypto-3-x64.dll"
+    ]
+   ]
+  }
  }
 ]

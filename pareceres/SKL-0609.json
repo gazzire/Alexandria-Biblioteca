@@ -841,5 +841,282 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "17423a2a8e41c8793b96cbce3e1adf317106bbc2",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "frontend/src/utils/securityScanner.ts",
+    77,
+    "+ \"|/dev/tcp/\""
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "ops/research/arxiv-paper.tex",
+    242,
+    "\\texttt{etc\\_sensitive\\_read} & reads \\texttt{/etc/shadow}, \\texttt{/etc/passwd} \\\\"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "frontend/src/utils/securityScanner.ts"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "ops/research/arxiv-paper.tex"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "ops/research/arxiv-paper.tex"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (citado em documentação)",
+    "frontend/public/blog/securing-43k-ai-tools/index.html"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: padrão de busca)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "ops/codex-runs/in/trigger.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "frontend/src/lib/flagNames.mjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "frontend/public/best-runs/hooks/Aedelon__claude-code-blueprint.html"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "ops/hooks-runs/in/actions.json"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "frontend/index.html"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/app/services/llm_security_analyzer.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/sub_skills_collect.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (poder sensível)",
+    "frontend/public/best-runs/seo/tigerless-labs__seo-ops.html"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "backend/.env.example"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/deploy.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "ops/pdf-runs/run.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ops/ppt-runs/sandbox/image_routes.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/app/services/cold_start_prior.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/app/config.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "frontend/src/utils/securityScanner.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: padrão de busca)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/index.html"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "ops/hooks-runs/in/actions.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "frontend/.npmrc"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: frase de proibição ou bloqueio)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "tools/ci-skill-gate/scan_gate.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/app/services/clone_campaigns.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/video-daily.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/config.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "ops/codex-runs/in/trigger.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "backend/app/services/security_scanner.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: padrão de busca)",
+    "tools/ci-skill-gate/scan_gate.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "ops/research/ai-video-longtail-2026-10-03/intolive-reviews.json.gz"
+   ]
+  ],
+  "cobertura": [
+   1702,
+   3379
+  ],
+  "fora": {
+   "testes": [
+    150,
+    [
+     "backend/tests/__init__.py",
+     "backend/tests/test_statement_timeout.py",
+     "frontend/scripts/scenario-locale-notes.test.mjs"
+    ]
+   ],
+   "traduções": [
+    3,
+    [
+     "frontend/src/i18n/I18nContext.tsx",
+     "frontend/src/i18n/subSkillStrings.ts",
+     "frontend/src/i18n/translations.ts"
+    ]
+   ],
+   "documentação": [
+    17,
+    [
+     "ops/radar/docs/make_radar_v2.py",
+     "docs/scoring-algorithm.md",
+     "docs/cli-usage-tracking.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1431,
+    [
+     "ops/seo-runs/in/site/img/icon.png",
+     "ops/seo-runs/public/site/img/icon.png",
+     "ops/ppt-runs/sandbox/Dockerfile.pdf"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    34,
+    [
+     "ops/hooks-runs/out-ask/tak848__ccgate/text.jsonl",
+     "ops/geo/panel/outreach.csv",
+     "frontend/public/stats/data/2026-10.csv"
+    ]
+   ],
+   "passou do limite de leitura": [
+    42,
+    [
+     "ops/jev-review/state/skill-management-tools/judged.json",
+     "ops/geo/panel/results-2026-12-06.json",
+     "ops/geo/panel/results-2026-11-24.json"
+    ]
+   ]
+  }
  }
 ]

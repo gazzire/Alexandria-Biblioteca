@@ -458,5 +458,168 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3217c67fe3bf7a467305a7c4633cd51a6293e41a",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "scripts/sbf_callx_evidence/callx-coverage/branch_match.py",
+    7,
+    "lookup={};exec(compile(raw,'structural-choices-only','exec'),lookup)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "scripts/sbf_callx_evidence/callx-coverage/branch_match.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".agents/skills/break-ui/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/collect_hvf_upload_crashes.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "scripts/sbf_callx_evidence/fixed-input-witnesses/qualify.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/benchmark_binary_diff_bindiff.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tools/neverd-gui/benchmarks/object_inspector_bench.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "lib/ir/low/X86/X64CallRegisterScrub.cpp"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tools/neverd-gui/benchmarks/deep_links.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "unittests/semantic/aarch64/AArch64_FP16ArithRTTests.cpp"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".agents/skills/neverd-linux-kernel-signatures/scripts/mapped_gaps.py"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tools/neverd-harness/examples/fast-acceptance/contract.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/benchmark_binary_diff_diaphora.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "unittests/Inputs/source-patch/additional-processes/producers/arm64/c-hosted.bin"
+   ]
+  ],
+  "cobertura": [
+   4061,
+   16747
+  ],
+  "fora": {
+   "testes": [
+    1952,
+    [
+     "unittests/loader/fixtures/Makefile",
+     "unittests/unpack/fixtures/Makefile",
+     "scripts/fixtures/mips_relink/linux-smoke.sh"
+    ]
+   ],
+   "passou do limite de leitura": [
+    9382,
+    [
+     "unittests/lift/aarch64/AArch64_SVELengthTests.cpp",
+     "lib/sdk/capi/ProjectInput.cpp",
+     "unittests/semantic/aarch64/AArch64_FPConvRoundRTTests.cpp"
+    ]
+   ],
+   "traduções": [
+    44,
+    [
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_en.ts",
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_zh_CN.ts",
+     "tools/neverd-harness-tui/i18n/neverd-harness-tui_zh_TW.ts"
+    ]
+   ],
+   "documentação": [
+    1099,
+    [
+     "docs/examples/driver-seh-scenario.json",
+     "docs/examples/driver-neither-scenario.json",
+     "docs/neverd-mba-literal-xor-equality.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    202,
+    [
+     "tools/neverd-gui/resources/icons/radio_dot.svg",
+     "tools/neverd-gui/resources/icons/code_item.svg",
+     "tools/neverd-gui/resources/icons/function_create.svg"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "third_party/forks.json",
+     "third_party/README.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "tools/neverd-collab/Cargo.lock",
+     "scripts/sbf_callx_evidence/callx-synthetic-exec/explore2/Cargo.lock",
+     "scripts/sbf_callx_evidence/callx-synthetic-exec/explore3/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

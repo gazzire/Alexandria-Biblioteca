@@ -103,5 +103,55 @@
     ".github/workflows/publish.yml"
    ]
   ]
+ },
+ {
+  "commit": "bc21395c317fc9e11e92f30c8eb478e37b2e27d6",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "vscode/src/cli.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "vscode/scripts/bench-map.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "vscode/scripts/package.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "vscode/src/live-offer.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/map/assistance/joint/tests.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "vscode/scripts/bench-map.cjs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "src/map/assistance/context.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/publish.yml"
+   ]
+  ]
  }
 ]

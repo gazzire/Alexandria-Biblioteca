@@ -123,5 +123,97 @@
     ]
    }
   }
+ },
+ {
+  "commit": "0d21e1ea91b28e79259d580b3ed0edf3ce277b74",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Conecta direto em um endereço IP da internet",
+    "open_terminal/cli.py",
+    169,
+    "s.connect((\"8.8.8.8\", 80))"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "open_terminal/cli.py"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "open_terminal/utils/runner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "open_terminal/agents/discovery.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "open_terminal/utils/user_isolation.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "open_terminal/browser/chrome.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "open_terminal/bridge.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "Dockerfile.alpine"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/docker.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "open_terminal/cloudflare.py"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "open_terminal/utils/setup.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "Dockerfile"
+   ]
+  ]
  }
 ]

@@ -138,5 +138,75 @@
     "tests/installer/verify-package.py"
    ]
   ]
+ },
+ {
+  "commit": "f9e0890d78ac864a4f867bf62b5ff278c1e0336c",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/regen-mcps-schemas.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "tests/check-public-tree.Tests.ps1"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem) (só citado: teste, exemplo ou documentação)",
+    "tests/RvtMcp.Tests/Shared/Toast/AgentDisplayNameAndSnoozeTests.cs"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "tests/RvtMcp.Tests/Server/Bake/CodeModuleStoreTests.cs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/regen-mcps-schemas.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "docs/safety.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/RvtMcp.Tests/Shared/Logging/BoundedLogTests.cs"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: comentário)",
+    "src/shared/Views/Settings/SettingsPresentation.cs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "tests/RvtMcp.Tests/Server/Memory/ReportActivityTests.cs"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/installer/verify-package.py"
+   ]
+  ]
  }
 ]

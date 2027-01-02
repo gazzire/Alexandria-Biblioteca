@@ -290,5 +290,148 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "cb12235e97b67296e46539077e8dde3c84119fa9",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "electron/ipc/pty.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "electron/agent-hooks/user-status-line.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "electron/documents/quick-edit-discard.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "docker/Dockerfile"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "electron/shared/kanban-markdown.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "electron/agent-hooks/hook-script.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "electron/agent-hooks/program-status.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "electron/ipc/ask-code-minimax.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/release.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "electron/mcp/mcp-tool-list.ts"
+   ],
+   [
+    "medio",
+    "Manda esconder o que está fazendo (só citado: padrão de busca)",
+    "src/components/PlanViewerDialog.tsx"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "src/components/chat/chat-markdown.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "electron/ipc/ask-code.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "electron/chat/claude.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "electron/chat/settings-mode.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "android/gradle/wrapper/gradle-wrapper.jar"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   1696,
+   2916
+  ],
+  "fora": {
+   "testes": [
+    1127,
+    [
+     "src/lib/plural.test.ts",
+     "src/components/ImportWorktreesDialog.test.ts",
+     "src/lib/document-path.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    3,
+    [
+     "electron/ipc/repo-lock.ts",
+     "electron/ipc/worktree-lock.ts",
+     "package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    58,
+    [
+     "build/icons/16x16.png",
+     "build/icons/24x24.png",
+     "build/icons/32x32.png"
+    ]
+   ],
+   "documentação": [
+    32,
+    [
+     "docs/browser-preview.md",
+     "docs/phone.md",
+     "docs/custom-agents.md"
+    ]
+   ]
+  }
  }
 ]

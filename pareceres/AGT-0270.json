@@ -118,5 +118,70 @@
     "connectors/octen/endpoints/extract/fixtures/happy.json"
    ]
   ]
+ },
+ {
+  "commit": "d7d2b351074494eff987c1cb1a64426b4e345f8c",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/coverage/check.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "connectors/leewou/endpoints/creators-report/fixtures/happy.json"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "connectors/linkup/endpoints/search/fixtures/happy.json"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "connectors/parallel/provider.test.ts"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-catalog.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "connectors/ahrefs/endpoints/batch-analysis/batch-analysis/endpoint.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "connectors/octen/endpoints/broad-search/fixtures/happy.json"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "connectors/minimax/schema/h3-video.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "connectors/dataforseo/endpoints/labs/labs-keyword-suggestions/endpoint.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "openspec/changes/add-connector-suzanne/specs/connector-testing/spec.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    "connectors/octen/endpoints/extract/fixtures/happy.json"
+   ]
+  ]
  }
 ]

@@ -551,5 +551,252 @@
     ]
    }
   }
+ },
+ {
+  "commit": "a252175b07bbd5a001b638ceffe3c8d6e4709ef4",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/after-code-change/SKILL.md",
+    65,
+    "Last, on the final code, one docs editor (or yourself) reads the diff and brings in step what it made stale: <U+0060>docs/<U+0060> (grep it and <U+0060>web/cont"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/untrusted-vm.py",
+    314,
+    "if timeout 3 bash -c \"exec 3<>/dev/tcp/192.168.5.2/$port\" 2>/dev/null; then bad \"reaches the Mac's localhost:$port\"; fi"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "tools/untrusted-vm.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    ".claude/skills/find-animation-opportunities/SKILL.md"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    ".agents/skills/after-code-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "host/crates/browser/src/chrome/tests.rs"
+   ],
+   [
+    "medio",
+    "Acessa a rede (dentro de texto codificado) (poder sensível)",
+    "tools/semgrep/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/src/main/account.ts"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "cloud/src/cloud-setup.ts"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/install-dev"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "apps/android/app/src/main/kotlin/com/codync/android/PairingView.kt"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "host/crates/agent/src/backends.rs"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "host/crates/agent/src/acp/codebuddy.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/android/app/src/main/assets/terminal/bridge.js"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/e2e/second-host.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede (dentro de texto codificado) (poder sensível)",
+    "tools/semgrep/capabilities.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "host/crates/memory/src/check.rs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/android/tools/vendor-terminal.py"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "apps/desktop/src/main/host-controller.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "host/src/service/unix.rs"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".agents/skills/after-code-change/SKILL.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "host/src/routines/mcp.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "host/crates/sandbox/src/linux.rs"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/desktop/e2e/ssh-computer.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "apps/desktop/src/renderer/views/settings/ssh-model.ts"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "host/src/keeper/record.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: comentário)",
+    "host/crates/memory/src/check.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase de proibição ou bloqueio)",
+    "host/src/routines/kept.rs"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: padrão de busca)",
+    "tools/pr-security-scan.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/src/main/ssh-command.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/screen-linux/e2e/gnome.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/android/app/src/androidTest/kotlin/com/codync/android/AgentSettingsScreenTest.kt"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "host/crates/agent/src/native/claude/launch.rs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: frase de proibição ou bloqueio)",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "host/crates/agent/src/registry/uv.rs"
+   ]
+  ],
+  "cobertura": [
+   3225,
+   7262
+  ],
+  "fora": {
+   "testes": [
+    1205,
+    [
+     "apps/desktop/e2e/screenshots/screens.spec.ts",
+     "cloud/test/setup.ts",
+     "apps/desktop/src/renderer/lib/clock.test.ts"
+    ]
+   ],
+   "documentação": [
+    450,
+    [
+     "web/app/docs/layout.tsx",
+     "web/app/docs/docs-nav.tsx",
+     "web/app/docs/page.tsx"
+    ]
+   ],
+   "passou do limite de leitura": [
+    1017,
+    [
+     "host/crates/network/src/roster.rs",
+     "host/src/agent/fallback/resend.rs",
+     "tools/release-deploy.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    1336,
+    [
+     "apps/desktop/src/renderer/assets/agents/minimax-code.svg",
+     "apps/ios/Kit/Sources/CodyncUI/Resources/AgentIcons.xcassets/agent-minimax-code.imageset/minimax-code.svg",
+     "apps/desktop/src/renderer/assets/agents/omp.svg"
+    ]
+   ],
+   "código de terceiros": [
+    6,
+    [
+     "host/crates/sandbox/vendor/codex/NOTICE",
+     "host/crates/sandbox/vendor/codex/seatbelt_preferences_policy.sbpl",
+     "host/crates/sandbox/vendor/codex/seatbelt_network_policy.sbpl"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    13,
+    [
+     "tools/ui-screenshots/package-lock.json",
+     "tools/agent-upstream/package-lock.json",
+     "skills-lock.json"
+    ]
+   ]
+  }
  }
 ]
