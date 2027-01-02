@@ -272,5 +272,172 @@
     "deploy/coolify/setup.py"
    ]
   ]
+ },
+ {
+  "commit": "5fe8c29bec905634cb72f98f2f0d991d740437fd",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "backend/tracely/infrastructure/sandbox/code_runner.py",
+    77,
+    "exec(compile(source, \"<check>\", \"exec\"), scope)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "backend/tracely/domain/audit/data/petri_dimensions.json"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "backend/tracely/infrastructure/sandbox/code_runner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "sdk/tracely_sdk/prompts.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/tests/test_audit_judge.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_audit_tasks.py"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".claude/skills/canvas-generative"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_fix_pull_requests.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "backend/tests/test_audit_seeds.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "backend/tracely/domain/audit/tools.py"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_fix_pull_requests.py"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/tests/test_audit_sandbox.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "scripts/run_all_examples.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/actions/petri-review/review.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    ".agents/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "backend/tracely/infrastructure/notifications/slack.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/tracely/domain/simulation/target.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: teste, exemplo ou documentação)",
+    "backend/tests/test_assistant_tools.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/pyproject.toml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/tracely/domain/audit/data/petri_dimensions.json"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "backend/tracely/domain/audit/tools.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/tracely/api/mcp_server.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "frontend/app/components/EndpointPanel.tsx"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/tests/test_chat_prune.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "demo/shared.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "demo/README.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".agents/skills/ui-ux-pro-max/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/cast/SKILL.md"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "backend/tracely/infrastructure/spans/copy.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "backend/tracely/services/workspaces/approval.wav"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "deploy/coolify/setup.py"
+   ]
+  ]
  }
 ]

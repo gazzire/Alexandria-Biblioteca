@@ -325,5 +325,165 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "aad0500d9916426b09f83091ed4dd96653734082",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "apps/desktop/src/main.ts"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "apps/desktop/src/dev-marker.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/prune-natives.cjs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: comentário)",
+    "packages/superhive/src/acp-responder.ts"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "apps/server/src/agent-clis.ts"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "apps/server/src/mail/mailbox.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/server/src/app.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/hive-server.ts"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "apps/web/package.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/forge.config.cjs"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "packages/superhive/src/autostart.ts"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: comentário)",
+    "apps/desktop/src/cli-autostart.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: comentário)",
+    "apps/server/src/agent-clis.ts"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: padrão de busca)",
+    "packages/superhive/src/update.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "apps/server/src/incidents.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "packages/superhive/src/claude-client.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "apps/server/src/workspace-files.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "apps/server/src/runtime-config.ts"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "packages/superhive/src/agy-client.ts"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/build/icon.icns"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "package.json"
+   ]
+  ],
+  "cobertura": [
+   930,
+   1991
+  ],
+  "fora": {
+   "documentação": [
+    353,
+    [
+     "apps/docs/Dockerfile",
+     "apps/docs/package.json",
+     "apps/docs/src/content/docs/guides/agents.md"
+    ]
+   ],
+   "testes": [
+    687,
+    [
+     "apps/desktop/test/fixtures/cjk-sample.sh",
+     "packages/superhive/src/docs-url.test.ts",
+     "packages/protocol/src/room-switch.test.ts"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "apps/server/src/server-lock.ts",
+     "apps/desktop/src/start-lock.ts",
+     "packages/superhive/src/start-lock.ts"
+    ]
+   ],
+   "traduções": [
+    2,
+    [
+     "apps/web/src/i18n/index.ts",
+     "apps/web/src/i18n/en.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    15,
+    [
+     "apps/desktop/build/trayTemplate.png",
+     "apps/desktop/build/trayTemplate@2x.png",
+     "apps/desktop/build/tray.png"
+    ]
+   ]
+  }
  }
 ]

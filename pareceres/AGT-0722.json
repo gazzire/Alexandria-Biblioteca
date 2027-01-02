@@ -205,5 +205,123 @@
     ]
    }
   }
+ },
+ {
+  "commit": "65185b6b884afdd05fae388e8a886202e4f29d2c",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md",
+    47,
+    "curl -fsSL \"https://greptile.com/cli/install\" | sh"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    ".agents/skills/cli-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "packages/install-pet/src/check-install-pet.ts"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apps/desktop/scripts/smoke-linux-x64-deb.sh"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "packages/pi/src/check-pi.ts"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "packages/cli/src/check-cli-contract.ts"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "apps/desktop/src/app/menu-icons.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "apps/desktop/src/lan/lan-controller.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "apps/desktop/checks/artifact-payload.ts"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "apps/desktop/scripts/smoke-linux-x64-deb.sh"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".agents/skills/cli-review/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "apps/desktop/assets/app-icon.icns"
+   ]
+  ],
+  "cobertura": [
+   1262,
+   2339
+  ],
+  "fora": {
+   "testes": [
+    365,
+    [
+     "apps/desktop/tests/state/pet-feelings-enabled.test.ts",
+     "apps/desktop/tests/pets/pet-tone.test.ts",
+     "apps/desktop/tests/plugins/plugin-marketplace-format.test.ts"
+    ]
+   ],
+   "documentação": [
+    58,
+    [
+     "docs/meta.ts",
+     "docs/install.mdx",
+     "docs/mcp.mdx"
+    ]
+   ],
+   "traduções": [
+    135,
+    [
+     "apps/desktop/src/i18n/reactions/index.ts",
+     "apps/desktop/src/i18n/index.ts",
+     "apps/desktop/src/i18n/reactions/zh-Hans.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    515,
+    [
+     "apps/desktop/assets/built-in-pet/ball.webp",
+     "apps/desktop/assets/built-in-pet/clips/amber-left.webp",
+     "apps/desktop/assets/built-in-pet/clips/amber-raincoat-activity-groom-intro.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    4,
+    [
+     "skills-lock.json",
+     "plugins/official/openpets.system-resources/package-lock.json",
+     "apps/desktop/native/openpets-wayland-helper/Cargo.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -108,5 +108,60 @@
     "tests/test_path_guard.py"
    ]
   ]
+ },
+ {
+  "commit": "19b40cea14c352b76799a8cd3398051074dc1854",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "plugin/apple_mail_mcp/core.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "apple-mail-mcpb/build-mcpb.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/test_path_guard.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugin/apple_mail_mcp/clipboard.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "plugin/apple_mail_mcp/paths.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (só citado: teste, exemplo ou documentação)",
+    "tests/test_path_guard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "plugin/apple_mail_mcp/clipboard.py"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    "tests/test_clipboard.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tests/test_path_guard.py"
+   ]
+  ]
  }
 ]

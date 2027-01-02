@@ -241,5 +241,119 @@
     ".github/workflows/mcp-server-release.yaml"
    ]
   ]
+ },
+ {
+  "commit": "a2bcbfb3861b621741b6df950b6b186d34725059",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Baixa da internet e executa na hora",
+    "AGENTS.md",
+    66,
+    "curl https://mise.run | sh"
+   ],
+   [
+    "Monta e prepara código recebido para executar",
+    "freecad/RobustMCPBridge/freecad_mcp_bridge/server.py",
+    1974,
+    "compiled = compile(code, compile_filename, \"exec\")"
+   ],
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/bridge-helpers.sh",
+    150,
+    "(echo >/dev/tcp/localhost/\"$port\") 2>/dev/null"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "scripts/bridge-helpers.sh"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "AGENTS.md"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "freecad/RobustMCPBridge/freecad_mcp_bridge/server.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "freecad/RobustMCPBridge/freecad_mcp_bridge/credential_store.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "Dockerfile"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    ".gitleaks.toml"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "tests/ci-test/run-gui-test.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "scripts/smoke_container.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_config.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "freecad/RobustMCPBridge/freecad_mcp_bridge/authentication.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "tests/integration/test_authenticated_standalone.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "AGENTS.md"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/mcp-server-release.yaml"
+   ],
+   [
+    "medio",
+    "Monta e prepara código recebido para executar (só citado: teste, exemplo ou documentação)",
+    "tests/unit/test_object_editing.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/test-auth-platforms.yaml"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "scripts/addon_manager_manual.py"
+   ],
+   [
+    "medio",
+    "Troca a fonte de onde os pacotes são baixados (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/mcp-server-release.yaml"
+   ]
+  ]
  }
 ]

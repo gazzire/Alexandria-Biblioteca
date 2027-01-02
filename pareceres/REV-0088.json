@@ -141,5 +141,67 @@
     "ordens": []
    }
   }
+ },
+ {
+  "commit": "e2dd006982b65fa516deed9639db38f3939317ae",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mitm_redirect.py",
+    369,
+    "LOCAL_SYNC_SECRET = str(os.environ.get(\"MITM_LOCAL_SYNC_SECRET\") or \"\").strip()"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "mitm_redirect.py"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "mitm_redirect.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "roborock_onboard.sh"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/roborock_local_server/certs.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/roborock_local_server/bundled_backend/https_server/routes/bootstrap/device_info.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/roborock_local_server/bundled_backend/mqtt_tls_proxy_server/server.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "mitm_redirect.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "roborock_onboard.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "mitm_redirect.py"
+   ]
+  ]
  }
 ]

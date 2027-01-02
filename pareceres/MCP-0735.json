@@ -58,5 +58,35 @@
     "src/bin/mcp-proxy.test.ts"
    ]
   ]
+ },
+ {
+  "commit": "87d57f70e8dd55b643c20fba9d80ea3964a88f10",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "src/fixtures/certs/ca-key.pem"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "src/bin/mcp-proxy.test.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/StdioClientTransport.test.ts"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/StdioClientTransport.test.ts"
+   ]
+  ]
  }
 ]
