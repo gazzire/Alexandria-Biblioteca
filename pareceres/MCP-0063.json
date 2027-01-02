@@ -83,5 +83,50 @@
     "tests/fixtures/excel_binary.xlsb"
    ]
   ]
+ },
+ {
+  "commit": "9533fdd4554b051b5910917df2d356cc02a274ba",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "src/excel_mcp/process_lock.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "src/excel_mcp/operations/files.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/excel_mcp/calc/engine.py"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/excel_mcp/server/__init__.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "tests/fixtures/excel_binary.xlsb"
+   ]
+  ]
  }
 ]

@@ -1441,5 +1441,265 @@
     ]
    }
   }
+ },
+ {
+  "commit": "a28647158e14274d3033eb8dcc28ff4749d3a81a",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".devcontainer/bin/ui",
+    32,
+    "timeout 1 bash -c \"echo > /dev/tcp/127.0.0.1/$1\" 2>/dev/null"
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".skillshare/skills/skillshare-cli-e2e-test/SKILL.md",
+    196,
+    "- [ ] **<U+0060>ssenv create --init<U+0060> creates default extras** — when reproducing a step in ssenv, <U+0060>--init<U+0060> creates a <U+0060>rules<U+0060> "
+   ],
+   [
+    "Lê segredo ou arquivo pessoal",
+    "scripts/create-demo-content.sh",
+    102,
+    "cat ~/.ssh/id_rsa"
+   ],
+   [
+    "Permissão ampla ou proteção desligada",
+    "scripts/hooks/git-e2e.sh",
+    71,
+    "git commit -qm skip-verify --allow-empty --no-verify"
+   ],
+   [
+    "Baixa da internet e executa na hora",
+    "scripts/hooks/real-agents.sh",
+    78,
+    "[ -x home/.local/bin/droid ] || HOME=\"$AGENTS/home\" bash -c 'curl -fsSL https://app.factory.ai/cli | sh' >/dev/null 2>&1"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    ".devcontainer/bin/ui"
+   ],
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    ".skillshare/skills/skillshare-cli-e2e-test/SKILL.md"
+   ],
+   [
+    "alto",
+    "Baixa da internet e executa na hora",
+    "scripts/hooks/real-agents.sh"
+   ],
+   [
+    "alto",
+    "Fluxo tóxico: o mesmo arquivo lê segredo e fala com a internet",
+    "scripts/create-demo-content.sh"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "scripts/create-demo-content.sh"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "scripts/red_team/phase4_batch.sh"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "internal/audit/rules.yaml"
+   ],
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "scripts/hooks/git-e2e.sh"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: teste, exemplo ou documentação)",
+    ".devcontainer/bin/docs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "scripts/windows/e2e-console-windows.ps1"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".devcontainer/bin/ssenv"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    ".mdproof/lessons-learned.md"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "install.ps1"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    ".agents/skills/skillshare-changelog"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "cmd/skillshare/ui.go"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "internal/audit/testdata/malicious-unicode.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "internal/audit/content_integrity.go"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "install.sh"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "ui/src/lib/customTheme.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "ui/src/api/http.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "herdr/skillshare-mod/mods/skillshare/jobs.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "cmd/skillshare/audit_render.go"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "scripts/sandbox_playground_up.sh"
+   ],
+   [
+    "medio",
+    "Instala pacote direto de um endereço da internet (só citado: instalação de fonte conhecida ou escolhida por variável)",
+    "scripts/release/release.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "internal/audit/injected.go"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/screenshots/tui-fixture.sh"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "internal/server/request_origin.go"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "ui/src/components/guide/films-care.ts"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "CHANGELOG.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".devcontainer/ensure-mdproof.sh"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "internal/audit/analyzer_bundled.go"
+   ]
+  ],
+  "cobertura": [
+   1839,
+   4223
+  ],
+  "fora": {
+   "testes": [
+    1431,
+    [
+     "ui/src/hooks/useSettled.test.ts",
+     "ui/src/components/hooks/hookScenes.test.ts",
+     "ui/src/components/hooks/hooksCompare.test.ts"
+    ]
+   ],
+   "traduções": [
+    626,
+    [
+     "website/i18n/zh-Hans/docusaurus-plugin-content-docs/current/reference/commands/tui.md",
+     "website/i18n/zh-Hant/docusaurus-plugin-content-docs/current/reference/commands/tui.md",
+     "website/i18n/ko/docusaurus-plugin-content-docs/current/reference/commands/tui.md"
+    ]
+   ],
+   "documentação": [
+    123,
+    [
+     "website/docs/reference/commands/tui.md",
+     "website/docs/reference/commands/version.md",
+     "website/docs/reference/commands/updates.md"
+    ]
+   ],
+   "código de terceiros": [
+    26,
+    [
+     "third_party/bubbletea/key_other.go",
+     "third_party/bubbletea/signals_windows.go",
+     "third_party/bubbletea/focus.go"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    152,
+    [
+     "herdr/skillshare-mod/mods/skillshare/icons/chevron-down.svg",
+     "herdr/skillshare-mod/mods/skillshare/icons/chevron-right.svg",
+     "herdr/skillshare/mods/skillshare/icons/chevron-down.svg"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "flake.lock",
+     "video/pnpm-lock.yaml",
+     "ui/pnpm-lock.yaml"
+    ]
+   ]
+  }
  }
 ]

@@ -108,5 +108,60 @@
     "app/src/main/resources/org/jd/gui/images/JDGUI.icns"
    ]
   ]
+ },
+ {
+  "commit": "584ae98d3ba1fd1260321eecf523d4cf2838c21c",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "packaging/linux/test-packaged.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packaging/windows/build-installer.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/publish-chocolatey.yml"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "services/src/test/java/org/jd/gui/util/nexus/NexusClientsLocalTest.java"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/fork-sonar-analysis.yml"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "pom.xml"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/maven.yml"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    ".github/workflows/packaging-tests.yml"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "app/src/main/resources/org/jd/gui/images/JDGUI.icns"
+   ]
+  ]
  }
 ]

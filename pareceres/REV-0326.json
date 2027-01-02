@@ -262,5 +262,137 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "93bae67fb73a66eef2d60799440fa314b60c01d8",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "src/d810/backends/ida/idb_preparation/script_runner.py",
+    125,
+    "code = compile(current_source, descriptor.path, \"exec\", dont_inherit=True)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "src/d810/backends/ida/idb_preparation/script_runner.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "setup.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "docker/cobra-bake/stage_cobra_bake_context.sh"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "tools/scripts/run_system_tests_docker.sh"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "src/d810/analyses/control_flow/state_transition_graph.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "src/d810/speedups/install.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/scripts/ida_gui_connect.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "rules/use-qt-dialog-exec-underscore.yml"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "src/d810/diagnostics/query.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "samples/Makefile"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "tools/cff_debug.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/d810/hexrays/mutation/cfg_mutations.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: comentário)",
+    "tools/scripts/run_system_tests_docker.sh"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "setup.py"
+   ]
+  ],
+  "cobertura": [
+   1527,
+   3456
+  ],
+  "fora": {
+   "testes": [
+    1563,
+    [
+     "tests/system/runtime/hexrays/hooks/__init__.py",
+     "tests/unit/hexrays/hooks/__init__.py",
+     "tests/system/runtime/hexrays/hooks/test_optinsn_provider_restore.py"
+    ]
+   ],
+   "código de terceiros": [
+    2,
+    [
+     "tests/unit/vendor/__init__.py",
+     "tests/unit/vendor/test_ida_reloader.py"
+    ]
+   ],
+   "passou do limite de leitura": [
+    320,
+    [
+     "src/d810/transforms/unflatten_authority/ids.py",
+     "src/d810/transforms/unflatten_authority/producer_api.py",
+     "src/d810/_vendor/typing_extensions.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    36,
+    [
+     "src/d810/ui/icons/rule-disabled.svg",
+     "src/d810/ui/icons/rule-enabled.svg",
+     "src/d810/ui/icons/status-running.svg"
+    ]
+   ],
+   "documentação": [
+    8,
+    [
+     "docs/features/input-identity-attestation.md",
+     "docs/features/function-recipes.md",
+     "docs/features/offline-mba-rule-synthesis.md"
+    ]
+   ]
+  }
  }
 ]

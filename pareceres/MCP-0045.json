@@ -355,5 +355,133 @@
     ]
    }
   }
+ },
+ {
+  "commit": "8bc1cde3e6b275fa66eecd12b1647e48a3e20de6",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "bench/agents/README.md",
+    110,
+    "Every session starts in an empty folder with the agent's defaults and nothing of the user's: Claude Code with <U+0060>--setting-sources project,local<U+0060>, <"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "bench/agents/README.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/publish-app-server-image.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "bench/agents/render.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "mcp-app-server/src/tools-list-hash.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "bench/agents/judge.mjs"
+   ],
+   [
+    "medio",
+    "Há conteúdo que não foi examinado (ver lista)",
+    "(pacote)"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "mcp-app-server/src/shared.js"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "mcp-app-server/src/http-security.js"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "bench/agents/lib/sessions.mjs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "release-check/diagrams.json.br"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "mcp-tool-server/package.json"
+   ]
+  ],
+  "cobertura": [
+   211,
+   488
+  ],
+  "fora": {
+   "testes": [
+    111,
+    [
+     "mcp-app-server/test/viewer-ready.js",
+     "mcp-app-server/test/viewer-ready.test.js",
+     "mcp-tool-server/test/postinstall.test.js"
+    ]
+   ],
+   "código de terceiros": [
+    9,
+    [
+     "mcp-app-server/vendor/libavoid/libavoid.d.ts",
+     "mcp-tool-server/vendor/libavoid/libavoid.d.ts",
+     "mcp-tool-server/vendor/libavoid/libavoid-node.mjs"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    5,
+    [
+     "release-check/package-lock.json",
+     "shape-search/package-lock.json",
+     "mcp-tool-server/package-lock.json"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    11,
+    [
+     "mcp-app-server/favicon.png",
+     "plugins/codex/drawio/assets/drawio-logo.svg",
+     "plugins/cursor/assets/drawio-logo.svg"
+    ]
+   ],
+   "documentação": [
+    141,
+    [
+     "docs/shared-references.md",
+     "docs/repository-structure.md",
+     "docs/plugins-and-manifests.md"
+    ]
+   ]
+  }
  }
 ]

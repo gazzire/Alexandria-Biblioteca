@@ -298,5 +298,101 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "dbaf5d30215e1dcc5cbe7521b58d3fe86f773402",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/build_browse_pages.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/build_evidence_previews.py"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "data/discoveries/run-46381115711-1.json"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "data/discoveries/run-46207278227-1.json"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "scripts/backfill_added_at.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/PULL_REQUEST_TEMPLATE.md"
+   ],
+   [
+    "medio",
+    "Lê segredo ou arquivo pessoal (poder sensível)",
+    "scripts/review_pr.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "scripts/scan_sources.py"
+   ]
+  ],
+  "cobertura": [
+   411,
+   854
+  ],
+  "fora": {
+   "testes": [
+    253,
+    [
+     "tests/awesome-lint/package.json",
+     "tests/browser/package.json",
+     "tests/test_expanded_details.py"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    14,
+    [
+     "site/favicon.svg",
+     "assets/featured-by-awesome-rea-inline.svg",
+     "assets/readme-banner.svg"
+    ]
+   ],
+   "documentação": [
+    107,
+    [
+     "docs/discovery/observation.template.json",
+     "docs/reviews/2026-11-02-rea-firmware-reports.md",
+     "docs/repositories/README.zh-CN.md"
+    ]
+   ],
+   "traduções": [
+    5,
+    [
+     "data/locales/README.md",
+     "data/locales/source-supplements/public-cloud-39323601991-batch-01.json",
+     "data/locales/repositories-1.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    64,
+    [
+     "data/discoveries/run-46548378088-1.json",
+     "data/discoveries/run-46241907613-1.json",
+     "data/discoveries/run-46282818139-1.json"
+    ]
+   ]
+  }
  }
 ]

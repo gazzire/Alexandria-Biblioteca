@@ -293,5 +293,137 @@
     ]
    }
   }
+ },
+ {
+  "commit": "80c2528c75cb1a1929ea7ec9ed40d003bbcfa885",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "services/event-ledger/src/event_ledger/existing_schema.py",
+    31,
+    "target = conninfo_to_dict(os.environ[\"DATABASE_URL\"])"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Copia todas as variáveis de ambiente (leva todas as chaves)",
+    "services/event-ledger/src/event_ledger/existing_schema.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "potpie/context-engine/src/potpie_context_engine/adapters/outbound/intelligence/local_embedder.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ledger-image.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    "scripts/test_install.ps1"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    ".github/GETTING_STARTED.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (só citado: comentário)",
+    "scripts/install.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "potpie/context-engine/tests/core/resources/test_resource_import_files.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".github/workflows/docs-release-dispatch.yml"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    "potpie/context-engine/tests/unit/runtime/test_policy_port.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "potpie/context-engine/src/potpie_context_engine/core/journal_history.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "crates/potpie-cli/src/runtime/telemetry/mod.rs"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "potpie/context-engine/uv.lock"
+   ],
+   [
+    "medio",
+    "Dependência baixada direto de endereço externo",
+    "pyproject.toml"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "deploy/github-ingestion/run_bootstrap.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "potpie/context-engine/src/potpie_context_engine/adapters/outbound/connectors/github/agent_tools.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "crates/potpie-cli/src/skills.rs"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "potpie/context-engine/src/potpie_context_engine/adapters/outbound/resources/index/sqlite_fts.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: teste, exemplo ou documentação)",
+    "potpie/context-engine/tests/unit/agents/test_deep_agent_containment.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "potpie/context-engine/src/potpie_context_engine/domain/git_probe.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "potpie/context-engine/src/potpie_context_engine/core/mutation_execution_service.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "potpie/context-engine/tests/integration/backends/test_falkordb_verification.py"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "crates/potpie-parsing/tests/fixtures/book.epub"
+   ]
+  ]
  }
 ]

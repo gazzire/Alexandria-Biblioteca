@@ -398,5 +398,126 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "62b80a5cb20718f0aa57c5bea514e1610e8da1d7",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "e2e/dxf_readback.py"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "scripts/gen-module-map.ts"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: copia o ambiente sem enviar)",
+    "tools/remodel/check_status.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "docs-site/.vitepress/fence-drawings.ts"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "dataset/model-authoring/batch.ts"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "playground/src/present3d.ts"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".claude/hooks/local-gate.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    ".claude/settings.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "eval/fidelity-live.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "src/ast.ts"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    ".claude/agents/arch-author.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "short-names/pypi/src/archlang/_run.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "scripts/train-handover.mjs"
+   ]
+  ],
+  "cobertura": [
+   1481,
+   5134
+  ],
+  "fora": {
+   "testes": [
+    2460,
+    [
+     "test/community-canary/package.json",
+     "editors/vscode/test/package.json",
+     "test/hostile-inputs-api-2.test.ts"
+    ]
+   ],
+   "documentação": [
+    291,
+    [
+     "docs/agents/architecture.md",
+     "docs/agents/ci-pins.md",
+     "docs/agents/ids.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    10,
+    [
+     "scripts/dist-lock.mjs",
+     "scripts/heavy-lock.mjs",
+     "tools/editor-host/delivery/example/glazing.jsonl"
+    ]
+   ],
+   "passou do limite de leitura": [
+    575,
+    [
+     "scripts/merge-train.mjs",
+     "src/lint/rules/circulation-facts.ts",
+     "src/lint/rules/stairs.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    317,
+    [
+     "brand/archlang-favicon-32.png",
+     "docs-site/public/brand/archlang-favicon-32.png",
+     "playground/public/brand/archlang-favicon-32.png"
+    ]
+   ]
+  }
  }
 ]

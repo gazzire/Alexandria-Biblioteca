@@ -241,5 +241,107 @@
     ]
    }
   }
+ },
+ {
+  "commit": "4be0e9959c26536e1ff428d8fccbd13b9d53bf4d",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Permissão ampla ou proteção desligada",
+    "packages/ts/memorax-code-claude-adapter/hooks/repo-memory-job.mjs",
+    27,
+    "\"--dangerously-skip-permissions\","
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Permissão ampla ou proteção desligada",
+    "packages/ts/memorax-code-claude-adapter/hooks/repo-memory-job.mjs"
+   ],
+   [
+    "medio",
+    "Abre acesso remoto ao computador (shell reverso) (só citado: abre um terminal local)",
+    "scripts/ci/claude/claude-install-interruption-check.mjs"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    ".github/workflows/macos-codex-install.yml"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    ".github/workflows/ci.yml"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "scripts/ci/claude/claude-install-check.ps1"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/macos-codex-install.yml"
+   ],
+   [
+    "medio",
+    "Atalho (symlink) dentro do pacote",
+    "packages/ts/memorax-code-claude-adapter/skills/memorax-code"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (só citado: teste, exemplo ou documentação)",
+    "packages/ts/memorax-code-backend/test/memory/memory-payload-redaction.test.mjs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "packages/npm/memorax-code/test/windows-user-path.test.mjs"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "packages/npm/memorax-code/lib/trial-provision-client.mjs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "packages/npm/memorax-code/bin/memorax-code-setup.mjs"
+   ],
+   [
+    "medio",
+    "Gancho: comando que dispara sozinho, sem você pedir (poder sensível)",
+    "packages/ts/memorax-code-claude-adapter/hooks/hooks.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    ".github/pull_request_template.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "packages/npm/memorax-code/test/memorax-code-entrypoint.test.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "packages/npm/memorax-code/lib/lightweight-account.mjs"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "packages/npm/memorax-code/test/lightweight-account.test.mjs"
+   ],
+   [
+    "medio",
+    "Script que roda sozinho na instalação",
+    "packages/npm/memorax-code/package.json"
+   ]
+  ]
  }
 ]
