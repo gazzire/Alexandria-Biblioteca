@@ -6,9 +6,62 @@
 
 # Alexandria, a Grande Biblioteca do GitHub
 
+**Confira uma skill, um agente ou um servidor MCP antes de instalar.**
+
 **Acesse: https://gazzire.github.io/Alexandria-Biblioteca/**
 
-Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
+[A ideia](#a-ideia) · [Comece agora](#comece-agora) · [Arquitetura](#arquitetura) · [Limites](#limites)
+
+## A ideia
+
+Há milhares de skills, agentes e servidores MCP no GitHub, e instalar um deles é confiar em código de um desconhecido. A Alexandria reúne tudo num catálogo, explica o que cada um faz e mostra o risco encontrado examinando sem executar. É o repertório da GAZIRE, usado pelo FUSION.
+
+## O que faz
+
+- **Acha** o que você precisa e explica em palavras simples.
+- **Mostra o risco** com uma cor, e onde olhar no código.
+- **Se atualiza sozinha:** um robô traz projetos novos e reexamina os que mudaram.
+
+<!-- IMAGEM: demonstração de uso, 960 de largura, até 15 s. Quando criar: ![demo](imagens/demo.gif) -->
+
+## Comece agora
+
+- No navegador: baixe [alexandria.html](https://gazzire.github.io/Alexandria-Biblioteca/alexandria.html) e abra com dois cliques. Ele é refeito a cada rodada do robô.
+- No Claude Code: abra esta pasta e aceite o servidor MCP `porteiro` (`.mcp.json`).
+- No terminal: `python3 porteiro.py buscar postgres` e `python3 porteiro.py consultar MCP-0002`.
+
+Exemplo (`buscar postgres`, primeiros resultados):
+
+```
+18 encontrado(s). Consulte pelo código para ver o risco.
+
+PLG-0023 | Plugin | ★ Oficial Google | GoogleCloudPlatform/cloud-sql-postgresql-plugin
+  Habilidades para Cloud SQL para PostgreSQL
+```
+
+## Cores
+
+| Cor | Significa |
+|---|---|
+| 🟢 Verde | Nenhum risco encontrado pelas regras |
+| 🟡 Amarelo | Confira antes de instalar |
+| 🔴 Vermelho | Alerta automático, a confirmar |
+| 🔵 Azul | Ainda não examinado |
+
+Nenhuma cor garante que o projeto é isento de risco.
+
+## Arquitetura
+
+<!-- IMAGEM opcional da arquitetura, 1600 x 900, no lugar do desenho abaixo -->
+
+```mermaid
+flowchart LR
+  F[Fontes no GitHub] --> R[Robô]
+  R --> C[(Fichas)]
+  C --> A[Atalaia: examina sem executar]
+  A --> V[Parecer e cor]
+  V --> S[Site, porteiro MCP e terminal]
+```
 
 | Parte | Arquivo | O que faz |
 |---|---|---|
@@ -20,11 +73,25 @@ Repertório de skills, agentes e MCPs da GAZIRE, usado pelo FUSION.
 | Conferidor | `conferir.py` | Barra ficha com campo faltando, código repetido ou senha |
 | Enxugar | `ferramentas/enxugar/enxugar.mjs` | Lê o que está instalado localmente e aponta o que parece sem uso; cruza com a cor de risco do catálogo |
 
-## Como usar
+### De onde vêm as novidades
 
-- No navegador: baixe [alexandria.html](https://gazzire.github.io/Alexandria-Biblioteca/alexandria.html) e abra com dois cliques. Ele é refeito a cada rodada do robô.
-- No Claude Code: abra esta pasta e aceite o servidor MCP `porteiro` (`.mcp.json`).
-- No terminal: `python3 porteiro.py buscar postgres` e `python3 porteiro.py consultar MCP-0002`.
+O robô traz projetos de quatro fontes, duas vezes por dia:
+
+1. Repositórios das empresas destacadas (Anthropic, OpenAI e Google).
+2. [Em alta no GitHub](https://github.com/trending), no dia e na semana.
+3. Listas *awesome* da comunidade, começando pelos de mais estrelas.
+4. Temas do GitHub, por número de estrelas.
+
+Entrar no catálogo não é recomendação: cada item ainda passa pelo exame de risco.
+
+## Limites
+
+### Sobre o parecer
+
+- Vale só para o commit examinado. Se o projeto mudar, há novo exame e comparação.
+- Projeto gigante tem exame parcial (`cobertura.py`), informado no parecer, e nunca sai verde.
+- Verde não é garantia. Vermelho significa "confira antes".
+- O histórico fica em `pareceres/<CODEX>.json`.
 
 ## Ligar o revisor
 
@@ -50,24 +117,6 @@ Cada item tem ❤️ gostei, 💬 comentário e ❌ não indico, registrados com
 
 O robô `moderador.py` esconde (não apaga) ofensa, acusação sem prova e spam. Ele usa listas de palavras, então pode errar.
 
-## Cores
-
-| Cor | Significa |
-|---|---|
-| 🟢 Verde | Nenhum risco encontrado pelas regras |
-| 🟡 Amarelo | Confira antes de instalar |
-| 🔴 Vermelho | Alerta automático, a confirmar |
-| 🔵 Azul | Ainda não examinado |
-
-Nenhuma cor garante que o projeto é isento de risco.
-
-## Sobre o parecer
-
-- Vale só para o commit examinado. Se o projeto mudar, há novo exame e comparação.
-- Projeto gigante tem exame parcial (`cobertura.py`), informado no parecer, e nunca sai verde.
-- Verde não é garantia. Vermelho significa "confira antes".
-- O histórico fica em `pareceres/<CODEX>.json`.
-
 ## Fichas
 
 - `fichas/{mcp,skill,agente}/<CODEX>-<nome>.md`, uma por repositório.
@@ -80,17 +129,6 @@ Nenhuma cor garante que o projeto é isento de risco.
 - Direção: gazzire
 - Código: Claude Code
 - Análises externas (pasta `analises/`): Muse
-
-## De onde vêm as novidades
-
-O robô traz projetos de quatro fontes, duas vezes por dia:
-
-1. Repositórios das empresas destacadas (Anthropic, OpenAI e Google).
-2. [Em alta no GitHub](https://github.com/trending), no dia e na semana.
-3. Listas *awesome* da comunidade, começando pelos de mais estrelas.
-4. Temas do GitHub, por número de estrelas.
-
-Entrar no catálogo não é recomendação: cada item ainda passa pelo exame de risco.
 
 ## Tradução
 
