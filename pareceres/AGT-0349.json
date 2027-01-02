@@ -1490,6 +1490,55 @@
      "deployment/helm/vendor/mongodb/templates/extra-list.yaml"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 28421,
+   "total": 28534,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "backend/python/harness_core/sandbox/mcp_runner/bridge_program.py",
+      71
+     ],
+     [
+      "backend/python/app/agent_loop_lib/sandbox/coding/docker.py",
+      205
+     ],
+     [
+      "backend/python/app/agent_loop_lib/sandbox/rpc.py",
+      78
+     ]
+    ],
+    "dados": [
+     [
+      "deployment/docker-compose/bootstrap-first-run.sh",
+      293
+     ],
+     [
+      "integrations/claude-code/.claude-plugin/plugin.json",
+      10
+     ],
+     [
+      "Dockerfile",
+      85
+     ]
+    ],
+    "ordens": [
+     [
+      "integrations/claude-code/.claude-plugin/plugin.json",
+      10
+     ],
+     [
+      "backend/nodejs/apps/src/modules/auth/controller/userAccount.controller.ts",
+      209
+     ],
+     [
+      "backend/python/app/agents/agent_loop/sub_agent_prompt.py",
+      45
+     ]
+    ]
+   }
   }
  }
 ]

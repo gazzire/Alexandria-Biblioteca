@@ -863,6 +863,42 @@
      "integration-tests/bats/helper/big_spatial.sql"
     ]
    ]
+  },
+  "leitura": {
+   "lidos": 2582,
+   "total": 2655,
+   "sobrou": true,
+   "achados": {
+    "instalação": [
+     [
+      "docker/Dockerfile",
+      17
+     ],
+     [
+      "docker/serverDockerfile",
+      52
+     ],
+     [
+      "go/performance/continuous_integration/SysbenchDockerfile",
+      64
+     ]
+    ],
+    "dados": [
+     [
+      "docker/docker-entrypoint.sh",
+      329
+     ],
+     [
+      "integration-tests/bats/sql-server-mcp-config.bats",
+      101
+     ],
+     [
+      "go/store/nbs/NBS-on-AWS.md",
+      21
+     ]
+    ],
+    "ordens": []
+   }
   }
  }
 ]
