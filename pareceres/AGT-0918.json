@@ -204,5 +204,113 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "24a0926a928849bde08e708a4ae86954a249a93c",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "crates/engine/src/crash_tests.rs"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "crates/decks/src/openfoam/mod.rs"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (poder sensível)",
+    "packaging/windows/package.ps1"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "apps/fieldcraft-web/src/main.rs"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "tools/cooling/make.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "crates/explicit/src/elements.rs"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "crates/explicit/src/system.rs"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "crates/update/src/install.rs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "assets/app-icon/icon-small.vectorcraft"
+   ]
+  ],
+  "cobertura": [
+   860,
+   2773
+  ],
+  "fora": {
+   "testes": [
+    1364,
+    [
+     "crates/lbm-gpu/tests/verification/channel_start.rs",
+     "crates/lbm/tests/common/pressure_zone.rs",
+     "crates/lbm/tests/statistical_replay.rs"
+    ]
+   ],
+   "passou do limite de leitura": [
+    56,
+    [
+     "crates/model/src/fluids.rs",
+     "crates/engine/src/cmd/plan.rs",
+     "crates/engine/src/cmd/results.rs"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    136,
+    [
+     "assets/icons/ui.blank.svg",
+     "assets/icons/solve.run.svg",
+     "assets/icons/model.info.svg"
+    ]
+   ],
+   "documentação": [
+    351,
+    [
+     "docs/recipes/vtu-bending-strip/bending.pvd",
+     "docs/book.toml",
+     "docs/introduction.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "flake.lock",
+     "Cargo.lock"
+    ]
+   ],
+   "traduções": [
+    4,
+    [
+     "crates/ui-egui/locales/en.json",
+     "crates/ui-egui/locales/fr.json",
+     "crates/ui-egui/locales/ko.json"
+    ]
+   ]
+  }
  }
 ]

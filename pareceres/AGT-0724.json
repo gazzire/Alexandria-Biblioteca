@@ -590,5 +590,191 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "3885a30aad2bf7e5a7a4bbf79f9c7d694faa2d6d",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Monta e prepara código recebido para executar",
+    "backend/app/services/chat_browser/script.py",
+    84,
+    "exec(compile(source, name + \".py\", \"exec\"), module.__dict__)"
+   ],
+   [
+    "Envio de dado para fora",
+    "backend/app/services/file_intake_service.py",
+    188,
+    "curl = f\"curl -F 'file=@/path/to/your/file' '{upload_url}'\""
+   ],
+   [
+    "Conecta direto em um endereço IP da internet",
+    "scripts/sandbox_smoke.py",
+    116,
+    "\"        socket.create_connection(('1.1.1.1', 443), timeout=3).close()\\n\""
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Conecta direto em um endereço IP da internet",
+    "scripts/sandbox_smoke.py"
+   ],
+   [
+    "alto",
+    "Envio de dado para fora",
+    "backend/app/services/file_intake_service.py"
+   ],
+   [
+    "alto",
+    "Monta e prepara código recebido para executar",
+    "backend/app/services/chat_browser/script.py"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "backend/app/services/guardrails_service.py"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "backend/app/services/sandbox/kubernetes/config.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "backend/app/services/chat_browser/frames.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "backend/Dockerfile"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "backend/app/services/mcp_stdio_sandbox.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "backend/app/api/workflows.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "backend/app/services/codex_runner_service.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "backend/app/api/files.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "backend/app/api/bigquery_oauth.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: endereço de exemplo)",
+    "backend/app/services/url_redaction.py"
+   ],
+   [
+    "medio",
+    "Envio de dado para fora (só citado: integração com serviço de mensagem ou túnel)",
+    "backend/app/services/node_execution/nodes/telegram_node.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "backend/app/main.py"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "backend/app/services/skill_python_executor.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "frontend/scripts/screenshot-history-dialog.ts"
+   ],
+   [
+    "medio",
+    "Instrução sobre agir sem o usuário saber (confira o contexto)",
+    "backend/app/services/chat_browser/driver.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: comentário)",
+    "backend/app/api/credentials.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "backend/app/api/codex_oauth.py"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: instrução comum sobre chave, sem destino suspeito)",
+    "backend/app/services/credential_catalog.py"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "backend/alembic/versions/109_hash_mcp_api_keys.py"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "run.sh"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "backend/app/services/playwright_sandbox.py"
+   ]
+  ],
+  "cobertura": [
+   1773,
+   3346
+  ],
+  "fora": {
+   "testes": [
+    1193,
+    [
+     "backend/tests/route_requests.py",
+     "frontend/src/components/Panels/NodePanel.test.ts",
+     "frontend/src/lib/booleanFlag.test.ts"
+    ]
+   ],
+   "documentação": [
+    337,
+    [
+     "frontend/src/docs/renderMarkdown.ts",
+     "frontend/src/docs/manifest.ts",
+     "frontend/src/components/Docs/useDocsChatDialog.ts"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    41,
+    [
+     "frontend/public/fav.svg",
+     "frontend/public/features/nav/teams-dark.webp",
+     "frontend/public/features/nav/teams-light.webp"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    2,
+    [
+     "frontend/bun.lock",
+     "backend/uv.lock"
+    ]
+   ]
+  }
  }
 ]

@@ -224,5 +224,118 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "50eebe9c4383adb6d215aad0981e9cebdf8807ac",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "projects/hermes-labs-ai/little-canary.html"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "lib/json-checkpoint.js"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "drafts/guide-install-windows.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "ECOSYSTEM.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (poder sensível)",
+    "api/chat.js"
+   ],
+   [
+    "medio",
+    "Caractere invisível (pode esconder ordem)",
+    "assets/js/homepage.js"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "projects/runta-dev/clawshell.html"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    ".github/workflows/validate-repo-suggestion.yml"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "api/subscribe.js"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "api/chat.js"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "data/use-cases.json"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "index.html"
+   ]
+  ],
+  "cobertura": [
+   650,
+   1208
+  ],
+  "fora": {
+   "testes": [
+    71,
+    [
+     "tests/response-recorder.js",
+     "tests/no-conflict-markers.test.js",
+     "tests/bounded-concurrency.test.js"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    19,
+    [
+     "favicon.svg",
+     "favicon-32.png",
+     "favicon.ico"
+    ]
+   ],
+   "documentação": [
+    465,
+    [
+     "research/docs/user-guide/egress.md",
+     "research/docs/user-guide/features/heartbeat.md",
+     "research/docs/user-guide/messaging/weixin.md"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    1,
+    [
+     "package-lock.json"
+    ]
+   ],
+   "passou do limite de leitura": [
+    2,
+    [
+     "data/chunks-meta.json",
+     "data/embeddings.bin"
+    ]
+   ]
+  }
  }
 ]

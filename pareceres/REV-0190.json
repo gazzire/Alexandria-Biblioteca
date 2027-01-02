@@ -108,5 +108,60 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0ad9170d0e7c7873b49243e1084ef84bc754b060",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "clean.sh"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    ".agents/skills/spice86-mcp-debug/SKILL.md"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/Spice86.Core/Resources/2MGM.sf2"
+   ]
+  ],
+  "cobertura": [
+   1779,
+   3189
+  ],
+  "fora": {
+   "testes": [
+    1384,
+    [
+     "tests/Spice86.Tests/Resources/NativeDosTests/clean.bat",
+     "tests/Spice86.Tests/Resources/cpuTests/asmsrc/test386.asm/makefile",
+     "tests/Spice86.Tests/Resources/NativeDosTests/build.bat"
+    ]
+   ],
+   "documentação": [
+    21,
+    [
+     "docs/_config.yml",
+     "doc/spice86.seer",
+     "doc/mcp.md"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    5,
+    [
+     "src/Spice86/Views/Assets/Debug.ico",
+     "jetbrainsrider.svg",
+     "src/Spice86/Views/Assets/Spice86.ico"
+    ]
+   ]
+  }
  }
 ]

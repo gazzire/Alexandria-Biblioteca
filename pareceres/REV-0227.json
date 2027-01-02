@@ -134,5 +134,73 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "0fd10d9be1f301e37be68aef6c41e1979a056f4e",
+  "data": "2027-01-02",
+  "veredito": "AMARELO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [],
+  "riscos": [
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/publish-binexplore.sh"
+   ],
+   [
+    "medio",
+    "Dado pessoal (CPF ou cartão) dentro do arquivo",
+    "src/FrontEnd/MIPS.Tests/MicroMIPSR6LifterTests.fs"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "src/FrontEnd/ARM64.Tests/IRRunner.fs"
+   ],
+   [
+    "medio",
+    "Programa ou binário que não dá para ler por dentro",
+    "src/FrontEnd/BinFile.Tests/ELF/elf_aarch64.zip!elf_aarch64"
+   ]
+  ],
+  "cobertura": [
+   1995,
+   2082
+  ],
+  "fora": {
+   "imagens, vídeos e fontes": [
+    41,
+    [
+     "src/RearEnd/BinExplore/Assets/down-dark.svg",
+     "src/RearEnd/BinExplore/Assets/down-light.svg",
+     "src/RearEnd/BinExplore/Assets/up-dark.svg"
+    ]
+   ],
+   "testes": [
+    6,
+    [
+     "tests/JumpTableTest/JumpTableTest.fsproj",
+     ".github/workflows/aot-test.yml",
+     ".github/workflows/build-test.yml"
+    ]
+   ],
+   "documentação": [
+    3,
+    [
+     "docs/index.md",
+     "docs/favicon.ico",
+     "docs/_template.html"
+    ]
+   ],
+   "passou do limite de leitura": [
+    37,
+    [
+     "src/FrontEnd/BinFile.Tests/ELFTests.fs",
+     "src/FrontEnd/ARM32.Tests/ThumbParserTests.fs",
+     "src/MiddleEnd/ControlFlowAnalysis/Strategies/CFGRecoveryCommon.fs"
+    ]
+   ]
+  }
  }
 ]

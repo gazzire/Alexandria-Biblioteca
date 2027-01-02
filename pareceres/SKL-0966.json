@@ -595,5 +595,204 @@
     ]
    ]
   }
+ },
+ {
+  "commit": "e8ba2167b4299c5e568e41b42fdc44826af8a294",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Lê segredo ou arquivo pessoal",
+    "binary-analysis/scripts/binary_analysis/rules/capabilities.py",
+    258,
+    "\"/etc/shadow\","
+   ],
+   [
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "systematic-debugging/SKILL.md",
+    268,
+    "2. Reset the app container (<U+0060>rm -rf ~/Library/Containers/<bundle-id>/<U+0060>)"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Apaga ou destrói arquivo do sistema ou do usuário",
+    "systematic-debugging/SKILL.md"
+   ],
+   [
+    "alto",
+    "Lê segredo ou arquivo pessoal",
+    "binary-analysis/scripts/binary_analysis/rules/capabilities.py"
+   ],
+   [
+    "alto",
+    "Manda vazar ou revelar segredo",
+    "grafana/SKILL.md"
+   ],
+   [
+    "alto",
+    "Ordem escondida para a inteligência artificial",
+    "agent-skills/references/vetting-third-party-skills.md"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "binary-analysis/scripts/binary_analysis/bootstrap/deps.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "agent-evals-and-observability/scripts/run_skill_routing_pilot.py"
+   ],
+   [
+    "medio",
+    "Apaga ou destrói arquivo do sistema ou do usuário (citado em documentação)",
+    "systematic-debugging/references/macos-sandbox-debug-example.md"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "agent-skills/references/vetting-third-party-skills.md"
+   ],
+   [
+    "medio",
+    "Chave ou senha escrita dentro do arquivo (poder sensível)",
+    "qa-methodology/references/security-testing.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "binary-analysis/scripts/binary_analysis/cli/security.py"
+   ],
+   [
+    "medio",
+    "Comando envia dado pela rede",
+    "openlibrary/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: repassa o ambiente a um processo local)",
+    "eval_runner/cli_adapter.py"
+   ],
+   [
+    "medio",
+    "Copia todas as variáveis de ambiente (leva todas as chaves) (só citado: teste, exemplo ou documentação)",
+    ".github/workflows/compose-adoption.yml"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "nous-branding/scripts/generate-with-ref.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "binary-analysis/scripts/binary_analysis/worker/client.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    ".github/workflows/compose-adoption.yml"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "binary-analysis/scripts/binary_analysis/rules/capabilities.py"
+   ],
+   [
+    "medio",
+    "Instala algo que continua rodando depois (poder sensível)",
+    "binary-analysis/scripts/binary_analysis/rules/capabilities.py"
+   ],
+   [
+    "medio",
+    "Instrução escondida em comentário",
+    "code-review/templates/review-record.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: frase de proibição ou bloqueio)",
+    "email/SKILL.md"
+   ],
+   [
+    "medio",
+    "Manda vazar ou revelar segredo (só citado: teste, exemplo ou documentação)",
+    "email/evals/evals.json"
+   ],
+   [
+    "medio",
+    "Monta consulta ao banco misturando o texto recebido (falha de segurança)",
+    "agent-evals-and-observability/scripts/test_analytics_agent_evidence.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: marcador de formatação ou de preenchimento)",
+    "jellyfin/references/auth-and-sessions.md"
+   ],
+   [
+    "medio",
+    "Pede poder de administrador",
+    "color-management/SKILL.md"
+   ],
+   [
+    "medio",
+    "Pede terminal sem restrição ou todas as ferramentas",
+    "anydoc/SKILL.md"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "agent-evals-and-observability/scripts/run_skill_routing_pilot.py"
+   ]
+  ],
+  "cobertura": [
+   4212,
+   5538
+  ],
+  "fora": {
+   "testes": [
+    238,
+    [
+     "brand-designer/scripts/brand-book_test.sh",
+     "tests/postgres/qualify_deployment.sh",
+     "eval_runner/tests/__init__.py"
+    ]
+   ],
+   "documentação": [
+    765,
+    [
+     "docs/research/ux-taste/pilot/verify_revision.py",
+     "docs/research/ux-taste/pilot/audit.py",
+     "docs/experiments/agent-ui/test_synthetic_matrix.py"
+    ]
+   ],
+   "dados e arquivos gerados": [
+    19,
+    [
+     "houseplants/templates/drydown-example.csv",
+     "data-cleaning/templates/exception-register.csv",
+     "data-cleaning/templates/decision-log.csv"
+    ]
+   ],
+   "imagens, vídeos e fontes": [
+    12,
+    [
+     "travel-guide/assets/route-mark.svg",
+     "product-design-and-ux/assets/import.svg",
+     "product-design-and-ux/assets/receipt.svg"
+    ]
+   ],
+   "passou do limite de leitura": [
+    292,
+    [
+     "opensource-contributions/references/phase-1-filing-issues.md",
+     "ml-engineering/evals/specialization-challenges.md",
+     "harness-engineering/references/verification-and-improvement.md"
+    ]
+   ]
+  }
  }
 ]

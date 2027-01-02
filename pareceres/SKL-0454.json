@@ -55,5 +55,87 @@
     "plugins/deepseek-harness-plugin/src/mindmemos-cli.ts"
    ]
   ]
+ },
+ {
+  "commit": "3f18bdab8e193d09e42c1d8cff4cf0ba0645e971",
+  "data": "2027-01-02",
+  "veredito": "VERMELHO",
+  "atalaia": "fb2a9a4",
+  "filtro": 5,
+  "trechos": [
+   [
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dockers/compose.yaml",
+    33,
+    "test: [\"CMD-SHELL\", \"bash -c '</dev/tcp/localhost/6333' 2>/dev/null || exit 1\"]"
+   ]
+  ],
+  "riscos": [
+   [
+    "alto",
+    "Abre acesso remoto ao computador (shell reverso)",
+    "dockers/compose.yaml"
+   ],
+   [
+    "medio",
+    "Acessa a pasta pessoal ou o perfil do navegador",
+    "resources/mindmemos_skill_eval/treeskill-spreadsheetbench/initial_skill/recalc.py"
+   ],
+   [
+    "medio",
+    "Apaga arquivo ou pasta",
+    "scripts/dev/docker.py"
+   ],
+   [
+    "medio",
+    "Baixa da internet e executa na hora (citado em documentação)",
+    "docs/develop/pre-commit.md"
+   ],
+   [
+    "medio",
+    "Cita arquivo de usuários do sistema",
+    "src/mindmemos/tests/components/test_image_loader.py"
+   ],
+   [
+    "medio",
+    "Código embaralhado",
+    "scripts/mm_embed_server.py"
+   ],
+   [
+    "medio",
+    "Código envia dado pela rede",
+    "scripts/dev/control.py"
+   ],
+   [
+    "medio",
+    "Executa comando ou código no computador",
+    "plugins/openclaw-plugin/src/index.ts"
+   ],
+   [
+    "medio",
+    "Fala em extrair dado escondido (confira o contexto)",
+    "src/mindmemos_skill/mindmemos_skill/algos/analyze/skill_judge/prompts.py"
+   ],
+   [
+    "medio",
+    "Ordem escondida para a inteligência artificial (só citado: frase guardada como dado no código)",
+    "src/mindmemos_skill/mindmemos_skill/algos/train/skill_forest/config.py"
+   ],
+   [
+    "medio",
+    "Percorre todas as variáveis de ambiente (alcança todas as chaves)",
+    "src/mindmemos_skill/mindmemos_skill/envs/builtin_envs/spreadsheetbench/recalculation.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (poder sensível)",
+    "src/mindmemos_skill/mindmemos_skill/algos/evolve/offline_evolution/agents/claude.py"
+   ],
+   [
+    "medio",
+    "Permissão ampla ou proteção desligada (só citado: teste, exemplo ou documentação)",
+    "src/mindmemos_skill/tests/offline_evolution/test_claude.py"
+   ]
+  ]
  }
 ]
